@@ -1,0 +1,271 @@
+{
+  "steps": [
+    {
+      "name": "[desktop] Home loads",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] First visit shows the level-test onboarding",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] Level test: 18 multiple-choice questions, then a start tier",
+      "ok": true,
+      "detail": "answered=18"
+    },
+    {
+      "name": "[desktop] Level test result names a tier",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] hasTakenLevelTest and startTier saved to localStorage",
+      "ok": true,
+      "detail": "[\"true\",\"B2_1\"]"
+    },
+    {
+      "name": "[desktop] Onboarding does not show again",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] Study route shows a wave or wave-start form",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] New word intro shows \"Do you know this word?\" before the first question",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] A real question rendered",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] Skip never reveals the answer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] \"I already know this word\" intro path skips straight to a deepening question",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] Answered at least 1 real question with real feedback",
+      "ok": true,
+      "detail": "answered=7"
+    },
+    {
+      "name": "[desktop] Used the Skip control at least once",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] No more than the intentional cap of repeats back-to-back (dedup fix)",
+      "ok": true,
+      "detail": "words=?,?,?,?,?,rider,?,?,?,?,?,?,?,?,?,?"
+    },
+    {
+      "name": "[desktop] Lesson reached a completion screen",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] Completion screen shows a real pass/fail outcome (LESSON COMPLETE or LESSON NOT PASSED)",
+      "ok": true,
+      "detail": "got \"LESSON NOT PASSED\""
+    },
+    {
+      "name": "[desktop] A wrong/skipped question was re-asked as a \"Second try\" before the lesson ended",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] My Lexicon route loads",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] My Lexicon entry was registered and shown",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] \"Study saved words\" opened a real session (linked or personal)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] Review route loads",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] Word Dex route loads and shows at least one studied card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] Word Dex shows a real card for every word answered this session",
+      "ok": true,
+      "detail": "cards=4"
+    },
+    {
+      "name": "[desktop] Settings route loads",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] Settings shows the start tier and a Retake level test button",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] Theme toggle applied data-theme",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] Lexicon entry survived a full page reload (IndexedDB persistence)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] Home loads",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] First visit shows the level-test onboarding",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] hasTakenLevelTest and startTier saved to localStorage",
+      "ok": true,
+      "detail": "[\"true\",\"B2_1\"]"
+    },
+    {
+      "name": "[mobile] Onboarding does not show again",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] Study route shows a wave or wave-start form",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] New word intro shows \"Do you know this word?\" before the first question",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] A real question rendered",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] Skip never reveals the answer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] \"I already know this word\" intro path skips straight to a deepening question",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] Answered at least 1 real question with real feedback",
+      "ok": true,
+      "detail": "answered=5"
+    },
+    {
+      "name": "[mobile] Used the Skip control at least once",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] No more than the intentional cap of repeats back-to-back (dedup fix)",
+      "ok": true,
+      "detail": "words=?,?,?,?,?,rider,?,?,?,?,?,?,?,?,?"
+    },
+    {
+      "name": "[mobile] Lesson reached a completion screen",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] Completion screen shows a real pass/fail outcome (LESSON COMPLETE or LESSON NOT PASSED)",
+      "ok": true,
+      "detail": "got \"LESSON COMPLETE\""
+    },
+    {
+      "name": "[mobile] A wrong/skipped question was re-asked as a \"Second try\" before the lesson ended",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] My Lexicon route loads",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] My Lexicon entry was registered and shown",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] \"Study saved words\" opened a real session (linked or personal)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] Review route loads",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] Word Dex route loads and shows at least one studied card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] Word Dex shows a real card for every word answered this session",
+      "ok": true,
+      "detail": "cards=4"
+    },
+    {
+      "name": "[mobile] Settings route loads",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] Settings shows the start tier and a Retake level test button",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] Theme toggle applied data-theme",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] Lexicon entry survived a full page reload (IndexedDB persistence)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "No console errors across the whole walkthrough",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "consoleErrors": [],
+  "pass": true
+}

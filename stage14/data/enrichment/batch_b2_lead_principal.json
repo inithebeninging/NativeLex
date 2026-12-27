@@ -1,0 +1,750 @@
+{
+  "schemaVersion": "stage14-enrichment-v1",
+  "batchLabel": "pilot50_expansion_batch_b2_8words",
+  "words": [
+    {
+      "headwordId": "8eb5ab83664ff11245dfd97e3e2a12f8d3cf30a09a6c212d72ed985c5c7e21f4",
+      "spelling": "lead",
+      "totalSensesInSource": 30,
+      "coreSenses": [
+        {
+          "senseId": "wn::8eb5ab83664ff11245dfd97e3e2a12f8d3cf30a09a6c212d72ed985c5c7e21f4::oewn-lead__2.42.12..",
+          "pos": "verb",
+          "sourceDefinition": "tend to or result in",
+          "coreGlossShort": "to result in or cause a particular outcome, especially over a chain of events",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral and analytical -- used constantly in explaining cause-and-effect without implying praise or blame.",
+          "tone": "Extremely common across registers, from casual speech to scientific writing ('smoking leads to health problems').",
+          "nuance": "This figurative sense ('lead to X') is about CAUSATION, built on the literal 'guide someone along a path' sense -- the outcome is metaphorically at the end of a path the cause 'leads' you down. Always followed by 'to' + a result.",
+          "naturalCollocations": [
+            {
+              "phrase": "lead to",
+              "source": "corpus"
+            },
+            {
+              "phrase": "could lead to",
+              "source": "editorial"
+            },
+            {
+              "phrase": "lead to the development of",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The microbicide could lead to the development of new HIV-prevention methods.",
+              "note": "shows the core causal 'result in' sense, not literal physical guiding",
+              "source": "corpus"
+            },
+            {
+              "text": "Skipping warmups regularly can lead to injury over time.",
+              "note": "shows the common everyday causal-warning use of lead to",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "cause",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe one thing bringing about another.",
+              "distinction": "'Cause' is direct and often immediate (a spark causes a fire). 'Lead to' usually implies a longer chain of events or a gradual, indirect path to the outcome, not necessarily a single direct trigger -- you'd say a virus 'causes' a disease (direct), but poor diet 'leads to' health problems (a gradual contributing process).",
+              "exampleContrast": {
+                "target": "Years of neglect led to the building's eventual collapse.",
+                "other": "A short circuit caused the fire."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both can describe one thing bringing about another; the real difference is that 'lead to' suits gradual/indirect chains while 'cause' suits direct/immediate triggers -- a matter of typical usage pattern, not a hard grammatical or semantic rule that rules either out everywhere."
+              },
+              "registerChoice": {
+                "scenarioDescription": "Describing a single, immediate, direct trigger -- a short circuit that instantly started a fire -- in an insurance incident report.",
+                "correctSpelling": "cause",
+                "whyCorrect": "'Cause' is the standard word for a single, immediate, direct trigger in an incident report; 'lead to' would understate the directness, sounding more like a gradual contributing factor than the one-step trigger being described."
+              },
+              "additionalDistractors": [
+                "mitigate",
+                "substantiate"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; figurative causal sense chosen as core over the dozens of narrower noun senses (a position in a race, a news story, a dog's restraint rope, the soft metal) per the advanced/figurative-sense methodology.",
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "lead to",
+              "wrongPhrase": "lead for",
+              "whyWrong": "\"lead\" takes the preposition \"to\" when introducing a result (\"mismanagement led to the crisis\"); \"lead for\" is not a grammatical English preposition pattern for this verb."
+            }
+          ],
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 263.06,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::8eb5ab83664ff11245dfd97e3e2a12f8d3cf30a09a6c212d72ed985c5c7e21f4::oewn-lead__2.41.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 1.978
+          },
+          "level": "C1",
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "lead has 30 senses -- an unusually large number spanning noun (competitive advantage, evidence, introductory section, baseball position, the metal, a leash, a wire) and verb (guide, be in charge, result in, extend between points). Only the single most broadly useful figurative-causal verb sense was kept as core; the dozen-plus narrow noun senses (especially the unrelated metal-element and leash senses, which share only spelling/pronunciation with the 'guide' verb family in some inflections) and the many near-duplicate 'guide/be ahead' verb senses were excluded as too numerous and narrow to cover individually within this pass.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "f5d816091d37cb3b591fd66de91a4a659ca8a61ef43a5fb16c2d5a97a14699d3",
+      "spelling": "light",
+      "totalSensesInSource": 110,
+      "coreSenses": [
+        {
+          "senseId": "wn::f5d816091d37cb3b591fd66de91a4a659ca8a61ef43a5fb16c2d5a97a14699d3::oewn-light__1.09.00..",
+          "pos": "noun",
+          "sourceDefinition": "mental understanding as an enlightening experience",
+          "coreGlossShort": "insight or understanding, especially one that suddenly clarifies something",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive: gaining 'light' on a subject is always a welcome, clarifying experience, never a negative one.",
+          "tone": "Common in both everyday and formal writing in fixed idiomatic chunks -- 'shed light on', 'come to light', 'in light of'.",
+          "nuance": "This abstract sense (understanding/insight) is built on the literal 'illumination' sense via the ancient metaphor of knowledge as light dispelling the darkness of ignorance -- almost always appears inside a fixed chunk rather than as a free-standing noun ('the light of reason', 'shed light on', 'in light of new evidence').",
+          "naturalCollocations": [
+            {
+              "phrase": "shed light on",
+              "source": "editorial"
+            },
+            {
+              "phrase": "come to light",
+              "source": "editorial"
+            },
+            {
+              "phrase": "in light of",
+              "source": "editorial"
+            },
+            {
+              "phrase": "in a new light",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The investigation shed new light on exactly what had gone wrong that night.",
+              "note": "shows the classic idiomatic chunk 'shed light on', meaning to clarify or reveal understanding",
+              "source": "editorial"
+            },
+            {
+              "text": "In light of the new evidence, the committee decided to reopen the case.",
+              "note": "shows the fixed phrase 'in light of', meaning 'considering/given' -- a different but related idiomatic use of this abstract sense",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "insight",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both relate to a moment or source of understanding.",
+              "distinction": "'Insight' is a standalone noun for a specific piece of understanding you gain or have (a sharp insight, a key insight). 'Light' (in this sense) is almost always locked into a small set of fixed idiomatic chunks ('shed light on', 'come to light') and cannot freely substitute for 'insight' outside of them -- you cannot say 'she had a light about the problem' the way you can say 'she had an insight about the problem'.",
+              "exampleContrast": {
+                "target": "The report finally shed some light on why sales had dropped.",
+                "other": "Her years of experience gave her a unique insight into the problem."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Light' in this sense only occurs inside its fixed idiomatic chunks (shed light on / come to light / in light of) and cannot stand alone as a countable noun the way 'insight' can ('a light', 'her light') -- that slot specifically requires 'insight', making this a hard grammatical-combination fact, not a style preference."
+              },
+              "blankFillTest": {
+                "sentence": "Her years of experience gave her a unique ____ into the problem that no one else on the team had.",
+                "correctSpelling": "insight"
+              },
+              "additionalDistractors": [
+                "discrepancy",
+                "caveat"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; the abstract understanding/insight sense was chosen as core specifically because it is one of the LEAST obvious of light's 110 senses, per the figurative-sense-first methodology, while still being extremely common via its fixed idiomatic chunks.",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 515.02,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::f5d816091d37cb3b591fd66de91a4a659ca8a61ef43a5fb16c2d5a97a14699d3::oewn-light__1.06.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 12.23
+          },
+          "level": "C1",
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "light has an unusually large 110 Wordnet senses across adjective (not heavy, pale, gentle, easily digested, promiscuous, and many more), noun (illumination, a lamp, an illuminated area, a beloved person, insight -- chosen), verb (ignite, land/alight, introduce light), and adverb. Given this scale, only ONE core sense was selected -- deliberately the abstract 'insight/understanding' noun sense, the single most useful ADVANCED meaning distinguishing a careful learner from one who only knows 'light' as illumination -- rather than attempting partial, necessarily arbitrary coverage of the other ~109 senses in this pass.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "bc20637a795ffcb1a87a4b0e6ad243a7a773d6e2fc2e3fff2a026ad349db4b7f",
+      "spelling": "mitigate",
+      "totalSensesInSource": 2,
+      "coreSenses": [
+        {
+          "senseId": "wn::bc20637a795ffcb1a87a4b0e6ad243a7a773d6e2fc2e3fff2a026ad349db4b7f::oewn-mitigate__2.32.00..",
+          "pos": "verb",
+          "sourceDefinition": "lessen or to try to lessen the seriousness or extent of",
+          "coreGlossShort": "to make a harmful or serious situation less severe, without necessarily eliminating it",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral-to-responsible: mitigating a risk or harm is framed as competent, responsible action, not as fully solving the underlying problem.",
+          "tone": "Formal register -- common in legal, environmental, risk-management, and policy writing ('mitigate the damage', 'mitigating circumstances').",
+          "nuance": "Mitigate specifically means to REDUCE the severity of something harmful that still exists -- it does not mean to eliminate, prevent, or solve the problem entirely. You mitigate a risk that remains; you don't 'mitigate' it out of existence.",
+          "naturalCollocations": [
+            {
+              "phrase": "mitigate the effect",
+              "source": "corpus"
+            },
+            {
+              "phrase": "mitigate the risk",
+              "source": "editorial"
+            },
+            {
+              "phrase": "mitigating circumstances",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Machine learning can be used to predict and mitigate natural disasters.",
+              "note": "shows mitigate paired with reducing harm, not eliminating the disaster itself",
+              "source": "corpus"
+            },
+            {
+              "text": "The company took steps to mitigate the environmental damage, though some harm was already irreversible.",
+              "note": "shows the characteristic partial-reduction meaning -- harm is lessened, not fully undone",
+              "source": "editorial"
+            },
+            {
+              "text": "The lawyers for the defense advised the defendant to confess to the crime, but in such a fanciful and elaborate way that, in their opinion, it would greatly mitigate the inevitable sentence of conviction.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "eliminate",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both relate to reducing a problem.",
+              "distinction": "'Eliminate' means to completely remove or get rid of something -- the problem is gone afterward. 'Mitigate' means to reduce the SEVERITY of something that remains -- the problem is still there, just less harmful. They describe different and incompatible END STATES.",
+              "exampleContrast": {
+                "target": "The new barrier helped mitigate flood damage, though some flooding still occurred.",
+                "other": "The vaccine helped eliminate the disease entirely within a decade."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Eliminate' asserts the problem is completely gone, which directly contradicts a sentence that goes on to say some flooding still occurred -- only 'mitigate' (a partial reduction, problem still present) is consistent with that continuation."
+              },
+              "blankFillTest": {
+                "sentence": "The new barrier helped ____ flood damage, though some flooding still occurred.",
+                "correctSpelling": "mitigate"
+              },
+              "additionalDistractors": [
+                "qualify",
+                "coin"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle.",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 5.18,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::bc20637a795ffcb1a87a4b0e6ad243a7a773d6e2fc2e3fff2a026ad349db4b7f::oewn-mitigate__2.32.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 5.18
+          },
+          "level": "C2",
+          "tier": "C2_1"
+        }
+      ],
+      "excludedSenseRationale": "mitigate has 2 Wordnet senses that are near-duplicates of each other (the chosen 'lessen the seriousness or extent of' and 'to temper'); they were merged into a single core entry since no separate, learner-relevant distinction exists between them.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "2ea05f4d4520388a5e45bef25a88dec4d045a1cadf7b5d36343cb186daa3569d",
+      "spelling": "notwithstanding",
+      "totalSensesInSource": 1,
+      "coreSenses": [
+        {
+          "senseId": "wn::2ea05f4d4520388a5e45bef25a88dec4d045a1cadf7b5d36343cb186daa3569d::oewn-notwithstanding__4.02.00..",
+          "pos": "adverb",
+          "sourceDefinition": "despite anything to the contrary (usually preceding a concession)",
+          "coreGlossShort": "despite something; in spite of a fact that might suggest otherwise",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: notwithstanding simply signals a concession is being made, without implying surprise or criticism.",
+          "tone": "Formal/legal/academic register -- notably, it can grammatically follow the noun it modifies ('the risks notwithstanding'), a word-order pattern that is itself a marker of formality.",
+          "nuance": "Notwithstanding most commonly comes AFTER the phrase it concedes ('the cost notwithstanding, we proceeded'), unlike 'despite', which always comes BEFORE ('despite the cost, we proceeded'). This flexible-but-usually-postpositive word order is itself a distinguishing feature worth noticing.",
+          "naturalCollocations": [
+            {
+              "phrase": "notwithstanding the fact that",
+              "source": "corpus"
+            },
+            {
+              "phrase": "risks notwithstanding",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Better performance by electoral authorities notwithstanding, fears remain that disagreements might destabilize the country.",
+              "note": "shows the characteristic postpositive word order -- notwithstanding follows the phrase it concedes",
+              "source": "corpus"
+            },
+            {
+              "text": "The team's early mistakes notwithstanding, they went on to win the championship.",
+              "note": "shows the same postpositive pattern in a simpler, everyday context",
+              "source": "editorial"
+            },
+            {
+              "text": "He failed notwithstanding my advice.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Better performance by electoral and security authorities notwithstanding, fears remain that disagreements on the result might engulf the country into a destabilizing fight for power.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "She danced on and on, notwithstanding that every time her foot touched the ground it was like treading on sharp knives.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The notwithstanding or override clause in Canadian law is controversial.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "This problem notwithstanding, progress has been made.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "These accomplishments notwithstanding, challenges remain.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The other was about fifteen years younger, short, stout, ruddy-faced, and red-haired, with an open, resolute, and cheerful eye, to which careless and fearless freedom and inward daring gave fire and expression, notwithstanding its light grey colour.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Notwithstanding the objections made by some of the corporations party to this arbitration, the committee has decided to remunerate the victims of the accident, as well as cover any medical expenses they may incur.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "despite",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both introduce a concession -- a fact that does not prevent the main statement from being true.",
+              "distinction": "'Despite' always comes immediately BEFORE the phrase it concedes ('despite the rain, we went out'). 'Notwithstanding' most naturally comes AFTER the phrase it concedes in formal writing ('the rain notwithstanding, we went out'), though it can also precede it. This word-order flexibility, plus notwithstanding's more formal register, is the real distinction.",
+              "exampleContrast": {
+                "target": "The team's early mistakes notwithstanding, they went on to win.",
+                "other": "Despite the team's early mistakes, they went on to win."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both words correctly introduce the same concession here; the real difference is notwithstanding's more formal, legal-leaning register and its characteristic postpositive word order versus despite's plain, universally common register, not a hard grammatical rule that rules either out in this particular sentence."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A formal legal or contractual clause stating that one provision applies regardless of what another clause might otherwise suggest.",
+                "correctSpelling": "notwithstanding",
+                "whyCorrect": "'Notwithstanding' (as in 'notwithstanding Section 4...') is the standard formal/legal word for this exact override relationship between clauses; 'despite' would be grammatically possible but reads as noticeably less formal for contract language."
+              },
+              "additionalDistractors": [
+                "albeit",
+                "harbor"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; this word has only one sense in the bundle.",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 8.51,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::2ea05f4d4520388a5e45bef25a88dec4d045a1cadf7b5d36343cb186daa3569d::oewn-notwithstanding__4.02.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 8.51
+          },
+          "level": "C2",
+          "tier": "C2_1"
+        }
+      ],
+      "excludedSenseRationale": "notwithstanding has only 1 Wordnet sense -- no exclusion was needed.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "a55d92f0ea1f4e33fe947c3d4253b6bc22a4562a5a4f4bf65e48d5709bf2d812",
+      "spelling": "paradigm",
+      "totalSensesInSource": 4,
+      "coreSenses": [
+        {
+          "senseId": "wn::a55d92f0ea1f4e33fe947c3d4253b6bc22a4562a5a4f4bf65e48d5709bf2d812::oewn-paradigm__1.09.01..",
+          "pos": "noun",
+          "sourceDefinition": "the generally accepted perspective of a particular discipline at a given time",
+          "coreGlossShort": "a widely accepted model or framework for understanding something, especially one that eventually gets replaced",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral-to-weighty: calling something a paradigm (or describing a 'paradigm shift') signals that the change being discussed is large and fundamental, not a minor adjustment.",
+          "tone": "Academic/intellectual register -- common in science, business strategy, and cultural commentary, especially in the fixed phrase 'paradigm shift'.",
+          "nuance": "A paradigm is not just any idea -- it is the whole SHARED FRAMEWORK a field operates within, which is usually invisible to people working inside it until it changes. 'Paradigm shift' specifically means that framework itself is replaced, not just one fact or theory within it.",
+          "naturalCollocations": [
+            {
+              "phrase": "paradigm shift",
+              "source": "editorial"
+            },
+            {
+              "phrase": "new paradigm",
+              "source": "corpus"
+            },
+            {
+              "phrase": "dominant paradigm",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "You just need time to adjust to the new paradigm.",
+              "note": "shows paradigm describing a whole new framework of understanding, not a single fact",
+              "source": "corpus"
+            },
+            {
+              "text": "The discovery of germs caused a paradigm shift in how doctors understood disease.",
+              "note": "shows the classic 'paradigm shift' usage -- an entire framework of understanding being replaced",
+              "source": "editorial"
+            },
+            {
+              "text": "he framed the problem within the psychoanalytic paradigm",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "model",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe a framework used to understand or represent something.",
+              "distinction": "'Model' is a general, neutral word for any representation or framework, often one of several competing ones used side by side (an economic model, a model of the atom). 'Paradigm' specifically implies the single, dominant, often unquestioned framework a whole field operates within at a given time -- you can have several competing 'models', but a field typically has one 'paradigm' at a time.",
+              "exampleContrast": {
+                "target": "The old paradigm of disease as punishment gave way to the germ theory.",
+                "other": "Economists use several different models to predict market behavior."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Model' comfortably describes several competing frameworks used side by side, which contradicts 'paradigm's implication of a single dominant framework a field operates within at one time -- a sentence about MULTIPLE simultaneous frameworks fits 'models', not the singular, field-defining sense of 'paradigm'."
+              },
+              "blankFillTest": {
+                "sentence": "No single ____ can fully capture something as complex as the economy, so economists keep several on hand.",
+                "correctSpelling": "model"
+              },
+              "additionalDistractors": [
+                "caveat",
+                "discrepancy"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle.",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::a55d92f0ea1f4e33fe947c3d4253b6bc22a4562a5a4f4bf65e48d5709bf2d812::oewn-paradigm__1.09.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "level": "C1",
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "paradigm has 4 Wordnet senses: the chosen 'generally accepted perspective of a discipline', 'a standard or typical example', a linguistics-specific sense ('the class of items substitutable into the same grammatical slot'), and a grammar-specific sense ('systematic arrangement of all inflected forms of a word', e.g. a verb conjugation table) -- the two linguistics-specific senses were excluded as narrow technical usages irrelevant to most learners.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "432783a964809fde7df899c5dfd7576a02f62e5ce2e5e8e911afabe75e516c82",
+      "spelling": "pernicious",
+      "totalSensesInSource": 2,
+      "coreSenses": [
+        {
+          "senseId": "wn::432783a964809fde7df899c5dfd7576a02f62e5ce2e5e8e911afabe75e516c82::oewn-pernicious__5.00.00.harmful.00",
+          "pos": "adjective",
+          "sourceDefinition": "working or spreading in a hidden and usually injurious way",
+          "coreGlossShort": "harmful in a gradual, hidden, or hard-to-notice way",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Strongly negative and alarming -- pernicious specifically implies a danger that is sneaking up on you, which makes it feel more ominous than a plain word like 'harmful'.",
+          "tone": "Formal/literary register -- common in essays and journalism about social problems, corruption, or disease ('a pernicious influence', 'pernicious anemia').",
+          "nuance": "Pernicious specifically describes harm that spreads SLOWLY and QUIETLY, often unnoticed until real damage is done -- it would sound odd describing a sudden, obvious danger (an explosion is not 'pernicious'; corruption that slowly erodes an institution is).",
+          "naturalCollocations": [
+            {
+              "phrase": "pernicious influence",
+              "source": "editorial"
+            },
+            {
+              "phrase": "pernicious effect",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Corruption can have a pernicious effect on public trust, eroding it so gradually that few notice until it's gone.",
+              "note": "shows the characteristic slow, hidden spread of harm that defines pernicious",
+              "source": "editorial"
+            },
+            {
+              "text": "Doctors once called it pernicious anemia because its cause remained hidden and poorly understood for so long.",
+              "note": "shows the historical medical use of pernicious for a condition whose harm was mysterious and insidious",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "harmful",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe something that causes damage or injury.",
+              "distinction": "'Harmful' is the plain, general word for anything that causes damage, with no implication about how visibly or quickly that damage happens (a harmful chemical can act instantly). 'Pernicious' specifically implies the harm is hidden, gradual, and insidious -- it would sound like an overstatement applied to an obvious, immediate danger.",
+              "exampleContrast": {
+                "target": "The pernicious spread of misinformation online erodes trust so slowly that few notice until real damage is done.",
+                "other": "Bleach is harmful if swallowed."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both words correctly describe something damaging; the real difference is pernicious's specific connotation of slow, hidden harm versus harmful's completely general, register-neutral meaning, which is a connotation/register distinction, not a hard incompatibility."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A product safety warning label needing to state plainly and immediately that swallowing a chemical is dangerous.",
+                "correctSpelling": "harmful",
+                "whyCorrect": "'Harmful' is the plain, universally understood word needed on a safety label for an immediate, obvious danger; 'pernicious' would be an unusual, overly literary choice that wrongly suggests the danger is slow and hidden rather than immediate."
+              },
+              "additionalDistractors": [
+                "ambiguous",
+                "illicit"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle.",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.37,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::432783a964809fde7df899c5dfd7576a02f62e5ce2e5e8e911afabe75e516c82::oewn-pernicious__5.00.00.noxious.00",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.018
+          },
+          "level": "C2",
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "pernicious has 2 Wordnet senses that are near-duplicates ('exceedingly harmful' and the chosen, more specific 'working or spreading in a hidden and usually injurious way'); the more specific hidden/gradual sense was kept as core since it captures the genuinely distinguishing nuance of pernicious versus a plain word like 'harmful'.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "b75d3700d58383f8f2cd3042ecbca26af125cca78d143d56488309811ba722b1",
+      "spelling": "pound",
+      "totalSensesInSource": 20,
+      "coreSenses": [
+        {
+          "senseId": "wn::b75d3700d58383f8f2cd3042ecbca26af125cca78d143d56488309811ba722b1::oewn-pound__2.35.01..",
+          "pos": "verb",
+          "sourceDefinition": "strike or drive against with a heavy impact",
+          "coreGlossShort": "to hit something repeatedly and heavily, or to move with heavy, repeated impact",
+          "register": [
+            "informal"
+          ],
+          "connotation": "Vivid and physical -- pounding conveys force and repetition, often frustration or urgency (pounding on a door) or sheer physical effort (pounding the pavement).",
+          "tone": "Common, vivid everyday verb -- used for fists, waves, rain, feet, hearts (a heart 'pounding' with fear or exertion).",
+          "nuance": "This figurative/physical-impact sense is distinct from pound the unit of weight/currency -- confirmed by the real corpus chunk 'pound the pavement' (meaning to walk persistently, often while job-hunting) and the literal 'strike repeatedly' meaning.",
+          "naturalCollocations": [
+            {
+              "phrase": "pound on the door",
+              "source": "editorial"
+            },
+            {
+              "phrase": "heart pounding",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Jeff had to pound the pavement for three months before he found a job.",
+              "note": "shows the idiomatic chunk 'pound the pavement', meaning to walk around persistently searching (for work)",
+              "source": "corpus"
+            },
+            {
+              "text": "Rain pounded against the windows all through the night.",
+              "note": "shows pound describing repeated heavy impact from a natural force, not a person",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "hit",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe making forceful contact with something.",
+              "distinction": "'Hit' is a single, general-purpose verb for any forceful contact, once or repeatedly, hard or soft. 'Pound' specifically implies REPEATED, HEAVY impact over some duration -- a single light tap can be a 'hit' but not a 'pound'; pounding requires sustained, forceful repetition.",
+              "exampleContrast": {
+                "target": "She pounded on the locked door for a full minute before anyone answered.",
+                "other": "The ball hit the window and bounced off."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Pound' requires sustained, repeated heavy impact, which is incompatible with a single, brief contact event like a ball bouncing off a window once -- only 'hit' correctly describes one quick, single impact."
+              },
+              "blankFillTest": {
+                "sentence": "The ball ____ the window once and bounced straight off.",
+                "correctSpelling": "hit"
+              },
+              "additionalDistractors": [
+                "bolt",
+                "spring"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; the physical-impact verb sense was chosen as core, cross-checked against the real corpus chunk 'pound the pavement', over the many currency-unit noun senses per the common-word methodology.",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 56.98,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::b75d3700d58383f8f2cd3042ecbca26af125cca78d143d56488309811ba722b1::oewn-pound__1.23.09..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 1.212
+          },
+          "level": "C1",
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "pound has 20 senses, the great majority of which are near-duplicate noun senses naming the basic monetary unit of a long list of different countries (Britain, Syria, Sudan, Lebanon, Ireland, Egypt, Cyprus) -- these were treated as one already-obvious 'unit of currency' meaning and excluded as core in favor of the more broadly useful, less obvious physical-impact verb sense, per the common-word methodology; the weight-unit noun sense and the 'enclosure for stray animals' noun sense were also excluded as narrower and less generally useful.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "590c90cb661e87bf4a2c0e53d0cf95123e9486106d42ff9267b42530b8558b50",
+      "spelling": "principal",
+      "totalSensesInSource": 7,
+      "coreSenses": [
+        {
+          "senseId": "wn::590c90cb661e87bf4a2c0e53d0cf95123e9486106d42ff9267b42530b8558b50::oewn-principal__1.21.01..",
+          "pos": "noun",
+          "sourceDefinition": "the original amount of a debt on which interest is calculated",
+          "coreGlossShort": "the original sum of money borrowed or invested, separate from the interest earned or owed on it",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral and technical -- principal is simply a precise financial term, carrying no particular emotional weight.",
+          "tone": "Financial/legal/banking register -- common in loan, mortgage, and investment documents ('pay down the principal').",
+          "nuance": "This financial sense of principal (the original sum of money) is a completely different, unrelated meaning from the far more commonly known 'school principal' (a person) -- both share a spelling with the adjective 'principal' meaning 'most important', which is the etymological root of all three.",
+          "naturalCollocations": [
+            {
+              "phrase": "pay down the principal",
+              "source": "editorial"
+            },
+            {
+              "phrase": "principal and interest",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Early in a mortgage, most of each payment goes toward interest rather than the principal.",
+              "note": "shows the financial noun sense clearly, impossible to confuse with the 'school principal' meaning given the loan/mortgage context",
+              "source": "editorial"
+            },
+            {
+              "text": "She paid off $5,000 of the principal this year, on top of the regular interest payments.",
+              "note": "shows principal specifically contrasted with interest, the defining pairing for this sense",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "interest",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are standard parts of describing a loan or investment.",
+              "distinction": "'Principal' and 'interest' are not synonyms at all -- they are the two complementary parts of any loan: principal is the original amount borrowed/invested, interest is the extra amount charged or earned on top of it over time. They name two different things, not two words for the same thing.",
+              "exampleContrast": {
+                "target": "After ten years, she had finally paid off the entire principal.",
+                "other": "The loan carries a 5% annual interest rate."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Interest' is almost always paired with a rate/percentage ('5% interest') while 'principal' names a fixed original sum, not a rate -- in a frame requiring 'the entire ___' paid off as a lump sum, only 'principal' (a fixed amount) fits; 'interest' describes an ongoing rate-based charge, not a single sum that gets fully 'paid off' in the same sense."
+              },
+              "blankFillTest": {
+                "sentence": "The bank calculates her monthly payment by adding an interest charge to a portion of the ____ she originally borrowed.",
+                "correctSpelling": "principal"
+              },
+              "additionalDistractors": [
+                "discrepancy",
+                "caveat"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; the financial/legal noun sense was deliberately chosen over the far more obvious 'school principal' sense per the advanced-sense-first methodology for common polysemous words.",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 21.09,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::590c90cb661e87bf4a2c0e53d0cf95123e9486106d42ff9267b42530b8558b50::oewn-principal__1.18.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.801
+          },
+          "level": "C1",
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "principal has 7 senses across adjective ('most important element') and noun (the financial original-sum sense chosen, the school administrator, an actor in a leading role, a party to a financial transaction, and a criminal-law sense for any person involved in an offense). The well-known 'school principal' and 'most important' adjective senses were deliberately excluded as core, in favor of the less obvious financial/legal noun sense, per the methodology; the acting and criminal-law senses were excluded as narrower specialist usages.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    }
+  ]
+}

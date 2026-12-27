@@ -1,0 +1,1755 @@
+{
+ "schemaVersion": "stage14-enrichment-v1",
+ "batchLabel": "expansion_b13",
+ "words": [
+  {
+   "headwordId": "ddb4dbc842e18a03293e80d190d39f63c8c3fc5f5a9cc9dd76f9e1c5bf7eba11",
+   "spelling": "oral",
+   "totalSensesInSource": 16,
+   "coreSenses": [
+    {
+     "senseId": "wn::ddb4dbc842e18a03293e80d190d39f63c8c3fc5f5a9cc9dd76f9e1c5bf7eba11::oewn-oral__5.00.00.spoken.00",
+     "pos": "adjective",
+     "sourceDefinition": "using speech rather than writing",
+     "coreGlossShort": "spoken, not written (an oral exam)",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Education and research.",
+     "nuance": "an oral exam / test / history / tradition.",
+     "naturalCollocations": [
+      {
+       "phrase": "oral exam",
+       "source": "corpus"
+      },
+      {
+       "phrase": "oral section",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The exam had an oral section.",
+       "note": "Shows this sense in use: a speaking part.",
+       "source": "corpus"
+      },
+      {
+       "text": "If you have resources such as oral histories, interviews, or publications to share, please get in touch.",
+       "note": "Shows this sense in use: spoken histories.",
+       "source": "corpus"
+      },
+      {
+       "text": "We had an oral exam.",
+       "note": "Shows this sense in use: a speaking exam.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "written",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how an exam or record is done.",
+       "distinction": "Oral means spoken; written means on paper.",
+       "exampleContrast": {
+        "target": "We had an oral exam.",
+        "other": "We had a written exam."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Speaking with the examiner is the spoken part."
+       },
+       "blankFillTest": {
+        "sentence": "In the ____ part of the test, you have to speak with the examiner for ten minutes.",
+        "correctSpelling": "oral"
+       },
+       "additionalDistractors": [
+        "visual",
+        "musical"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::ddb4dbc842e18a03293e80d190d39f63c8c3fc5f5a9cc9dd76f9e1c5bf7eba11::oewn-oral__3.01.00..",
+     "pos": "adjective",
+     "sourceDefinition": "of or relating to or affecting or for use in the mouth",
+     "coreGlossShort": "relating to the mouth; taken through the mouth",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in medical contexts.",
+     "nuance": "oral hygiene / medication / health.",
+     "naturalCollocations": [
+      {
+       "phrase": "oral hygiene",
+       "source": "corpus"
+      },
+      {
+       "phrase": "oral medication",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Mennad took oral medication.",
+       "note": "Shows this sense in use: medicine by mouth.",
+       "source": "corpus"
+      },
+      {
+       "text": "Don't skip brushing, it's essential for oral hygiene.",
+       "note": "Shows this sense in use: brushing teeth.",
+       "source": "corpus"
+      },
+      {
+       "text": "I'm proud of you for taking care of your oral hygiene. Keep it up!",
+       "note": "caring for the mouth",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "nasal",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe parts of the face.",
+       "distinction": "Oral relates to the mouth; nasal relates to the nose.",
+       "exampleContrast": {
+        "target": "Brush for good oral health.",
+        "other": "Use a nasal spray for a blocked nose."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Brushing teeth is about the mouth."
+       },
+       "blankFillTest": {
+        "sentence": "Brushing your teeth twice a day is important for good ____ hygiene.",
+        "correctSpelling": "oral"
+       },
+       "additionalDistractors": [
+        "financial",
+        "mental"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: spoken (oral exam), and relating to the mouth (oral hygiene). The psychology sense is technical.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b13"
+  },
+  {
+   "headwordId": "f9ec1460458f0914498b790eec2e19720c3310a6a6ee23b07fdd7a9a18545400",
+   "spelling": "nightmare",
+   "totalSensesInSource": 9,
+   "coreSenses": [
+    {
+     "senseId": "wn::f9ec1460458f0914498b790eec2e19720c3310a6a6ee23b07fdd7a9a18545400::oewn-nightmare__1.09.00..",
+     "pos": "noun",
+     "sourceDefinition": "a terrifying or deeply upsetting dream",
+     "coreGlossShort": "a very frightening dream",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "have a nightmare; a terrible nightmare.",
+     "naturalCollocations": [
+      {
+       "phrase": "terrible nightmare",
+       "source": "corpus"
+      },
+      {
+       "phrase": "had a nightmare",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "What was the worst nightmare you've ever had?",
+       "note": "your worst bad dream",
+       "source": "corpus"
+      },
+      {
+       "text": "Yesterday evening I had a terrible nightmare.",
+       "note": "a bad dream last night",
+       "source": "corpus"
+      },
+      {
+       "text": "\"Didn't you go to bed, Marina?\" \"I did, but I had a nightmare and now I can't sleep.\"",
+       "note": "couldn't sleep after it",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "daydream",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are kinds of dreams.",
+       "distinction": "A nightmare is a frightening dream while asleep; a daydream is pleasant thoughts while awake.",
+       "exampleContrast": {
+        "target": "I had a nightmare about spiders.",
+        "other": "She was lost in a daydream."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Waking up screaming about monsters follows a frightening dream."
+       },
+       "blankFillTest": {
+        "sentence": "The child woke up screaming after a ____ about monsters under the bed.",
+        "correctSpelling": "nightmare"
+       },
+       "additionalDistractors": [
+        "lullaby",
+        "holiday"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::f9ec1460458f0914498b790eec2e19720c3310a6a6ee23b07fdd7a9a18545400::oewn-nightmare__1.26.00..",
+     "pos": "noun",
+     "sourceDefinition": "a situation resembling a terrifying dream",
+     "coreGlossShort": "a very difficult or unpleasant situation",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "a complete / financial / logistical nightmare; your worst nightmare.",
+     "naturalCollocations": [
+      {
+       "phrase": "worst nightmare",
+       "source": "corpus"
+      },
+      {
+       "phrase": "financial nightmare",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I'm here to show you your worst nightmare.",
+       "note": "Shows this sense in use: the worst situation.",
+       "source": "corpus"
+      },
+      {
+       "text": "We were sold a dream that was actually a big nightmare.",
+       "note": "a dream that went bad",
+       "source": "corpus"
+      },
+      {
+       "text": "This is a financial nightmare for Algeria.",
+       "note": "Shows this sense in use: a money disaster.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "dream",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both can describe how an experience went.",
+       "distinction": "A nightmare is a terrible experience; a dream (figurative) is a wonderful one.",
+       "exampleContrast": {
+        "target": "The trip was a nightmare.",
+        "other": "The trip was a dream."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A cancelled flight, lost bags and rain make a terrible trip."
+       },
+       "blankFillTest": {
+        "sentence": "The journey was a complete ____: the flight was cancelled, our bags were lost and it rained all week.",
+        "correctSpelling": "nightmare"
+       },
+       "additionalDistractors": [
+        "success",
+        "bargain"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a frightening dream, and a very unpleasant situation.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b13"
+  },
+  {
+   "headwordId": "a4b743df32d69c2613632b2ec94d4b8e8b95152c1c9d23232bae44fbfd127356",
+   "spelling": "recipe",
+   "totalSensesInSource": 6,
+   "coreSenses": [
+    {
+     "senseId": "wn::a4b743df32d69c2613632b2ec94d4b8e8b95152c1c9d23232bae44fbfd127356::oewn-recipe__1.10.00..",
+     "pos": "noun",
+     "sourceDefinition": "directions for making something",
+     "coreGlossShort": "instructions for cooking a dish, with a list of ingredients",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in cooking contexts.",
+     "nuance": "a recipe for (a dish); a secret / family recipe; a recipe for disaster.",
+     "naturalCollocations": [
+      {
+       "phrase": "new recipe",
+       "source": "corpus"
+      },
+      {
+       "phrase": "secret recipe",
+       "source": "corpus"
+      },
+      {
+       "phrase": "cookie recipe",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I've got a new recipe I want to try.",
+       "note": "Shows this sense in use: want to try it.",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom died without telling anyone his secret recipe.",
+       "note": "died without telling it",
+       "source": "corpus"
+      },
+      {
+       "text": "He shared his mother's oatmeal cookie recipe with her.",
+       "note": "Shows this sense in use: shared his mother's.",
+       "source": "corpus"
+      },
+      {
+       "text": "I can't believe she's sharing her couscous recipe with us.",
+       "note": "sharing her couscous one",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "menu",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are written things about food.",
+       "distinction": "A recipe tells you how to cook a dish; a menu lists the dishes a restaurant sells.",
+       "exampleContrast": {
+        "target": "Follow the recipe carefully.",
+        "other": "Can I see the menu?"
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Instructions saying how long to bake a pie are a recipe."
+       },
+       "blankFillTest": {
+        "sentence": "Grandma's ____ for apple pie says to bake it for forty minutes.",
+        "correctSpelling": "recipe"
+       },
+       "additionalDistractors": [
+        "receipt",
+        "plate"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense. Figurative: a recipe for disaster.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b13"
+  },
+  {
+   "headwordId": "022c2e6cf38a86fe0d2ba8dc23bf8c6f1f40a2f228d399eb9c4df09e35f976b5",
+   "spelling": "machinery",
+   "totalSensesInSource": 6,
+   "coreSenses": [
+    {
+     "senseId": "wn::022c2e6cf38a86fe0d2ba8dc23bf8c6f1f40a2f228d399eb9c4df09e35f976b5::oewn-machinery__1.06.00..",
+     "pos": "noun",
+     "sourceDefinition": "machines or machine systems collectively",
+     "coreGlossShort": "machines in general, especially large ones",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Industry and farming.",
+     "nuance": "Uncountable: heavy / industrial / farm machinery (not 'a machinery').",
+     "naturalCollocations": [
+      {
+       "phrase": "industrial machinery",
+       "source": "corpus"
+      },
+      {
+       "phrase": "heavy machinery",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "He has to be cautious around industrial machinery.",
+       "note": "Shows this sense in use: factory machines.",
+       "source": "corpus"
+      },
+      {
+       "text": "The misuse of this machinery can be dangerous.",
+       "note": "Shows this sense in use: misuse is dangerous.",
+       "source": "corpus"
+      },
+      {
+       "text": "Something must be wrong with the machinery.",
+       "note": "Shows this sense in use: something is wrong.",
+       "source": "corpus"
+      },
+      {
+       "text": "During the war years, the Ural Plant was among the largest Soviet manufacturers of heavy machinery and armored vehicles.",
+       "note": "large machines and vehicles",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "machine",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both refer to equipment that does work.",
+       "distinction": "Machinery is uncountable (a lot of machinery); machine is countable (a machine, machines).",
+       "exampleContrast": {
+        "target": "The farm has a lot of machinery.",
+        "other": "The farm has three machines."
+       },
+       "answerSafety": {
+        "basis": "grammatical_constraint",
+        "isSingleAnswerSafe": true,
+        "rationale": "After 'a lot of' with no -s, only the uncountable noun fits."
+       },
+       "blankFillTest": {
+        "sentence": "The factory bought a lot of new ____ to increase production.",
+        "correctSpelling": "machinery"
+       },
+       "additionalDistractors": [
+        "tool",
+        "engine"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: machines in general (uncountable). 'The machinery of government' (system) is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b13"
+  },
+  {
+   "headwordId": "d4d85bff85965272eced0d89cb90819f8ee7ccaf58ada8d4ce0060c186e3f430",
+   "spelling": "tag",
+   "totalSensesInSource": 46,
+   "coreSenses": [
+    {
+     "senseId": "wn::d4d85bff85965272eced0d89cb90819f8ee7ccaf58ada8d4ce0060c186e3f430::oewn-tag__1.10.00..",
+     "pos": "noun",
+     "sourceDefinition": "a label written or printed on paper, cardboard, or plastic that is attached to something to indicate its owner, nature, price, etc.",
+     "coreGlossShort": "a small piece of paper, plastic etc. attached to something, giving information about it",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "name tag; price tag.",
+     "naturalCollocations": [
+      {
+       "phrase": "name tag",
+       "source": "corpus"
+      },
+      {
+       "phrase": "price tag",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Tom took off his name tag.",
+       "note": "took off his name label",
+       "source": "corpus"
+      },
+      {
+       "text": "Sami doesn't have a name tag.",
+       "note": "Shows this sense in use: doesn't have one.",
+       "source": "corpus"
+      },
+      {
+       "text": "Why are you wearing a name tag?",
+       "note": "wearing a name label",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "receipt",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are small papers showing prices.",
+       "distinction": "A tag is attached to a product; a receipt is given after you pay.",
+       "exampleContrast": {
+        "target": "Check the price tag.",
+        "other": "Keep your receipt."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Before paying, you check the label on the shirt."
+       },
+       "blankFillTest": {
+        "sentence": "Check the price ____ on the shirt before you go to the checkout.",
+        "correctSpelling": "tag"
+       },
+       "additionalDistractors": [
+        "button",
+        "pocket"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a small label (name tag, price tag). The game 'tag', 'tag along' and the verb are left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b13"
+  },
+  {
+   "headwordId": "5846e05790b355659e51e1058240b3ecc9c73c09588e63af30c69c0ab63254f4",
+   "spelling": "confess",
+   "totalSensesInSource": 9,
+   "coreSenses": [
+    {
+     "senseId": "wn::5846e05790b355659e51e1058240b3ecc9c73c09588e63af30c69c0ab63254f4::oewn-confess__2.32.01..",
+     "pos": "verb",
+     "sourceDefinition": "admit (to a wrongdoing)",
+     "coreGlossShort": "to admit that you did something wrong, or admit something you feel embarrassed about",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral; serious: the feeling this sense usually carries.",
+     "tone": "Used mainly in everyday and legal contexts.",
+     "nuance": "confess (to) a crime; confess everything; confess your love.",
+     "naturalCollocations": [
+      {
+       "phrase": "confess everything",
+       "source": "corpus"
+      },
+      {
+       "phrase": "confess his love",
+       "source": "corpus"
+      },
+      {
+       "phrase": "confess my ignorance",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "It isn't too late to confess everything.",
+       "note": "Shows this sense in use: admit it all.",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom wouldn't confess anything even if he was tortured.",
+       "note": "Shows this sense in use: would never admit.",
+       "source": "corpus"
+      },
+      {
+       "text": "Few people confess their faults.",
+       "note": "Shows this sense in use: few admit faults.",
+       "source": "corpus"
+      },
+      {
+       "text": "I knew Tom wouldn't confess.",
+       "note": "Shows this sense in use: wouldn't admit it.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "deny",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are responses to an accusation.",
+       "distinction": "To confess is to admit you did it; to deny is to say you didn't.",
+       "exampleContrast": {
+        "target": "He confessed to the crime.",
+        "other": "He denied the crime."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "After long questioning, the suspect admits the crime."
+       },
+       "blankFillTest": {
+        "sentence": "After hours of questioning, the suspect agreed to ____ to the crime.",
+        "correctSpelling": "confess"
+       },
+       "additionalDistractors": [
+        "forget",
+        "return"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: admit doing something wrong, or admit a feeling. The religious sense is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b13"
+  },
+  {
+   "headwordId": "7a6dcc3f28c36dbca8e099aa48386b0682adc8b2d25c5eab2b91ed79aefa2855",
+   "spelling": "consciousness",
+   "totalSensesInSource": 7,
+   "coreSenses": [
+    {
+     "senseId": "wn::7a6dcc3f28c36dbca8e099aa48386b0682adc8b2d25c5eab2b91ed79aefa2855::oewn-consciousness__1.09.00..",
+     "pos": "noun",
+     "sourceDefinition": "an alert cognitive state in which you are aware of yourself and your situation",
+     "coreGlossShort": "the state of being awake and aware of what is around you",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Medical and everyday.",
+     "nuance": "lose / regain consciousness.",
+     "naturalCollocations": [
+      {
+       "phrase": "regain consciousness",
+       "source": "corpus"
+      },
+      {
+       "phrase": "lose consciousness",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Tom is losing consciousness.",
+       "note": "Shows this sense in use: passing out.",
+       "source": "corpus"
+      },
+      {
+       "text": "Did Tom ever regain consciousness?",
+       "note": "Shows this sense in use: did he wake up?.",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom's lost a lot of blood, but he hasn't lost consciousness.",
+       "note": "Shows this sense in use: still aware.",
+       "source": "corpus"
+      },
+      {
+       "text": "He regained consciousness and was able to talk.",
+       "note": "Shows this sense in use: woke and could talk.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "appetite",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are things a sick person can lose.",
+       "distinction": "Consciousness is being awake and aware; appetite is wanting to eat.",
+       "exampleContrast": {
+        "target": "He lost consciousness after the fall.",
+        "other": "She lost her appetite when ill."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Hitting your head and being out for minutes means losing awareness."
+       },
+       "blankFillTest": {
+        "sentence": "He hit his head on the floor and lost ____ for several minutes.",
+        "correctSpelling": "consciousness"
+       },
+       "additionalDistractors": [
+        "weight",
+        "balance"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: being awake and aware (lose/regain consciousness). 'Awareness' (political consciousness) is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b13"
+  },
+  {
+   "headwordId": "2d6ab3debadd6d5ec3c909fae9fbc2aab2e8a6fc6b36287ec1b08e22bc774325",
+   "spelling": "await",
+   "totalSensesInSource": 9,
+   "coreSenses": [
+    {
+     "senseId": "wn::2d6ab3debadd6d5ec3c909fae9fbc2aab2e8a6fc6b36287ec1b08e22bc774325::oewn-await__2.31.00..",
+     "pos": "verb",
+     "sourceDefinition": "look forward to the probable occurrence of",
+     "coreGlossShort": "to wait for something; (of things) to be going to happen to someone",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Formal and literary.",
+     "nuance": "await + object (no 'for'): await trial / news / results.",
+     "naturalCollocations": [
+      {
+       "phrase": "await trial",
+       "source": "corpus"
+      },
+      {
+       "phrase": "await you",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Solitude and death await them.",
+       "note": "death will come to them",
+       "source": "corpus"
+      },
+      {
+       "text": "Take heart, then, brave ones, our homes await you.",
+       "note": "your homes wait for you",
+       "source": "corpus"
+      },
+      {
+       "text": "The thief was thrown into the stockade to await trial.",
+       "note": "Shows this sense in use: wait for a trial.",
+       "source": "corpus"
+      },
+      {
+       "text": "We await a propitious time to act.",
+       "note": "wait for the right time",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "wait",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean stay until something happens.",
+       "distinction": "Await takes a direct object (await news); wait needs 'for' (wait for news).",
+       "exampleContrast": {
+        "target": "We await your reply.",
+        "other": "We are waiting for your reply."
+       },
+       "answerSafety": {
+        "basis": "grammatical_constraint",
+        "isSingleAnswerSafe": true,
+        "rationale": "Before 'news' with no 'for', only 'await' fits."
+       },
+       "blankFillTest": {
+        "sentence": "Thousands of fans gathered outside the hospital to ____ news of the singer's health.",
+        "correctSpelling": "await"
+       },
+       "additionalDistractors": [
+        "hope",
+        "look"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b13"
+  },
+  {
+   "headwordId": "35b7d06bd48e10d635b4f5c509533cbfa8ce027ef345a175b15cd2edac7b7307",
+   "spelling": "sack",
+   "totalSensesInSource": 32,
+   "coreSenses": [
+    {
+     "senseId": "wn::35b7d06bd48e10d635b4f5c509533cbfa8ce027ef345a175b15cd2edac7b7307::oewn-sack__1.06.00..",
+     "pos": "noun",
+     "sourceDefinition": "a bag made of paper or plastic for holding customer's purchases",
+     "coreGlossShort": "a large strong bag for carrying or storing things",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "a sack of potatoes / flour; idioms: hit the sack, get the sack.",
+     "naturalCollocations": [
+      {
+       "phrase": "opened the sack",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Tom opened the sack.",
+       "note": "Shows this sense in use: opened the bag.",
+       "source": "corpus"
+      },
+      {
+       "text": "Miroslav put a sack over Rima’s head.",
+       "note": "a bag over someone's head",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "bottle",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are containers.",
+       "distinction": "A sack is a large soft bag; a bottle is a hard container for liquids.",
+       "exampleContrast": {
+        "target": "a sack of flour",
+        "other": "a bottle of water"
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Potatoes are carried in a sack."
+       },
+       "blankFillTest": {
+        "sentence": "The farmer carried a heavy ____ of potatoes on his back.",
+        "correctSpelling": "sack"
+       },
+       "additionalDistractors": [
+        "cup",
+        "jar"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a large strong bag. Idioms: hit the sack (go to bed), get the sack (be fired); the verb 'sack' (fire) is informal British.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b13"
+  },
+  {
+   "headwordId": "b9031a8547ac88f136c035532e33e978bf07f1af2eed94914a3aee5fb58b514a",
+   "spelling": "chop",
+   "totalSensesInSource": 53,
+   "coreSenses": [
+    {
+     "senseId": "wn::b9031a8547ac88f136c035532e33e978bf07f1af2eed94914a3aee5fb58b514a::oewn-chop__2.35.01..",
+     "pos": "verb",
+     "sourceDefinition": "cut into pieces with repeated blows",
+     "coreGlossShort": "to cut something into pieces with a knife or axe",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Cooking and everyday.",
+     "nuance": "chop onions / vegetables / wood; chop finely; chop down a tree.",
+     "naturalCollocations": [
+      {
+       "phrase": "chop an onion",
+       "source": "corpus"
+      },
+      {
+       "phrase": "chop the vegetables",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Finely chop an onion, some garlic and a chilli, and saute on a little oil until the onion is brown.",
+       "note": "Shows this sense in use: cut an onion finely.",
+       "source": "corpus"
+      },
+      {
+       "text": "The chef struggled to chop the vegetables with his blunt knife.",
+       "note": "Shows this sense in use: a blunt knife.",
+       "source": "corpus"
+      },
+      {
+       "text": "Go get the onions; I'll chop them.",
+       "note": "Shows this sense in use: I'll cut them.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "peel",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are things you do to vegetables with a knife.",
+       "distinction": "To chop is to cut into pieces; to peel is to remove the skin.",
+       "exampleContrast": {
+        "target": "Chop the carrots.",
+        "other": "Peel the carrots."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Cutting carrots into small pieces is chopping."
+       },
+       "blankFillTest": {
+        "sentence": "Use a sharp knife to ____ the carrots into small pieces for the soup.",
+        "correctSpelling": "chop"
+       },
+       "additionalDistractors": [
+        "wash",
+        "boil"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: cut into pieces (verb). The noun senses (pork chop, waves, tennis) are left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b13"
+  },
+  {
+   "headwordId": "a0c28a2e0dd8ef45ca2311bd6dfcba069afc2c1d1f704cbd486f47e91375b127",
+   "spelling": "insert",
+   "totalSensesInSource": 19,
+   "coreSenses": [
+    {
+     "senseId": "wn::a0c28a2e0dd8ef45ca2311bd6dfcba069afc2c1d1f704cbd486f47e91375b127::oewn-insert__2.30.00..",
+     "pos": "verb",
+     "sourceDefinition": "place, fit, or thrust (something) into another thing",
+     "coreGlossShort": "to put something into something else",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Instructions and technical.",
+     "nuance": "insert a card / coin / disc (into); insert a table (in a document).",
+     "naturalCollocations": [
+      {
+       "phrase": "insert the disc",
+       "source": "corpus"
+      },
+      {
+       "phrase": "insert them gently",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Don't force CDs into the player, insert them gently.",
+       "note": "Shows this sense in use: put CDs in gently.",
+       "source": "corpus"
+      },
+      {
+       "text": "To continue, please insert the disc labelled Disc 2.",
+       "note": "Shows this sense in use: put in disc 2.",
+       "source": "corpus"
+      },
+      {
+       "text": "Do not touch or insert foreign objects into the connectors of the console or accessories.",
+       "note": "don't put objects in",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "remove",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe moving something in or out.",
+       "distinction": "To insert is to put in; to remove is to take out.",
+       "exampleContrast": {
+        "target": "Insert your card.",
+        "other": "Remove your card."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "To pay, you put your card into the machine."
+       },
+       "blankFillTest": {
+        "sentence": "To pay, ____ your card into the machine and enter your PIN.",
+        "correctSpelling": "insert"
+       },
+       "additionalDistractors": [
+        "print",
+        "sign"
+       ]
+      },
+      {
+       "otherSpelling": "put in",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean place something inside.",
+       "distinction": "Insert is formal, used in instructions; put in is everyday.",
+       "exampleContrast": {
+        "target": "Insert coin.",
+        "other": "Put the money in."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "A machine's on-screen instructions use the formal verb."
+       },
+       "registerChoice": {
+        "scenarioDescription": "A ticket machine's screen tells users to put their bank card into the slot.",
+        "correctSpelling": "insert",
+        "whyCorrect": "'Insert' is the formal word used in instructions; 'put in' is everyday."
+       },
+       "additionalDistractors": [
+        "remove"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: put something into something else (verb). Noun senses (a package insert) are close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b13"
+  },
+  {
+   "headwordId": "c6b47cb655bc38b377f047223fe1950332d5a6b508f8d178f1dcf2c1bc3acb8e",
+   "spelling": "merit",
+   "totalSensesInSource": 12,
+   "coreSenses": [
+    {
+     "senseId": "wn::c6b47cb655bc38b377f047223fe1950332d5a6b508f8d178f1dcf2c1bc3acb8e::oewn-merit__2.42.04..",
+     "pos": "verb",
+     "sourceDefinition": "be worthy or deserving",
+     "coreGlossShort": "to deserve something such as attention or a reward",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in formal contexts.",
+     "nuance": "merit attention / consideration / an investigation.",
+     "naturalCollocations": [
+      {
+       "phrase": "merit it",
+       "source": "corpus"
+      },
+      {
+       "phrase": "merit a reaction",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Show gratitude to those who merit it.",
+       "note": "those who deserve it",
+       "source": "corpus"
+      },
+      {
+       "text": "Does this merit a reaction?",
+       "note": "does it deserve a response?",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "ignore",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how to respond to an issue.",
+       "distinction": "If something merits attention it deserves it; to ignore it is to give it none.",
+       "exampleContrast": {
+        "target": "The idea merits discussion.",
+        "other": "They ignored the idea."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A serious problem deserves a full investigation."
+       },
+       "blankFillTest": {
+        "sentence": "The problem is serious enough to ____ a full investigation.",
+        "correctSpelling": "merit"
+       },
+       "additionalDistractors": [
+        "avoid",
+        "forget"
+       ]
+      },
+      {
+       "otherSpelling": "deserve",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean be worthy of something.",
+       "distinction": "Merit is formal (reports, official writing); deserve is everyday.",
+       "exampleContrast": {
+        "target": "The proposal merits further study.",
+        "other": "You deserve a break."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "A formal committee report uses the formal verb."
+       },
+       "registerChoice": {
+        "scenarioDescription": "A formal committee report says that a proposal is worthy of further study.",
+        "correctSpelling": "merit",
+        "whyCorrect": "'Merit' is formal; 'deserve' is everyday."
+       },
+       "additionalDistractors": [
+        "ignore"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: deserve (verb, formal). The noun 'merit' (good quality; on merit) is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b13"
+  },
+  {
+   "headwordId": "1a1950b66979c0c5f8a72d1b641d904a4f6a2e594240747c1872a6e1c2524ee9",
+   "spelling": "prosecutor",
+   "totalSensesInSource": 3,
+   "coreSenses": [
+    {
+     "senseId": "wn::1a1950b66979c0c5f8a72d1b641d904a4f6a2e594240747c1872a6e1c2524ee9::oewn-prosecutor__1.18.00..",
+     "pos": "noun",
+     "sourceDefinition": "a government official who conducts criminal prosecutions on behalf of the state",
+     "coreGlossShort": "a lawyer who tries to prove in court that someone is guilty of a crime",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in legal and news contexts.",
+     "nuance": "the prosecutor's office; public prosecutor.",
+     "naturalCollocations": [
+      {
+       "phrase": "prosecutor's office",
+       "source": "corpus"
+      },
+      {
+       "phrase": "respected prosecutor",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The International Criminal Court has sworn in a top international defense lawyer as its new prosecutor.",
+       "note": "Shows this sense in use: a new court lawyer.",
+       "source": "corpus"
+      },
+      {
+       "text": "His father is a respected prosecutor.",
+       "note": "Shows this sense in use: a respected lawyer.",
+       "source": "corpus"
+      },
+      {
+       "text": "Prosecutors still insist Tom is guilty.",
+       "note": "Shows this sense in use: insist he is guilty.",
+       "source": "corpus"
+      },
+      {
+       "text": "The prosecutor reminder the jury of the cruel way in which Tom`s wife was killed.",
+       "note": "Shows this sense in use: reminded the jury.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "defendant",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are people in a criminal trial.",
+       "distinction": "The prosecutor accuses someone of a crime; the defendant is the person accused.",
+       "exampleContrast": {
+        "target": "The prosecutor showed the evidence.",
+        "other": "The defendant said he was innocent."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "The lawyer telling the jury the man is guilty is the prosecutor."
+       },
+       "blankFillTest": {
+        "sentence": "The ____ told the jury that the evidence clearly proved the man was guilty.",
+        "correctSpelling": "prosecutor"
+       },
+       "additionalDistractors": [
+        "prisoner",
+        "reporter"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b13"
+  },
+  {
+   "headwordId": "a50857ad8f50ac3923855d4d4d92050361632bb416301fca6985425f87d9d163",
+   "spelling": "reliability",
+   "totalSensesInSource": 4,
+   "coreSenses": [
+    {
+     "senseId": "wn::a50857ad8f50ac3923855d4d4d92050361632bb416301fca6985425f87d9d163::oewn-reliability__1.07.00..",
+     "pos": "noun",
+     "sourceDefinition": "the quality of being dependable or reliable",
+     "coreGlossShort": "the quality of being able to be trusted or of working well every time",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Positive: suggests something good or admired.",
+     "tone": "Everyday and technical.",
+     "nuance": "a reputation for reliability; the reliability of data.",
+     "naturalCollocations": [
+      {
+       "phrase": "name for reliability",
+       "source": "corpus"
+      },
+      {
+       "phrase": "built on reliability",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "He has a good name for reliability.",
+       "note": "Shows this sense in use: known as dependable.",
+       "source": "corpus"
+      },
+      {
+       "text": "Your reliability has been questionable lately.",
+       "note": "lately not dependable",
+       "source": "corpus"
+      },
+      {
+       "text": "His reputation is built on reliability.",
+       "note": "a reputation from it",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "beauty",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are qualities people value in a product.",
+       "distinction": "Reliability means it works well every time; beauty means it looks good.",
+       "exampleContrast": {
+        "target": "This car is known for its reliability.",
+        "other": "The car is known for its beauty."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A car that hardly ever breaks down is chosen for being dependable."
+       },
+       "blankFillTest": {
+        "sentence": "People buy this car brand for its ____: it hardly ever breaks down.",
+        "correctSpelling": "reliability"
+       },
+       "additionalDistractors": [
+        "colour",
+        "size"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b13"
+  },
+  {
+   "headwordId": "ff1254b0f122e88d00373ba93df04a290404a0b4db4e3db3918ae47b3d812a02",
+   "spelling": "allocation",
+   "totalSensesInSource": 6,
+   "coreSenses": [
+    {
+     "senseId": "wn::ff1254b0f122e88d00373ba93df04a290404a0b4db4e3db3918ae47b3d812a02::oewn-allocation__1.04.00..",
+     "pos": "noun",
+     "sourceDefinition": "the act of distributing by allotting or apportioning; distribution according to a plan",
+     "coreGlossShort": "the act of giving out money or resources for particular purposes; the amount given",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Business and government.",
+     "nuance": "allocation of resources / funds; an allocation of food.",
+     "naturalCollocations": [
+      {
+       "phrase": "allocation of resources",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Allocation of resources can be a difficult task when you have no resources at all.",
+       "note": "difficult with nothing",
+       "source": "corpus"
+      },
+      {
+       "text": "The charitable food bank provided each of their registered needy families with an allocation of basic foodstuffs.",
+       "note": "Shows this sense in use: a share of food.",
+       "source": "corpus"
+      },
+      {
+       "text": "It's all about intelligent allocation of resources.",
+       "note": "Shows this sense in use: intelligent sharing.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "shortage",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both relate to amounts of resources.",
+       "distinction": "An allocation is a share given out; a shortage is not having enough.",
+       "exampleContrast": {
+        "target": "Each school got an allocation of funds.",
+        "other": "There is a shortage of teachers."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Giving funds fairly to every school is sharing them out."
+       },
+       "blankFillTest": {
+        "sentence": "The government announced a fair ____ of funds to every school in the region.",
+        "correctSpelling": "allocation"
+       },
+       "additionalDistractors": [
+        "loss",
+        "debt"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the sharing out of money or resources, and the share itself. Computing sense is technical.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b13"
+  },
+  {
+   "headwordId": "1bda48a40a6893c3ca20741c81aa6fb0e7d847546f7cb98c924cbdbaa6f68959",
+   "spelling": "specification",
+   "totalSensesInSource": 6,
+   "coreSenses": [
+    {
+     "senseId": "wn::1bda48a40a6893c3ca20741c81aa6fb0e7d847546f7cb98c924cbdbaa6f68959::oewn-specification__1.10.00..",
+     "pos": "noun",
+     "sourceDefinition": "a detailed description of design criteria for a piece of work",
+     "coreGlossShort": "a detailed description of how something must be designed or made",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in technical contexts.",
+     "nuance": "technical specifications (specs); according to specification.",
+     "naturalCollocations": [
+      {
+       "phrase": "in the specification",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Any industrial property rights relating to the Product Specification shall belong to ABC Inc.",
+       "note": "product description rights",
+       "source": "corpus"
+      },
+      {
+       "text": "The maximum response time is listed in the specification.",
+       "note": "listed in the document",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "advertisement",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are documents about a product.",
+       "distinction": "A specification gives exact technical details; an advertisement tries to sell.",
+       "exampleContrast": {
+        "target": "Check the technical specification.",
+        "other": "I saw an advertisement on TV."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Engineers build according to the technical description."
+       },
+       "blankFillTest": {
+        "sentence": "The engineers built the bridge exactly according to the technical ____ written by the designers.",
+        "correctSpelling": "specification"
+       },
+       "additionalDistractors": [
+        "rumour",
+        "poem"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a detailed technical description of how something must be made. Patent and 'naming' senses are technical.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b13"
+  },
+  {
+   "headwordId": "fbd66a34eb886964ee7e5e0ef19624684574bf15c3695345d52a9419d50d0150",
+   "spelling": "motif",
+   "totalSensesInSource": 10,
+   "coreSenses": [
+    {
+     "senseId": "wn::fbd66a34eb886964ee7e5e0ef19624684574bf15c3695345d52a9419d50d0150::oewn-motif__1.09.00..",
+     "pos": "noun",
+     "sourceDefinition": "a unifying idea that is a recurrent element in literary or artistic work",
+     "coreGlossShort": "an idea, image or pattern that is repeated in a work of art, music or literature",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in art and literature contexts.",
+     "nuance": "a common / recurring motif.",
+     "naturalCollocations": [
+      {
+       "phrase": "common motif",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The repeated triplets are the most prominent motif in that movement of the symphony.",
+       "note": "Shows this sense in use: repeated triplets.",
+       "source": "corpus"
+      },
+      {
+       "text": "Birds are a common motif in Yiddish poetry and song.",
+       "note": "Shows this sense in use: birds in poetry.",
+       "source": "corpus"
+      },
+      {
+       "text": "This year's runaway hit is Nigeria's jersey, mainly lime green with a black-and-white wing motif on the sleeves.",
+       "note": "Shows this sense in use: a wing pattern.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "mistake",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both can be found in a work of art.",
+       "distinction": "A motif is a repeated idea or pattern; a mistake is something wrong.",
+       "exampleContrast": {
+        "target": "Water is a motif in her work.",
+        "other": "There's a mistake in the painting."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Rivers and rain appearing again and again are a recurring motif."
+       },
+       "blankFillTest": {
+        "sentence": "Water is a recurring ____ in her paintings: rivers, rain and the sea appear again and again.",
+        "correctSpelling": "motif"
+       },
+       "additionalDistractors": [
+        "price",
+        "frame"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a repeated idea or design in art, music or literature. The three WordNet senses share this idea.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b13"
+  },
+  {
+   "headwordId": "9ab1b1fe13f2028461f87e2de6d62cfd28016f1b4a10acbe7ce6221f4121ccd7",
+   "spelling": "conserve",
+   "totalSensesInSource": 12,
+   "coreSenses": [
+    {
+     "senseId": "wn::9ab1b1fe13f2028461f87e2de6d62cfd28016f1b4a10acbe7ce6221f4121ccd7::oewn-conserve__2.40.00..",
+     "pos": "verb",
+     "sourceDefinition": "use cautiously and frugally",
+     "coreGlossShort": "to use something carefully so that you do not waste it",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Positive: suggests something good or admired.",
+     "tone": "Environment and official.",
+     "nuance": "conserve water / energy / resources.",
+     "naturalCollocations": [
+      {
+       "phrase": "conserve water",
+       "source": "corpus"
+      },
+      {
+       "phrase": "conserve energy",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Please conserve water in summer.",
+       "note": "save water in summer",
+       "source": "corpus"
+      },
+      {
+       "text": "It's important to conserve energy, so switch off the lights.",
+       "note": "Shows this sense in use: switch off lights.",
+       "source": "corpus"
+      },
+      {
+       "text": "We must aspire to conserve our natural resources.",
+       "note": "protect natural resources",
+       "source": "corpus"
+      },
+      {
+       "text": "A sloth must conserve its energy because it eats a low-calorie diet of leaves.",
+       "note": "a sloth saves energy",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "waste",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how you use resources.",
+       "distinction": "To conserve is to use carefully; to waste is to use carelessly.",
+       "exampleContrast": {
+        "target": "Conserve water during the drought.",
+        "other": "Don't waste water."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Shorter showers during a drought save water."
+       },
+       "blankFillTest": {
+        "sentence": "During the drought, people were asked to ____ water by taking shorter showers.",
+        "correctSpelling": "conserve"
+       },
+       "additionalDistractors": [
+        "sell",
+        "heat"
+       ]
+      },
+      {
+       "otherSpelling": "save",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean not use too much.",
+       "distinction": "Conserve is formal (official notices); save is everyday.",
+       "exampleContrast": {
+        "target": "Residents are asked to conserve electricity.",
+        "other": "Let's save some money."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "An official notice uses the formal verb."
+       },
+       "registerChoice": {
+        "scenarioDescription": "An official government notice asks citizens to use less electricity during a heatwave.",
+        "correctSpelling": "conserve",
+        "whyCorrect": "'Conserve' is formal; 'save' is everyday."
+       },
+       "additionalDistractors": [
+        "waste"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: use carefully so as not to waste; protect. The jam noun and physics sense are left out.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b13"
+  },
+  {
+   "headwordId": "d23805e68c653728b37f70a306425be3114fe791128424c45b5c671a9de32321",
+   "spelling": "courtroom",
+   "totalSensesInSource": 2,
+   "coreSenses": [
+    {
+     "senseId": "wn::d23805e68c653728b37f70a306425be3114fe791128424c45b5c671a9de32321::oewn-courtroom__1.06.00..",
+     "pos": "noun",
+     "sourceDefinition": "a room in which a law court sits",
+     "coreGlossShort": "the room where a trial takes place",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral; serious: the feeling this sense usually carries.",
+     "tone": "Used mainly in legal contexts.",
+     "nuance": "enter / leave the courtroom; in the courtroom.",
+     "naturalCollocations": [
+      {
+       "phrase": "left the courtroom",
+       "source": "corpus"
+      },
+      {
+       "phrase": "entered the courtroom",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Everyone except the judge left the courtroom.",
+       "note": "Shows this sense in use: everyone left.",
+       "source": "corpus"
+      },
+      {
+       "text": "The judge entered the courtroom.",
+       "note": "Shows this sense in use: the judge came in.",
+       "source": "corpus"
+      },
+      {
+       "text": "The jurors came into the courtroom.",
+       "note": "Shows this sense in use: jurors came in.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "classroom",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are rooms where people sit and listen.",
+       "distinction": "A courtroom is where trials happen; a classroom is where lessons happen.",
+       "exampleContrast": {
+        "target": "The judge entered the courtroom.",
+        "other": "The teacher entered the classroom."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "When a judge enters, everyone stands in the courtroom."
+       },
+       "blankFillTest": {
+        "sentence": "When the judge walked into the ____, everyone stood up.",
+        "correctSpelling": "courtroom"
+       },
+       "additionalDistractors": [
+        "kitchen",
+        "garage"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b13"
+  },
+  {
+   "headwordId": "cdcb744998a541fc26c75ea9e7a6d4c307b5da9e39f121bf077d520b30f9c172",
+   "spelling": "amend",
+   "totalSensesInSource": 9,
+   "coreSenses": [
+    {
+     "senseId": "wn::cdcb744998a541fc26c75ea9e7a6d4c307b5da9e39f121bf077d520b30f9c172::oewn-amend__2.32.00..",
+     "pos": "verb",
+     "sourceDefinition": "make amendments to",
+     "coreGlossShort": "to make changes to a law, document or agreement",
+     "register": [
+      "official"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in law and politics contexts.",
+     "nuance": "amend a law / the constitution / a contract; amendment.",
+     "naturalCollocations": [
+      {
+       "phrase": "amend the bill",
+       "source": "corpus"
+      },
+      {
+       "phrase": "amend this constitution",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Lawmakers agreed to amend the bill after disability advocates challenged its narrow eligibility criteria.",
+       "note": "after advocates' challenge",
+       "source": "corpus"
+      },
+      {
+       "text": "Together, the developers may amend this constitution, provided a 3:1 majority is in agreement.",
+       "note": "Shows this sense in use: 3:1 majority.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "abolish",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are things parliaments can do to laws.",
+       "distinction": "To amend a law is to change it; to abolish it is to end it completely.",
+       "exampleContrast": {
+        "target": "They amended the law.",
+        "other": "They abolished the death penalty."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Changing one part of a law to add a new rule is amending it."
+       },
+       "blankFillTest": {
+        "sentence": "Parliament voted to ____ the law to include online shopping.",
+        "correctSpelling": "amend"
+       },
+       "additionalDistractors": [
+        "read",
+        "print"
+       ]
+      },
+      {
+       "otherSpelling": "change",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean make something different.",
+       "distinction": "Amend is formal, used for laws and documents; change is everyday.",
+       "exampleContrast": {
+        "target": "The contract was amended.",
+        "other": "I changed my plans."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "An official government notice about a law uses the formal verb."
+       },
+       "registerChoice": {
+        "scenarioDescription": "An official notice explains that the government has made changes to the tax law.",
+        "correctSpelling": "amend",
+        "whyCorrect": "'Amend' is the formal word for changing laws and documents."
+       },
+       "additionalDistractors": [
+        "abolish"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: make changes to a law or document. 'Make amends' (make up for a wrong) is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b13"
+  }
+ ]
+}

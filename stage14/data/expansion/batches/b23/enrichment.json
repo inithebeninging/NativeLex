@@ -1,0 +1,1823 @@
+{
+ "schemaVersion": "stage14-enrichment-v1",
+ "batchLabel": "expansion_b23",
+ "words": [
+  {
+   "headwordId": "b4b732a80c51d19bd522d2bcbc256c3f5e174d9c5d9db117dc823ba37758dfeb",
+   "spelling": "precisely",
+   "totalSensesInSource": 5,
+   "coreSenses": [
+    {
+     "senseId": "wn::b4b732a80c51d19bd522d2bcbc256c3f5e174d9c5d9db117dc823ba37758dfeb::oewn-precisely__4.02.00..",
+     "pos": "adverb",
+     "sourceDefinition": "indicating exactness or preciseness",
+     "coreGlossShort": "exactly; used to stress that something is completely correct",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Everyday and formal.",
+     "nuance": "precisely what / the man...; at 8 o'clock precisely; more precisely.",
+     "naturalCollocations": [
+      {
+       "phrase": "precisely on time",
+       "source": "corpus"
+      },
+      {
+       "phrase": "precisely what",
+       "source": "corpus"
+      },
+      {
+       "phrase": "More precisely",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Tom arrived precisely on time.",
+       "note": "Shows this sense in use: exactly on time.",
+       "source": "corpus"
+      },
+      {
+       "text": "He is precisely the man we're looking for.",
+       "note": "Shows this sense in use: exactly the man.",
+       "source": "corpus"
+      },
+      {
+       "text": "That's precisely what I mean to do.",
+       "note": "Shows this sense in use: exactly what I mean.",
+       "source": "corpus"
+      },
+      {
+       "text": "More precisely, it is the question of the meaning of life.",
+       "note": "Shows this sense in use: to be exact.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "roughly",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how exact a time or amount is.",
+       "distinction": "Precisely means exactly; roughly means about, not exactly.",
+       "exampleContrast": {
+        "target": "The train left at 9:00 precisely.",
+        "other": "It took roughly an hour."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Being careful to start at exactly the right second is precise timing."
+       },
+       "blankFillTest": {
+        "sentence": "The concert will start at eight o'clock ____, so please don't be late.",
+        "correctSpelling": "precisely"
+       },
+       "additionalDistractors": [
+        "nearly",
+        "usually"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: exactly. The WordNet senses share this idea. 'Precisely!' alone = I agree completely.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b23"
+  },
+  {
+   "headwordId": "97875c9c59ddcc2fe593edb72d1cd81a6971aabbd927270012a4d07e3ea4f17d",
+   "spelling": "equity",
+   "totalSensesInSource": 12,
+   "coreSenses": [
+    {
+     "senseId": "wn::97875c9c59ddcc2fe593edb72d1cd81a6971aabbd927270012a4d07e3ea4f17d::oewn-equity__1.21.00..",
+     "pos": "noun",
+     "sourceDefinition": "the ownership interest of shareholders in a corporation",
+     "coreGlossShort": "the value of the shares in a company that people own",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in finance contexts.",
+     "nuance": "an equity stake; equity investment; equities (shares).",
+     "naturalCollocations": [
+      {
+       "phrase": "equity stake",
+       "source": "corpus"
+      },
+      {
+       "phrase": "company's equity",
+       "source": "corpus"
+      },
+      {
+       "phrase": "equity participation",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The main shareholder holds twenty percent of the company's equity.",
+       "note": "the main shareholder",
+       "source": "corpus"
+      },
+      {
+       "text": "They insist on equity in return for their investments.",
+       "note": "return for investment",
+       "source": "corpus"
+      },
+      {
+       "text": "The partners agreed to exchange a minority equity stake for immediate access to capital.",
+       "note": "Shows this sense in use: a minority stake.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "debt",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are ways a company gets money.",
+       "distinction": "Equity means selling part ownership (shares); debt means borrowing money you must pay back.",
+       "exampleContrast": {
+        "target": "They sold 20% equity to investors.",
+        "other": "They took on debt from the bank."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "An investor giving money in return for 10% of the company takes ownership."
+       },
+       "blankFillTest": {
+        "sentence": "The investor gave the start-up one million dollars in return for a 10% ____ stake.",
+        "correctSpelling": "equity"
+       },
+       "additionalDistractors": [
+        "loan",
+        "tax"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::97875c9c59ddcc2fe593edb72d1cd81a6971aabbd927270012a4d07e3ea4f17d::oewn-equity__1.07.00..",
+     "pos": "noun",
+     "sourceDefinition": "conformity with rules or standards",
+     "coreGlossShort": "fairness; treating people fairly and equally",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Positive: suggests something good or admired.",
+     "tone": "Formal and social policy.",
+     "nuance": "equity in education / health; an equity issue.",
+     "naturalCollocations": [
+      {
+       "phrase": "equity issue",
+       "source": "corpus"
+      },
+      {
+       "phrase": "equity of his decisions",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "It's an equity issue.",
+       "note": "Shows this sense in use: it's about fairness.",
+       "source": "corpus"
+      },
+      {
+       "text": "He was the oldest man present, and was celebrated among the villagers for the equity of his decisions.",
+       "note": "Shows this sense in use: fair decisions.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "bias",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how decisions treat people.",
+       "distinction": "Equity is fairness; bias is treating some people unfairly.",
+       "exampleContrast": {
+        "target": "The school aims for equity.",
+        "other": "The judge showed bias."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Giving every child, rich or poor, the same chances is fairness."
+       },
+       "blankFillTest": {
+        "sentence": "The new policy aims to improve ____ in education, so that poor children get the same chances as rich ones.",
+        "correctSpelling": "equity"
+       },
+       "additionalDistractors": [
+        "profit",
+        "speed"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: fairness, and the value of shares or property that someone owns (equity stake). Legal sense is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b23"
+  },
+  {
+   "headwordId": "8379dc38f735b57923b0d6dfa6844c952a904c1de070f064879570a94f4bb217",
+   "spelling": "participation",
+   "totalSensesInSource": 6,
+   "coreSenses": [
+    {
+     "senseId": "wn::8379dc38f735b57923b0d6dfa6844c952a904c1de070f064879570a94f4bb217::oewn-participation__1.04.00..",
+     "pos": "noun",
+     "sourceDefinition": "the act of sharing in the activities of a group",
+     "coreGlossShort": "the act of taking part in an activity or event",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in formal and civic contexts.",
+     "nuance": "participation in (an event); public / active / citizen participation.",
+     "naturalCollocations": [
+      {
+       "phrase": "public participation",
+       "source": "corpus"
+      },
+      {
+       "phrase": "citizen participation",
+       "source": "corpus"
+      },
+      {
+       "phrase": "barriers to participation",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "True democracy requires active citizen participation and protection of individual rights and freedoms.",
+       "note": "Shows this sense in use: democracy needs it.",
+       "source": "corpus"
+      },
+      {
+       "text": "Eliminating the entry fee would go a long way towards removing barriers to participation in this contest.",
+       "note": "Shows this sense in use: entry fees.",
+       "source": "corpus"
+      },
+      {
+       "text": "The initiative encouraged public participation by allowing residents to propose projects for municipal funding.",
+       "note": "residents propose projects",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "absence",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe whether people are involved in an event.",
+       "distinction": "Participation is taking part; absence is not being there.",
+       "exampleContrast": {
+        "target": "Participation in the class is graded.",
+        "other": "His absence was noticed."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Students who speak in class and do group work are taking part."
+       },
+       "blankFillTest": {
+        "sentence": "Students' ____ in class discussions counts for 20% of the final grade.",
+        "correctSpelling": "participation"
+       },
+       "additionalDistractors": [
+        "silence",
+        "payment"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: taking part in an activity. The two WordNet senses share this idea.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b23"
+  },
+  {
+   "headwordId": "1f4baa7d73eb097db79910c8aea29759265cc5e2da8409b2ea91208d2ec369c1",
+   "spelling": "certificate",
+   "totalSensesInSource": 12,
+   "coreSenses": [
+    {
+     "senseId": "wn::1f4baa7d73eb097db79910c8aea29759265cc5e2da8409b2ea91208d2ec369c1::oewn-certificate__1.10.00..",
+     "pos": "noun",
+     "sourceDefinition": "a document attesting to the truth of certain stated facts",
+     "coreGlossShort": "an official document that proves something is true, or that you have finished a course",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Official and education.",
+     "nuance": "birth / marriage / medical certificate; a certificate in (English); gift certificate.",
+     "naturalCollocations": [
+      {
+       "phrase": "birth certificate",
+       "source": "corpus"
+      },
+      {
+       "phrase": "gift certificate",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "He procured his birth certificate in order to prove his identity.",
+       "note": "Shows this sense in use: to prove identity.",
+       "source": "corpus"
+      },
+      {
+       "text": "I can't find my birth certificate.",
+       "note": "Shows this sense in use: can't find it.",
+       "source": "corpus"
+      },
+      {
+       "text": "This certificate is valid until the end of 2023.",
+       "note": "Shows this sense in use: valid until 2023.",
+       "source": "corpus"
+      },
+      {
+       "text": "I wonder where I can use this gift certificate.",
+       "note": "Shows this sense in use: where to use it.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "receipt",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are official pieces of paper.",
+       "distinction": "A certificate proves a fact or achievement; a receipt proves you paid.",
+       "exampleContrast": {
+        "target": "Show your birth certificate.",
+        "other": "Keep the receipt for the TV."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Finishing the first-aid course gets you an official document."
+       },
+       "blankFillTest": {
+        "sentence": "After finishing the first-aid course, each student received a ____ with their name on it.",
+        "correctSpelling": "certificate"
+       },
+       "additionalDistractors": [
+        "ticket",
+        "menu"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: an official document proving a fact (birth certificate) or an achievement. Gift certificate (AmE) = gift voucher.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b23"
+  },
+  {
+   "headwordId": "d5c35dc42880af8ea51f2aed62e8aa32127127a3354052e17726ff172b2e38a5",
+   "spelling": "prompt",
+   "totalSensesInSource": 23,
+   "coreSenses": [
+    {
+     "senseId": "wn::d5c35dc42880af8ea51f2aed62e8aa32127127a3354052e17726ff172b2e38a5::oewn-prompt__5.00.00.fast.01",
+     "pos": "adjective",
+     "sourceDefinition": "performed with little or no delay",
+     "coreGlossShort": "done quickly, without delay",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Positive: suggests something good or admired.",
+     "tone": "Formal and business.",
+     "nuance": "a prompt reply / response / payment; prompt action.",
+     "naturalCollocations": [
+      {
+       "phrase": "prompt response",
+       "source": "corpus"
+      },
+      {
+       "phrase": "prompt assistance",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The university promised a prompt response to allegations of discrimination within its admissions department.",
+       "note": "a university's reply",
+       "source": "corpus"
+      },
+      {
+       "text": "The Japanese people appreciate very much the prompt assistance of many foreign countries.",
+       "note": "Shows this sense in use: foreign help.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "delayed",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how quickly something is done.",
+       "distinction": "Prompt means done quickly; delayed means done later than expected.",
+       "exampleContrast": {
+        "target": "Thank you for your prompt reply.",
+        "other": "Our flight was delayed."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Thanking a company for answering within an hour praises a quick reply."
+       },
+       "blankFillTest": {
+        "sentence": "Thank you for your ____ reply; I didn't expect to hear back within an hour.",
+        "correctSpelling": "prompt"
+       },
+       "additionalDistractors": [
+        "polite",
+        "long"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: quick, without delay (adjective); 'cause someone to do something' (verb) is close; a computer / writing prompt (noun) is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b23"
+  },
+  {
+   "headwordId": "5762bc059fa004b054d70eb64fc67516e853b6bd1db42c5b63e5c6c98cb7d64b",
+   "spelling": "seminar",
+   "totalSensesInSource": 5,
+   "coreSenses": [
+    {
+     "senseId": "wn::5762bc059fa004b054d70eb64fc67516e853b6bd1db42c5b63e5c6c98cb7d64b::oewn-seminar__1.04.00..",
+     "pos": "noun",
+     "sourceDefinition": "a course offered for a small group of advanced students",
+     "coreGlossShort": "a class or meeting where a small group discusses a subject with a teacher or expert",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "University and work.",
+     "nuance": "attend / hold a seminar; a history seminar.",
+     "naturalCollocations": [
+      {
+       "phrase": "attended the seminar",
+       "source": "corpus"
+      },
+      {
+       "phrase": "history seminar",
+       "source": "corpus"
+      },
+      {
+       "phrase": "held a seminar",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "We held a seminar.",
+       "note": "Shows this sense in use: we held one.",
+       "source": "corpus"
+      },
+      {
+       "text": "We hope that you will be able to join us at this seminar.",
+       "note": "Shows this sense in use: join us.",
+       "source": "corpus"
+      },
+      {
+       "text": "Participants from more than 14 nations attended the seminar.",
+       "note": "Shows this sense in use: 14 nations attended.",
+       "source": "corpus"
+      },
+      {
+       "text": "Pretty good. Did you go to today's history seminar?",
+       "note": "today's history class",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "lecture",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are kinds of university classes.",
+       "distinction": "A seminar is a small group discussion; a lecture is one person talking to a large audience.",
+       "exampleContrast": {
+        "target": "We discussed the book in the seminar.",
+        "other": "300 students attended the lecture."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Twelve students discussing a novel with a professor is a small discussion class."
+       },
+       "blankFillTest": {
+        "sentence": "In the weekly ____, twelve students sit around a table and discuss the novel with the professor.",
+        "correctSpelling": "seminar"
+       },
+       "additionalDistractors": [
+        "exam",
+        "party"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a meeting or class where a small group discusses a subject. The two WordNet senses share this idea.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b23"
+  },
+  {
+   "headwordId": "346f650a986815d9524a82b865894970ca03af8c652b1923ec8d76774d83a879",
+   "spelling": "institutional",
+   "totalSensesInSource": 12,
+   "coreSenses": [
+    {
+     "senseId": "wn::346f650a986815d9524a82b865894970ca03af8c652b1923ec8d76774d83a879::oewn-institutional__3.01.00..",
+     "pos": "adjective",
+     "sourceDefinition": "relating to or constituting or involving an institution",
+     "coreGlossShort": "relating to large organisations such as governments, schools or banks, and their systems",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Politics and sociology.",
+     "nuance": "institutional racism / bias / change / investors.",
+     "naturalCollocations": [
+      {
+       "phrase": "institutional bias",
+       "source": "corpus"
+      },
+      {
+       "phrase": "institutional racism",
+       "source": "corpus"
+      },
+      {
+       "phrase": "Institutional change",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Institutional racism is a serious problem.",
+       "note": "Shows this sense in use: a serious problem.",
+       "source": "corpus"
+      },
+      {
+       "text": "Institutional change is essential to eradicate racism and dehumanization.",
+       "note": "Shows this sense in use: essential change.",
+       "source": "corpus"
+      },
+      {
+       "text": "The investigation uncovered evidence of institutional bias in the allocation of research grants.",
+       "note": "Shows this sense in use: research grants.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "individual",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe where a problem comes from.",
+       "distinction": "Institutional problems come from an organisation's rules and systems; individual problems come from one person.",
+       "exampleContrast": {
+        "target": "Institutional racism is built into the system.",
+        "other": "It was one individual's mistake."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Unfairness built into a bank's rules, not one person, is in the system."
+       },
+       "blankFillTest": {
+        "sentence": "The report found ____ racism: the bank's own rules made it harder for some groups to get loans.",
+        "correctSpelling": "institutional"
+       },
+       "additionalDistractors": [
+        "personal",
+        "private"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: relating to institutions such as governments, schools and companies (institutional racism / change).",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b23"
+  },
+  {
+   "headwordId": "ced0a85a79f3b58c14a8fca19fa56b01a2c5043f91efe034194a183a2a91e4a5",
+   "spelling": "functional",
+   "totalSensesInSource": 17,
+   "coreSenses": [
+    {
+     "senseId": "wn::ced0a85a79f3b58c14a8fca19fa56b01a2c5043f91efe034194a183a2a91e4a5::oewn-functional__5.00.00.functioning.00",
+     "pos": "adjective",
+     "sourceDefinition": "(of e.g. a machine) performing or capable of performing",
+     "coreGlossShort": "working properly; able to do what it is designed to do",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Positive: suggests something good or admired.",
+     "tone": "Everyday and technical.",
+     "nuance": "fully functional; a functional democracy; multi-functional.",
+     "naturalCollocations": [
+      {
+       "phrase": "fully functional",
+       "source": "corpus"
+      },
+      {
+       "phrase": "functional democracy",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The backpack looks a bit tatty now, but is still fully functional.",
+       "note": "Shows this sense in use: an old backpack.",
+       "source": "corpus"
+      },
+      {
+       "text": "An independent judiciary is one of the key pillars of a functional democracy.",
+       "note": "Shows this sense in use: a judiciary.",
+       "source": "corpus"
+      },
+      {
+       "text": "I think everything is functional.",
+       "note": "Shows this sense in use: everything works.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "broken",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe whether a machine works.",
+       "distinction": "Functional means it works; broken means it does not.",
+       "exampleContrast": {
+        "target": "The old printer is still functional.",
+        "other": "The printer is broken."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A 30-year-old car that still runs well is working."
+       },
+       "blankFillTest": {
+        "sentence": "The car is thirty years old, but it is still fully ____.",
+        "correctSpelling": "functional"
+       },
+       "additionalDistractors": [
+        "new",
+        "beautiful"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: working properly; practical rather than decorative. The WordNet senses share these ideas.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b23"
+  },
+  {
+   "headwordId": "0851d6f560264c7cf4e3b3e1322e27379d36b4f152370c78c32ab3f427662fde",
+   "spelling": "partnership",
+   "totalSensesInSource": 6,
+   "coreSenses": [
+    {
+     "senseId": "wn::0851d6f560264c7cf4e3b3e1322e27379d36b4f152370c78c32ab3f427662fde::oewn-partnership__1.24.00..",
+     "pos": "noun",
+     "sourceDefinition": "a cooperative relationship between people or groups who agree to share responsibility for achieving some specific goal",
+     "coreGlossShort": "a relationship in which people or organisations work together",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Positive: suggests something good or admired.",
+     "tone": "Business and formal.",
+     "nuance": "in partnership with; a strategic partnership; a business partnership.",
+     "naturalCollocations": [
+      {
+       "phrase": "strategic partnership",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The museum established a strategic partnership with local schools to broaden access to exhibitions.",
+       "note": "Shows this sense in use: museum and schools.",
+       "source": "corpus"
+      },
+      {
+       "text": "Our partnership with Tom has ended.",
+       "note": "Shows this sense in use: has ended.",
+       "source": "corpus"
+      },
+      {
+       "text": "She values the partnership.",
+       "note": "Shows this sense in use: she values it.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "rivalry",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe a relationship between two organisations.",
+       "distinction": "A partnership is working together; a rivalry is competing against each other.",
+       "exampleContrast": {
+        "target": "The two firms formed a partnership.",
+        "other": "There is a strong rivalry between the clubs."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A school and a university working together form a partnership."
+       },
+       "blankFillTest": {
+        "sentence": "The school formed a ____ with the local university so students could use its labs.",
+        "correctSpelling": "partnership"
+       },
+       "additionalDistractors": [
+        "argument",
+        "contest"
+       ]
+      },
+      {
+       "otherSpelling": "friendship",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are good relationships between people or groups.",
+       "distinction": "A partnership is a working relationship with shared goals, often formal; a friendship is a personal relationship.",
+       "exampleContrast": {
+        "target": "The two companies signed a partnership.",
+        "other": "Their friendship lasted fifty years."
+       },
+       "answerSafety": {
+        "basis": "speaker_intent_or_impression",
+        "isSingleAnswerSafe": false,
+        "rationale": "Two companies formally agreeing to work together form a partnership."
+       },
+       "impressionChoice": {
+        "impressionDescription": "Two companies sign a formal agreement to develop a new electric car together.",
+        "correctSpelling": "partnership",
+        "whyCorrect": "'Partnership' is a working relationship with shared goals; 'friendship' is personal."
+       },
+       "additionalDistractors": [
+        "rivalry"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: working together as partners; a business owned by partners. The WordNet senses share this idea.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b23"
+  },
+  {
+   "headwordId": "2dd2627ccc44bfd415435b0e80632660a3ce415e98f4b6ce6bc8aa3ba767e5e5",
+   "spelling": "literally",
+   "totalSensesInSource": 8,
+   "coreSenses": [
+    {
+     "senseId": "wn::2dd2627ccc44bfd415435b0e80632660a3ce415e98f4b6ce6bc8aa3ba767e5e5::oewn-literally__4.02.00..",
+     "pos": "adverb",
+     "sourceDefinition": "in a literal sense",
+     "coreGlossShort": "in the real or original meaning of the words; word for word",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "translate literally; take something literally.",
+     "naturalCollocations": [
+      {
+       "phrase": "sentence literally",
+       "source": "corpus"
+      },
+      {
+       "phrase": "literally renews",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Translating that sentence literally was a stupid mistake. The meaning was totally different.",
+       "note": "word-for-word translation",
+       "source": "corpus"
+      },
+      {
+       "text": "As the Earth's crust spreads, new ocean floor is created. This process literally renews the surface of our planet.",
+       "note": "Shows this sense in use: new ocean floor.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "figuratively",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how to understand words.",
+       "distinction": "Literally means in the real sense; figuratively means in an imaginative, not real, sense.",
+       "exampleContrast": {
+        "target": "'Break a leg' shouldn't be taken literally.",
+        "other": "He was figuratively on fire."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Translating each word exactly, one by one, is word for word."
+       },
+       "blankFillTest": {
+        "sentence": "If you translate the idiom ____, word for word, it makes no sense in English.",
+        "correctSpelling": "literally"
+       },
+       "additionalDistractors": [
+        "loudly",
+        "quickly"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::2dd2627ccc44bfd415435b0e80632660a3ce415e98f4b6ce6bc8aa3ba767e5e5::oewn-literally__4.02.01..",
+     "pos": "adverb",
+     "sourceDefinition": "(intensifier before a figurative expression) without exaggeration",
+     "coreGlossShort": "(informal) used to emphasise that something is very strong or true, even when it is not meant exactly",
+     "register": [
+      "informal"
+     ],
+     "connotation": "Emphatic: the feeling this sense usually carries.",
+     "tone": "Used mainly in everyday speech contexts.",
+     "nuance": "I was literally shaking; it's literally the best pizza ever.",
+     "naturalCollocations": [
+      {
+       "phrase": "literally pounding",
+       "source": "corpus"
+      },
+      {
+       "phrase": "literally shocked",
+       "source": "corpus"
+      },
+      {
+       "phrase": "literally slowed down",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "My heart was literally pounding.",
+       "note": "Shows this sense in use: heart pounding.",
+       "source": "corpus"
+      },
+      {
+       "text": "Sami was literally shocked.",
+       "note": "Shows this sense in use: very shocked.",
+       "source": "corpus"
+      },
+      {
+       "text": "Time literally slowed down.",
+       "note": "Shows this sense in use: time seemed to stop.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "really",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both add emphasis, so they are easy to confuse.",
+       "distinction": "Literally is very informal emphasis, often with exaggeration; really is the neutral intensifier.",
+       "exampleContrast": {
+        "target": "I literally died laughing.",
+        "other": "It was really funny."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "A teenager exaggerating to a friend uses the informal intensifier."
+       },
+       "registerChoice": {
+        "scenarioDescription": "A teenager excitedly tells a friend that the concert was so loud her ears were exploding.",
+        "correctSpelling": "literally",
+        "whyCorrect": "Informal 'literally' adds strong emphasis, often with exaggeration."
+       },
+       "additionalDistractors": [
+        "figuratively"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: in the real sense of the words; (informal, very common) used for emphasis, even with non-literal statements.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b23"
+  },
+  {
+   "headwordId": "f300bab96d672b689e06e33d860015d9ee03980675fdff848fea43b4032bc8a6",
+   "spelling": "enzyme",
+   "totalSensesInSource": 4,
+   "coreSenses": [
+    {
+     "senseId": "wn::f300bab96d672b689e06e33d860015d9ee03980675fdff848fea43b4032bc8a6::oewn-enzyme__1.27.00..",
+     "pos": "noun",
+     "sourceDefinition": "any of several complex proteins that are produced by cells and act as catalysts in specific biochemical reactions",
+     "coreGlossShort": "a substance made by living cells that speeds up chemical reactions in the body",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in biology contexts.",
+     "nuance": "digestive enzymes; enzyme activity.",
+     "naturalCollocations": [
+      {
+       "phrase": "enzyme activity",
+       "source": "corpus"
+      },
+      {
+       "phrase": "enzyme cleaner",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "A digestive disorder can impair enzyme activity even when the relevant genes function normally.",
+       "note": "a digestive disorder",
+       "source": "corpus"
+      },
+      {
+       "text": "Pineapples contain an enzyme denominated bromelain that decomposes some proteins.",
+       "note": "Shows this sense in use: pineapples.",
+       "source": "corpus"
+      },
+      {
+       "text": "An enzyme is a protein that functions as a catalyst for a chemical reaction.",
+       "note": "Shows this sense in use: a catalyst protein.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "vitamin",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are substances important for the body.",
+       "distinction": "An enzyme is made by the body to speed up reactions; a vitamin is something you need from food.",
+       "exampleContrast": {
+        "target": "Enzymes help digest food.",
+        "other": "Oranges contain vitamin C."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A substance in saliva that starts breaking down food speeds up a reaction."
+       },
+       "blankFillTest": {
+        "sentence": "Saliva contains an ____ that starts breaking down food while you chew.",
+        "correctSpelling": "enzyme"
+       },
+       "additionalDistractors": [
+        "mineral",
+        "acid"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b23"
+  },
+  {
+   "headwordId": "35c247f4db650d1c9415dc8f24e6b0fbb6ef55b08161bdd3e2b16662cdfdc85a",
+   "spelling": "dictate",
+   "totalSensesInSource": 9,
+   "coreSenses": [
+    {
+     "senseId": "wn::35c247f4db650d1c9415dc8f24e6b0fbb6ef55b08161bdd3e2b16662cdfdc85a::oewn-dictate__2.32.00..",
+     "pos": "verb",
+     "sourceDefinition": "issue commands or orders for",
+     "coreGlossShort": "to control or strongly influence what happens; to give orders",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Often negative: the feeling this sense usually carries.",
+     "tone": "Used mainly in formal contexts.",
+     "nuance": "dictate the terms; let fear dictate your choices; dictate to someone.",
+     "naturalCollocations": [
+      {
+       "phrase": "dictate our choices",
+       "source": "corpus"
+      },
+      {
+       "phrase": "dictate the terms",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Let’s not let fear dictate our choices.",
+       "note": "fear choosing for us",
+       "source": "corpus"
+      },
+      {
+       "text": "Commercial interests should never dictate the terms of an independent investigation into public safety.",
+       "note": "commercial interests",
+       "source": "corpus"
+      },
+      {
+       "text": "Don't dictate your rules on me.",
+       "note": "Shows this sense in use: don't impose rules.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "follow",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe a relationship to rules or decisions.",
+       "distinction": "To dictate is to decide and give the orders; to follow is to obey them.",
+       "exampleContrast": {
+        "target": "The boss dictates the schedule.",
+        "other": "We follow the schedule."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "The weather deciding whether the game happens controls it."
+       },
+       "blankFillTest": {
+        "sentence": "The weather will ____ whether the match goes ahead or not.",
+        "correctSpelling": "dictate"
+       },
+       "additionalDistractors": [
+        "watch",
+        "predict"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::35c247f4db650d1c9415dc8f24e6b0fbb6ef55b08161bdd3e2b16662cdfdc85a::oewn-dictate__2.31.00..",
+     "pos": "verb",
+     "sourceDefinition": "say out loud for the purpose of recording",
+     "coreGlossShort": "to say words aloud for someone else to write down",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in work contexts.",
+     "nuance": "dictate a letter (to a secretary); dictation.",
+     "naturalCollocations": [
+      {
+       "phrase": "dictate a bit slower",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I can't keep up with you. Could you dictate a bit slower?",
+       "note": "Shows this sense in use: can't keep up.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "type",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are ways of producing a letter.",
+       "distinction": "To dictate is to speak for someone else to write; to type is to write it yourself on a keyboard.",
+       "exampleContrast": {
+        "target": "She dictated the letter to her assistant.",
+        "other": "She typed the letter herself."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Speaking so the assistant can write it down is dictating."
+       },
+       "blankFillTest": {
+        "sentence": "The manager walked around the office while he would ____ letters to his secretary.",
+        "correctSpelling": "dictate"
+       },
+       "additionalDistractors": [
+        "sign",
+        "post"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: say words for someone to write down, and control or decide (fear dictates choices). The noun (dictates of conscience) is formal.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b23"
+  },
+  {
+   "headwordId": "91aa176a30480e000f397f5db8bf8cbc88e87eb31ed74e81252df11f322314b5",
+   "spelling": "syntactic",
+   "totalSensesInSource": 3,
+   "coreSenses": [
+    {
+     "senseId": "wn::91aa176a30480e000f397f5db8bf8cbc88e87eb31ed74e81252df11f322314b5::oewn-syntactic__3.01.00..",
+     "pos": "adjective",
+     "sourceDefinition": "of or relating to or conforming to the rules of syntax",
+     "coreGlossShort": "relating to syntax, the rules for arranging words into sentences",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in linguistics contexts.",
+     "nuance": "syntactic structure / rules / unit.",
+     "naturalCollocations": [
+      {
+       "phrase": "syntactic structure",
+       "source": "corpus"
+      },
+      {
+       "phrase": "syntactic rules",
+       "source": "corpus"
+      },
+      {
+       "phrase": "syntactic unit",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "A small change in syntactic structure can radically alter the emphasis of a sentence.",
+       "note": "Shows this sense in use: emphasis changes.",
+       "source": "corpus"
+      },
+      {
+       "text": "The basis for any language is its grammar and set of syntactic rules.",
+       "note": "grammar of a language",
+       "source": "corpus"
+      },
+      {
+       "text": "A sentence is a syntactic unit.",
+       "note": "Shows this sense in use: a sentence.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "phonetic",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe areas of language study.",
+       "distinction": "Syntactic relates to word order and sentence structure; phonetic relates to speech sounds.",
+       "exampleContrast": {
+        "target": "'Dog the barked' has a syntactic error.",
+        "other": "/θ/ is a phonetic symbol."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Putting words in the wrong order is a sentence-structure error."
+       },
+       "blankFillTest": {
+        "sentence": "'Yesterday went I to school' contains a ____ error: the word order is wrong.",
+        "correctSpelling": "syntactic"
+       },
+       "additionalDistractors": [
+        "spelling",
+        "musical"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b23"
+  },
+  {
+   "headwordId": "8ed9d5510384172b02f947ef74d62087bfed8c8fbc425974eec9873b4fc5faa7",
+   "spelling": "contend",
+   "totalSensesInSource": 11,
+   "coreSenses": [
+    {
+     "senseId": "wn::8ed9d5510384172b02f947ef74d62087bfed8c8fbc425974eec9873b4fc5faa7::oewn-contend__2.32.02..",
+     "pos": "verb",
+     "sourceDefinition": "maintain or assert",
+     "coreGlossShort": "to say firmly that something is true",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Formal, legal and news.",
+     "nuance": "contend that...; critics / lawyers contend.",
+     "naturalCollocations": [
+      {
+       "phrase": "Critics contend",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Critics contend that the policy rewards companies for investments they would have made anyway.",
+       "note": "the policy rewards firms",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "admit",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are ways of stating something.",
+       "distinction": "To contend is to argue firmly that something is true; to admit is to agree that something (usually bad) is true.",
+       "exampleContrast": {
+        "target": "His lawyers contend he is innocent.",
+        "other": "He admitted he was guilty."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Lawyers arguing their client was at home are claiming it firmly."
+       },
+       "blankFillTest": {
+        "sentence": "The lawyers ____ that their client was at home on the night of the crime.",
+        "correctSpelling": "contend"
+       },
+       "additionalDistractors": [
+        "doubt",
+        "forget"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::8ed9d5510384172b02f947ef74d62087bfed8c8fbc425974eec9873b4fc5faa7::oewn-contend__2.41.00..",
+     "pos": "verb",
+     "sourceDefinition": "succeed in doing, achieving, or producing (something) with the limited or inadequate means available",
+     "coreGlossShort": "(contend with) to have to deal with a difficult problem",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in formal contexts.",
+     "nuance": "contend with (problems / bad weather).",
+     "naturalCollocations": [
+      {
+       "phrase": "contend with",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Even if you removed every other source of latency in a network, you must contend with the speed of light.",
+       "note": "Shows this sense in use: the speed of light.",
+       "source": "corpus"
+      },
+      {
+       "text": "In kendo, two people, each equipped with a bamboo sword, contend with each other.",
+       "note": "Shows this sense in use: kendo fighters.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "avoid",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how you relate to a problem.",
+       "distinction": "To contend with a problem is to have to deal with it; to avoid it is to keep away from it.",
+       "exampleContrast": {
+        "target": "Farmers contend with drought.",
+        "other": "We avoided the traffic."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Climbers having to deal with storms and cold contend with them."
+       },
+       "blankFillTest": {
+        "sentence": "The climbers had to ____ with freezing winds and heavy snow near the top.",
+        "correctSpelling": "contend"
+       },
+       "additionalDistractors": [
+        "agree",
+        "play"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: claim that something is true (critics contend that...), and deal with a difficulty (contend with). 'Compete' is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b23"
+  },
+  {
+   "headwordId": "29c18bbcf4dbb2b868291a528c0a4f75a8f2b0b177ec65665ed546b300520733",
+   "spelling": "layout",
+   "totalSensesInSource": 11,
+   "coreSenses": [
+    {
+     "senseId": "wn::29c18bbcf4dbb2b868291a528c0a4f75a8f2b0b177ec65665ed546b300520733::oewn-layout__1.09.00..",
+     "pos": "noun",
+     "sourceDefinition": "a plan or design of something that is laid out",
+     "coreGlossShort": "the way the parts of something, such as a page, room or keyboard, are arranged",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Design and everyday.",
+     "nuance": "the layout of a page / website / room; keyboard layout.",
+     "naturalCollocations": [
+      {
+       "phrase": "keyboard layout",
+       "source": "corpus"
+      },
+      {
+       "phrase": "layout of the tables",
+       "source": "corpus"
+      },
+      {
+       "phrase": "website's layout",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I've changed my website's layout.",
+       "note": "Shows this sense in use: changed the website.",
+       "source": "corpus"
+      },
+      {
+       "text": "The robot waiter is programmed to know the layout of the tables and delivers food from the kitchen.",
+       "note": "Shows this sense in use: a robot waiter.",
+       "source": "corpus"
+      },
+      {
+       "text": "In Brussels, we discovered a beautiful bookstore where the shelves were arranged in an octagonal layout.",
+       "note": "Shows this sense in use: octagonal shelves.",
+       "source": "corpus"
+      },
+      {
+       "text": "Which keyboard layout do you use: QWERTY or Dvorak?",
+       "note": "Shows this sense in use: QWERTY or Dvorak.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "content",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are parts of a web page or magazine.",
+       "distinction": "Layout is how things are arranged on the page; content is the text and pictures themselves.",
+       "exampleContrast": {
+        "target": "The new layout has two columns.",
+        "other": "The content is written by journalists."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Moving the menu to the left and making photos bigger changes the arrangement."
+       },
+       "blankFillTest": {
+        "sentence": "The designers changed the website's ____, moving the menu to the left and making the photos bigger.",
+        "correctSpelling": "layout"
+       },
+       "additionalDistractors": [
+        "password",
+        "price"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the way things are arranged (page / room / keyboard layout). The two WordNet senses share this idea.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b23"
+  },
+  {
+   "headwordId": "a24f0ab275a0b3d8bda48b0a4027d49c9348a6a1562b8a8fccb7b0b17b126f28",
+   "spelling": "offspring",
+   "totalSensesInSource": 8,
+   "coreSenses": [
+    {
+     "senseId": "wn::a24f0ab275a0b3d8bda48b0a4027d49c9348a6a1562b8a8fccb7b0b17b126f28::oewn-offspring__1.05.00..",
+     "pos": "noun",
+     "sourceDefinition": "any immature animal",
+     "coreGlossShort": "a person's children or an animal's young",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in biology and formal contexts.",
+     "nuance": "Plural same as singular: one offspring, many offspring.",
+     "naturalCollocations": [
+      {
+       "phrase": "live offspring",
+       "source": "corpus"
+      },
+      {
+       "phrase": "cat's offspring",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "All cetaceans give birth to live offspring.",
+       "note": "Shows this sense in use: cetaceans.",
+       "source": "corpus"
+      },
+      {
+       "text": "A kitten is a cat's offspring.",
+       "note": "Shows this sense in use: a kitten.",
+       "source": "corpus"
+      },
+      {
+       "text": "An otter's offspring are called pups.",
+       "note": "Shows this sense in use: otter pups.",
+       "source": "corpus"
+      },
+      {
+       "text": "They attempt to instill French in their offspring.",
+       "note": "Shows this sense in use: teaching French.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "ancestor",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe family members across generations.",
+       "distinction": "Offspring are your children; an ancestor is someone in your family who lived long before you.",
+       "exampleContrast": {
+        "target": "Lions protect their offspring.",
+        "other": "My ancestors came from Ireland."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Baby turtles are the young of the female turtle."
+       },
+       "blankFillTest": {
+        "sentence": "A female turtle lays about a hundred eggs, but very few of her ____ survive.",
+        "correctSpelling": "offspring"
+       },
+       "additionalDistractors": [
+        "parents",
+        "neighbours"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a person's children or an animal's young; also a result of something (figurative).",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b23"
+  },
+  {
+   "headwordId": "1418be08aaf4bea7797d17df962e790f2636f3b9236e1248090b6cdff52881b1",
+   "spelling": "oscillation",
+   "totalSensesInSource": 7,
+   "coreSenses": [
+    {
+     "senseId": "wn::1418be08aaf4bea7797d17df962e790f2636f3b9236e1248090b6cdff52881b1::oewn-oscillation__1.11.00..",
+     "pos": "noun",
+     "sourceDefinition": "(physics) a regular periodic variation in value about a mean",
+     "coreGlossShort": "a regular movement backwards and forwards, or up and down, between two points",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Physics and technical.",
+     "nuance": "the oscillation of a pendulum; oscillation in pressure / temperature.",
+     "naturalCollocations": [
+      {
+       "phrase": "oscillation of a pendulum",
+       "source": "corpus"
+      },
+      {
+       "phrase": "oscillation in pressure",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Its motion resembles the oscillation of a pendulum.",
+       "note": "Shows this sense in use: like a pendulum.",
+       "source": "corpus"
+      },
+      {
+       "text": "A sudden oscillation in pressure caused the monitoring equipment to shut down automatically.",
+       "note": "monitoring equipment shut down",
+       "source": "corpus"
+      },
+      {
+       "text": "Not a great deal of energy is required for keeping a free moving pendulum in a state of oscillation.",
+       "note": "keeping a pendulum moving",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "rotation",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe kinds of regular movement.",
+       "distinction": "Oscillation is moving back and forth; rotation is turning round in a circle.",
+       "exampleContrast": {
+        "target": "the oscillation of a pendulum",
+        "other": "the rotation of the Earth"
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A clock pendulum swinging left and right moves back and forth."
+       },
+       "blankFillTest": {
+        "sentence": "Each ____ of the clock's pendulum, swinging left and right, takes exactly one second.",
+        "correctSpelling": "oscillation"
+       },
+       "additionalDistractors": [
+        "collision",
+        "explosion"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: regular movement back and forth (a pendulum), and change between two states. Physics senses are close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b23"
+  },
+  {
+   "headwordId": "95d0695bd0714c1af437066366cc6a0c9adc0265c1330582256fe6fe26a2d2c9",
+   "spelling": "unidentified",
+   "totalSensesInSource": 3,
+   "coreSenses": [
+    {
+     "senseId": "wn::95d0695bd0714c1af437066366cc6a0c9adc0265c1330582256fe6fe26a2d2c9::oewn-unidentified__5.00.00.unknown.00",
+     "pos": "adjective",
+     "sourceDefinition": "not yet identified",
+     "coreGlossShort": "not yet known or recognised",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in news and military contexts.",
+     "nuance": "an unidentified man / aircraft / source; UFO.",
+     "naturalCollocations": [
+      {
+       "phrase": "unidentified aircraft",
+       "source": "corpus"
+      },
+      {
+       "phrase": "unidentified vessel",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "An unidentified aircraft briefly entered restricted airspace before changing course toward the coast.",
+       "note": "Shows this sense in use: entered airspace.",
+       "source": "corpus"
+      },
+      {
+       "text": "Admiral, an unidentified vessel is approaching our position.",
+       "note": "approaching our position",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "famous",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how well known someone is.",
+       "distinction": "Unidentified means nobody knows who it is; famous means everybody knows.",
+       "exampleContrast": {
+        "target": "An unidentified man robbed the bank.",
+        "other": "A famous actor visited the town."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Police not knowing the robber's name means he is not yet known."
+       },
+       "blankFillTest": {
+        "sentence": "Police are looking for an ____ man who robbed the bank wearing a mask.",
+        "correctSpelling": "unidentified"
+       },
+       "additionalDistractors": [
+        "elderly",
+        "local"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: not yet known or named. The two WordNet senses share this idea. UFO = unidentified flying object.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b23"
+  },
+  {
+   "headwordId": "2bc3016297aa32fbf72a06d5f1a29b0de0ed8def2c0376d849a27e5ba2e8eb67",
+   "spelling": "portrayal",
+   "totalSensesInSource": 7,
+   "coreSenses": [
+    {
+     "senseId": "wn::2bc3016297aa32fbf72a06d5f1a29b0de0ed8def2c0376d849a27e5ba2e8eb67::oewn-portrayal__1.04.02..",
+     "pos": "noun",
+     "sourceDefinition": "acting the part of a character on stage; dramatically representing the character by speech and action and gesture",
+     "coreGlossShort": "the way a person or event is shown or acted in a film, play, book or painting",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Film, art and criticism.",
+     "nuance": "a portrayal of (a person / events); an accurate / nuanced portrayal.",
+     "naturalCollocations": [
+      {
+       "phrase": "nuanced portrayal",
+       "source": "corpus"
+      },
+      {
+       "phrase": "inaccurate portrayal",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Critics praised the film's nuanced portrayal of a family divided by political loyalties.",
+       "note": "Shows this sense in use: a divided family.",
+       "source": "corpus"
+      },
+      {
+       "text": "That film was an extremely inaccurate portrayal of key historical events.",
+       "note": "Shows this sense in use: historical events.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "audience",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are connected with a film.",
+       "distinction": "A portrayal is how a character or event is shown; the audience is the people watching.",
+       "exampleContrast": {
+        "target": "Her portrayal of the queen won an award.",
+        "other": "The audience clapped."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "An actor's way of playing a famous scientist is a portrayal."
+       },
+       "blankFillTest": {
+        "sentence": "The actor won an Oscar for his ____ of the famous scientist.",
+        "correctSpelling": "portrayal"
+       },
+       "additionalDistractors": [
+        "ticket",
+        "salary"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the way someone or something is shown in a film, book, painting etc.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b23"
+  },
+  {
+   "headwordId": "478da1643ba0e419eaf687897feed429fde44375a352a64a3e09e39713a96fa3",
+   "spelling": "bastard",
+   "totalSensesInSource": 31,
+   "coreSenses": [
+    {
+     "senseId": "wn::478da1643ba0e419eaf687897feed429fde44375a352a64a3e09e39713a96fa3::oewn-bastard__1.18.00..",
+     "pos": "noun",
+     "sourceDefinition": "insulting terms of address for people who are stupid or irritating or ridiculous",
+     "coreGlossShort": "(offensive) an insulting word for an unpleasant or cruel person; also (informal) used about a person, e.g. 'a lucky bastard'",
+     "register": [
+      "informal"
+     ],
+     "connotation": "Offensive; very rude.",
+     "tone": "Informal speech, films.",
+     "nuance": "a lucky / poor bastard (informal, about a man); you bastard! (insult). Avoid in polite situations.",
+     "naturalCollocations": [
+      {
+       "phrase": "lucky bastard",
+       "source": "corpus"
+      },
+      {
+       "phrase": "thieving bastard",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Tom is a lucky bastard.",
+       "note": "Shows this sense in use: a lucky man.",
+       "source": "corpus"
+      },
+      {
+       "text": "You thieving bastard!",
+       "note": "Shows this sense in use: a thief.",
+       "source": "corpus"
+      },
+      {
+       "text": "The brioche is like the bastard child of sponge cake and bread, but its taste is peerless.",
+       "note": "brioche as a mixture",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "gentleman",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are words for a man.",
+       "distinction": "Bastard is a rude insult for an unpleasant man; gentleman is a polite word for a kind, polite man.",
+       "exampleContrast": {
+        "target": "That bastard stole my bike!",
+        "other": "He's a real gentleman."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Someone who stole an old woman's purse is called a rude insult."
+       },
+       "blankFillTest": {
+        "sentence": "\"Some ____ stole my grandmother's purse!\" he shouted angrily.",
+        "correctSpelling": "bastard"
+       },
+       "additionalDistractors": [
+        "teacher",
+        "neighbour"
+       ]
+      },
+      {
+       "otherSpelling": "jerk",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are informal insults for an unpleasant person.",
+       "distinction": "Bastard is much stronger and more offensive; jerk is milder.",
+       "exampleContrast": {
+        "target": "Don't be such a jerk.",
+        "other": "He's a real bastard."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "A film character's very angry, very rude insult is the stronger word."
+       },
+       "registerChoice": {
+        "scenarioDescription": "In a film, a furious man shouts the strongest, rudest insult at the gangster who cheated him.",
+        "correctSpelling": "bastard",
+        "whyCorrect": "'Bastard' is a very offensive insult; 'jerk' is much milder."
+       },
+       "additionalDistractors": [
+        "gentleman"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: an offensive insult (informal, rude). 'Illegitimate child' is old-fashioned and offensive; 'bastard child of X and Y' (a mixture) is informal.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b23"
+  }
+ ]
+}

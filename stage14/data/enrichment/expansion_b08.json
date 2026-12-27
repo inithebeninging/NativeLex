@@ -1,0 +1,2328 @@
+{
+  "schemaVersion": "stage14-enrichment-v1",
+  "batchLabel": "expansion_b08",
+  "words": [
+    {
+      "headwordId": "a052767e114c26f49a7bb829af37d77db2b9a446ee13569c09439d5450c0b1c2",
+      "spelling": "treaty",
+      "totalSensesInSource": 10,
+      "coreSenses": [
+        {
+          "senseId": "wn::a052767e114c26f49a7bb829af37d77db2b9a446ee13569c09439d5450c0b1c2::oewn-treaty__1.10.00..",
+          "pos": "noun",
+          "sourceDefinition": "a written agreement between two states or sovereigns",
+          "coreGlossShort": "a formal written agreement between countries",
+          "register": [
+            "formal",
+            "official"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Politics and history.",
+          "nuance": "sign / negotiate / approve a treaty; peace treaty.",
+          "naturalCollocations": [
+            {
+              "phrase": "approved the treaty",
+              "source": "corpus"
+            },
+            {
+              "phrase": "negotiated a treaty",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The two countries signed a disarmament treaty to end the arms race.",
+              "note": "Shows this sense in use: an arms agreement.",
+              "source": "corpus"
+            },
+            {
+              "text": "The two countries have negotiated a treaty.",
+              "note": "Shows this sense in use: agreed after talks.",
+              "source": "corpus"
+            },
+            {
+              "text": "The treaty is to go into effect on October first.",
+              "note": "Shows this sense in use: comes into force.",
+              "source": "corpus"
+            },
+            {
+              "text": "This treaty ensures peace.",
+              "note": "Shows this sense in use: ensures peace.",
+              "source": "corpus"
+            },
+            {
+              "text": "This silly novel is masquerading as a serious historical treaty",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "More than one hundred nations have approved the treaty.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The Rhineland was made a demilitarised zone by the Treaty of Versailles.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "During the course of negotiations, the two countries entered a treaty.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The treaty was approved.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The treaty established a relationship of suzerainty.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "border",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are connected with relations between countries.",
+              "distinction": "A treaty is a written agreement between countries; a border is the line between them.",
+              "exampleContrast": {
+                "target": "They signed a peace treaty.",
+                "other": "They crossed the border."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "What countries sign to end a war is a treaty."
+              },
+              "blankFillTest": {
+                "sentence": "The two countries signed a peace ____ to end the war.",
+                "correctSpelling": "treaty"
+              },
+              "additionalDistractors": [
+                "election",
+                "army"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 7.03,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::a052767e114c26f49a7bb829af37d77db2b9a446ee13569c09439d5450c0b1c2::oewn-treaty__1.10.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 7.03
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "Single WordNet sense.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b08"
+    },
+    {
+      "headwordId": "c2bcd48cce83d83cf04b047b6eee1cc32f8085c398191f102b8fc9dfd1045e7b",
+      "spelling": "rebel",
+      "totalSensesInSource": 9,
+      "coreSenses": [
+        {
+          "senseId": "wn::c2bcd48cce83d83cf04b047b6eee1cc32f8085c398191f102b8fc9dfd1045e7b::oewn-rebel__5.00.03.disloyal.00",
+          "pos": "adjective",
+          "sourceDefinition": "participating in organized resistance to a constituted government",
+          "coreGlossShort": "fighting against the government or ruler of a country",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral (depends on viewpoint).",
+          "tone": "Used mainly in news contexts.",
+          "nuance": "rebel army / forces / groups.",
+          "naturalCollocations": [
+            {
+              "phrase": "rebel army",
+              "source": "corpus"
+            },
+            {
+              "phrase": "rebel stronghold",
+              "source": "corpus"
+            },
+            {
+              "phrase": "rebel militias",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The rebel army attacked the empire.",
+              "note": "Shows this sense in use: attacked the empire.",
+              "source": "corpus"
+            },
+            {
+              "text": "The army responded in kind, bombarding every single rebel stronghold.",
+              "note": "Shows this sense in use: bombed their bases.",
+              "source": "corpus"
+            },
+            {
+              "text": "The regime was overthrown by rebel militias.",
+              "note": "overthrew the regime",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "loyal",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe soldiers' attitude to a government.",
+              "distinction": "Rebel forces fight against the government; loyal forces support it.",
+              "exampleContrast": {
+                "target": "Rebel troops took the city.",
+                "other": "Loyal troops defended the king."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Forces trying to overthrow the government are rebels."
+              },
+              "blankFillTest": {
+                "sentence": "The ____ forces attacked the capital, trying to overthrow the government.",
+                "correctSpelling": "rebel"
+              },
+              "additionalDistractors": [
+                "royal",
+                "peaceful"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 14.43,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::c2bcd48cce83d83cf04b047b6eee1cc32f8085c398191f102b8fc9dfd1045e7b::oewn-rebel__5.00.03.disloyal.00",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 7.215
+          },
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::c2bcd48cce83d83cf04b047b6eee1cc32f8085c398191f102b8fc9dfd1045e7b::oewn-rebel__2.41.00..",
+          "pos": "verb",
+          "sourceDefinition": "take part in a rebellion; renounce a former allegiance",
+          "coreGlossShort": "to fight against or refuse to obey people in authority",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; can be positive (independence).",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "rebel against (authority / parents / rules).",
+          "naturalCollocations": [
+            {
+              "phrase": "rebel against",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Youth will always rebel against the mindless machinations of social institutions.",
+              "note": "young people resist institutions",
+              "source": "corpus"
+            },
+            {
+              "text": "These three oaths, what are they? One, that Israel shall not return to the land en masse. Another, the Holy One, Blessed be He, adjured upon Israel that they shall not rebel against the nations of the world. And finally, the Holy One, Blessed be He, adjured upon the nations of the world that they shall not oppress Israel too much.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "disobey",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean not do what authority says.",
+              "distinction": "Rebel takes 'against' (rebel against the rules); disobey takes a direct object (disobey the rules).",
+              "exampleContrast": {
+                "target": "Teenagers rebel against their parents.",
+                "other": "He disobeyed his parents."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "Before 'against their parents' rules' only 'rebel' fits."
+              },
+              "blankFillTest": {
+                "sentence": "Teenagers often ____ against their parents' rules.",
+                "correctSpelling": "rebel"
+              },
+              "additionalDistractors": [
+                "resist",
+                "oppose"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 14.43,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::c2bcd48cce83d83cf04b047b6eee1cc32f8085c398191f102b8fc9dfd1045e7b::oewn-rebel__5.00.03.disloyal.00",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 7.215
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: fighting against the government (adjective: rebel forces) and the verb rebel against. The noun 'a rebel' is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b08"
+    },
+    {
+      "headwordId": "4a8611b787aa65ba764c0bd3050f5fec5c90006a6b7f0aa8f7ba7f45070ae2ff",
+      "spelling": "fiber",
+      "totalSensesInSource": 14,
+      "coreSenses": [
+        {
+          "senseId": "wn::4a8611b787aa65ba764c0bd3050f5fec5c90006a6b7f0aa8f7ba7f45070ae2ff::oewn-fiber__1.13.00..",
+          "pos": "noun",
+          "sourceDefinition": "coarse, indigestible plant food low in nutrients; its bulk stimulates intestinal peristalsis",
+          "coreGlossShort": "the part of fruit, vegetables and grains that your body cannot digest, which helps digestion",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive (health): the feeling this sense usually carries.",
+          "tone": "Used mainly in health and food contexts.",
+          "nuance": "Uncountable: eat more fiber; a good source of fiber. British: fibre.",
+          "naturalCollocations": [
+            {
+              "phrase": "eat more fiber",
+              "source": "corpus"
+            },
+            {
+              "phrase": "source of fiber",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Eat more fiber.",
+              "note": "Shows this sense in use: eat more of it.",
+              "source": "corpus"
+            },
+            {
+              "text": "Rye bread contains a lot of indigestible fiber.",
+              "note": "Shows this sense in use: rye bread has it.",
+              "source": "corpus"
+            },
+            {
+              "text": "This is an excellent source of fiber.",
+              "note": "Shows this sense in use: a good source.",
+              "source": "corpus"
+            },
+            {
+              "text": "The doctor told me to eat more fiber.",
+              "note": "Shows this sense in use: doctor's advice.",
+              "source": "corpus"
+            },
+            {
+              "text": "A team of international researchers studied what would happen if African-Americans and rural South Africans swapped diets for two weeks. Colon cancer rates are much lower in rural South Africa, where people consume a high-fiber, low-fat diet typical of Africans.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "salt",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are things found in food.",
+              "distinction": "Fiber comes from plants and helps digestion; salt adds flavour and too much is unhealthy.",
+              "exampleContrast": {
+                "target": "Beans are high in fiber.",
+                "other": "Chips are high in salt."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "What whole-grain bread and vegetables contain for digestion is fiber."
+              },
+              "blankFillTest": {
+                "sentence": "Whole-grain bread and vegetables contain a lot of ____, which is good for digestion.",
+                "correctSpelling": "fiber"
+              },
+              "additionalDistractors": [
+                "sugar",
+                "fat"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.85,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::4a8611b787aa65ba764c0bd3050f5fec5c90006a6b7f0aa8f7ba7f45070ae2ff::oewn-fiber__1.13.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.85
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: the part of plant food that helps digestion. Textile fibre, muscle fibre and 'moral fibre' are close. British spelling 'fibre'.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b08"
+    },
+    {
+      "headwordId": "98bd9306fb41cf88958cadf60721f5836ebe01ff18551de2a9c2ed1c511450ca",
+      "spelling": "mill",
+      "totalSensesInSource": 49,
+      "coreSenses": [
+        {
+          "senseId": "wn::98bd9306fb41cf88958cadf60721f5836ebe01ff18551de2a9c2ed1c511450ca::oewn-mill__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "machinery that processes materials by grinding or crushing",
+          "coreGlossShort": "a building or machine for grinding grain into flour, or coffee into powder",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; traditional.",
+          "tone": "Everyday and historical.",
+          "nuance": "flour mill; coffee mill; windmill.",
+          "naturalCollocations": [
+            {
+              "phrase": "flour mill",
+              "source": "corpus"
+            },
+            {
+              "phrase": "coffee mill",
+              "source": "corpus"
+            },
+            {
+              "phrase": "grain mill",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Mame uses a coffee mill to grind coffee beans.",
+              "note": "Shows this sense in use: grinds coffee beans.",
+              "source": "corpus"
+            },
+            {
+              "text": "The oats were ground in a mill.",
+              "note": "Shows this sense in use: oats were ground.",
+              "source": "corpus"
+            },
+            {
+              "text": "In this small town, Tom came to have a small flour mill.",
+              "note": "Shows this sense in use: a small business.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "bakery",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are places connected with bread and flour.",
+              "distinction": "A mill grinds grain into flour; a bakery uses flour to make bread.",
+              "exampleContrast": {
+                "target": "The wheat went to the mill.",
+                "other": "We bought bread at the bakery."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Wheat is ground into flour at a mill."
+              },
+              "blankFillTest": {
+                "sentence": "Farmers brought their wheat to the ____, where it was ground into flour.",
+                "correctSpelling": "mill"
+              },
+              "additionalDistractors": [
+                "market",
+                "barn"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 40.33,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::98bd9306fb41cf88958cadf60721f5836ebe01ff18551de2a9c2ed1c511450ca::oewn-mill__1.06.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 40.328
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a building or machine for grinding grain, coffee etc. 'Mill about' (move around aimlessly) is left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b08"
+    },
+    {
+      "headwordId": "b67bee58c88cf9ed160aec466256d3be2db4b1fbc1be6677ca8d00f31a67da67",
+      "spelling": "patch",
+      "totalSensesInSource": 41,
+      "coreSenses": [
+        {
+          "senseId": "wn::b67bee58c88cf9ed160aec466256d3be2db4b1fbc1be6677ca8d00f31a67da67::oewn-patch__1.07.00..",
+          "pos": "noun",
+          "sourceDefinition": "a small contrasting part of something",
+          "coreGlossShort": "a small area that is different from the area around it",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Everyday and descriptive.",
+          "nuance": "a patch of (ice / fog / shade / grass).",
+          "naturalCollocations": [
+            {
+              "phrase": "patch of shade",
+              "source": "corpus"
+            },
+            {
+              "phrase": "patch of fog",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Benedito found a patch of shade for his goats to rest in.",
+              "note": "Shows this sense in use: a shady spot.",
+              "source": "corpus"
+            },
+            {
+              "text": "If you hit a patch of fog, slow down and put your blinkers on.",
+              "note": "Shows this sense in use: fog on the road.",
+              "source": "corpus"
+            },
+            {
+              "text": "Urban gardener Jo Bartikoski picks dill from her garden patch at the Dundee community garden in Omaha, Nebraska.",
+              "note": "Shows this sense in use: a garden area.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "mountain",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both can describe an area of land.",
+              "distinction": "A patch is a small area; a mountain is a very large, high one.",
+              "exampleContrast": {
+                "target": "There's a patch of ice.",
+                "other": "They climbed the mountain."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A small dangerous area of ice is a patch."
+              },
+              "blankFillTest": {
+                "sentence": "There is a dangerous ____ of ice on the road just after the bridge.",
+                "correctSpelling": "patch"
+              },
+              "additionalDistractors": [
+                "lake",
+                "river"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 34.41,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::b67bee58c88cf9ed160aec466256d3be2db4b1fbc1be6677ca8d00f31a67da67::oewn-patch__1.07.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 17.204
+          },
+          "tier": "B2_2"
+        },
+        {
+          "senseId": "wn::b67bee58c88cf9ed160aec466256d3be2db4b1fbc1be6677ca8d00f31a67da67::oewn-patch__1.10.00..",
+          "pos": "noun",
+          "sourceDefinition": "a short set of commands to correct a bug in a computer program",
+          "coreGlossShort": "a small piece of software that fixes a problem in a program",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in computing contexts.",
+          "nuance": "release / install a patch; security patch.",
+          "naturalCollocations": [
+            {
+              "phrase": "latest patch",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "You must patch your server.",
+              "note": "Shows this sense in use: update a server.",
+              "source": "corpus"
+            },
+            {
+              "text": "The developers have fixed a game-breaking bug in the latest patch.",
+              "note": "Shows this sense in use: a bug fixed.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "virus",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are small pieces of software.",
+              "distinction": "A patch fixes a program; a virus damages a computer.",
+              "exampleContrast": {
+                "target": "Install the latest patch.",
+                "other": "A virus deleted my files."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Software released to fix a crashing bug is a patch."
+              },
+              "blankFillTest": {
+                "sentence": "The developers released a ____ to fix the bug that made the game crash.",
+                "correctSpelling": "patch"
+              },
+              "additionalDistractors": [
+                "password",
+                "screen"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 34.41,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::b67bee58c88cf9ed160aec466256d3be2db4b1fbc1be6677ca8d00f31a67da67::oewn-patch__1.07.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 17.204
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a small area different from what surrounds it (a patch of fog/shade), and a software fix. Cloth patches and 'patch things up' are close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b08"
+    },
+    {
+      "headwordId": "8c111e87251b7df78b3dec1265db36e85454fca11287600fb4bc436ada8be1d5",
+      "spelling": "virtue",
+      "totalSensesInSource": 14,
+      "coreSenses": [
+        {
+          "senseId": "wn::8c111e87251b7df78b3dec1265db36e85454fca11287600fb4bc436ada8be1d5::oewn-virtue__1.07.04..",
+          "pos": "noun",
+          "sourceDefinition": "a particular moral excellence",
+          "coreGlossShort": "a good moral quality in a person, such as honesty or patience",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Positive: suggests something good or admired.",
+          "tone": "Formal and literary.",
+          "nuance": "Patience is a virtue (saying); a great/rare virtue.",
+          "naturalCollocations": [
+            {
+              "phrase": "great virtue",
+              "source": "corpus"
+            },
+            {
+              "phrase": "rare and important virtue",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Honesty is a great virtue.",
+              "note": "Shows this sense in use: honesty.",
+              "source": "corpus"
+            },
+            {
+              "text": "Discretion is a rare and important virtue.",
+              "note": "Shows this sense in use: discretion.",
+              "source": "corpus"
+            },
+            {
+              "text": "Bravery is a great virtue.",
+              "note": "Shows this sense in use: bravery.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "vice",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are moral qualities of a person.",
+              "distinction": "A virtue is a good quality; a vice is a bad habit or quality.",
+              "exampleContrast": {
+                "target": "Honesty is a virtue.",
+                "other": "Greed is a vice."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Good things come to those who wait' praises patience as a good quality."
+              },
+              "blankFillTest": {
+                "sentence": "Patience is a ____: good things come to those who wait.",
+                "correctSpelling": "virtue"
+              },
+              "additionalDistractors": [
+                "crime",
+                "weakness"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 29.6,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::8c111e87251b7df78b3dec1265db36e85454fca11287600fb4bc436ada8be1d5::oewn-virtue__1.07.04..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 29.599
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a good moral quality; moral goodness. 'By virtue of' (because of) is formal and left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b08"
+    },
+    {
+      "headwordId": "974a8f7a5a7e7a504c7cfb6487214f594ab0efc686181b6a17606d85a660af9f",
+      "spelling": "decent",
+      "totalSensesInSource": 14,
+      "coreSenses": [
+        {
+          "senseId": "wn::974a8f7a5a7e7a504c7cfb6487214f594ab0efc686181b6a17606d85a660af9f::oewn-decent__5.00.00.good.01",
+          "pos": "adjective",
+          "sourceDefinition": "meeting requirements",
+          "coreGlossShort": "of a good enough standard or quality",
+          "register": [
+            "informal"
+          ],
+          "connotation": "Positive (moderate).",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "a decent job / meal / salary / hotel.",
+          "naturalCollocations": [
+            {
+              "phrase": "decent job",
+              "source": "corpus"
+            },
+            {
+              "phrase": "decent hotel",
+              "source": "corpus"
+            },
+            {
+              "phrase": "decent money",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "A skilled mechanic makes decent money.",
+              "note": "Shows this sense in use: earns well enough.",
+              "source": "corpus"
+            },
+            {
+              "text": "I'd like to find a decent hotel that isn't too expensive.",
+              "note": "Shows this sense in use: an acceptable hotel.",
+              "source": "corpus"
+            },
+            {
+              "text": "Mary wished she had a decent job.",
+              "note": "Shows this sense in use: a good enough job.",
+              "source": "corpus"
+            },
+            {
+              "text": "I would kill for a decent cup of coffee",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "terrible",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe the quality of something.",
+              "distinction": "Decent means good enough; terrible means very bad.",
+              "exampleContrast": {
+                "target": "It's a decent hotel.",
+                "other": "It was a terrible hotel."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A job with good pay and friendly colleagues is good enough."
+              },
+              "blankFillTest": {
+                "sentence": "After months of searching, she finally found a ____ job with good pay and friendly colleagues.",
+                "correctSpelling": "decent"
+              },
+              "additionalDistractors": [
+                "awful",
+                "boring"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 35.89,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::974a8f7a5a7e7a504c7cfb6487214f594ab0efc686181b6a17606d85a660af9f::oewn-decent__5.00.00.good.01",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 17.944
+          },
+          "tier": "B2_2"
+        },
+        {
+          "senseId": "wn::974a8f7a5a7e7a504c7cfb6487214f594ab0efc686181b6a17606d85a660af9f::oewn-decent__5.00.00.respectable.00",
+          "pos": "adjective",
+          "sourceDefinition": "socially or conventionally correct; refined or virtuous",
+          "coreGlossShort": "honest, kind and morally good",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive: suggests something good or admired.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "a decent person / man / human being.",
+          "naturalCollocations": [
+            {
+              "phrase": "decent people",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom is one of the most decent men I know.",
+              "note": "Shows this sense in use: a very good man.",
+              "source": "corpus"
+            },
+            {
+              "text": "They're actually quite decent people.",
+              "note": "Shows this sense in use: good people.",
+              "source": "corpus"
+            },
+            {
+              "text": "No one who is a decent human being could possibly support this project.",
+              "note": "Shows this sense in use: a good human being.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "cruel",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe a person's character.",
+              "distinction": "A decent person is honest and kind; a cruel person enjoys hurting others.",
+              "exampleContrast": {
+                "target": "He's a decent man.",
+                "other": "He's a cruel man."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Someone kind, honest and fair is decent."
+              },
+              "blankFillTest": {
+                "sentence": "He's a kind, honest, ____ man who always treats people fairly.",
+                "correctSpelling": "decent"
+              },
+              "additionalDistractors": [
+                "rude",
+                "selfish"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 35.89,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::974a8f7a5a7e7a504c7cfb6487214f594ab0efc686181b6a17606d85a660af9f::oewn-decent__5.00.00.good.01",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 17.944
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: good enough / of acceptable quality, and honest and good (a decent person). Sexual and 'dressed' senses are left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b08"
+    },
+    {
+      "headwordId": "dbcf14831a671648bd580140edb13ba0be6698c3fa85d502b01e410387eb338a",
+      "spelling": "fate",
+      "totalSensesInSource": 11,
+      "coreSenses": [
+        {
+          "senseId": "wn::dbcf14831a671648bd580140edb13ba0be6698c3fa85d502b01e410387eb338a::oewn-fate__1.11.00..",
+          "pos": "noun",
+          "sourceDefinition": "an event (or a course of events) that will inevitably happen in the future",
+          "coreGlossShort": "what happens to someone in the end, often something bad; a power that some believe controls events",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; often serious.",
+          "tone": "Everyday and literary.",
+          "nuance": "meet the same fate; seal someone's fate; tempt fate.",
+          "naturalCollocations": [
+            {
+              "phrase": "met the same fate",
+              "source": "corpus"
+            },
+            {
+              "phrase": "tempting fate",
+              "source": "corpus"
+            },
+            {
+              "phrase": "sealed the prisoner's fate",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Fadil met the same fate.",
+              "note": "Shows this sense in use: the same ending.",
+              "source": "corpus"
+            },
+            {
+              "text": "Do our choices shape our fate?",
+              "note": "do choices decide it?",
+              "source": "corpus"
+            },
+            {
+              "text": "I'm the master of my fate.",
+              "note": "control my own future",
+              "source": "corpus"
+            },
+            {
+              "text": "The last witness sealed the prisoner's fate.",
+              "note": "decided the prisoner's end",
+              "source": "corpus"
+            },
+            {
+              "text": "The fate of Bosnia lies in the hands of the West",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Don't tempt fate!",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "A jury will decide Tom's fate.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "choice",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both relate to what happens in someone's life.",
+              "distinction": "Fate is what is decided for you; a choice is what you decide yourself.",
+              "exampleContrast": {
+                "target": "It was fate that we met.",
+                "other": "It was my choice to leave."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "What a jury decides for the prisoner is his fate."
+              },
+              "blankFillTest": {
+                "sentence": "The jury will decide the prisoner's ____ tomorrow: prison or freedom.",
+                "correctSpelling": "fate"
+              },
+              "additionalDistractors": [
+                "hobby",
+                "address"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 61.05,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::dbcf14831a671648bd580140edb13ba0be6698c3fa85d502b01e410387eb338a::oewn-fate__1.11.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 61.047
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: what happens to someone in the end; a power believed to control events. The verb (be fated to) is rare.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b08"
+    },
+    {
+      "headwordId": "3131f49408a57378c131d6bc57b0f3340a360c6e70d0e7e38dd42a6fe7eab722",
+      "spelling": "collective",
+      "totalSensesInSource": 14,
+      "coreSenses": [
+        {
+          "senseId": "wn::3131f49408a57378c131d6bc57b0f3340a360c6e70d0e7e38dd42a6fe7eab722::oewn-collective__5.00.00.joint.00",
+          "pos": "adjective",
+          "sourceDefinition": "done by or characteristic of individuals acting together",
+          "coreGlossShort": "done or shared by all members of a group together",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral to positive.",
+          "tone": "Formal; politics and work.",
+          "nuance": "collective effort / decision / bargaining / responsibility.",
+          "naturalCollocations": [
+            {
+              "phrase": "collective bargaining",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Collective condemnation of the genocidal war is a moral imperative.",
+              "note": "Shows this sense in use: shared condemnation.",
+              "source": "corpus"
+            },
+            {
+              "text": "Collective rules are not set straightaway but progressively win recognition.",
+              "note": "Shows this sense in use: shared rules.",
+              "source": "corpus"
+            },
+            {
+              "text": "Collective bargaining is the only way the workers will get better wages and benefits.",
+              "note": "workers negotiating together",
+              "source": "corpus"
+            },
+            {
+              "text": "God is the collective dream of fungi.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "How can you possibly believe collective punishment is a good idea?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Our collective stance against racism and dehumanization is unwavering.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Progress is a mosaic of ideas, contributions and collective efforts, forged with dedication and passion.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Germany is a collective amusement park.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Collective punishment for individual crimes is an inadvisable strategy.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Postmodernism is the period after modernism and that period's collective output.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "individual",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe who does something.",
+              "distinction": "Collective means done by the group together; individual means done by one person.",
+              "exampleContrast": {
+                "target": "It was a collective decision.",
+                "other": "It was an individual decision."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Everyone working together is a group effort."
+              },
+              "blankFillTest": {
+                "sentence": "The team's success was a ____ effort: everyone worked together.",
+                "correctSpelling": "collective"
+              },
+              "additionalDistractors": [
+                "private",
+                "personal"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 3.7,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::3131f49408a57378c131d6bc57b0f3340a360c6e70d0e7e38dd42a6fe7eab722::oewn-collective__5.00.00.joint.00",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 3.7
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: done by a group together (adjective). The noun (a workers' collective) is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b08"
+    },
+    {
+      "headwordId": "32885bd4bd6941950e592afa094030931e99b0a9106ec7d4c91f6da289476416",
+      "spelling": "bare",
+      "totalSensesInSource": 31,
+      "coreSenses": [
+        {
+          "senseId": "wn::32885bd4bd6941950e592afa094030931e99b0a9106ec7d4c91f6da289476416::oewn-bare__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "lacking its natural or customary covering",
+          "coreGlossShort": "not covered by clothing or anything else",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "bare feet / hands / skin; a bare wall/room (empty).",
+          "naturalCollocations": [
+            {
+              "phrase": "bare hands",
+              "source": "corpus"
+            },
+            {
+              "phrase": "bare feet",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Please don't touch the ice with bare hands.",
+              "note": "Shows this sense in use: no gloves.",
+              "source": "corpus"
+            },
+            {
+              "text": "I feel the soft sand under my bare feet.",
+              "note": "Shows this sense in use: no shoes.",
+              "source": "corpus"
+            },
+            {
+              "text": "All I can see through the window grille is part of a bare concrete wall.",
+              "note": "Shows this sense in use: an empty wall.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "covered",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe whether something has a covering.",
+              "distinction": "Bare means without a covering; covered means with one.",
+              "exampleContrast": {
+                "target": "She walked in bare feet.",
+                "other": "His feet were covered with mud."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "The advice to wear sandals means the feet have no covering."
+              },
+              "blankFillTest": {
+                "sentence": "Don't walk on the hot sand with ____ feet; wear sandals.",
+                "correctSpelling": "bare"
+              },
+              "additionalDistractors": [
+                "tired",
+                "clean"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 51.43,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::32885bd4bd6941950e592afa094030931e99b0a9106ec7d4c91f6da289476416::oewn-bare__3.00.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 51.428
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: not covered (bare hands/feet, a bare wall). 'Bare minimum' and the verb are left for later. Don't confuse with 'bear'.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b08"
+    },
+    {
+      "headwordId": "8d7dcdb7c171a378c5ca7c9635cf1c6cf0286e42d05487d905e9afefc0f6c6e4",
+      "spelling": "prophet",
+      "totalSensesInSource": 4,
+      "coreSenses": [
+        {
+          "senseId": "wn::8d7dcdb7c171a378c5ca7c9635cf1c6cf0286e42d05487d905e9afefc0f6c6e4::oewn-prophet__1.18.01..",
+          "pos": "noun",
+          "sourceDefinition": "someone who speaks by divine inspiration; someone who is an interpreter of the will of God",
+          "coreGlossShort": "a person believed to receive messages from God, or to be able to tell the future",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; religious: the feeling this sense usually carries.",
+          "tone": "Religion and history.",
+          "nuance": "a prophet of God; prophets of doom (figurative).",
+          "naturalCollocations": [
+            {
+              "phrase": "revered as a prophet",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Muhammad, peace be upon him, is a prophet of God.",
+              "note": "a religious messenger",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom was revered as a prophet.",
+              "note": "Shows this sense in use: respected like one.",
+              "source": "corpus"
+            },
+            {
+              "text": "Prophets have been forecasting the end of the world for centuries.",
+              "note": "predicting the end of the world",
+              "source": "corpus"
+            },
+            {
+              "text": "Those who talk all the time about mosques, Islam and the prophet are sociopaths who have proven sexual problems because of their ungrateful aesthetics and therefore their stinking ulterior motives.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "king",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are important figures in old stories.",
+              "distinction": "A prophet speaks messages from God or predicts the future; a king rules a country.",
+              "exampleContrast": {
+                "target": "The prophet foretold a flood.",
+                "other": "The king ruled for forty years."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Someone who says God told him the future is a prophet."
+              },
+              "blankFillTest": {
+                "sentence": "The ____ claimed that God had spoken to him in a dream and told him the future.",
+                "correctSpelling": "prophet"
+              },
+              "additionalDistractors": [
+                "soldier",
+                "merchant"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 12.58,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::8d7dcdb7c171a378c5ca7c9635cf1c6cf0286e42d05487d905e9afefc0f6c6e4::oewn-prophet__1.18.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 12.579
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a person believed to speak for God or predict the future. The two WordNet senses share this idea.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b08"
+    },
+    {
+      "headwordId": "e53982c6c3a90505e00791a575f7ad9d9bc62a5c0ba6a4cccf6622450046970d",
+      "spelling": "creek",
+      "totalSensesInSource": 5,
+      "coreSenses": [
+        {
+          "senseId": "wn::e53982c6c3a90505e00791a575f7ad9d9bc62a5c0ba6a4cccf6622450046970d::oewn-creek__1.17.00..",
+          "pos": "noun",
+          "sourceDefinition": "a natural stream of water smaller than a river (and often a tributary of a river)",
+          "coreGlossShort": "a small narrow stream",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Everyday (especially American).",
+          "nuance": "a nearby creek; swim in the creek.",
+          "naturalCollocations": [
+            {
+              "phrase": "nearby creek",
+              "source": "corpus"
+            },
+            {
+              "phrase": "in the creek",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "There was a creek about a mile from where we were.",
+              "note": "Shows this sense in use: a mile away.",
+              "source": "corpus"
+            },
+            {
+              "text": "Ziri followed the creek carefully.",
+              "note": "Shows this sense in use: followed the stream.",
+              "source": "corpus"
+            },
+            {
+              "text": "A little creek was running through the woods.",
+              "note": "Shows this sense in use: through the woods.",
+              "source": "corpus"
+            },
+            {
+              "text": "You could see children playing in the creek.",
+              "note": "Shows this sense in use: children playing.",
+              "source": "corpus"
+            },
+            {
+              "text": "We're up a creek without a paddle.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The creek spun its course through the woods",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "When I was young, I used to go swimming in a nearby creek.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Leonid was on the other side of the creek.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The rocks are covered by carpets of moss and beautiful ferns flank the pristine creek banks.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The family used to go on pontoon rides down the creek every Fourth of July.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "ocean",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are bodies of water.",
+              "distinction": "A creek is a small stream; an ocean is a huge sea.",
+              "exampleContrast": {
+                "target": "The kids swam in the creek.",
+                "other": "Ships cross the ocean."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Water you can walk across behind a farm is a small stream."
+              },
+              "blankFillTest": {
+                "sentence": "The children took off their shoes and walked across the shallow ____ behind the farm.",
+                "correctSpelling": "creek"
+              },
+              "additionalDistractors": [
+                "desert",
+                "cliff"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 24.05,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::e53982c6c3a90505e00791a575f7ad9d9bc62a5c0ba6a4cccf6622450046970d::oewn-creek__1.17.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 24.049
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "Single WordNet sense. Idiom: up a creek (in trouble).",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b08"
+    },
+    {
+      "headwordId": "4839dbb4959852250bc2a1f5355e6bca7057627e8f907464748e2e321d7c871f",
+      "spelling": "thirst",
+      "totalSensesInSource": 10,
+      "coreSenses": [
+        {
+          "senseId": "wn::4839dbb4959852250bc2a1f5355e6bca7057627e8f907464748e2e321d7c871f::oewn-thirst__1.26.00..",
+          "pos": "noun",
+          "sourceDefinition": "a physiological need to drink",
+          "coreGlossShort": "the feeling of needing to drink",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "quench your thirst; die of thirst.",
+          "naturalCollocations": [
+            {
+              "phrase": "quench its thirst",
+              "source": "editorial"
+            },
+            {
+              "phrase": "quench my thirst",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The goat quenched its thirst by drinking from a cool stream.",
+              "note": "Shows this sense in use: a goat drinks.",
+              "source": "corpus"
+            },
+            {
+              "text": "What can you give me to drink so I can quench my thirst?",
+              "note": "Shows this sense in use: need a drink.",
+              "source": "corpus"
+            },
+            {
+              "text": "Distant water won't quench your immediate thirst.",
+              "note": "far water won't help",
+              "source": "corpus"
+            },
+            {
+              "text": "Water will take off your thirst faster than any other drink, trust me.",
+              "note": "Shows this sense in use: water works best.",
+              "source": "corpus"
+            },
+            {
+              "text": "When you need to have your thirst quenched, water is the superior choice for quenching your thirst.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Nothing can quench your thirst faster than water.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "hunger",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are body needs.",
+              "distinction": "Thirst is the need to drink; hunger is the need to eat.",
+              "exampleContrast": {
+                "target": "Water quenches thirst.",
+                "other": "Bread satisfies hunger."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Water quenches the need to drink."
+              },
+              "blankFillTest": {
+                "sentence": "After the long run in the heat, he drank three glasses of water to quench his ____.",
+                "correctSpelling": "thirst"
+              },
+              "additionalDistractors": [
+                "fever",
+                "appetite"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 9.62,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::4839dbb4959852250bc2a1f5355e6bca7057627e8f907464748e2e321d7c871f::oewn-thirst__1.26.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 9.62
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: the need to drink. 'A strong desire' (thirst for knowledge) is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b08"
+    },
+    {
+      "headwordId": "e2543cd7e48be236ca1efb8682b6679a6a4eee79ae1af562b362f504ed901c84",
+      "spelling": "linguistic",
+      "totalSensesInSource": 5,
+      "coreSenses": [
+        {
+          "senseId": "wn::e2543cd7e48be236ca1efb8682b6679a6a4eee79ae1af562b362f504ed901c84::oewn-linguistic__3.01.00..",
+          "pos": "adjective",
+          "sourceDefinition": "consisting of or related to language",
+          "coreGlossShort": "relating to language or languages",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in academic contexts.",
+          "nuance": "linguistic diversity / skills / errors.",
+          "naturalCollocations": [
+            {
+              "phrase": "linguistic diversity",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Papua New Guinea is currently the country with the greatest linguistic diversity in the world.",
+              "note": "Shows this sense in use: many languages.",
+              "source": "corpus"
+            },
+            {
+              "text": "Linguistic diversity is a treasure.",
+              "note": "Shows this sense in use: a treasure.",
+              "source": "corpus"
+            },
+            {
+              "text": "The English teacher used the foreign students' linguistic errors as a source of entertainment.",
+              "note": "Shows this sense in use: language errors.",
+              "source": "corpus"
+            },
+            {
+              "text": "Linguistic diversity must be protected.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The linguistic characteristics of the Kabyle dialect are being incorporated into the standardized Berber language being developed in Algeria.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The city is becoming increasingly homogeneous from a linguistic point of view.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The neighbors sent their kid on a linguistic trip to Ireland this summer.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I despise linguistic homogeneity.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Using Esperanto for international communication is the solution for preserving linguistic diversity.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "There was a linguistic mediation between aborigines and immigrants.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "economic",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe kinds of diversity or variety.",
+              "distinction": "Linguistic refers to languages; economic refers to money and trade.",
+              "exampleContrast": {
+                "target": "The city has great linguistic diversity.",
+                "other": "The country faces economic problems."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Hundreds of languages show language variety."
+              },
+              "blankFillTest": {
+                "sentence": "London is famous for its ____ diversity: more than 300 languages are spoken in its schools.",
+                "correctSpelling": "linguistic"
+              },
+              "additionalDistractors": [
+                "musical",
+                "religious"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 3.33,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::e2543cd7e48be236ca1efb8682b6679a6a4eee79ae1af562b362f504ed901c84::oewn-linguistic__3.01.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 3.33
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: relating to language. The two WordNet senses share one meaning.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b08"
+    },
+    {
+      "headwordId": "66d1aeceeac9d8678984f93b52173238c1258e5dd0663406bcee53496986e999",
+      "spelling": "abortion",
+      "totalSensesInSource": 9,
+      "coreSenses": [
+        {
+          "senseId": "wn::66d1aeceeac9d8678984f93b52173238c1258e5dd0663406bcee53496986e999::oewn-abortion__1.04.00..",
+          "pos": "noun",
+          "sourceDefinition": "termination of pregnancy",
+          "coreGlossShort": "a medical operation to end a pregnancy",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Sensitive topic; neutral word.",
+          "tone": "News, law and medicine.",
+          "nuance": "have an abortion; the abortion issue; legal abortion.",
+          "naturalCollocations": [
+            {
+              "phrase": "abortion issue",
+              "source": "corpus"
+            },
+            {
+              "phrase": "legalizing abortion",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "People are taking sides on the abortion issue.",
+              "note": "Shows this sense in use: people take sides.",
+              "source": "corpus"
+            },
+            {
+              "text": "Abortion is forbidden in numerous countries.",
+              "note": "forbidden in many places",
+              "source": "corpus"
+            },
+            {
+              "text": "Are you in favor of legalizing abortion, Mary?",
+              "note": "Shows this sense in use: making it legal.",
+              "source": "corpus"
+            },
+            {
+              "text": "Mary had an abortion before she had Tom.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "\"You do know that drinking can give you an abortion?\" \"Son, men don't have abortions.\"",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I subscribe to your view on abortion",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "\"The original Hippocratic Oath made doctors swear not to perform an abortion.\" \"And what was medicine like when that was written? The same as now?\"",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I've noticed that everyone who is for abortion has already been born.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The ramifications of situating an abortion clinic between two churches had yet to be realized.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Due to injury to the cervix during dilation used in some abortions, your next baby may have a low birth weight or you may be more likely to have a spontaneous abortion in later pregnancies.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "birth",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are connected with pregnancy.",
+              "distinction": "Abortion ends a pregnancy early on purpose; birth is when a baby is born.",
+              "exampleContrast": {
+                "target": "The law allows abortion.",
+                "other": "She gave birth to twins."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A topic that is legal in some countries and a crime in others is abortion."
+              },
+              "blankFillTest": {
+                "sentence": "Laws about ____ differ greatly from country to country: in some it is legal, in others it is a crime.",
+                "correctSpelling": "abortion"
+              },
+              "additionalDistractors": [
+                "taxes",
+                "traffic"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.96,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::66d1aeceeac9d8678984f93b52173238c1258e5dd0663406bcee53496986e999::oewn-abortion__1.04.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.96
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: ending a pregnancy. 'Failure of a plan' is rare.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b08"
+    },
+    {
+      "headwordId": "def322bcdaaad80a326e5ee24d0c12ab5f9f0292e89945d23dc0392c59c97193",
+      "spelling": "density",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::def322bcdaaad80a326e5ee24d0c12ab5f9f0292e89945d23dc0392c59c97193::oewn-density__1.07.00..",
+          "pos": "noun",
+          "sourceDefinition": "the amount per unit size",
+          "coreGlossShort": "how crowded or tightly packed something is in a space",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Geography and science.",
+          "nuance": "population density; high/low density.",
+          "naturalCollocations": [
+            {
+              "phrase": "population density",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The city has a very high population density.",
+              "note": "Shows this sense in use: a crowded city.",
+              "source": "corpus"
+            },
+            {
+              "text": "Saturn has the lowest average density of all the planets in the Solar System. It comes to 0.69 g/cm³.",
+              "note": "Shows this sense in use: Saturn is light.",
+              "source": "corpus"
+            },
+            {
+              "text": "The density of water depends on the temperature.",
+              "note": "Shows this sense in use: water changes.",
+              "source": "corpus"
+            },
+            {
+              "text": "A recent survey revealed that the population density in the metropolis was decreasing.",
+              "note": "Shows this sense in use: fewer people.",
+              "source": "corpus"
+            },
+            {
+              "text": "Moore's Law states that transistor density doubles every 18 to 24 months.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "temperature",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are measurements of a place or substance.",
+              "distinction": "Density is how tightly packed something is; temperature is how hot or cold it is.",
+              "exampleContrast": {
+                "target": "The population density is high.",
+                "other": "The temperature is high."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Millions of people in a small area means high population density."
+              },
+              "blankFillTest": {
+                "sentence": "Hong Kong has a very high population ____: millions of people live in a small area.",
+                "correctSpelling": "density"
+              },
+              "additionalDistractors": [
+                "speed",
+                "price"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.11,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::def322bcdaaad80a326e5ee24d0c12ab5f9f0292e89945d23dc0392c59c97193::oewn-density__1.07.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.11
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: how much of something there is in an area or volume (population density; physics).",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b08"
+    },
+    {
+      "headwordId": "2ad47ffa2c44e63f601770d25d4ca879bf9edef3a1ead64bcf60f905f33496f0",
+      "spelling": "implementation",
+      "totalSensesInSource": 4,
+      "coreSenses": [
+        {
+          "senseId": "wn::2ad47ffa2c44e63f601770d25d4ca879bf9edef3a1ead64bcf60f905f33496f0::oewn-implementation__1.04.01..",
+          "pos": "noun",
+          "sourceDefinition": "the act of accomplishing some aim or executing some order",
+          "coreGlossShort": "the process of putting a plan or decision into action",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Formal; business and government.",
+          "nuance": "implementation of a plan / policy / law.",
+          "naturalCollocations": [
+            {
+              "phrase": "implementation of",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The divisional commissioner coordinates multiple departments and contributes to the implementation of security policies.",
+              "note": "carry out security policies",
+              "source": "corpus"
+            },
+            {
+              "text": "The severity of the laws is mitigated by the nonbinding nature of their implementation.",
+              "note": "how laws are applied",
+              "source": "corpus"
+            },
+            {
+              "text": "the agency was created for the implementation of the policy",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The United Nations panel of experts is warning that the country’s revitalized peace deal is in jeopardy because the unity government’s partners are bickering over security control and resources rather than moving forward with the deal’s implementation.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The implementation of comprehensive reforms has bolstered Algeria's institutional frameworks, reinforcing the rule of law and safeguarding human rights.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "proposal",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are stages of a plan.",
+              "distinction": "A proposal is a plan that is suggested; implementation is putting it into action.",
+              "exampleContrast": {
+                "target": "They made a proposal.",
+                "other": "Implementation will take two years."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "After a plan is approved, the slow part is putting it into action."
+              },
+              "blankFillTest": {
+                "sentence": "The plan was approved last year, but its ____ has been slow: very few changes have actually happened.",
+                "correctSpelling": "implementation"
+              },
+              "additionalDistractors": [
+                "title",
+                "author"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::2ad47ffa2c44e63f601770d25d4ca879bf9edef3a1ead64bcf60f905f33496f0::oewn-implementation__1.04.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: putting a plan or decision into action. The computing sense (an implementation of a program) is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b08"
+    },
+    {
+      "headwordId": "213b73a0efbdc35e8d265963d11fe9b6798ba32ae7f201eafbeab371350be320",
+      "spelling": "niche",
+      "totalSensesInSource": 13,
+      "coreSenses": [
+        {
+          "senseId": "wn::213b73a0efbdc35e8d265963d11fe9b6798ba32ae7f201eafbeab371350be320::oewn-niche__1.26.00..",
+          "pos": "noun",
+          "sourceDefinition": "a position particularly well suited to the person who or organization which occupies it",
+          "coreGlossShort": "a job or activity that suits someone perfectly",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive: suggests something good or admired.",
+          "tone": "Everyday and business.",
+          "nuance": "find your niche; a niche market (small, specialised). Pronounced /niːʃ/ or /nɪtʃ/.",
+          "naturalCollocations": [
+            {
+              "phrase": "find her niche",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Mary is trying to find her niche.",
+              "note": "trying to find what suits her",
+              "source": "corpus"
+            },
+            {
+              "text": "She's trying to find her niche.",
+              "note": "looking for her place",
+              "source": "corpus"
+            },
+            {
+              "text": "he found his niche in the academic world",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "That is a very niche topic to make a whole career out of.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Apple's success was fueled in large part by its iPhone, which transformed it from a niche player in the burgeoning personal computer sector into a global technological powerhouse.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "In an instant he had reached the extremity of the niche, and finding his progress arrested by the rock, stood stupidly bewildered.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "But now Africa is slowly making its mark on the global industry as independent game developers begin to carve their creative niche and hone their technical skills.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "They're trying to find their niche.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "He's trying to find his niche.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The Nairobi-based fashion designer, who has successfully carved herself a niche in Kenya’s fashion industry, said many small business owners are happy to gain access to “high quality products at affordable prices.”",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "burden",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how a job feels for someone.",
+              "distinction": "A niche is a role that suits you perfectly; a burden is something heavy you have to carry.",
+              "exampleContrast": {
+                "target": "She found her niche in teaching.",
+                "other": "The debt was a burden."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Finally finding the job that suits him is finding his niche."
+              },
+              "blankFillTest": {
+                "sentence": "After trying many jobs, he finally found his ____ as a primary school teacher.",
+                "correctSpelling": "niche"
+              },
+              "additionalDistractors": [
+                "enemy",
+                "rival"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.11,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::213b73a0efbdc35e8d265963d11fe9b6798ba32ae7f201eafbeab371350be320::oewn-niche__1.26.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.11
+          },
+          "tier": "C2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a position or activity that suits you well, and a small specialised market (niche topic). The architectural niche (wall hollow) and ecology sense are close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b08"
+    },
+    {
+      "headwordId": "cc9f5ef4c0e068c2406e8588dfa97529c2702cbe5a0e3f89852b3cb6b06bc095",
+      "spelling": "fracture",
+      "totalSensesInSource": 13,
+      "coreSenses": [
+        {
+          "senseId": "wn::cc9f5ef4c0e068c2406e8588dfa97529c2702cbe5a0e3f89852b3cb6b06bc095::oewn-fracture__1.26.00..",
+          "pos": "noun",
+          "sourceDefinition": "breaking of hard tissue such as bone",
+          "coreGlossShort": "a crack or break in a bone",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+          "tone": "Used mainly in medical contexts.",
+          "nuance": "a hairline / compound / displaced fracture.",
+          "naturalCollocations": [
+            {
+              "phrase": "compound fracture",
+              "source": "corpus"
+            },
+            {
+              "phrase": "hairline fracture",
+              "source": "corpus"
+            },
+            {
+              "phrase": "displaced fracture",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The doctor must straighten the fracture.",
+              "note": "must be straightened",
+              "source": "corpus"
+            },
+            {
+              "text": "You have a fracture, that is to say a broken bone.",
+              "note": "Shows this sense in use: a broken bone.",
+              "source": "corpus"
+            },
+            {
+              "text": "The fracture needs to be splinted.",
+              "note": "Shows this sense in use: needs a splint.",
+              "source": "corpus"
+            },
+            {
+              "text": "Other injuries included a broken nose, a dislocated shoulder and a hairline fracture of a cheekbone.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The doctor examined the X-ray and confirmed the presence of a hairline fracture in the patient's wrist.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "He has a compression fracture of the spine.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The pain of the compound fracture was almost unbearable.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The International Osteoporosis Foundation projects that the global incidence of hip fracture will double by 2025, and nearly triple by 2050, when it will affect more than 6 million people.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "bruise",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are injuries, so they are easy to confuse.",
+              "distinction": "A fracture is a broken bone; a bruise is a dark mark on the skin.",
+              "exampleContrast": {
+                "target": "She has a fracture in her wrist.",
+                "other": "She has a bruise on her arm."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "An X-ray showing damage that needs a cast is a broken bone."
+              },
+              "blankFillTest": {
+                "sentence": "The X-ray showed a ____ in her wrist, so the doctor put it in a cast.",
+                "correctSpelling": "fracture"
+              },
+              "additionalDistractors": [
+                "rash",
+                "blister"
+              ]
+            },
+            {
+              "otherSpelling": "break",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean a broken bone.",
+              "distinction": "Fracture is the medical word; break is everyday.",
+              "exampleContrast": {
+                "target": "The report notes a fracture of the left tibia.",
+                "other": "It's a bad break."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "A hospital report uses the medical word."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A hospital report describes the broken bone in the patient's leg.",
+                "correctSpelling": "fracture",
+                "whyCorrect": "'Fracture' is the medical word; 'break' is everyday."
+              },
+              "additionalDistractors": [
+                "bruise"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.37,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::cc9f5ef4c0e068c2406e8588dfa97529c2702cbe5a0e3f89852b3cb6b06bc095::oewn-fracture__1.26.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.37
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a broken bone (noun). The geology sense and verbs are close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b08"
+    },
+    {
+      "headwordId": "550151f5857cab0dc0290793bb3c1f95040ab926d7f7367bc3e4e3ac7d365ec4",
+      "spelling": "locus",
+      "totalSensesInSource": 7,
+      "coreSenses": [
+        {
+          "senseId": "wn::550151f5857cab0dc0290793bb3c1f95040ab926d7f7367bc3e4e3ac7d365ec4::oewn-locus__1.15.00..",
+          "pos": "noun",
+          "sourceDefinition": "the scene of any event or action (especially the place of a meeting)",
+          "coreGlossShort": "the place or point where something is centred or happens",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in academic contexts.",
+          "nuance": "the locus of power / control; plural: loci.",
+          "naturalCollocations": [
+            {
+              "phrase": "locus of power",
+              "source": "corpus"
+            },
+            {
+              "phrase": "locus of control",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The neighborhood council became the locus of power after the central administration collapsed.",
+              "note": "a council took power",
+              "source": "corpus"
+            },
+            {
+              "text": "If you think you have control over your own life, you have an internal locus of control.",
+              "note": "control over your life",
+              "source": "corpus"
+            },
+            {
+              "text": "A bank in the tiny European state of Andorra has become the focus of investigations by the United States, Venezuela, and others as a locus of corruption activity.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "outskirts",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe a position in relation to something.",
+              "distinction": "A locus is the centre where something happens; the outskirts are the outer edges.",
+              "exampleContrast": {
+                "target": "The capital is the locus of power.",
+                "other": "They live on the outskirts of town."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "The place where all big decisions are made is the centre of power."
+              },
+              "blankFillTest": {
+                "sentence": "The president's office became the ____ of power, where all important decisions were made.",
+                "correctSpelling": "locus"
+              },
+              "additionalDistractors": [
+                "border",
+                "shadow"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.74,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::550151f5857cab0dc0290793bb3c1f95040ab926d7f7367bc3e4e3ac7d365ec4::oewn-locus__1.15.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.74
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: the central place where something happens (locus of power / control). Gene and maths senses are technical.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b08"
+    }
+  ]
+}

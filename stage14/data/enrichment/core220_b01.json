@@ -1,0 +1,2106 @@
+{
+  "schemaVersion": "stage14-enrichment-v1",
+  "batchLabel": "core220_extension_b01",
+  "words": [
+    {
+      "headwordId": "4e1d7abb8a7eb004f99440d0f35dcc1d6f240760bd0773d352b1525bbd565e6d",
+      "spelling": "bank",
+      "totalSensesInSource": 60,
+      "coreSenses": [
+        {
+          "senseId": "wn::4e1d7abb8a7eb004f99440d0f35dcc1d6f240760bd0773d352b1525bbd565e6d::oewn-bank__1.14.00..",
+          "pos": "noun",
+          "sourceDefinition": "a financial institution that accepts deposits and channels the money into lending activities",
+          "coreGlossShort": "a business that keeps people's money and lends money",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; an everyday institution word.",
+          "tone": "Used the same way in conversation, news and official writing.",
+          "nuance": "Bank (money) is the institution itself; you put money in, take money out, or 'rob a bank'. It is not the place for coins at home (that is a 'piggy bank', a fixed phrase).",
+          "naturalCollocations": [
+            {
+              "phrase": "rob a bank",
+              "source": "corpus"
+            },
+            {
+              "phrase": "put money into the bank",
+              "source": "editorial"
+            },
+            {
+              "phrase": "bank account",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The two banks consolidated and formed a single large bank.",
+              "note": "two banks merging shows bank as a financial company, not a building",
+              "source": "corpus"
+            },
+            {
+              "text": "I put ten thousand yen into the bank every month.",
+              "note": "monthly deposits show the everyday money-keeping use",
+              "source": "corpus"
+            },
+            {
+              "text": "The bank needs a check for the exact amount.",
+              "note": "a bank asking for a check fixes the money sense",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "safe",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are places where money can be kept secure.",
+              "distinction": "A safe is a locked metal box; a bank is an organization with accounts, loans and staff. You cannot open an account at a safe.",
+              "exampleContrast": {
+                "target": "She opened a savings account at the bank.",
+                "other": "She locked her passport in the safe."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Only an organization can hold a savings account; a metal box cannot, so 'safe' clashes with 'savings account'."
+              },
+              "blankFillTest": {
+                "sentence": "She opened a savings account at the local ____.",
+                "correctSpelling": "bank"
+              },
+              "additionalDistractors": [
+                "shore",
+                "harbor"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 137.26,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::4e1d7abb8a7eb004f99440d0f35dcc1d6f240760bd0773d352b1525bbd565e6d::oewn-bank__1.14.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 22.634
+          },
+          "tier": "B2_2"
+        },
+        {
+          "senseId": "wn::4e1d7abb8a7eb004f99440d0f35dcc1d6f240760bd0773d352b1525bbd565e6d::oewn-bank__1.17.01..",
+          "pos": "noun",
+          "sourceDefinition": "sloping land (especially the slope beside a body of water)",
+          "coreGlossShort": "the raised land along the side of a river or lake",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral, often slightly pastoral in stories.",
+          "tone": "Common in everyday description and in fiction.",
+          "nuance": "This bank belongs to rivers, canals and lakes; the land beside the sea is the 'coast' or 'shore'. 'The left/right bank' is named by facing downstream.",
+          "naturalCollocations": [
+            {
+              "phrase": "the bank of the river",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a steep bank",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "His house is on the bank of the river.",
+              "note": "a house on the river bank, the basic physical sense",
+              "source": "corpus"
+            },
+            {
+              "text": "Where the Volga curves, a steep bank can be seen.",
+              "note": "a steep bank where a river curves",
+              "source": "corpus"
+            },
+            {
+              "text": "The 400-meter-long ship, Ever Given, was freed Monday after days of work involving digging along the canal bank and a group of tugboats pulling on the ship.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "coast",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both name land at the edge of water.",
+              "distinction": "Coast is the land along the sea; bank is the raised ground along a river or stream. 'The coast of a river' is not used.",
+              "exampleContrast": {
+                "target": "We had a picnic on the bank of the river.",
+                "other": "They drove along the coast to the next fishing town."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A river has banks, not a coast; 'coast' only refers to the sea's edge."
+              },
+              "blankFillTest": {
+                "sentence": "They had a picnic on the grassy ____ of the river.",
+                "correctSpelling": "bank"
+              },
+              "additionalDistractors": [
+                "vault",
+                "ceiling"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 137.26,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::4e1d7abb8a7eb004f99440d0f35dcc1d6f240760bd0773d352b1525bbd565e6d::oewn-bank__1.14.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 101.487
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "bank has many WordNet senses; the rare ones (a tier of objects, a gambling house's funds, a banked road turn, a money box) are left out. The two senses learners meet constantly are kept: the money institution and the land beside a river.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "b562f6b4707bfeb56c30c8d104c47238bf54ea8ba835b6c2f9f5feb0635a8a4d",
+      "spelling": "bark",
+      "totalSensesInSource": 31,
+      "coreSenses": [
+        {
+          "senseId": "wn::b562f6b4707bfeb56c30c8d104c47238bf54ea8ba835b6c2f9f5feb0635a8a4d::oewn-bark__2.32.00..",
+          "pos": "verb",
+          "sourceDefinition": "make barking sounds",
+          "coreGlossShort": "(of a dog) to make its short loud sound",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; can suggest warning or aggression.",
+          "tone": "Everyday spoken and written English.",
+          "nuance": "Bark is the dog's sound; cats meow or purr, birds chirp or sing. A dog barks 'at' whatever it is reacting to.",
+          "naturalCollocations": [
+            {
+              "phrase": "bark at",
+              "source": "corpus"
+            },
+            {
+              "phrase": "bark at strangers",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "This dog is trained to bark at strangers.",
+              "note": "'bark at strangers' shows the typical 'at + target' pattern",
+              "source": "corpus"
+            },
+            {
+              "text": "Why didn't your dog bark at the intruder?",
+              "note": "a dog that did not bark at an intruder",
+              "source": "corpus"
+            },
+            {
+              "text": "Occasionally, Robert's dog would bark at passing cars.",
+              "note": "a dog barking at passing cars",
+              "source": "corpus"
+            },
+            {
+              "text": "This dog is conditioned to bark at strangers.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom conditioned his dog to bark at strangers.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "purr",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are sounds made by pet animals.",
+              "distinction": "Purr is the soft continuous sound a contented cat makes; bark is the short loud sound of a dog.",
+              "exampleContrast": {
+                "target": "The dog started to bark at the mail carrier.",
+                "other": "The cat began to purr on my lap."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A dog does not purr, and a doorbell alarm calls for a loud sound, so only 'bark' fits."
+              },
+              "blankFillTest": {
+                "sentence": "The dog began to ____ loudly when the doorbell rang.",
+                "correctSpelling": "bark"
+              },
+              "additionalDistractors": [
+                "chirp",
+                "moo"
+              ]
+            }
+          ],
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "bark at",
+              "wrongPhrase": "bark to",
+              "whyWrong": "A dog barks 'at' someone or something; 'bark to' is not used for this."
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 37.0,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::b562f6b4707bfeb56c30c8d104c47238bf54ea8ba835b6c2f9f5feb0635a8a4d::oewn-bark__2.32.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 16.187
+          },
+          "tier": "B2_2"
+        },
+        {
+          "senseId": "wn::b562f6b4707bfeb56c30c8d104c47238bf54ea8ba835b6c2f9f5feb0635a8a4d::oewn-bark__1.20.00..",
+          "pos": "noun",
+          "sourceDefinition": "tough protective covering of the woody stems and roots of trees and other woody plants",
+          "coreGlossShort": "the hard outer covering of a tree",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral, descriptive.",
+          "tone": "Everyday and nature writing.",
+          "nuance": "Bark is only for trees and woody plants; fruit has 'skin' or 'peel', bread has 'crust'.",
+          "naturalCollocations": [
+            {
+              "phrase": "the bark of the tree",
+              "source": "corpus"
+            },
+            {
+              "phrase": "white bark",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The birch has white bark.",
+              "note": "birch with white bark: the tree-covering sense",
+              "source": "corpus"
+            },
+            {
+              "text": "the lovers scratched their names into the bark of the tree",
+              "note": "names scratched into a tree's bark",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "peel",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are an outer layer that covers something living.",
+              "distinction": "Peel is the skin of fruit such as oranges or bananas; bark covers trees.",
+              "exampleContrast": {
+                "target": "The lovers carved their names into the bark.",
+                "other": "She threw the orange peel in the bin."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "An oak tree has bark, not peel; 'peel' only applies to fruit and vegetables."
+              },
+              "blankFillTest": {
+                "sentence": "The lovers carved their initials into the ____ of the old oak.",
+                "correctSpelling": "bark"
+              },
+              "additionalDistractors": [
+                "crust",
+                "feather"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 37.0,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::b562f6b4707bfeb56c30c8d104c47238bf54ea8ba835b6c2f9f5feb0635a8a4d::oewn-bark__2.32.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 11.562
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "bark's senses for a sailing ship, covering or tanning with bark and stripping bark are rare or technical; the dog sound (verb) and the tree covering are the two everyday senses.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "b2066345bbaa0f452d61daca9b794cf3821b1205222808c2d39d4490cea3c726",
+      "spelling": "bat",
+      "totalSensesInSource": 37,
+      "coreSenses": [
+        {
+          "senseId": "wn::b2066345bbaa0f452d61daca9b794cf3821b1205222808c2d39d4490cea3c726::oewn-bat__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "a club used for hitting a ball in various games",
+          "coreGlossShort": "a wooden or metal stick used to hit the ball in baseball or cricket",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Everyday and sports language.",
+          "nuance": "A bat is solid; a racket (tennis, badminton) has strings in a frame. Baseball and cricket use bats.",
+          "naturalCollocations": [
+            {
+              "phrase": "baseball bat",
+              "source": "corpus"
+            },
+            {
+              "phrase": "cricket bat",
+              "source": "corpus"
+            },
+            {
+              "phrase": "swing the bat",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Sami was holding a baseball bat.",
+              "note": "holding a baseball bat",
+              "source": "corpus"
+            },
+            {
+              "text": "He swung the bat but missed the ball.",
+              "note": "swinging the bat at a ball",
+              "source": "corpus"
+            },
+            {
+              "text": "The ball bounced off the bat and flew into the outfield.",
+              "note": "a ball bouncing off the bat",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "racket",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are held in the hand to hit a ball in a game.",
+              "distinction": "A racket has a frame with strings and is used in tennis or badminton; a bat is a solid stick or club used in baseball or cricket.",
+              "exampleContrast": {
+                "target": "He swung the bat and hit a home run.",
+                "other": "She restrung her tennis racket."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Baseball is played with a bat; a racket is never used to hit a baseball."
+              },
+              "blankFillTest": {
+                "sentence": "He swung the wooden ____ and hit the baseball over the fence.",
+                "correctSpelling": "bat"
+              },
+              "additionalDistractors": [
+                "net",
+                "glove"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 11.47,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::b2066345bbaa0f452d61daca9b794cf3821b1205222808c2d39d4490cea3c726::oewn-bat__1.04.00..",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.41
+          },
+          "tier": "C1_3"
+        },
+        {
+          "senseId": "wn::b2066345bbaa0f452d61daca9b794cf3821b1205222808c2d39d4490cea3c726::oewn-bat__1.05.00..",
+          "pos": "noun",
+          "sourceDefinition": "nocturnal mouselike mammal with forelimbs modified to form membranous wings and anatomical adaptations for echolocation by which they navigate",
+          "coreGlossShort": "a small flying animal that is active at night",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; sometimes spooky in stories.",
+          "tone": "Everyday, nature and children's writing.",
+          "nuance": "A bat is a mammal with skin wings, not a bird; idioms like 'blind as a bat' and 'like a bat out of hell' come from it.",
+          "naturalCollocations": [
+            {
+              "phrase": "a baby bat",
+              "source": "corpus"
+            },
+            {
+              "phrase": "like a bat out of hell",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "a baby bat … fluffy and weightless as a moth",
+              "note": "a baby bat described as light as a moth",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom took off like a bat out of hell.",
+              "note": "the idiom 'like a bat out of hell' = very fast",
+              "source": "corpus"
+            },
+            {
+              "text": "Bats sleep upside down during the day and hunt insects at night.",
+              "note": "states the animal's typical night-time behaviour plainly",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "bird",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are animals that fly.",
+              "distinction": "Birds have feathers and lay eggs; a bat is a furry mammal whose wings are made of skin.",
+              "exampleContrast": {
+                "target": "A bat hung upside down in the cave.",
+                "other": "A bird built a nest in the tree."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Birds are not mammals, so only 'bat' fits 'the only mammal that can truly fly'."
+              },
+              "blankFillTest": {
+                "sentence": "A ____ is the only mammal that can truly fly.",
+                "correctSpelling": "bat"
+              },
+              "additionalDistractors": [
+                "moth",
+                "beetle"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 11.47,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::b2066345bbaa0f452d61daca9b794cf3821b1205222808c2d39d4490cea3c726::oewn-bat__1.04.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 3.687
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "bat has senses for a turn at batting, a squash racket and 'wink briefly' (mostly in the fixed idiom 'not bat an eye'); the two everyday senses kept are the club used in sports and the flying animal.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "7120501ee4aebe4f3c820350d7bc0deef32fc14b21f0f87df4444437595b4060",
+      "spelling": "bow",
+      "totalSensesInSource": 39,
+      "coreSenses": [
+        {
+          "senseId": "wn::7120501ee4aebe4f3c820350d7bc0deef32fc14b21f0f87df4444437595b4060::oewn-bow__1.06.01..",
+          "pos": "noun",
+          "sourceDefinition": "a weapon for shooting arrows, composed of a curved piece of resilient wood with a taut cord to propel the arrow",
+          "coreGlossShort": "a curved piece of wood with a string, used to shoot arrows (pronounced like 'go')",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Everyday, historical and sports contexts.",
+          "nuance": "The bow is what you hold and draw; the arrow is what flies. 'Bow and arrow' is the fixed pair.",
+          "naturalCollocations": [
+            {
+              "phrase": "bow and arrow",
+              "source": "corpus"
+            },
+            {
+              "phrase": "his own bow",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "By the age of seven, he had already made his own bow and arrows.",
+              "note": "making a bow and arrows: the weapon sense",
+              "source": "corpus"
+            },
+            {
+              "text": "Ziri tracked a bird with a bow and arrow.",
+              "note": "tracking a bird with a bow and arrow",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "arrow",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both belong to archery.",
+              "distinction": "The bow is the curved frame with a string that you pull; the arrow is the thin stick that is shot.",
+              "exampleContrast": {
+                "target": "He bent the bow and aimed.",
+                "other": "The arrow hit the centre of the target."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Only a bow has a string to draw back; an arrow has no string."
+              },
+              "blankFillTest": {
+                "sentence": "She drew back the string of her ____ and aimed at the target.",
+                "correctSpelling": "bow"
+              },
+              "additionalDistractors": [
+                "shield",
+                "sword"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 65.49,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::7120501ee4aebe4f3c820350d7bc0deef32fc14b21f0f87df4444437595b4060::oewn-bow__1.06.01..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 22.325
+          },
+          "tier": "B2_2"
+        },
+        {
+          "senseId": "wn::7120501ee4aebe4f3c820350d7bc0deef32fc14b21f0f87df4444437595b4060::oewn-bow__2.38.00..",
+          "pos": "verb",
+          "sourceDefinition": "bend the head or the upper part of the body in a gesture of respect or greeting",
+          "coreGlossShort": "to bend your head or upper body forward to show respect (rhymes with 'now')",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Respectful or submissive.",
+          "tone": "Ceremonial, formal and story contexts; 'bow down' sounds stronger or more dramatic.",
+          "nuance": "To bow is to bend forward from the waist or neck; to kneel is to go down on your knees. You bow 'to' or 'before' someone.",
+          "naturalCollocations": [
+            {
+              "phrase": "bow down",
+              "source": "corpus"
+            },
+            {
+              "phrase": "bow before",
+              "source": "corpus"
+            },
+            {
+              "phrase": "bow your head",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Bow down!",
+              "note": "'Bow down!' as a command shows the submission sense",
+              "source": "corpus"
+            },
+            {
+              "text": "A tiger surprised by a hedgehog will bow before the chestnut burrs.",
+              "note": "'bow before' something stronger",
+              "source": "corpus"
+            },
+            {
+              "text": "The pianist stood up and bowed to the audience.",
+              "note": "shows the respectful greeting at the end of a performance",
+              "source": "editorial"
+            },
+            {
+              "text": "The only business of the head in the world is to bow a ceaseless obeisance to the heart.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "kneel",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both lower the body to show respect.",
+              "distinction": "Kneel means going down onto your knees; it does not take 'their heads' as an object. Bow can mean lowering just the head.",
+              "exampleContrast": {
+                "target": "They bowed their heads in prayer.",
+                "other": "She knelt beside the bed."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Kneel' cannot take 'their heads' as an object; only 'bow their heads' is grammatical."
+              },
+              "blankFillTest": {
+                "sentence": "The actors stepped forward to ____ their heads as the audience cheered.",
+                "correctSpelling": "bow"
+              },
+              "additionalDistractors": [
+                "clap",
+                "whistle"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 65.49,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::7120501ee4aebe4f3c820350d7bc0deef32fc14b21f0f87df4444437595b4060::oewn-bow__1.06.01..",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 7.442
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "bow has two pronunciations and many senses (a knot, a ship's front, a performer's bow, a curve); kept are the weapon /bou/ and the verb 'bend the head or body' /bau/, the two learners meet most.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "33829e45a9ddc70421baedb51413eb99d06e96e518c550c5d59998156f239b69",
+      "spelling": "charge",
+      "totalSensesInSource": 83,
+      "coreSenses": [
+        {
+          "senseId": "wn::33829e45a9ddc70421baedb51413eb99d06e96e518c550c5d59998156f239b69::oewn-charge__2.40.03..",
+          "pos": "verb",
+          "sourceDefinition": "demand payment",
+          "coreGlossShort": "to ask someone for an amount of money for something",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; about the seller's side of a deal.",
+          "tone": "Everyday shopping, service and business language.",
+          "nuance": "The seller charges (asks for money); the customer pays (gives money). Pattern: charge someone + amount + for something.",
+          "naturalCollocations": [
+            {
+              "phrase": "charge for",
+              "source": "corpus"
+            },
+            {
+              "phrase": "charge you",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "What do you charge for guitar lessons?",
+              "note": "asking a teacher's price for lessons",
+              "source": "corpus"
+            },
+            {
+              "text": "How much do you charge for lunch?",
+              "note": "asking the price of lunch",
+              "source": "corpus"
+            },
+            {
+              "text": "Yanni is going to charge you four thousand dinars to fix your windshield.",
+              "note": "a repair price charged to a customer",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "pay",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are about money for goods or services.",
+              "distinction": "Charge is what the seller does (asks for money); pay is what the buyer does (gives money).",
+              "exampleContrast": {
+                "target": "The plumber charged us fifty dollars.",
+                "other": "We paid the plumber fifty dollars."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "In 'The plumber will ___ us fifty dollars for the repair', 'pay' would mean the plumber gives us money for his own repair work, which clashes with the meaning."
+              },
+              "blankFillTest": {
+                "sentence": "The plumber will ____ us fifty dollars for the repair.",
+                "correctSpelling": "charge"
+              },
+              "additionalDistractors": [
+                "spend"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 110.62,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::33829e45a9ddc70421baedb51413eb99d06e96e518c550c5d59998156f239b69::oewn-charge__2.31.12..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 1.257
+          },
+          "tier": "C1_2"
+        },
+        {
+          "senseId": "wn::33829e45a9ddc70421baedb51413eb99d06e96e518c550c5d59998156f239b69::oewn-charge__1.04.00..",
+          "pos": "noun",
+          "sourceDefinition": "attention and management implying responsibility for safety",
+          "coreGlossShort": "responsibility for controlling or looking after something (mainly 'in charge of')",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; implies authority.",
+          "tone": "Workplace and everyday speech.",
+          "nuance": "Almost always in the fixed patterns 'be in charge of' and 'take charge (of)'.",
+          "naturalCollocations": [
+            {
+              "phrase": "in charge of",
+              "source": "corpus"
+            },
+            {
+              "phrase": "take charge",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom is in charge of waste management at our company.",
+              "note": "'in charge of waste management' at a company",
+              "source": "corpus"
+            },
+            {
+              "text": "That teacher is in charge of the third-year class.",
+              "note": "a teacher in charge of a class",
+              "source": "corpus"
+            },
+            {
+              "text": "I felt very comfortable taking charge.",
+              "note": "'taking charge' as stepping into control",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "responsible",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both express being the person accountable for something.",
+              "distinction": "Responsible is an adjective ('responsible for'); it cannot follow 'in'. Charge is the noun used in 'in charge of'.",
+              "exampleContrast": {
+                "target": "Tom is in charge of the project.",
+                "other": "Tom is responsible for the project."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "'In responsible of' is ungrammatical; only the noun 'charge' fits the frame 'in ___ of'."
+              },
+              "blankFillTest": {
+                "sentence": "Tom is in ____ of waste management at our company.",
+                "correctSpelling": "charge"
+              },
+              "additionalDistractors": [
+                "duty",
+                "power"
+              ]
+            }
+          ],
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "in charge of",
+              "wrongPhrase": "in charge for",
+              "whyWrong": "'In charge' is followed by 'of' before what someone controls; 'in charge for' is not correct."
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 110.62,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::33829e45a9ddc70421baedb51413eb99d06e96e518c550c5d59998156f239b69::oewn-charge__2.31.12..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 3.771
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "charge has dozens of senses (electrical charge, a rush or attack, a person in your care, psychoanalytic energy, etc.). The two most common in everyday English are kept: 'ask for money' (verb) and 'in charge of' (responsibility).",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "977a0be5b459b8914ab7c286cbb34e0945c0b1e0044ae532daaf1857fb6e8779",
+      "spelling": "check",
+      "totalSensesInSource": 79,
+      "coreSenses": [
+        {
+          "senseId": "wn::977a0be5b459b8914ab7c286cbb34e0945c0b1e0044ae532daaf1857fb6e8779::oewn-check__2.31.00..",
+          "pos": "verb",
+          "sourceDefinition": "examine so as to determine accuracy, quality, or condition",
+          "coreGlossShort": "to look at something to make sure it is correct or safe",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Everyday spoken and written.",
+          "nuance": "Check means look and confirm; many learners wrongly use 'control' for this. Common patterns: check something, check for (a problem), check on (someone).",
+          "naturalCollocations": [
+            {
+              "phrase": "check the weather",
+              "source": "corpus"
+            },
+            {
+              "phrase": "check for",
+              "source": "corpus"
+            },
+            {
+              "phrase": "check on",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Check the weather forecast before going out.",
+              "note": "checking the forecast before going out",
+              "source": "corpus"
+            },
+            {
+              "text": "I usually check my phone in the morning.",
+              "note": "checking a phone each morning",
+              "source": "corpus"
+            },
+            {
+              "text": "You must check for fuel contamination before a flight. This can be done at the fuel sumps and the fuel strainer.",
+              "note": "checking for fuel contamination before a flight",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "control",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Learners often treat both as 'make sure something is right'.",
+              "distinction": "Control means have power over or direct something; check means examine it to confirm it is correct.",
+              "exampleContrast": {
+                "target": "Please check your answers.",
+                "other": "The pilot controls the plane."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Students examine their answers; they do not 'control' them, which would mean directing or commanding them."
+              },
+              "blankFillTest": {
+                "sentence": "Please ____ your answers carefully before you hand in the test.",
+                "correctSpelling": "check"
+              },
+              "additionalDistractors": [
+                "borrow",
+                "forget"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 111.73,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::977a0be5b459b8914ab7c286cbb34e0945c0b1e0044ae532daaf1857fb6e8779::oewn-check__2.33.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 17.92
+          },
+          "tier": "C1_1"
+        },
+        {
+          "senseId": "wn::977a0be5b459b8914ab7c286cbb34e0945c0b1e0044ae532daaf1857fb6e8779::oewn-check__1.21.00..",
+          "pos": "noun",
+          "sourceDefinition": "a written order directing a bank to pay money",
+          "coreGlossShort": "a printed paper you sign to pay money from your bank account (British 'cheque')",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral, slightly old-fashioned now.",
+          "tone": "American spelling; British English writes 'cheque'.",
+          "nuance": "You 'write' or 'draw' a check 'for' an amount and someone 'cashes' it.",
+          "naturalCollocations": [
+            {
+              "phrase": "write a check",
+              "source": "editorial"
+            },
+            {
+              "phrase": "a check for",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The bank needs a check for the exact amount.",
+              "note": "a bank needing a check for an exact amount",
+              "source": "corpus"
+            },
+            {
+              "text": "He drew a check for twenty thousand yen in favor of his wife.",
+              "note": "drawing a check for twenty thousand yen",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "cash",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are ways to pay money.",
+              "distinction": "Cash is coins and notes; a check is a signed paper telling a bank to pay. You cannot write or sign cash.",
+              "exampleContrast": {
+                "target": "He wrote a check for the rent.",
+                "other": "He paid in cash."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Only a check is written and signed; 'wrote a cash' is meaningless."
+              },
+              "blankFillTest": {
+                "sentence": "He wrote a ____ for five hundred dollars and signed it.",
+                "correctSpelling": "check"
+              },
+              "additionalDistractors": [
+                "coin",
+                "wallet"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 111.73,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::977a0be5b459b8914ab7c286cbb34e0945c0b1e0044ae532daaf1857fb6e8779::oewn-check__2.33.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 22.136
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "check has many senses (a pattern of squares, a restaurant bill, a chess check, a hindrance, a crack). Kept: the verb 'examine to make sure' and the noun 'written order to a bank', the two most frequent in the examples.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "3d33a7a9fa73abb366cbad34af4123d53f687f25b0e891f2d92e17899665627d",
+      "spelling": "court",
+      "totalSensesInSource": 36,
+      "coreSenses": [
+        {
+          "senseId": "wn::3d33a7a9fa73abb366cbad34af4123d53f687f25b0e891f2d92e17899665627d::oewn-court__1.14.00..",
+          "pos": "noun",
+          "sourceDefinition": "an assembly (including one or more judges) to conduct judicial business",
+          "coreGlossShort": "the official body, led by a judge, that decides legal cases",
+          "register": [
+            "official"
+          ],
+          "connotation": "Neutral, serious; the word itself carries no strong positive or negative feeling.",
+          "tone": "Legal and news language, also common in speech ('see you in court').",
+          "nuance": "Court is the institution and its process; the jury is the group of citizens who decide guilt in some trials.",
+          "naturalCollocations": [
+            {
+              "phrase": "in court",
+              "source": "corpus"
+            },
+            {
+              "phrase": "court of law",
+              "source": "corpus"
+            },
+            {
+              "phrase": "the court ordered",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The court ordered me to pay a hundred thousand dollars in damages.",
+              "note": "a court ordering payment of damages",
+              "source": "corpus"
+            },
+            {
+              "text": "I'll see you in court.",
+              "note": "'see you in court' as a threat to sue",
+              "source": "corpus"
+            },
+            {
+              "text": "Layla's conflicting testimony confused the court.",
+              "note": "testimony confusing the court",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "council",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are official bodies that make decisions.",
+              "distinction": "A council governs a town or organization; a court hears legal cases. Cases are 'heard in court', not in council.",
+              "exampleContrast": {
+                "target": "The case will be heard in court next month.",
+                "other": "The city council voted on the new park."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Legal cases are heard by a court; a council has no power to hear a case."
+              },
+              "blankFillTest": {
+                "sentence": "The case will be heard in ____ next month.",
+                "correctSpelling": "court"
+              },
+              "additionalDistractors": [
+                "school",
+                "market"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 83.62,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::3d33a7a9fa73abb366cbad34af4123d53f687f25b0e891f2d92e17899665627d::oewn-court__1.14.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 41.034
+          },
+          "tier": "B2_1"
+        },
+        {
+          "senseId": "wn::3d33a7a9fa73abb366cbad34af4123d53f687f25b0e891f2d92e17899665627d::oewn-court__1.06.01..",
+          "pos": "noun",
+          "sourceDefinition": "a specially marked horizontal area within which a game is played",
+          "coreGlossShort": "a marked area where games like basketball or tennis are played",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Sports and everyday language.",
+          "nuance": "Basketball, tennis and volleyball use courts (hard, marked surfaces); football and baseball use fields or pitches.",
+          "naturalCollocations": [
+            {
+              "phrase": "basketball court",
+              "source": "corpus"
+            },
+            {
+              "phrase": "tennis court",
+              "source": "editorial"
+            },
+            {
+              "phrase": "reserve a court",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The school now has a basketball court.",
+              "note": "a school's basketball court",
+              "source": "corpus"
+            },
+            {
+              "text": "players had to reserve a court in advance",
+              "note": "reserving a court before playing",
+              "source": "corpus"
+            },
+            {
+              "text": "The cheerleaders worked hard to fire up the crowd before the players took the court for the final game of the Delaware high school basketball playoffs.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "field",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are areas where sports are played.",
+              "distinction": "A field is a large grass area (football, baseball); a court is a smaller hard marked area (basketball, tennis).",
+              "exampleContrast": {
+                "target": "They played on the basketball court.",
+                "other": "They played football on the field."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Basketball is played on a court; it is never played on a field, especially not an indoor one."
+              },
+              "blankFillTest": {
+                "sentence": "They played basketball on the indoor ____ after school.",
+                "correctSpelling": "court"
+              },
+              "additionalDistractors": [
+                "track",
+                "pool"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 83.62,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::3d33a7a9fa73abb366cbad34af4123d53f687f25b0e891f2d92e17899665627d::oewn-court__1.14.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 3.871
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "court also means a royal household, a motel, an enclosed yard and 'respectful deference'; kept are the law court and the sports court, which cover most real use.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "b7078e5b59afcd1993649de42ef607e0b9baee77ffc5dad08eeb47da85abf36d",
+      "spelling": "cover",
+      "totalSensesInSource": 85,
+      "coreSenses": [
+        {
+          "senseId": "wn::b7078e5b59afcd1993649de42ef607e0b9baee77ffc5dad08eeb47da85abf36d::oewn-cover__2.35.00..",
+          "pos": "verb",
+          "sourceDefinition": "provide with a covering or cause to be covered",
+          "coreGlossShort": "to put something over or on something to hide or protect it",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Everyday spoken and written.",
+          "nuance": "Cover is to place something over a surface; close is to shut an opening. Pattern: cover something with something.",
+          "naturalCollocations": [
+            {
+              "phrase": "cover your mouth",
+              "source": "corpus"
+            },
+            {
+              "phrase": "cover with",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "When you yawn, cover your mouth with your hand.",
+              "note": "covering your mouth with your hand when yawning",
+              "source": "corpus"
+            },
+            {
+              "text": "We must cover the furniture before painting the walls.",
+              "note": "covering furniture before painting",
+              "source": "corpus"
+            },
+            {
+              "text": "I used the red plastic bag to cover the empty cookie jar's mouth.",
+              "note": "covering a jar's mouth with a bag",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "close",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both can stop something from being open or seen.",
+              "distinction": "Close means shut a door, lid or opening; cover means put something over a surface. You cannot 'close furniture'.",
+              "exampleContrast": {
+                "target": "Cover the sofa with a sheet.",
+                "other": "Close the door behind you."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Furniture has no opening to shut; only 'cover ... with sheets' makes sense."
+              },
+              "blankFillTest": {
+                "sentence": "We must ____ the furniture with sheets before painting the walls.",
+                "correctSpelling": "cover"
+              },
+              "additionalDistractors": [
+                "open",
+                "fold"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 173.15,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::b7078e5b59afcd1993649de42ef607e0b9baee77ffc5dad08eeb47da85abf36d::oewn-cover__1.06.02..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 17.51
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "cover has many noun senses (bedding, a book cover, gunfire cover, a cover charge, a cover song) and verb senses (report on news, be enough money, travel a distance). The basic verb 'put something over' is kept; it is the meaning most examples show.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "6ae048f08fcab44bfbc8463f074bfdb40f94c6bdf56d3aad9a7e1c05e5d5b5c1",
+      "spelling": "draft",
+      "totalSensesInSource": 51,
+      "coreSenses": [
+        {
+          "senseId": "wn::6ae048f08fcab44bfbc8463f074bfdb40f94c6bdf56d3aad9a7e1c05e5d5b5c1::oewn-draft__1.10.00..",
+          "pos": "noun",
+          "sourceDefinition": "any of the various versions in the development of a written work",
+          "coreGlossShort": "an early version of a piece of writing that will be changed",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; implies the text is unfinished.",
+          "tone": "Work, school and publishing contexts.",
+          "nuance": "A draft is a full text that is not final yet: 'first draft', 'rough draft', 'final draft'. British English uses 'draught' for air and beer, but always 'draft' for documents.",
+          "naturalCollocations": [
+            {
+              "phrase": "rough draft",
+              "source": "corpus"
+            },
+            {
+              "phrase": "first draft",
+              "source": "corpus"
+            },
+            {
+              "phrase": "draft of",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Here is the rough draft of the manuscript, but the errors still have to be corrected.",
+              "note": "a rough draft that still has errors",
+              "source": "corpus"
+            },
+            {
+              "text": "This is a draft of the peace agreement.",
+              "note": "a draft of a peace agreement",
+              "source": "corpus"
+            },
+            {
+              "text": "President Saied wants Tunisians to vote on a new draft constitution in a July 25 referendum.",
+              "note": "a draft constitution for a referendum",
+              "source": "corpus"
+            },
+            {
+              "text": "discussed the working draft of a peace treaty",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "My books were always written at least twice over; a first draft of the entire work was completed to the very end of the subject, then the whole begun again de novo; but incorporating, in the second writing, all sentences and parts of sentences of the old draft, which appeared as suitable to my purpose as anything which I could write in lieu of them.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "draught",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are pronounced the same and are different spellings of the same old word.",
+              "distinction": "In British English 'draught' is a current of air or a beer from a barrel; a version of a document is always spelled 'draft'.",
+              "exampleContrast": {
+                "target": "She sent the first draft of her novel.",
+                "other": "Close the window, there's a cold draught."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A document version is never spelled 'draught' in any variety of English."
+              },
+              "blankFillTest": {
+                "sentence": "She sent her editor the first ____ of her novel.",
+                "correctSpelling": "draft"
+              },
+              "additionalDistractors": [
+                "shelf",
+                "receipt"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 9.99,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::6ae048f08fcab44bfbc8463f074bfdb40f94c6bdf56d3aad9a7e1c05e5d5b5c1::oewn-draft__1.10.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 7.77
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "draft also means a bank draft, a current of air, beer from a keg, a ship's depth and military conscription; the sense kept is 'a not-yet-final version of a document', which almost all examples show.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "bfc2f23ba08baaa6f77927aa2309dd775f3f9c89121997ed7d9b15c983a30308",
+      "spelling": "drive",
+      "totalSensesInSource": 89,
+      "coreSenses": [
+        {
+          "senseId": "wn::bfc2f23ba08baaa6f77927aa2309dd775f3f9c89121997ed7d9b15c983a30308::oewn-drive__2.38.01..",
+          "pos": "verb",
+          "sourceDefinition": "operate or control a vehicle",
+          "coreGlossShort": "to control a car, bus or truck so that it moves",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Everyday spoken and written.",
+          "nuance": "You drive a car, bus or truck, and you drive someone somewhere. You 'ride' a bike, a horse or a bus as a passenger.",
+          "naturalCollocations": [
+            {
+              "phrase": "drive to the airport",
+              "source": "editorial"
+            },
+            {
+              "phrase": "drive us home",
+              "source": "corpus"
+            },
+            {
+              "phrase": "drive a car",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Who's going to drive you to the airport?",
+              "note": "driving someone to the airport",
+              "source": "corpus"
+            },
+            {
+              "text": "Sami volunteered to drive us home.",
+              "note": "volunteering to drive people home",
+              "source": "corpus"
+            },
+            {
+              "text": "How far can you drive your car on empty?",
+              "note": "how far you can drive a car on an empty tank",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "ride",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are about travelling in or on a vehicle.",
+              "distinction": "Drive means control a car or truck; ride is used for bikes, horses, or sitting in a vehicle as a passenger. You do not 'ride a car' as the driver.",
+              "exampleContrast": {
+                "target": "She drives a car to work.",
+                "other": "She rides a bike to work."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Someone learning to control a car is learning to drive it; 'learning to ride a car' is not used."
+              },
+              "blankFillTest": {
+                "sentence": "My sister is learning to ____ a car, so she practices with our dad every weekend.",
+                "correctSpelling": "drive"
+              },
+              "additionalDistractors": [
+                "swim",
+                "read"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 399.58,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::bfc2f23ba08baaa6f77927aa2309dd775f3f9c89121997ed7d9b15c983a30308::oewn-drive__2.38.01..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 105.507
+          },
+          "tier": "B2_1"
+        },
+        {
+          "senseId": "wn::bfc2f23ba08baaa6f77927aa2309dd775f3f9c89121997ed7d9b15c983a30308::oewn-drive__1.06.03..",
+          "pos": "noun",
+          "sourceDefinition": "(computer science) a device that writes data onto or reads data from a storage medium",
+          "coreGlossShort": "a device in or attached to a computer that stores data",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral, technical but everyday.",
+          "tone": "Computer and office contexts.",
+          "nuance": "Common in 'hard drive', 'USB drive', 'external drive', 'flash drive'.",
+          "naturalCollocations": [
+            {
+              "phrase": "hard drive",
+              "source": "corpus"
+            },
+            {
+              "phrase": "USB drive",
+              "source": "corpus"
+            },
+            {
+              "phrase": "external hard drive",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I protect my data by saving important files on an external hard drive.",
+              "note": "saving files on an external hard drive",
+              "source": "corpus"
+            },
+            {
+              "text": "Ziri planted the USB drive in Rima's bag.",
+              "note": "planting a USB drive in a bag",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "cable",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are computer hardware you plug in.",
+              "distinction": "A cable only connects devices; a drive stores files.",
+              "exampleContrast": {
+                "target": "The photos are on my hard drive.",
+                "other": "Plug the cable into the laptop."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Files are stored on a drive; a cable cannot store anything, and 'hard cable' is not a device."
+              },
+              "blankFillTest": {
+                "sentence": "I saved a backup of my photos on an external hard ____.",
+                "correctSpelling": "drive"
+              },
+              "additionalDistractors": [
+                "screen",
+                "keyboard"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 399.58,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::bfc2f23ba08baaa6f77927aa2309dd775f3f9c89121997ed7d9b15c983a30308::oewn-drive__2.38.01..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 11.224
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "drive has many senses (a motivation, a campaign, a golf shot, herding animals, a private road). Kept: the core verb 'operate a vehicle' and the computer storage 'drive', both frequent in the examples.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "85385c11e1397b76df2bbbca5c762478e9838e1e7406cc7ede9acae1d3a03535",
+      "spelling": "figure",
+      "totalSensesInSource": 47,
+      "coreSenses": [
+        {
+          "senseId": "wn::85385c11e1397b76df2bbbca5c762478e9838e1e7406cc7ede9acae1d3a03535::oewn-figure__1.08.00..",
+          "pos": "noun",
+          "sourceDefinition": "alternative names for the body of a human being",
+          "coreGlossShort": "the shape of a person's body, especially a slim or attractive one",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Usually positive when describing someone's body ('a good figure').",
+          "tone": "Everyday and magazine style; comments on someone's figure can be personal.",
+          "nuance": "Figure here is the overall body shape, mostly of women: 'keep your figure', 'a slim figure'.",
+          "naturalCollocations": [
+            {
+              "phrase": "slim figure",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a good figure",
+              "source": "corpus"
+            },
+            {
+              "phrase": "keep her figure",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "\"How do you manage to keep your slim figure while eating all these treats?\" \"Ah, well, that's my secret!\"",
+              "note": "keeping a slim figure while eating treats",
+              "source": "corpus"
+            },
+            {
+              "text": "She has a good figure.",
+              "note": "'She has a good figure.'",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "feature",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both can describe how a person looks.",
+              "distinction": "Features are parts of the face (eyes, nose, mouth); figure is the shape of the whole body.",
+              "exampleContrast": {
+                "target": "She keeps her slim figure by swimming.",
+                "other": "She has delicate features."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Swimming shapes the body, and 'slim' describes a body, not a single facial feature."
+              },
+              "blankFillTest": {
+                "sentence": "She keeps her slim ____ by swimming every morning.",
+                "correctSpelling": "figure"
+              },
+              "additionalDistractors": [
+                "number",
+                "picture"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 196.83,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::85385c11e1397b76df2bbbca5c762478e9838e1e7406cc7ede9acae1d3a03535::oewn-figure__2.31.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 3.374
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "figure has many senses (a diagram, a number, a geometric shape, a notable person, the verb 'figure out'). The noun 'the shape of a person's body' is kept because it has clear, unambiguous examples; 'figure out' is a phrasal verb with its own entry.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "bfdde6f5651ac5e4e6711f3c2836d5f8c5c4b381a50eb87c51d990b7eb36501b",
+      "spelling": "file",
+      "totalSensesInSource": 30,
+      "coreSenses": [
+        {
+          "senseId": "wn::bfdde6f5651ac5e4e6711f3c2836d5f8c5c4b381a50eb87c51d990b7eb36501b::oewn-file__2.32.02..",
+          "pos": "verb",
+          "sourceDefinition": "record in a public office or in a court of law",
+          "coreGlossShort": "to officially send a form or request to an authority or court",
+          "register": [
+            "official"
+          ],
+          "connotation": "Neutral, official; the word itself carries no strong positive or negative feeling.",
+          "tone": "Legal, tax and administrative language.",
+          "nuance": "Fixed patterns: file a report, file a tax return, file a complaint, file for divorce/bankruptcy.",
+          "naturalCollocations": [
+            {
+              "phrase": "file for",
+              "source": "corpus"
+            },
+            {
+              "phrase": "file a report",
+              "source": "editorial"
+            },
+            {
+              "phrase": "file a tax return",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "What motivated Yanni to file for a divorce?",
+              "note": "filing for a divorce",
+              "source": "corpus"
+            },
+            {
+              "text": "Have you come to file a damage report?",
+              "note": "filing a damage report",
+              "source": "corpus"
+            },
+            {
+              "text": "his gross income was enough that he had to file a tax return",
+              "note": "having to file a tax return",
+              "source": "corpus"
+            },
+            {
+              "text": "I'd like to file a complaint.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I intend to file a formal complaint.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom knew that Mary had told everyone she was going to file for a divorce.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "fill",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both appear with forms and paperwork.",
+              "distinction": "You 'fill in' or 'fill out' a form (write in it); you 'file' it (officially submit it). 'Fill a tax return' is not used.",
+              "exampleContrast": {
+                "target": "She filed her tax return in April.",
+                "other": "She filled in the form."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Fill' needs 'in' or 'out' with forms; 'fill a tax return' is ungrammatical, so only 'file' fits."
+              },
+              "blankFillTest": {
+                "sentence": "Every adult who earns money must ____ a tax return by April.",
+                "correctSpelling": "file"
+              },
+              "additionalDistractors": [
+                "throw",
+                "fly"
+              ]
+            }
+          ],
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "file for",
+              "wrongPhrase": "file to",
+              "whyWrong": "You file 'for' a divorce or bankruptcy (the thing you request); 'file to a divorce' is wrong."
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 26.27,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::bfdde6f5651ac5e4e6711f3c2836d5f8c5c4b381a50eb87c51d990b7eb36501b::oewn-file__2.32.02..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 15.761
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "file also means a row of people (single file), a metal tool, a cabinet, and 'walk in a line'. The verb 'officially submit a document' is kept: it is frequent and has fixed collocations; the computer-file noun overlaps with general knowledge.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "e18fa3dda67ab439f7a81b855e2d2427c3cf7f48fb0f28c743b142192a41beff",
+      "spelling": "firm",
+      "totalSensesInSource": 31,
+      "coreSenses": [
+        {
+          "senseId": "wn::e18fa3dda67ab439f7a81b855e2d2427c3cf7f48fb0f28c743b142192a41beff::oewn-firm__1.14.00..",
+          "pos": "noun",
+          "sourceDefinition": "the members of a business organization that owns or operates one or more establishments",
+          "coreGlossShort": "a company, especially one offering professional services",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Business and news language; 'law firm' and 'advertising firm' are typical.",
+          "nuance": "Firm is used for companies, especially professional ones (law, accounting, advertising). It sounds like 'farm' to many learners.",
+          "naturalCollocations": [
+            {
+              "phrase": "advertising firm",
+              "source": "corpus"
+            },
+            {
+              "phrase": "law firm",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "She works for a big advertising firm in New York.",
+              "note": "working for an advertising firm",
+              "source": "corpus"
+            },
+            {
+              "text": "The firm has its head office in Osaka.",
+              "note": "a firm's head office",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "farm",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words sound similar to many learners.",
+              "distinction": "A farm grows crops or keeps animals; a firm is a business company.",
+              "exampleContrast": {
+                "target": "She works for a law firm.",
+                "other": "He grew up on a farm."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A law business is a law firm; a farm grows food and has nothing to do with law."
+              },
+              "blankFillTest": {
+                "sentence": "She works for a big law ____ in New York.",
+                "correctSpelling": "firm"
+              },
+              "additionalDistractors": [
+                "field",
+                "barn"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 41.81,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::e18fa3dda67ab439f7a81b855e2d2427c3cf7f48fb0f28c743b142192a41beff::oewn-firm__1.14.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 23.691
+          },
+          "tier": "B2_2"
+        },
+        {
+          "senseId": "wn::e18fa3dda67ab439f7a81b855e2d2427c3cf7f48fb0f28c743b142192a41beff::oewn-firm__5.00.00.resolute.00",
+          "pos": "adjective",
+          "sourceDefinition": "marked by firm determination or resolution; not shakable",
+          "coreGlossShort": "showing strong, unchanging decision or belief",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive or neutral: strong without being rude.",
+          "tone": "Everyday and formal; 'kind but firm' is a common phrase.",
+          "nuance": "Firm means steady and decided, not aggressive. Collocations: a firm voice, a firm belief, a firm 'no'.",
+          "naturalCollocations": [
+            {
+              "phrase": "a firm voice",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a firm belief",
+              "source": "corpus"
+            },
+            {
+              "phrase": "kind and firm",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Lukas said no in a firm voice.",
+              "note": "saying no in a firm voice",
+              "source": "corpus"
+            },
+            {
+              "text": "He had a firm belief in his God.",
+              "note": "a firm belief in God",
+              "source": "corpus"
+            },
+            {
+              "text": "You can be both kind and firm. One does not preclude the other.",
+              "note": "being both kind and firm",
+              "source": "corpus"
+            },
+            {
+              "text": "He has very firm convictions.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "It is a firm rule in newspaper articles that second-hand information is clearly noted as such.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "loose",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both can describe how tightly or strongly something is held.",
+              "distinction": "Loose means not tight or not controlled; a firm voice is strong and decided.",
+              "exampleContrast": {
+                "target": "She said no in a firm voice.",
+                "other": "He wore a loose shirt."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A voice that ends an argument is decided and steady; 'loose voice' is not a meaningful description."
+              },
+              "blankFillTest": {
+                "sentence": "He said no in a ____ voice, and nobody dared to argue.",
+                "correctSpelling": "firm"
+              },
+              "additionalDistractors": [
+                "tall",
+                "wet"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 41.81,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::e18fa3dda67ab439f7a81b855e2d2427c3cf7f48fb0f28c743b142192a41beff::oewn-firm__1.14.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 9.755
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "firm has many adjective senses (not soft, unchanging, steady, securely fixed, healthy tissue). Kept: the noun 'a business company' and the adjective 'determined, not changing', both frequent in the examples.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "df55e4df1c0bd28149cf57530c42b1fb21d390757dc7365b780d18220b384eae",
+      "spelling": "flat",
+      "totalSensesInSource": 105,
+      "coreSenses": [
+        {
+          "senseId": "wn::df55e4df1c0bd28149cf57530c42b1fb21d390757dc7365b780d18220b384eae::oewn-flat__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "a suite of rooms usually on one floor of an apartment house",
+          "coreGlossShort": "a set of rooms to live in on one floor of a building (British for 'apartment')",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "British English; American English says 'apartment'.",
+          "nuance": "Flat and apartment mean the same; the choice signals British vs American English.",
+          "naturalCollocations": [
+            {
+              "phrase": "a large flat",
+              "source": "corpus"
+            },
+            {
+              "phrase": "rent a flat",
+              "source": "editorial"
+            },
+            {
+              "phrase": "flat-hunting",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "You have a beautiful flat.",
+              "note": "'You have a beautiful flat.'",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom lives in a large flat.",
+              "note": "living in a large flat",
+              "source": "corpus"
+            },
+            {
+              "text": "My flat's on the first floor.",
+              "note": "a flat on the first floor",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "apartment",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean a home of rooms on one floor of a larger building.",
+              "distinction": "Flat is the usual British word; apartment is the usual American word.",
+              "exampleContrast": {
+                "target": "She rents a flat in London.",
+                "other": "She rents an apartment in New York."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both words are correct English for the same home; the difference is British vs American usage, so a fill-in-the-blank would have two right answers."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A Londoner telling a friend about the place she rents in central London.",
+                "correctSpelling": "flat",
+                "whyCorrect": "'Flat' is the normal British word; 'apartment' sounds American in London."
+              },
+              "additionalDistractors": [
+                "garage",
+                "ceiling"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 103.23,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::df55e4df1c0bd28149cf57530c42b1fb21d390757dc7365b780d18220b384eae::oewn-flat__5.00.00.unerect.00",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 11.33
+          },
+          "tier": "C1_1"
+        },
+        {
+          "senseId": "wn::df55e4df1c0bd28149cf57530c42b1fb21d390757dc7365b780d18220b384eae::oewn-flat__5.00.00.even.01",
+          "pos": "adjective",
+          "sourceDefinition": "having a surface without slope, tilt in which no part is higher or lower than another",
+          "coreGlossShort": "level, without hills or slopes",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Everyday description.",
+          "nuance": "Flat land has no slopes; 'lie flat' means lie fully stretched on a surface.",
+          "naturalCollocations": [
+            {
+              "phrase": "flat land",
+              "source": "editorial"
+            },
+            {
+              "phrase": "lie flat",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "In this part of Algeria, the land is mostly flat.",
+              "note": "land that is mostly flat",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom lay flat on the floor.",
+              "note": "lying flat on the floor",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "steep",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe the shape of land or a road.",
+              "distinction": "Steep means rising or falling sharply; flat means having no slope.",
+              "exampleContrast": {
+                "target": "The land here is flat.",
+                "other": "The road up the hill is steep."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Easy cycling for the whole trip implies no slopes, which contradicts 'steep'."
+              },
+              "blankFillTest": {
+                "sentence": "The road was completely ____, so cycling was easy for the whole trip.",
+                "correctSpelling": "flat"
+              },
+              "additionalDistractors": [
+                "loud",
+                "hungry"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 103.23,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::df55e4df1c0bd28149cf57530c42b1fb21d390757dc7365b780d18220b384eae::oewn-flat__5.00.00.unerect.00",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 46.577
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "flat has many adjective senses (music, colour, taste, dull) and nouns (a flat tyre, a flat in music). Kept: the British noun 'apartment' and the basic adjective 'level, without slopes', which most examples show.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    }
+  ]
+}

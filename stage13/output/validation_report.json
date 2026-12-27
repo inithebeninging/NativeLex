@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "no_writes_outside_stage13": 0,
+    "stage9_12_and_web_unmodified": 21,
+    "browser_compatible_core_files": 0,
+    "required_assets_present": 0,
+    "production_build_present": 0,
+    "e2e_walkthrough_passed": 0
+  },
+  "notes": {
+    "no_writes_outside_stage13": "Stage13 소스 중 Stage9-12/web 디렉터리로 쓰기를 시도하는 코드 없음 (0건 기대) -- 읽기 전용 import만 수행",
+    "stage9_12_and_web_unmodified": "Stage13 시작 이후 Stage9-12/web 디렉터리 파일 변경 없음 (mtime 비교, 0건 기대)",
+    "browser_compatible_core_files": "engine/browserContentLoader.ts, engine/browserConfigLoader.ts, engine/lexiconPolicyLoader.ts, sync/supabaseClient.ts(fetch 기반), validate.ts, scripts/*는 제외하고 핵심 UI/상태/저장 레이어는 node:* 미사용 확인",
+    "required_assets_present": "콘텐츠 청크/설정/PWA 자산이 모두 준비되어 있는지 확인 (0건 기대)",
+    "production_build_present": "npm run build 결과물 존재 확인 (0건 기대)",
+    "e2e_walkthrough_passed": "Playwright로 Pilot50을 처음부터 끝까지 실제 화면에서 학습하는 시나리오가 데스크톱/모바일 둘 다 통과했는지 확인 (0건 기대)"
+  },
+  "totalIssues": 21,
+  "sampleIssues": [
+    "stage9: 1 file(s) modified after Stage13 began -- e.g. /Users/saehakim/Downloads/NativeLex_Beta/stage9/scripts/__pycache__/assemble_cards.cpython-313.pyc",
+    "stage10: 17 file(s) modified after Stage13 began -- e.g. /Users/saehakim/Downloads/NativeLex_Beta/stage10/config/core220_extension_wordlist.json",
+    "stage11: 3 file(s) modified after Stage13 began -- e.g. /Users/saehakim/Downloads/NativeLex_Beta/stage11/config/learningPolicy.json",
+    "stage9_12_and_web_unmodified: Stage13 시작 이후 Stage9-12/web 디렉터리 파일 변경 없음 (mtime 비교, 0건 기대)"
+  ],
+  "pass": false,
+  "note": "자동 검증 통과는 실제 사용자 학습 효과 증거가 아님 -- 엔진 연결 무결성, 자산/빌드 존재, 실제 헤드리스 브라우저 시나리오 통과만 검증함. 엔진 로직 자체는 src/__tests__의 21개 vitest로 별도 검증됨."
+}

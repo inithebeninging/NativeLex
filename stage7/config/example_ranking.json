@@ -1,0 +1,112 @@
+{
+  "_note": "Stage7 예문 품질 점수 및 MMR 설정. 모든 수치는 여기서만 관리하고 코드에 하드코딩하지 않는다.",
+
+  "quality_score_weights": {
+    "target_word_clarity": 25,
+    "sentence_completeness": 20,
+    "difficulty_appropriateness": 15,
+    "collocation_value": 15,
+    "context_independence": 10,
+    "modern_english_fit": 10,
+    "sentence_length": 5,
+    "_sum_check": 100
+  },
+
+  "target_word_clarity": {
+    "named_entity_penalty": 0.3,
+    "low_confidence_match_penalty": 0.4,
+    "review_required_bridged_penalty": 0.5,
+    "pos_conflict_unbridged_penalty": 0.7,
+    "_basis": "word_occurrences.confidence/matching_method/review_status 기반 - 측정 가능"
+  },
+
+  "sentence_completeness": {
+    "has_predicate_required": true,
+    "ends_with_terminal_punct_bonus": 0.15,
+    "no_terminal_punct_penalty": 0.35,
+    "self_contained_bonus": 0.25,
+    "pronoun_without_antecedent_penalty_per_unit": 0.3,
+    "_basis": "quality_assessment.has_predicate/ends_with_terminal_punct/self_contained/pronoun_without_local_antecedent_ratio 기반. self_contained/pronoun 컬럼은 stage6b(2차)에만 존재 -> stage6 단독 문장은 'estimated'로 표기"
+  },
+
+  "difficulty_appropriateness": {
+    "preferred_token_range": [8, 22],
+    "acceptable_token_range": [5, 30],
+    "proper_noun_ratio_soft_cap": 0.25,
+    "_basis": "quality_assessment.token_count_category + proper_noun_ratio. '단어 수준 난이도'(예: CEFR) 신호는 코퍼스에 없으므로 문장 구조 난이도만 측정하고 difficulty_signal='structural_only_unmeasured_lexical'로 명시"
+  },
+
+  "collocation_value": {
+    "min_pattern_hits_for_full_score": 2,
+    "_basis": "dependency_pattern_occurrences에서 target word가 head 또는 dependent로 참여하는 패턴 수. 0건이면 0점(추정 아님, 실측 0)"
+  },
+
+  "context_independence": {
+    "_basis": "self_contained 플래그 + 대명사-무선행사 비율의 역수. stage6(1차) 문장은 해당 컬럼이 없어 'unmeasured'로 표기하고 중립값(0.5)을 쓰되 근거에 명시"
+  },
+
+  "modern_english_fit": {
+    "archaic_headword_penalty": 0.6,
+    "gutenberg_pre_1900_soft_penalty": 0.1,
+    "_basis": "stage5b precise_filter_decision의 '사실상_사용되지_않는_고어_폐어'(485개, all-senses-archaic) 세트 재사용 + documents.publication_date. 개별 단어의 현대성은 코퍼스가 직접 측정하지 않으므로 archaic 세트 매칭 외에는 'estimated'"
+  },
+
+  "sentence_length": {
+    "ideal_token_count": 12,
+    "falloff_per_token": 0.05,
+    "_basis": "token_count 기반 - 측정 가능, 실측치"
+  },
+
+  "sense_disambiguation": {
+    "baseline": {
+      "pos_match_weight": 0.35,
+      "definition_overlap_weight": 0.30,
+      "dictionary_example_similarity_weight": 0.20,
+      "collocation_match_weight": 0.15,
+      "_method": "simplified Lesk: context window(target±6 token lemma set) vs sense definition/synonym/example 단어집합의 Jaccard 중첩"
+    },
+    "enhanced": {
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "model_license": "Apache-2.0",
+      "model_params": "22M",
+      "embedding_dim": 384,
+      "disk_size_mb_measured": 87,
+      "venv_total_size_mb_measured": 1100,
+      "device": "cpu",
+      "forbidden": "멀티-GB 모델/로컬 LLM 사용 금지 - 본 모델은 요구사항 범위 내 소형 모델",
+      "min_margin_for_confident_pick": 0.08,
+      "min_pos_agreement_required": true,
+      "note": "벡터 유사도는 '확정된 의미 확률'로 취급하지 않는다. top1-top2 margin과 POS 일치가 모두 만족할 때만 confident, 그 외 review_required"
+    },
+    "comparison_required_on": "pilot_50",
+    "uncertain_result_table": "sense_candidates"
+  },
+
+  "mmr": {
+    "pre_dedup_candidate_cap": 500,
+    "pre_dedup_candidate_cap_note": "Beta600 잠정목록에 'is/are/did/has/been/Tom/had/going/got/made' 등 고빈도 기능어/고유명사로 보이는 항목이 혼입되어 후보가 최대 64,507건까지 발생함을 발견(Stage5C 실험적 점수 산출물, 미확정). n-gram Jaccard 근접중복 제거는 O(n^2)라 전체 처리가 비현실적이므로, exact-hash 중복제거 후 품질점수 상위 500개로 제한 후 근접중복/MMR을 수행한다. 이는 특정 단어를 선별 배제하는 것이 아니라 모든 단어에 동일하게 적용되는 성능 안전장치이며, 최대 선택 개수(20개) 확보에는 지장이 없다.",
+    "lambda_default": 0.7,
+    "lambda_comparison_set": [0.5, 0.7, 0.85],
+    "max_examples_per_word": 20,
+    "allow_fewer_than_max": true,
+    "diversity_dimensions": ["sense_id", "context_category", "pos", "grammatical_structure",
+                              "inflection_surface", "collocation_signature", "register", "source_id"],
+    "quality_score_normalization": "minmax_within_candidate_set",
+    "similarity_score_normalization": "0_to_1_cosine_or_jaccard_fallback",
+    "no_forced_equal_ratio": true,
+    "over_concentration_cap": {
+      "max_share_per_document": 0.34,
+      "max_share_per_tatoeba_contributor": 0.34,
+      "_note": "강제 균등 비율이 아니라 한 문서/기여자가 선택된 예문의 1/3을 넘지 않도록 하는 상한만 둔다"
+    }
+  },
+
+  "dedup": {
+    "stage1_exact_content_hash": true,
+    "stage2_normalized_casefold_hash": true,
+    "stage3_ngram_jaccard_threshold": 0.8,
+    "stage3_ngram_size": 3,
+    "stage4_embedding_cosine_threshold": 0.92,
+    "stage4_requires_enhanced_tier": true
+  }
+}

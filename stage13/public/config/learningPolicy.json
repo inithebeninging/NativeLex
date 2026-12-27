@@ -1,0 +1,77 @@
+{
+  "_note": "Stage11 학습 정책. 숫자 하나하나가 실험적 초기값이며 전부 설정 가능해야 한다.",
+
+  "fsrs": {
+    "library": "ts-fsrs",
+    "version": "6.0.1",
+    "license": "MIT",
+    "request_retention_default": 0.9,
+    "enable_fuzz": false,
+    "card_granularity": "sense_when_disambiguated_else_word_level",
+    "card_granularity_note": "독립적 의미는 별도 FSRS 카드로 분리하되, senseId가 'candidate'(미확정)인 문제 결과는 표제어 단위 카드로 귀속한다. 문제 유형별 카드는 생성하지 않는다(카드 수 폭증 방지).",
+    "sense_ambiguous_review_not_recorded_as_sense_success": true
+  },
+
+  "intensive_learning": {
+    "default_first_day_exposures": 4,
+    "exposures_min": 1,
+    "exposures_max_hint": 17,
+    "hard_word_extension_allowed": true,
+    "learner_adjustable": true,
+    "fixed_17_repetitions_forbidden": true,
+    "early_exit_requires_consecutive_recall_successes": 3,
+    "min_spacing_between_same_word_within_session": 2
+  },
+
+  "rating_mapping": {
+    "fail_is_always_again": true,
+    "mcq_single_correct_never_easy": true,
+    "easy_requires": ["typed_or_multiword_answer_mode", "no_hint_used", "no_retry", "response_time_within_normal_range"],
+    "hard_condition": "느렸지만(응답시간 상위 사분위) 실제로 정답을 인출한 경우",
+    "immediate_reretry_after_seeing_answer_not_independent_success": true,
+    "response_time_used_as": "보조지표 (최소 학습기록 n>=5 이전에는 미사용)",
+    "self_rating_vs_auto_conflict_policy": "자기평가가 더 낮은 쪽(더 보수적)을 채택 -- 사용자가 '사실 몰랐다'고 하면 자동 채점이 맞았어도 Again/Hard로 하향"
+  },
+
+  "mastery_abilities": ["recognition", "active_recall", "spelling", "listening", "contextual_usage",
+                          "collocation_chunk", "semantic_distinction"],
+
+  "ability_question_type_mapping": {
+    "recognition": ["word_to_definition", "listening_word_choice"],
+    "active_recall": ["definition_to_word", "word_to_korean_gloss"],
+    "spelling": ["spelling_confusion", "inflection_blank"],
+    "listening": ["listening_word_choice", "listening_dictation"],
+    "contextual_usage": ["context_blank", "context_meaning_choice", "sentence_reassembly", "register_choice_discrimination", "impression_choice_discrimination"],
+    "collocation_chunk": ["collocation_choice", "chunk_blank", "collocation_recall"],
+    "semantic_distinction": ["context_meaning_choice", "word_to_definition", "synonym_meaning_discrimination"]
+  },
+  "ability_question_type_mapping_note": "register_choice_discrimination/impression_choice_discrimination/synonym_meaning_discrimination/collocation_recall are Stage14 question types (sense-enrichment-driven nuance/register/impression discrimination, and a typed real-corpus collocation-recall production type), not part of Stage10/11's own QuestionType enum -- listed above only as plain strings so Stage11's abilitiesForType() (which does Array.includes against this config, not an enum check) still credits the right ability when one is answered. This key sits OUTSIDE ability_question_type_mapping on purpose: that object is iterated directly by abilitiesForType(), so a sibling note key inside it would be treated as a bogus ability. Stage10/11 source files are not modified for this.",
+
+  "initial_ability_weights": {
+    "new": {"recognition": 35, "active_recall": 30, "spelling": 15, "listening": 15, "contextual_usage": 5, "collocation_chunk_semantic_distinction": 0},
+    "learning": {"recognition": 20, "active_recall": 25, "spelling": 10, "listening": 15, "contextual_usage": 20, "collocation_chunk_semantic_distinction": 10},
+    "advanced": {"recognition": 10, "active_recall": 15, "spelling": 10, "listening": 10, "contextual_usage": 30, "collocation_chunk_semantic_distinction": 25},
+    "note": "이는 문제유형별 목표비율이 아니라 능력별 가중치다. 실제 유형 선택 시 ability_question_type_mapping으로 변환한다.",
+    "stage_boundary": "new: readiness in {unseen,introduced}. learning: {recognition_ready,recall_ready}. advanced: {usage_ready,review_ready}."
+  },
+
+  "confusion_graph": {
+    "trigger_conditions_to_compare": ["consecutive_2_same_type_wrong", "3_of_last_5_wrong"],
+    "default_trigger": "3_of_last_5_wrong",
+    "intensity_decay_on_success_streak": 2,
+    "intensity_half_life_days": 14
+  },
+
+  "review_queue": {
+    "groups": ["overdue", "due_today", "recent_wrong", "intensive_in_progress", "new", "long_term_confusion", "mastered"],
+    "recent_wrong_priority_boost": 1.5,
+    "recent_wrong_boost_decay_per_session": 0.7,
+    "daily_new_word_cap_default": 10,
+    "reduce_new_intake_when_review_backlog_over": 30,
+    "unmet_daily_goal_carries_over": false
+  },
+
+  "diversity_avoidance_comparison": ["fully_random", "stage10_baseline", "recent_dedup_only",
+                                       "ability_weighted_only", "ability_weighted_plus_dedup"],
+  "default_diversity_strategy": "ability_weighted_plus_dedup"
+}

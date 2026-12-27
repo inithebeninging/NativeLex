@@ -1,0 +1,2225 @@
+{
+  "schemaVersion": "stage14-enrichment-v1",
+  "batchLabel": "expansion_b11",
+  "words": [
+    {
+      "headwordId": "3c03efc9e572906384ae5864d98bacae7bd8f0e1fa8c697c150eb21e0c780101",
+      "spelling": "infect",
+      "totalSensesInSource": 10,
+      "coreSenses": [
+        {
+          "senseId": "wn::3c03efc9e572906384ae5864d98bacae7bd8f0e1fa8c697c150eb21e0c780101::oewn-infect__2.29.01..",
+          "pos": "verb",
+          "sourceDefinition": "communicate a disease to",
+          "coreGlossShort": "to give someone a disease, or make a wound full of germs",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+          "tone": "Used mainly in medical contexts.",
+          "nuance": "infect someone (with a virus); become infected.",
+          "naturalCollocations": [
+            {
+              "phrase": "infect humans",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Studies indicate that the world can expect about five new animal-borne pathogens to infect humans each year.",
+              "note": "new diseases each year",
+              "source": "corpus"
+            },
+            {
+              "text": "It can infect a person if they drink water or put something in their mouth that contains the microbe.",
+              "note": "Shows this sense in use: through dirty water.",
+              "source": "corpus"
+            },
+            {
+              "text": "Countries around the world are preparing for a global outbreak of avian flu. Steven Riley, from the University of Hong Kong, says researchers are developing and stockpiling vaccines. The thinking behind this is that a very small mutation will eventually transform this avian strain into one that can infect humans.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "One of the most popular and successful ways hackers infect your computer is through a technique called phishing. Phishing occurs when someone opens an email attachment that looks real. But the attachment is actually a virus that immediately infects the user’s computer. If someone sends you a file or a website you did not ask for, it is best to not click on it.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "cure",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe what happens to a body and disease.",
+              "distinction": "To infect is to give a disease; to cure is to end it.",
+              "exampleContrast": {
+                "target": "Bacteria can infect the cut.",
+                "other": "Antibiotics can cure the infection."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Bacteria in an unwashed cut make it swollen and painful."
+              },
+              "blankFillTest": {
+                "sentence": "If you don't wash the cut, bacteria can ____ it and make it swollen and painful.",
+                "correctSpelling": "infect"
+              },
+              "additionalDistractors": [
+                "heal",
+                "protect"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 5.92,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::3c03efc9e572906384ae5864d98bacae7bd8f0e1fa8c697c150eb21e0c780101::oewn-infect__2.29.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 5.92
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: pass a disease to a person, animal or wound. 'Spread a feeling or idea' is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b11"
+    },
+    {
+      "headwordId": "e7a7064fe531a165aeb8a70833ac9e08c2fdd4dd01218d3a17374d5871e87ae8",
+      "spelling": "tribe",
+      "totalSensesInSource": 15,
+      "coreSenses": [
+        {
+          "senseId": "wn::e7a7064fe531a165aeb8a70833ac9e08c2fdd4dd01218d3a17374d5871e87ae8::oewn-tribe__1.14.00..",
+          "pos": "noun",
+          "sourceDefinition": "a social division of (usually preliterate) people",
+          "coreGlossShort": "a group of families with the same language, customs and leaders, often living traditionally",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Anthropology and history.",
+          "nuance": "a member of a tribe; a tribal chief.",
+          "naturalCollocations": [
+            {
+              "phrase": "chieftain of this tribe",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The tribe has so little contact with foreigners.",
+              "note": "little foreign contact",
+              "source": "corpus"
+            },
+            {
+              "text": "She is the chieftain of this tribe and you will address her with respect.",
+              "note": "Shows this sense in use: led by a chieftain.",
+              "source": "corpus"
+            },
+            {
+              "text": "Ait Waghlis are a tribe that originates from a region close to Mount Akfadou.",
+              "note": "from a mountain region",
+              "source": "corpus"
+            },
+            {
+              "text": "I do not believe progress is possible if our desire to preserve our identities gives way to an impulse to dehumanize or dominate another group. If our religion leads us to persecute those of another faith, if we jail or beat people who are gay, if our traditions lead us to prevent girls from going to school, if we discriminate on the basis of race or tribe or ethnicity, then the fragile bonds of civilization will fray.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Ziri's tribe was quickly pacified.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "company",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are groups of people.",
+              "distinction": "A tribe is a traditional group of families sharing customs; a company is a business.",
+              "exampleContrast": {
+                "target": "The tribe lived in the forest.",
+                "other": "The company opened a new office."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "People living traditionally in the rainforest as their ancestors did are a tribe."
+              },
+              "blankFillTest": {
+                "sentence": "The ____ lived deep in the rainforest, hunting and fishing as their ancestors had done.",
+                "correctSpelling": "tribe"
+              },
+              "additionalDistractors": [
+                "committee",
+                "crew"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 22.94,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::e7a7064fe531a165aeb8a70833ac9e08c2fdd4dd01218d3a17374d5871e87ae8::oewn-tribe__1.14.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 22.939
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a traditional social group of families with a shared culture. The biology sense is technical.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b11"
+    },
+    {
+      "headwordId": "350341fd657efea1193cfa1f3d5cdf893c88f62afd8ecd68e4b9b85fd368c403",
+      "spelling": "engagement",
+      "totalSensesInSource": 15,
+      "coreSenses": [
+        {
+          "senseId": "wn::350341fd657efea1193cfa1f3d5cdf893c88f62afd8ecd68e4b9b85fd368c403::oewn-engagement__1.10.00..",
+          "pos": "noun",
+          "sourceDefinition": "a mutual promise to marry",
+          "coreGlossShort": "an agreement to marry someone",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive: suggests something good or admired.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "announce / break off an engagement; engagement ring/party.",
+          "naturalCollocations": [
+            {
+              "phrase": "engagement ring",
+              "source": "corpus"
+            },
+            {
+              "phrase": "engagement party",
+              "source": "corpus"
+            },
+            {
+              "phrase": "broke off her engagement",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "They've just announced their engagement.",
+              "note": "announced they will marry",
+              "source": "corpus"
+            },
+            {
+              "text": "She broke off her engagement in a fit of anger.",
+              "note": "Shows this sense in use: ended it angrily.",
+              "source": "corpus"
+            },
+            {
+              "text": "He bought her an engagement ring but they never married.",
+              "note": "Shows this sense in use: bought a ring.",
+              "source": "corpus"
+            },
+            {
+              "text": "Sami came to Layla's engagement party.",
+              "note": "Shows this sense in use: came to the party.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "divorce",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are events in a couple's relationship.",
+              "distinction": "An engagement is an agreement to marry; a divorce ends a marriage.",
+              "exampleContrast": {
+                "target": "They announced their engagement.",
+                "other": "They announced their divorce."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Celebrating after a beach proposal is celebrating an engagement."
+              },
+              "blankFillTest": {
+                "sentence": "He proposed on the beach, and they celebrated their ____ with a big party.",
+                "correctSpelling": "engagement"
+              },
+              "additionalDistractors": [
+                "funeral",
+                "retirement"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 25.16,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::350341fd657efea1193cfa1f3d5cdf893c88f62afd8ecd68e4b9b85fd368c403::oewn-engagement__1.10.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 25.159
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: an agreement to marry. 'A planned appointment' (a previous engagement) and military/job senses are left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b11"
+    },
+    {
+      "headwordId": "f44bb96202a0c9bbaab8124e0b5abc95866c9b24c7ee3ca8da95ba22dfe59160",
+      "spelling": "acre",
+      "totalSensesInSource": 9,
+      "coreSenses": [
+        {
+          "senseId": "wn::f44bb96202a0c9bbaab8124e0b5abc95866c9b24c7ee3ca8da95ba22dfe59160::oewn-acre__1.23.00..",
+          "pos": "noun",
+          "sourceDefinition": "a unit of area (4840 square yards) used in English-speaking countries",
+          "coreGlossShort": "a unit for measuring land, about 4,000 square metres",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Land and farming (UK/US).",
+          "nuance": "a 30-acre farm; acres of land.",
+          "naturalCollocations": [
+            {
+              "phrase": "acre farm",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Layla owned a seventeen acre farm.",
+              "note": "Shows this sense in use: a 17-acre farm.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom lives on a thirty-acre farm.",
+              "note": "Shows this sense in use: a 30-acre farm.",
+              "source": "corpus"
+            },
+            {
+              "text": "Ziri lived on a forty acre property in Canada.",
+              "note": "Shows this sense in use: a 40-acre property.",
+              "source": "corpus"
+            },
+            {
+              "text": "This land will carry ten cows to the acre",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Here, on this quiet, 56-hectare (140-acre) campus, about 500 students are immersed in contemporary Native American arts and culture.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "But to the girls of Greenacres, that ten acre lot represented a treasure trove in the month of August when huckleberries and blueberries were ripe.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Parks and geographic landmarks are the most common attractions on the list. The extreme wilderness of Denali National Park in Alaska, a 6 million-acre preserve with beautiful views, diverse wildlife and North America’s tallest mountain is the top Instagrammed location in Alaska.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "litre",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are units of measurement.",
+              "distinction": "An acre measures land; a litre measures liquid.",
+              "exampleContrast": {
+                "target": "The farm is 50 acres.",
+                "other": "Buy a litre of milk."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Land about the size of a football field is measured in acres."
+              },
+              "blankFillTest": {
+                "sentence": "Each family was given one ____ of land, about the size of a football field.",
+                "correctSpelling": "acre"
+              },
+              "additionalDistractors": [
+                "kilogram",
+                "gallon"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 31.45,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::f44bb96202a0c9bbaab8124e0b5abc95866c9b24c7ee3ca8da95ba22dfe59160::oewn-acre__1.23.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 31.449
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Single WordNet sense.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b11"
+    },
+    {
+      "headwordId": "eaf48c82ec10515530910bbe35d9ad9b33ad27d765de62b30624a4e0685e3483",
+      "spelling": "dawn",
+      "totalSensesInSource": 13,
+      "coreSenses": [
+        {
+          "senseId": "wn::eaf48c82ec10515530910bbe35d9ad9b33ad27d765de62b30624a4e0685e3483::oewn-dawn__1.28.00..",
+          "pos": "noun",
+          "sourceDefinition": "the first light of day",
+          "coreGlossShort": "the time early in the morning when light first appears",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; poetic: the feeling this sense usually carries.",
+          "tone": "Everyday and literary.",
+          "nuance": "at dawn; at the crack of dawn (very early); from dawn till dusk.",
+          "naturalCollocations": [
+            {
+              "phrase": "crack of dawn",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "We rise with each new dawn.",
+              "note": "Shows this sense in use: every new morning.",
+              "source": "corpus"
+            },
+            {
+              "text": "The phone startled us in our sleep at the crack of dawn this morning.",
+              "note": "Shows this sense in use: very early.",
+              "source": "corpus"
+            },
+            {
+              "text": "Dawn was already drawing near.",
+              "note": "Shows this sense in use: morning was near.",
+              "source": "corpus"
+            },
+            {
+              "text": "Dawn breaks, which is no small thing.",
+              "note": "Shows this sense in use: the day begins.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "dusk",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are times of day when the light changes.",
+              "distinction": "Dawn is when light first appears in the morning; dusk is when it disappears in the evening.",
+              "exampleContrast": {
+                "target": "We left at dawn.",
+                "other": "We returned at dusk."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "The first light in the sky is dawn."
+              },
+              "blankFillTest": {
+                "sentence": "The farmers got up at ____, as soon as the first light appeared in the sky.",
+                "correctSpelling": "dawn"
+              },
+              "additionalDistractors": [
+                "midnight",
+                "noon"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 49.58,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::eaf48c82ec10515530910bbe35d9ad9b33ad27d765de62b30624a4e0685e3483::oewn-dawn__1.28.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 24.789
+          },
+          "tier": "B2_2"
+        },
+        {
+          "senseId": "wn::eaf48c82ec10515530910bbe35d9ad9b33ad27d765de62b30624a4e0685e3483::oewn-dawn__1.11.01..",
+          "pos": "noun",
+          "sourceDefinition": "the earliest period",
+          "coreGlossShort": "the beginning of something",
+          "register": [
+            "literature"
+          ],
+          "connotation": "Neutral; grand: the feeling this sense usually carries.",
+          "tone": "Literary and formal.",
+          "nuance": "the dawn of time / history / civilisation.",
+          "naturalCollocations": [
+            {
+              "phrase": "dawn of humanity",
+              "source": "corpus"
+            },
+            {
+              "phrase": "dawn of time",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Nothing has changed since the dawn of humanity.",
+              "note": "Shows this sense in use: since humans began.",
+              "source": "corpus"
+            },
+            {
+              "text": "It’s been like this since the dawn of time.",
+              "note": "since the beginning of time",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "end",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both refer to a point in a long period.",
+              "distinction": "The dawn of something is its beginning; the end is its finish.",
+              "exampleContrast": {
+                "target": "the dawn of civilisation",
+                "other": "the end of the empire"
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Telling stories 'since' a time refers to its beginning."
+              },
+              "blankFillTest": {
+                "sentence": "Since the ____ of civilisation, people have told stories around the fire.",
+                "correctSpelling": "dawn"
+              },
+              "additionalDistractors": [
+                "middle",
+                "collapse"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 49.58,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::eaf48c82ec10515530910bbe35d9ad9b33ad27d765de62b30624a4e0685e3483::oewn-dawn__1.28.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 24.789
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: the first light of the day, and 'the beginning' (the dawn of time). The verb (it dawned on me) is left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b11"
+    },
+    {
+      "headwordId": "0ef718b76c15ae21d5d30ef074a01753725409e3acb691a1108c9f71b0359092",
+      "spelling": "scratch",
+      "totalSensesInSource": 51,
+      "coreSenses": [
+        {
+          "senseId": "wn::0ef718b76c15ae21d5d30ef074a01753725409e3acb691a1108c9f71b0359092::oewn-scratch__1.26.00..",
+          "pos": "noun",
+          "sourceDefinition": "an abraded area where the skin is torn or worn off",
+          "coreGlossShort": "a small cut or mark on the skin or on a surface",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Negative (minor): the feeling this sense usually carries.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "a small scratch; idiom: start from scratch.",
+          "naturalCollocations": [
+            {
+              "phrase": "get this scratch",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Where did you get this scratch?",
+              "note": "how did you get hurt?",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "fracture",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are injuries, so they are easy to confuse.",
+              "distinction": "A scratch is a small mark on the skin; a fracture is a broken bone.",
+              "exampleContrast": {
+                "target": "It's just a scratch.",
+                "other": "He has a fracture in his leg."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A small mark from a rose bush that heals in a day is a scratch."
+              },
+              "blankFillTest": {
+                "sentence": "It's only a small ____ from the rose bush; it will heal in a day or two.",
+                "correctSpelling": "scratch"
+              },
+              "additionalDistractors": [
+                "bruise",
+                "burn"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 31.82,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::0ef718b76c15ae21d5d30ef074a01753725409e3acb691a1108c9f71b0359092::oewn-scratch__1.26.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 31.819
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a small cut or mark (noun). Verbs (scratch an itch) are close; idiom 'from scratch' (from the beginning).",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b11"
+    },
+    {
+      "headwordId": "8913e26b736d47704bbda25c82f8ce8b21d8a04efbb8981fa00d4a381a2e06c1",
+      "spelling": "sensible",
+      "totalSensesInSource": 14,
+      "coreSenses": [
+        {
+          "senseId": "wn::8913e26b736d47704bbda25c82f8ce8b21d8a04efbb8981fa00d4a381a2e06c1::oewn-sensible__3.00.04..",
+          "pos": "adjective",
+          "sourceDefinition": "showing reason or sound judgment",
+          "coreGlossShort": "showing good judgement; practical and reasonable",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive: suggests something good or admired.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "a sensible choice / decision / person. Not the same as 'sensitive'.",
+          "naturalCollocations": [
+            {
+              "phrase": "sensible choice",
+              "source": "corpus"
+            },
+            {
+              "phrase": "sensible approach",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "They're very sensible boys.",
+              "note": "Shows this sense in use: reasonable boys.",
+              "source": "corpus"
+            },
+            {
+              "text": "Actually, it would be much more sensible to do it later.",
+              "note": "better to do it later",
+              "source": "corpus"
+            },
+            {
+              "text": "This is a sensible approach.",
+              "note": "Shows this sense in use: a reasonable method.",
+              "source": "corpus"
+            },
+            {
+              "text": "I think that that's the sensible choice.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Everyone considers Tom to be a prudent and sensible person.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "his decision merited the approval of any sensible person",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom was very sensible.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "What he's trying to say is quite sensible in a way.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "foolish",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how wise a decision is.",
+              "distinction": "Sensible means wise and practical; foolish means silly.",
+              "exampleContrast": {
+                "target": "That was a sensible decision.",
+                "other": "That was a foolish decision."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Taking an umbrella before rain is a wise decision."
+              },
+              "blankFillTest": {
+                "sentence": "Taking an umbrella was a ____ decision, because it started raining soon after.",
+                "correctSpelling": "sensible"
+              },
+              "additionalDistractors": [
+                "silly",
+                "careless"
+              ]
+            },
+            {
+              "otherSpelling": "sensitive",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both look similar and describe a person's character.",
+              "distinction": "Sensible means practical and wise; sensitive means easily upset or aware of others' feelings.",
+              "exampleContrast": {
+                "target": "She's sensible with money.",
+                "other": "He's sensitive to criticism."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Saving money and avoiding silly risks shows good judgement."
+              },
+              "blankFillTest": {
+                "sentence": "She's a ____ person: she always saves money and never takes silly risks.",
+                "correctSpelling": "sensible"
+              },
+              "additionalDistractors": [
+                "emotional",
+                "nervous"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 23.31,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::8913e26b736d47704bbda25c82f8ce8b21d8a04efbb8981fa00d4a381a2e06c1::oewn-sensible__3.00.04..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 23.309
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: practical and wise. False friend: not 'sensitive'. The perception senses are dated.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b11"
+    },
+    {
+      "headwordId": "60d337f09a552291dbb02d0d8d01e9afeba65c96301f4e0006449d30bf97c900",
+      "spelling": "condemn",
+      "totalSensesInSource": 18,
+      "coreSenses": [
+        {
+          "senseId": "wn::60d337f09a552291dbb02d0d8d01e9afeba65c96301f4e0006449d30bf97c900::oewn-condemn__2.32.00..",
+          "pos": "verb",
+          "sourceDefinition": "express strong disapproval of",
+          "coreGlossShort": "to say publicly and strongly that something is very wrong",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Negative: strong disapproval.",
+          "tone": "Used mainly in news and politics contexts.",
+          "nuance": "condemn an attack / violence / racism.",
+          "naturalCollocations": [
+            {
+              "phrase": "condemn terrorism",
+              "source": "corpus"
+            },
+            {
+              "phrase": "condemn censorship",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "We condemn terrorism in all it's forms.",
+              "note": "Shows this sense in use: oppose terrorism.",
+              "source": "corpus"
+            },
+            {
+              "text": "I condemn censorship and racism.",
+              "note": "Shows this sense in use: oppose censorship.",
+              "source": "corpus"
+            },
+            {
+              "text": "Don't condemn others, and you won't be condemned.",
+              "note": "Shows this sense in use: don't judge others.",
+              "source": "corpus"
+            },
+            {
+              "text": "If you want to oppose Israel without promoting antisemitism, condemn the people who chant \"khaybar khaybar ya yahud.\"",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "We condemn the racism in South Africa",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Well, what can we do? Just condemn in silence.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I cannot believe that Uncle Sam, the universal champion of human rights and democracy, would want to condemn a country that has just exemplarily punished the perpetrators of a resounding coup attempt.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Condemning dehumanizing and racist rhetoric is a moral imperative.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The Swedish people, advocates of social harmony and respect for all, have no connection to and strongly condemn the provocative act of burning copies of the Quran undertaken by certain far-right elements.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Rather than acknowledging the gravity of war crimes committed by certain \"civilized nations,\" some people choose to castigate and marginalize the very individuals who condemn these appalling acts.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "praise",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are public judgements of an action.",
+              "distinction": "To condemn something is to say it is very wrong; to praise it is to say it is good.",
+              "exampleContrast": {
+                "target": "Leaders condemned the attack.",
+                "other": "Leaders praised the rescue."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "An attack on civilians is strongly criticised."
+              },
+              "blankFillTest": {
+                "sentence": "World leaders were quick to ____ the attack on innocent civilians.",
+                "correctSpelling": "condemn"
+              },
+              "additionalDistractors": [
+                "celebrate",
+                "reward"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 20.72,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::60d337f09a552291dbb02d0d8d01e9afeba65c96301f4e0006449d30bf97c900::oewn-condemn__2.32.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 20.719
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: say strongly that something is wrong. 'Sentence in court' and 'declare a building unsafe' are close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b11"
+    },
+    {
+      "headwordId": "937bc3958b344976fcb91f037b8f2e9c6e380811cb637d3205cee16a8bbf2168",
+      "spelling": "tunnel",
+      "totalSensesInSource": 17,
+      "coreSenses": [
+        {
+          "senseId": "wn::937bc3958b344976fcb91f037b8f2e9c6e380811cb637d3205cee16a8bbf2168::oewn-tunnel__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "a passageway through or under something, usually underground (especially one for trains or cars)",
+          "coreGlossShort": "a passage built under the ground or through a mountain",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "dig a tunnel; go through a tunnel.",
+          "naturalCollocations": [
+            {
+              "phrase": "dug a tunnel",
+              "source": "corpus"
+            },
+            {
+              "phrase": "dig a large tunnel",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "A new tunnel has been dug through the mountain.",
+              "note": "Shows this sense in use: through a mountain.",
+              "source": "corpus"
+            },
+            {
+              "text": "The thieves dug a tunnel and robbed the bank.",
+              "note": "Shows this sense in use: thieves dug one.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom exited the tunnel at 80 miles an hour.",
+              "note": "Shows this sense in use: drove out fast.",
+              "source": "corpus"
+            },
+            {
+              "text": "the tunnel reduced congestion at that intersection",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Then the journey is continued through the tunnel under the English Channel, to France, the land of Charlemagne and Napoleon.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom peered down the tunnel.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The train went through a tunnel.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "There's somebody in the tunnel.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I'll dig a large tunnel.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "My wrist and forearm hurt, I think I might be suffering from carpal tunnel syndrome.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "bridge",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are structures that let roads or railways cross obstacles.",
+              "distinction": "A tunnel goes under or through something; a bridge goes over it.",
+              "exampleContrast": {
+                "target": "The train went through a tunnel.",
+                "other": "The train crossed a bridge."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A railway going under a mountain uses a tunnel."
+              },
+              "blankFillTest": {
+                "sentence": "The new railway goes through a long ____ under the mountain.",
+                "correctSpelling": "tunnel"
+              },
+              "additionalDistractors": [
+                "tower",
+                "ladder"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 11.84,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::937bc3958b344976fcb91f037b8f2e9c6e380811cb637d3205cee16a8bbf2168::oewn-tunnel__1.06.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 11.839
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: an underground passage (noun). The verb and animal burrows are close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b11"
+    },
+    {
+      "headwordId": "2c7e3b8981f6fb6b8f04422b0977b3e5124f074770e4ce6776f5e5e2c8a202a9",
+      "spelling": "diplomatic",
+      "totalSensesInSource": 7,
+      "coreSenses": [
+        {
+          "senseId": "wn::2c7e3b8981f6fb6b8f04422b0977b3e5124f074770e4ce6776f5e5e2c8a202a9::oewn-diplomatic__3.01.00..",
+          "pos": "adjective",
+          "sourceDefinition": "relating to or characteristic of diplomacy",
+          "coreGlossShort": "relating to the official relations between countries",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in politics and news contexts.",
+          "nuance": "diplomatic relations / ties / mission.",
+          "naturalCollocations": [
+            {
+              "phrase": "diplomatic relations",
+              "source": "corpus"
+            },
+            {
+              "phrase": "diplomatic ties",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I don't think Algeria has diplomatic relations with Kosovo.",
+              "note": "Shows this sense in use: official relations.",
+              "source": "corpus"
+            },
+            {
+              "text": "The two countries have had no diplomatic ties since 1979.",
+              "note": "no relations since 1979",
+              "source": "corpus"
+            },
+            {
+              "text": "I'm on a diplomatic mission.",
+              "note": "Shows this sense in use: an official mission.",
+              "source": "corpus"
+            },
+            {
+              "text": "the Japanese were active last week on the diplomatic front",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The president promised a diplomatic meeting with the aliens.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Algeria is one of the few nations in the world to have good diplomatic relations with both China and the United States.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The hostage crisis created a diplomatic crisis between the two nations.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Trump's diplomatic effort in the Middle East has come to a total disaster.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom has no diplomatic experience.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Algeria doesn't have diplomatic relations with Taiwan.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "military",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe ways countries deal with each other.",
+              "distinction": "Diplomatic relations are peaceful official contacts through embassies; military means armed forces.",
+              "exampleContrast": {
+                "target": "They restored diplomatic relations.",
+                "other": "They sent military aid."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Closing embassies ends official relations between countries."
+              },
+              "blankFillTest": {
+                "sentence": "The two countries ended their ____ relations and closed their embassies.",
+                "correctSpelling": "diplomatic"
+              },
+              "additionalDistractors": [
+                "sporting",
+                "musical"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 7.77,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::2c7e3b8981f6fb6b8f04422b0977b3e5124f074770e4ce6776f5e5e2c8a202a9::oewn-diplomatic__3.01.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 3.885
+          },
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::2c7e3b8981f6fb6b8f04422b0977b3e5124f074770e4ce6776f5e5e2c8a202a9::oewn-diplomatic__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "using or marked by tact in dealing with sensitive matters or people",
+          "coreGlossShort": "careful not to upset people; tactful",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive: suggests something good or admired.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "a diplomatic answer; be diplomatic.",
+          "naturalCollocations": [
+            {
+              "phrase": "very diplomatic",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom is very diplomatic, isn't he?",
+              "note": "Shows this sense in use: tactful person.",
+              "source": "corpus"
+            },
+            {
+              "text": "the hostess averted a confrontation with a diplomatic change of subject",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "rude",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how someone speaks to others.",
+              "distinction": "Diplomatic means careful not to upset people; rude means impolite.",
+              "exampleContrast": {
+                "target": "She gave a diplomatic answer.",
+                "other": "He gave a rude answer."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "An answer that avoids upsetting anyone is tactful."
+              },
+              "blankFillTest": {
+                "sentence": "She gave a ____ answer that avoided upsetting anyone at the meeting.",
+                "correctSpelling": "diplomatic"
+              },
+              "additionalDistractors": [
+                "blunt",
+                "angry"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 7.77,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::2c7e3b8981f6fb6b8f04422b0977b3e5124f074770e4ce6776f5e5e2c8a202a9::oewn-diplomatic__3.01.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 3.885
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: relating to relations between countries, and tactful.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b11"
+    },
+    {
+      "headwordId": "ccc968370f20880730c2002e4ea1fe4cc3dcb0df5fb2dcdfe00940ce88d03e53",
+      "spelling": "render",
+      "totalSensesInSource": 38,
+      "coreSenses": [
+        {
+          "senseId": "wn::ccc968370f20880730c2002e4ea1fe4cc3dcb0df5fb2dcdfe00940ce88d03e53::oewn-render__2.30.00..",
+          "pos": "verb",
+          "sourceDefinition": "cause to become",
+          "coreGlossShort": "to cause something to be in a particular state",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in formal writing contexts.",
+          "nuance": "render something + adjective (useless / harmless / impossible).",
+          "naturalCollocations": [
+            {
+              "phrase": "render it",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "A new material might be strong enough to render even an armor-piercing bullet harmless.",
+              "note": "make a bullet harmless",
+              "source": "corpus"
+            },
+            {
+              "text": "Despicable means used to achieve laudable goals render the goals themselves despicable.",
+              "note": "Shows this sense in use: make the goals bad.",
+              "source": "corpus"
+            },
+            {
+              "text": "The presence of sex in a book doesn't render it pornographic. There is sex in many literary classics.",
+              "note": "doesn't make it pornographic",
+              "source": "corpus"
+            },
+            {
+              "text": "To say that she was perfectly content and satisfied with these arrangements, and regarded them as being no business of hers, and that she took her arms and legs as they came, and allowed them to dispose of themselves just as it happened, is to render faint justice to her equanimity.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "repair",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe changing the condition of something.",
+              "distinction": "To render something useless is to cause it to be useless; to repair it is to fix it.",
+              "exampleContrast": {
+                "target": "The flood rendered the road unusable.",
+                "other": "They repaired the road."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A mistake that leaves a program useless causes it to become useless."
+              },
+              "blankFillTest": {
+                "sentence": "A single mistake in the code can ____ the whole program useless.",
+                "correctSpelling": "render"
+              },
+              "additionalDistractors": [
+                "improve",
+                "protect"
+              ]
+            },
+            {
+              "otherSpelling": "make",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean cause to become.",
+              "distinction": "Render is formal; make is everyday.",
+              "exampleContrast": {
+                "target": "The damage rendered the house uninhabitable.",
+                "other": "The noise made me angry."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "A legal report uses the formal verb."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A legal report says that the storm damage caused the building to become unsafe to live in.",
+                "correctSpelling": "render",
+                "whyCorrect": "'Render' is formal; 'make' is everyday."
+              },
+              "additionalDistractors": [
+                "repair"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 17.39,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::ccc968370f20880730c2002e4ea1fe4cc3dcb0df5fb2dcdfe00940ce88d03e53::oewn-render__2.30.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 17.389
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: cause something to be in a certain state (render it useless). 'Give help' (render aid) and 'perform/translate' are close; the plaster noun is technical.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b11"
+    },
+    {
+      "headwordId": "ae95a9349a02a861b9a1038f93c8d92b65dfc5e984b489e3db48acded7a110ee",
+      "spelling": "aggregate",
+      "totalSensesInSource": 25,
+      "coreSenses": [
+        {
+          "senseId": "wn::ae95a9349a02a861b9a1038f93c8d92b65dfc5e984b489e3db48acded7a110ee::oewn-aggregate__1.14.00..",
+          "pos": "noun",
+          "sourceDefinition": "a sum total of many heterogenous things taken together",
+          "coreGlossShort": "a total or whole made up of many separate parts",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Academic and statistics.",
+          "nuance": "an aggregate of; in aggregate; aggregate score.",
+          "naturalCollocations": [
+            {
+              "phrase": "aggregate of",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Simply put, a human being is an aggregate of many cells.",
+              "note": "a body made of cells",
+              "source": "corpus"
+            },
+            {
+              "text": "The data that AI pulls from is an aggregate of multiple corpora.",
+              "note": "data from many corpora",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "fragment",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both relate a part to a whole.",
+              "distinction": "An aggregate is a whole made of many parts; a fragment is one small broken piece.",
+              "exampleContrast": {
+                "target": "The score is the aggregate of all games.",
+                "other": "A fragment of glass cut his hand."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A team's total of all players' points is the whole sum."
+              },
+              "blankFillTest": {
+                "sentence": "The team's total is the ____ of points scored by all its players.",
+                "correctSpelling": "aggregate"
+              },
+              "additionalDistractors": [
+                "opposite",
+                "owner"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::ae95a9349a02a861b9a1038f93c8d92b65dfc5e984b489e3db48acded7a110ee::oewn-aggregate__1.14.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a whole formed from many parts (noun). The building material, botany and the verb are technical.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b11"
+    },
+    {
+      "headwordId": "d5bc1cc051b8e52709382b0de1efa968a8370032bf50dcd3b31f4e590c9a812e",
+      "spelling": "interface",
+      "totalSensesInSource": 16,
+      "coreSenses": [
+        {
+          "senseId": "wn::d5bc1cc051b8e52709382b0de1efa968a8370032bf50dcd3b31f4e590c9a812e::oewn-interface__1.10.00..",
+          "pos": "noun",
+          "sourceDefinition": "(computer science) a program that controls a display for the user (usually on a computer monitor) and that allows the user to interact with the system",
+          "coreGlossShort": "the way a computer program looks and lets the user control it",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in computing contexts.",
+          "nuance": "user interface (UI); graphical interface.",
+          "naturalCollocations": [
+            {
+              "phrase": "user interface",
+              "source": "corpus"
+            },
+            {
+              "phrase": "graphical interface",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "This program has an intuitive user interface.",
+              "note": "Shows this sense in use: easy to use.",
+              "source": "corpus"
+            },
+            {
+              "text": "Contrary to popular opinion, Linux is not difficult to use, and in fact, has a graphical interface much like Windows.",
+              "note": "Shows this sense in use: like Windows.",
+              "source": "corpus"
+            },
+            {
+              "text": "I don't like the interface of that operating system.",
+              "note": "don't like the design",
+              "source": "corpus"
+            },
+            {
+              "text": "My friend is designing a user interface for the new operating system.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Familiarize yourself with the interface of the program.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "One of the most important parts of game design is the graphical user interface, or GUI for short.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The graphical user interface is buggy and difficult to use.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "battery",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are parts of a phone or computer.",
+              "distinction": "The interface is the screen layout you use; the battery stores power.",
+              "exampleContrast": {
+                "target": "The app has a clean interface.",
+                "other": "My battery is low."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Buttons and menus that beginners can find are part of the interface."
+              },
+              "blankFillTest": {
+                "sentence": "The app has a simple ____, so even beginners can find all the buttons and menus easily.",
+                "correctSpelling": "interface"
+              },
+              "additionalDistractors": [
+                "cable",
+                "password"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::d5bc1cc051b8e52709382b0de1efa968a8370032bf50dcd3b31f4e590c9a812e::oewn-interface__1.10.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: the screen layout a user works with (user interface). Chemistry, hardware and 'overlap of fields' senses are technical.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b11"
+    },
+    {
+      "headwordId": "93e9c75c5ce4a4f23091fc393d13802db72aec3270baba60f9b4389a377d9aa7",
+      "spelling": "matrix",
+      "totalSensesInSource": 25,
+      "coreSenses": [
+        {
+          "senseId": "wn::93e9c75c5ce4a4f23091fc393d13802db72aec3270baba60f9b4389a377d9aa7::oewn-matrix__1.14.00..",
+          "pos": "noun",
+          "sourceDefinition": "(mathematics) a rectangular array of quantities or expressions set out by rows and columns; treated as a single element and manipulated according to rules",
+          "coreGlossShort": "(mathematics) a rectangular arrangement of numbers in rows and columns",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in mathematics contexts.",
+          "nuance": "Plural: matrices. the inverse / transpose of a matrix.",
+          "naturalCollocations": [
+            {
+              "phrase": "of a matrix",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The inverse of a non-square matrix is a dangerous thing.",
+              "note": "Shows this sense in use: a non-square one.",
+              "source": "corpus"
+            },
+            {
+              "text": "Show that the matrix is diagonalisable.",
+              "note": "show it can be diagonalised",
+              "source": "corpus"
+            },
+            {
+              "text": "In this chapter we'll introduce two numerical algorithms for calculating the eigenvalues of a matrix.",
+              "note": "Shows this sense in use: eigenvalues.",
+              "source": "corpus"
+            },
+            {
+              "text": "Your banking \"product\" is a matrix full of arbitrary formulae.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Finding the transpose of a matrix is a common step in linear algebra calculations.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "It makes things easier if your matrix is sparse.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "A diagonal matrix is positive semidefinite if and only if all of its elements are nonnegative.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The Kendall tau-x ranking agreement is better because it summarizes ranking information in a single matrix.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "triangle",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are mathematical objects.",
+              "distinction": "A matrix is a table of numbers in rows and columns; a triangle is a three-sided shape.",
+              "exampleContrast": {
+                "target": "Multiply the two matrices.",
+                "other": "Draw a triangle."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A rectangular table of numbers is a matrix."
+              },
+              "blankFillTest": {
+                "sentence": "In linear algebra, a ____ is a rectangular table of numbers arranged in rows and columns.",
+                "correctSpelling": "matrix"
+              },
+              "additionalDistractors": [
+                "fraction",
+                "circle"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "average",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::93e9c75c5ce4a4f23091fc393d13802db72aec3270baba60f9b4389a377d9aa7::oewn-matrix__1.14.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: the mathematical table of numbers. Plural 'matrices'. Geology and biology senses are technical; 'a media matrix' (environment) is figurative.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b11"
+    },
+    {
+      "headwordId": "e467cabb69af5ea6bc9a5e43c27d1daf3555527449ea13309e53ae9af053fd0c",
+      "spelling": "lexical",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::e467cabb69af5ea6bc9a5e43c27d1daf3555527449ea13309e53ae9af053fd0c::oewn-lexical__3.01.00..",
+          "pos": "adjective",
+          "sourceDefinition": "of or relating to words",
+          "coreGlossShort": "relating to words or the vocabulary of a language",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in linguistics contexts.",
+          "nuance": "lexical knowledge / borrowing / root.",
+          "naturalCollocations": [
+            {
+              "phrase": "lexical root",
+              "source": "corpus"
+            },
+            {
+              "phrase": "lexical borrowing",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "These two Berber words come from exactly the same lexical root.",
+              "note": "Shows this sense in use: same word origin.",
+              "source": "corpus"
+            },
+            {
+              "text": "Heavy lexical borrowing has obscured the language's true origin.",
+              "note": "Shows this sense in use: borrowed words.",
+              "source": "corpus"
+            },
+            {
+              "text": "Hyponymy, antinomy and synonymy are all lexical terms.",
+              "note": "Shows this sense in use: terms about words.",
+              "source": "corpus"
+            },
+            {
+              "text": "While lexical cohesion is obviously achieved by the selection of vocabulary, the other types of cohesion are considered as grammatical cohesion.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "In the process of grammaticalization, an uninflected lexical word (or content word) is transformed into a grammar word (or function word).",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Words such as \"aselway,\" \"tayri,\" \"adabu,\" and \"anemhal\" are all part of modern Berber. They are not Kabyle and were never derived of Kabyle lexical roots.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "When I come back to the country [who knows if this virus will leave us a respite or attack us again], ask me again to continue my translation into Kabyle of the French text that I already wrote on couscous; and that I titled \"Awer ifuṛ, awer yeṛdem\". No doubt I will use your lexical text wisely so that every Kabyle, woman and man, is proud of it. So, please don't forget!",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "From a lexical point of view, Esperanto appears to be an Indo-European language, but structurally it is an isolating language, like Chinese.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "grammatical",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe kinds of language knowledge.",
+              "distinction": "Lexical relates to words and vocabulary; grammatical relates to sentence structure.",
+              "exampleContrast": {
+                "target": "Her lexical knowledge is huge.",
+                "other": "That sentence has a grammatical error."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Learning thousands of words increases vocabulary knowledge."
+              },
+              "blankFillTest": {
+                "sentence": "Learning 2,000 new words in a year greatly increased her ____ knowledge.",
+                "correctSpelling": "lexical"
+              },
+              "additionalDistractors": [
+                "musical",
+                "physical"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.37,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::e467cabb69af5ea6bc9a5e43c27d1daf3555527449ea13309e53ae9af053fd0c::oewn-lexical__3.01.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.37
+          },
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: relating to words and vocabulary. The dictionary sense is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b11"
+    },
+    {
+      "headwordId": "bc3b32be6bdaf6e513e8660c32cb91ed587f797bdfad5d9976493958a1a93a1b",
+      "spelling": "manuscript",
+      "totalSensesInSource": 5,
+      "coreSenses": [
+        {
+          "senseId": "wn::bc3b32be6bdaf6e513e8660c32cb91ed587f797bdfad5d9976493958a1a93a1b::oewn-manuscript__1.10.00..",
+          "pos": "noun",
+          "sourceDefinition": "the form of a literary work submitted for publication",
+          "coreGlossShort": "the text of a book or article written by the author before it is printed; also an old handwritten document",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Publishing and history.",
+          "nuance": "submit a manuscript; an old / medieval manuscript.",
+          "naturalCollocations": [
+            {
+              "phrase": "old manuscript",
+              "source": "corpus"
+            },
+            {
+              "phrase": "submitted his manuscript",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom was reading an old manuscript.",
+              "note": "reading an old document",
+              "source": "corpus"
+            },
+            {
+              "text": "Can you manage to complete the manuscript by Friday?",
+              "note": "Shows this sense in use: finish by Friday.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom submitted his manuscript in 2013.",
+              "note": "Shows this sense in use: sent to a publisher.",
+              "source": "corpus"
+            },
+            {
+              "text": "Here is the rough draft of the manuscript, but the errors still have to be corrected.",
+              "note": "Shows this sense in use: a draft with errors.",
+              "source": "corpus"
+            },
+            {
+              "text": "Transcribe this manuscript.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The editor asked me to append a glossary to the manuscript.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Dr. Mortimer turned the manuscript to the light, and read in a high, crackling voice the following curious, old-world narrative.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Thank you for submitting your manuscript to AJE.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The signers have not seen the manuscript of the grammar itself and their endorsement as here presented may not be construed as applying to anything but the guiding ideas of the Preface.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Though imperfectly, he finished writing his manuscript.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "review",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are texts about a book.",
+              "distinction": "A manuscript is the book's own text before printing; a review is someone's opinion of the book.",
+              "exampleContrast": {
+                "target": "She sent her manuscript to a publisher.",
+                "other": "The newspaper printed a bad review."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "What an author sends to publishers is the manuscript."
+              },
+              "blankFillTest": {
+                "sentence": "The author sent the ____ of her new novel to three publishers.",
+                "correctSpelling": "manuscript"
+              },
+              "additionalDistractors": [
+                "receipt",
+                "ticket"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 9.99,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::bc3b32be6bdaf6e513e8660c32cb91ed587f797bdfad5d9976493958a1a93a1b::oewn-manuscript__1.10.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 9.99
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: an author's text before publication, and an old handwritten document. The two WordNet senses are close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b11"
+    },
+    {
+      "headwordId": "21f2e9801da467179a87fda94c2bf3241c7553fbb88892d0e5eb8f9e1afcc974",
+      "spelling": "pickup",
+      "totalSensesInSource": 24,
+      "coreSenses": [
+        {
+          "senseId": "wn::21f2e9801da467179a87fda94c2bf3241c7553fbb88892d0e5eb8f9e1afcc974::oewn-pickup__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "a light truck with an open body and low sides and a tailboard",
+          "coreGlossShort": "a small truck with an open back",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Everyday (especially American).",
+          "nuance": "pickup truck; in the back of a pickup.",
+          "naturalCollocations": [
+            {
+              "phrase": "pickup truck",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Sami has a pickup.",
+              "note": "Shows this sense in use: owns one.",
+              "source": "corpus"
+            },
+            {
+              "text": "The pickup truck turned around again.",
+              "note": "Shows this sense in use: turned around.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom said he had a shovel in his pickup truck.",
+              "note": "Shows this sense in use: a shovel inside.",
+              "source": "corpus"
+            },
+            {
+              "text": "My pickup is stuck in the mud.",
+              "note": "Shows this sense in use: stuck in mud.",
+              "source": "corpus"
+            },
+            {
+              "text": "The pickup truck came tearing up perpendicular to the road.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "U.S. automaker General Motors Corporation announced Monday it will build certain 2021 light-duty full-size pickup trucks without a fuel management module due to the global semiconductor chip shortage.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The movers dragged a heavy closet into the pickup truck.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The five-and-a-half-meter-diameter balloon is tethered with a winch cable to an airport pickup truck.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Karl's pickup truck made transporting all that stuff easy.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "taxi",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are vehicles, so they are easy to confuse.",
+              "distinction": "A pickup is a small truck with an open back for carrying things; a taxi carries passengers for money.",
+              "exampleContrast": {
+                "target": "Throw the tools in the pickup.",
+                "other": "Call a taxi."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Tools thrown in the back of a truck go in a pickup."
+              },
+              "blankFillTest": {
+                "sentence": "The farmer threw the tools into the back of his ____ truck and drove to the field.",
+                "correctSpelling": "pickup"
+              },
+              "additionalDistractors": [
+                "bicycle",
+                "ambulance"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.85,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::21f2e9801da467179a87fda94c2bf3241c7553fbb88892d0e5eb8f9e1afcc974::oewn-pickup__1.06.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.85
+          },
+          "tier": "C2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a pickup truck. Other senses (collection, acceleration, record player part, casual date) are left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b11"
+    },
+    {
+      "headwordId": "d23bc5aec4dc0f089ad158f90314d8934ecb85825ec5523e2cfd4ae4e3396375",
+      "spelling": "converge",
+      "totalSensesInSource": 8,
+      "coreSenses": [
+        {
+          "senseId": "wn::d23bc5aec4dc0f089ad158f90314d8934ecb85825ec5523e2cfd4ae4e3396375::oewn-converge__2.30.00..",
+          "pos": "verb",
+          "sourceDefinition": "come together so as to form a single product",
+          "coreGlossShort": "to come together from different directions and meet or become one",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Formal and technical.",
+          "nuance": "converge on / at / into.",
+          "naturalCollocations": [
+            {
+              "phrase": "converge into",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "All the problems we mentioned converge into one main issue.",
+              "note": "problems become one issue",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "separate",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how things move in relation to each other.",
+              "distinction": "Things that converge come together; things that separate move apart.",
+              "exampleContrast": {
+                "target": "The rivers converge here.",
+                "other": "The roads separate after the bridge."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Three rivers forming one river are coming together."
+              },
+              "blankFillTest": {
+                "sentence": "Three rivers ____ near the city, forming one wide river that flows to the sea.",
+                "correctSpelling": "converge"
+              },
+              "additionalDistractors": [
+                "divide",
+                "freeze"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.48,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::d23bc5aec4dc0f089ad158f90314d8934ecb85825ec5523e2cfd4ae4e3396375::oewn-converge__2.30.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.48
+          },
+          "tier": "C2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: come together at one point or into one thing. The mathematics sense (a sequence converges) is technical.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b11"
+    },
+    {
+      "headwordId": "c1cbc69c9ce3fc2c632eb75d33b08cc130c3b64b2b9a6ee476a391dbc9628c2e",
+      "spelling": "compel",
+      "totalSensesInSource": 11,
+      "coreSenses": [
+        {
+          "senseId": "wn::c1cbc69c9ce3fc2c632eb75d33b08cc130c3b64b2b9a6ee476a391dbc9628c2e::oewn-compel__2.41.00..",
+          "pos": "verb",
+          "sourceDefinition": "force somebody to do something",
+          "coreGlossShort": "to force someone to do something, or make something happen by force or law",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in legal and formal contexts.",
+          "nuance": "compel someone to do; feel compelled to; compel disclosure.",
+          "naturalCollocations": [
+            {
+              "phrase": "compel disclosure",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Only a court order could compel disclosure of the confidential agreements between suppliers.",
+              "note": "Shows this sense in use: a court order.",
+              "source": "corpus"
+            },
+            {
+              "text": "We compel all students to fill out this form",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "True stoicism requires separating your emotions from your logical thought processes and recognizing they have no power on their own to compel you to any decision, not denying their existence and burying them.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "provocative Irish tunes which … compel the hearers to dance",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "allow",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe what a rule does to people.",
+              "distinction": "To compel someone is to force them; to allow them is to let them choose to.",
+              "exampleContrast": {
+                "target": "The law compels drivers to wear seat belts.",
+                "other": "The law allows drivers to turn right."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A law that forces companies to publish salaries compels them."
+              },
+              "blankFillTest": {
+                "sentence": "The new law will ____ large companies to publish how much they pay men and women.",
+                "correctSpelling": "compel"
+              },
+              "additionalDistractors": [
+                "invite",
+                "thank"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 29.6,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::c1cbc69c9ce3fc2c632eb75d33b08cc130c3b64b2b9a6ee476a391dbc9628c2e::oewn-compel__2.41.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 29.599
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: force someone to do something, or force something to happen. The two WordNet senses share this idea. Common: compelling (adj.).",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b11"
+    },
+    {
+      "headwordId": "b7e99a6214d5e7aeea2fc7eeb5411483916bf5a1337f55e646b38cb674c6dce6",
+      "spelling": "erode",
+      "totalSensesInSource": 4,
+      "coreSenses": [
+        {
+          "senseId": "wn::b7e99a6214d5e7aeea2fc7eeb5411483916bf5a1337f55e646b38cb674c6dce6::oewn-erode__2.30.01..",
+          "pos": "verb",
+          "sourceDefinition": "become ground down or deteriorate",
+          "coreGlossShort": "to gradually become weaker or be destroyed; to gradually weaken something",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+          "tone": "Used mainly in news and science contexts.",
+          "nuance": "erode confidence / trust / support; cliffs erode.",
+          "naturalCollocations": [
+            {
+              "phrase": "erode public confidence",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Repeated delays could erode public confidence in the government's ability to deliver essential services.",
+              "note": "delays and confidence",
+              "source": "corpus"
+            },
+            {
+              "text": "Capitalism tends to erode the moral foundations on which it was built.",
+              "note": "Shows this sense in use: moral foundations.",
+              "source": "corpus"
+            },
+            {
+              "text": "The head of Human Rights Watch, the New York based rights group, is warning the global rise of populism will likely erode human rights and democratic values globally.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "strengthen",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe an effect on trust or support.",
+              "distinction": "To erode something is to weaken it gradually; to strengthen it is to make it stronger.",
+              "exampleContrast": {
+                "target": "Lies erode trust.",
+                "other": "Honesty strengthens trust."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Scandal after scandal gradually weakens trust."
+              },
+              "blankFillTest": {
+                "sentence": "Scandal after scandal began to ____ voters' trust in the government.",
+                "correctSpelling": "erode"
+              },
+              "additionalDistractors": [
+                "build",
+                "earn"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::b7e99a6214d5e7aeea2fc7eeb5411483916bf5a1337f55e646b38cb674c6dce6::oewn-erode__2.30.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: gradually destroy or weaken (trust, confidence); also wear away rock or soil. The two WordNet senses are close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b11"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "source_dbs_unchanged": {
+    "stage4": true,
+    "stage5a": true
+  },
+  "headword_count": 101715,
+  "decision_row_count": 101715,
+  "matching_rates": {
+    "stage5a_wordnet_only": 43631,
+    "stage5b_wordnet": 43631,
+    "stage5b_kaikki": 83592,
+    "stage5b_union": 83784,
+    "total_headwords": 101715
+  },
+  "pos_and_definition": {
+    "pos_wordnet": 43631,
+    "definition_wordnet": 43631,
+    "definition_kaikki": 83591,
+    "definition_union": 83784
+  },
+  "tag_counts_by_headword": {
+    "고어_폐어": 9409,
+    "고유명사_후보": 1780,
+    "기초_어휘": 2833,
+    "독립_의미가_있는_활용형": 7737,
+    "심화_의미_학습_후보": 2534,
+    "약어": 10,
+    "오탈자_노이즈": 37,
+    "일반_어휘": 79291,
+    "전문_어휘": 17642,
+    "출처간_충돌": 3,
+    "활용형": 552,
+    "희귀_어휘": 1792
+  },
+  "decision_counts": {
+    "exclude_candidate::독립의미_없는_단순_활용형": 551,
+    "exclude_candidate::명백한_오탈자_또는_깨진_문자열": 37,
+    "exclude_candidate::사실상_사용되지_않는_고어_폐어": 485,
+    "exclude_candidate::인명_지명_브랜드_기관명_후보": 1349,
+    "preserve::고유명사와_일반어휘_의미_공존": 428,
+    "preserve::중상급_상급_어휘_또는_확장의미": 76818,
+    "review_required::근거_부족": 20490,
+    "review_required::출처간_충돌": 3,
+    "separate_pool::극도로_전문적인_용어": 1485,
+    "separate_pool::실용적인_약어": 1,
+    "separate_pool::희귀하지만_유효한_단어": 68
+  },
+  "granularity": {
+    "headwords": 101715,
+    "wordnet_sense_rows": 131617,
+    "kaikki_sense_rows_direct": 261445
+  },
+  "policy_comparison": {
+    "A_top1000": {
+      "meets_threshold": 898,
+      "exempted_advanced_sense": 745,
+      "final_excluded": 153
+    },
+    "B_top2000": {
+      "meets_threshold": 1769,
+      "exempted_advanced_sense": 1452,
+      "final_excluded": 317
+    },
+    "C_top3000": {
+      "meets_threshold": 2626,
+      "exempted_advanced_sense": 2051,
+      "final_excluded": 575
+    },
+    "D_ngsl_core": {
+      "meets_threshold": 2833,
+      "exempted_advanced_sense": 2534,
+      "final_excluded": 299
+    }
+  },
+  "representative_not_in_pool": [
+    "Apple",
+    "FYI"
+  ],
+  "boundary_case_count": 500,
+  "source_conflicts": [
+    {
+      "spelling": "Cretaceous",
+      "basis": "WordNet은 일반 의미로 직접 매칭되지만 Kaikki의 해당 철자 항목은 전부 고유명사(pos=name)"
+    },
+    {
+      "spelling": "Chippendale",
+      "basis": "WordNet은 일반 의미로 직접 매칭되지만 Kaikki의 해당 철자 항목은 전부 고유명사(pos=name)"
+    },
+    {
+      "spelling": "Burundi",
+      "basis": "WordNet은 일반 의미로 직접 매칭되지만 Kaikki의 해당 철자 항목은 전부 고유명사(pos=name)"
+    }
+  ]
+}

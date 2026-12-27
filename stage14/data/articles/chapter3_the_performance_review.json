@@ -1,0 +1,166 @@
+{
+  "articleId": "article.chapter3.the_performance_review",
+  "title": "The Performance Review",
+  "unlockChapterIndex": 1,
+  "text": "Maya had never been reticent about her work -- she usually walked into a review ready to defend every line of the report. This time was different.\n\nHer manager opened with what sounded like a compliment: \"Your analysis is thorough, and your spreadsheet work is a nice complement to the design team's numbers.\" Maya waited for the \"but.\" It came quickly. There was a discrepancy, he said, between the Q3 figures she had submitted and the ones finance had on file -- not a huge one, but one nobody could fully explain yet.\n\nMaya was unwilling to accept the implication that she had simply gotten the numbers wrong. \"I can walk you through exactly where each figure came from,\" she said. Her manager's response was oddly ambiguous -- not quite an accusation, not quite reassurance either. He said only that he wanted to \"mitigate any risk before the audit,\" which told her nothing about what he actually believed.\n\nWhat finally seemed to elicit a change in his tone was the folder she pulled out: six months of source documents, timestamped, matching her numbers line for line. Evidence like that was scarce in most reviews, he admitted, and he'd take it to finance himself before anyone assumed the worst.",
+  "mentions": [
+    {
+      "headwordId": "8b75d306fda93557ca87d2aff76c39b503231a8a77b632ceb98c58c44a55b9a7",
+      "spelling": "reticent",
+      "charStart": 20,
+      "charEnd": 28
+    },
+    {
+      "headwordId": "b9e63bbcde8aa153516092de509bdcfddcfdfe64258ec8e26726c54422842622",
+      "spelling": "compliment",
+      "charStart": 192,
+      "charEnd": 202
+    },
+    {
+      "headwordId": "e34cd515546ce1eb4569d3c71db1e2e345288abfab13153315c01d3348bb27ea",
+      "spelling": "complement",
+      "charStart": 268,
+      "charEnd": 278
+    },
+    {
+      "headwordId": "97a7210fdad04c3bba324bca844e2323a9d72e95e89efda9220bf317f2e6f334",
+      "spelling": "discrepancy",
+      "charStart": 366,
+      "charEnd": 377
+    },
+    {
+      "headwordId": "280b8ac55d2dc99a2c786728c2715545dbab8a9e6d0651ec8358a2c60414bb6c",
+      "spelling": "unwilling",
+      "charStart": 531,
+      "charEnd": 540
+    },
+    {
+      "headwordId": "2faed1418d56b08b21a2d29fdac2030e7e87272342c23a144a4d52554c23a182",
+      "spelling": "accept",
+      "charStart": 544,
+      "charEnd": 550
+    },
+    {
+      "headwordId": "951a61449ba2cf661f1efebaf5a71ef838059cb5fec57eaf862e4701a5a60955",
+      "spelling": "ambiguous",
+      "charStart": 718,
+      "charEnd": 727
+    },
+    {
+      "headwordId": "bc20637a795ffcb1a87a4b0e6ad243a7a773d6e2fc2e3fff2a026ad349db4b7f",
+      "spelling": "mitigate",
+      "charStart": 818,
+      "charEnd": 826
+    },
+    {
+      "headwordId": "467e33245c0c94d09ab7d1ea207590d0c4e310cc80b620c719fa4a8ffbe0e874",
+      "spelling": "elicit",
+      "charStart": 935,
+      "charEnd": 941
+    },
+    {
+      "headwordId": "55181b5b37d19b9c7b1aa2f01d6daf581b3449dfdf4218c9cc38ba4a52631a1f",
+      "spelling": "scarce",
+      "charStart": 1098,
+      "charEnd": 1104
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "q1_main_idea",
+      "prompt": "What is this passage mainly about?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Maya defending her work against a vague accusation about mismatched numbers, and ultimately proving her figures were correct with documentation.",
+          "isCorrect": true,
+          "whyWrong": null
+        },
+        {
+          "id": "b",
+          "label": "Maya being fired for submitting incorrect figures.",
+          "isCorrect": false,
+          "whyWrong": "The passage never mentions Maya being fired -- it ends with her manager agreeing to take her evidence to finance, not with any disciplinary action."
+        },
+        {
+          "id": "c",
+          "label": "A finance team openly accusing Maya of fraud.",
+          "isCorrect": false,
+          "whyWrong": "The passage describes the manager's tone as \"oddly ambiguous,\" explicitly not a clear accusation -- no one in the passage directly accuses Maya of fraud."
+        },
+        {
+          "id": "d",
+          "label": "A routine review where no problems came up at all.",
+          "isCorrect": false,
+          "whyWrong": "A real discrepancy in the Q3 figures is central to the passage -- this was not a routine, problem-free review."
+        }
+      ],
+      "explanation": "The passage follows one throughline: a discrepancy is raised, Maya refuses to simply accept blame for it, and she resolves the tension by producing six months of matching source documents."
+    },
+    {
+      "id": "q2_inference",
+      "prompt": "Why does Maya's manager's response stay \"ambiguous\" rather than turning into a clear accusation?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Because he does not yet know whether the discrepancy is Maya's error, finance's error, or something else -- so he frames it as a risk to manage rather than a conclusion he's already reached.",
+          "isCorrect": true,
+          "whyWrong": null
+        },
+        {
+          "id": "b",
+          "label": "Because he already knows Maya is innocent and is just teasing her.",
+          "isCorrect": false,
+          "whyWrong": "The passage gives no indication the manager already believes Maya is innocent -- his tone is described as genuinely unclear, not as a playful act."
+        },
+        {
+          "id": "c",
+          "label": "Because company policy forbids managers from discussing numbers in reviews.",
+          "isCorrect": false,
+          "whyWrong": "No such policy is mentioned anywhere in the passage -- this explanation is invented, not stated or implied by the text."
+        },
+        {
+          "id": "d",
+          "label": "Because he has not read the report at all.",
+          "isCorrect": false,
+          "whyWrong": "The manager opens by specifically praising Maya's analysis and spreadsheet work, which shows he has in fact read and engaged with the report."
+        }
+      ],
+      "explanation": "The passage says he wanted to \"mitigate any risk before the audit\" -- language about managing a risk, not language about having already decided who is at fault, which is exactly why his tone reads as ambiguous rather than accusatory."
+    },
+    {
+      "id": "q3_detail",
+      "prompt": "What finally changes the manager's tone, according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Maya produces six months of timestamped source documents that match her numbers line for line.",
+          "isCorrect": true,
+          "whyWrong": null
+        },
+        {
+          "id": "b",
+          "label": "Maya apologizes for the discrepancy.",
+          "isCorrect": false,
+          "whyWrong": "The passage never shows Maya apologizing -- she instead offers to walk through her figures and then produces documentation, which is the opposite of conceding fault."
+        },
+        {
+          "id": "c",
+          "label": "A colleague from finance joins the meeting to vouch for her.",
+          "isCorrect": false,
+          "whyWrong": "No other colleague appears in the passage at any point -- the entire scene is between Maya and her manager alone."
+        },
+        {
+          "id": "d",
+          "label": "The manager finds the same discrepancy in someone else's report.",
+          "isCorrect": false,
+          "whyWrong": "No other person's report or discrepancy is mentioned anywhere in the passage -- this detail does not appear in the text at all."
+        }
+      ],
+      "explanation": "The passage states this directly: \"What finally seemed to elicit a change in his tone was the folder she pulled out: six months of source documents, timestamped, matching her numbers line for line.\""
+    }
+  ],
+  "authoredAtUtc": "2026-12-19T00:00:00.000Z",
+  "source": "editorial_authored",
+  "lengthCategory": "general"
+}

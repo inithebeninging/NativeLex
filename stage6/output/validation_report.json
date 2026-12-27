@@ -1,0 +1,75 @@
+{
+  "upstream_unchanged": {
+    "stage4": true,
+    "stage5": true,
+    "stage5b": true,
+    "stage5c": true
+  },
+  "traceability": {
+    "sources": 3,
+    "documents": 98,
+    "sentences": 143655,
+    "orphan_documents": 0,
+    "orphan_sentences": 0,
+    "duplicate_sentence_ids": 0
+  },
+  "offset_accuracy_sample_mismatches": 0,
+  "pos_conflicts": 37965,
+  "ne_casefold_candidates": 3182,
+  "duplicate_locations_preserved": 2,
+  "checkpoint_complete": {
+    "processed": 143655,
+    "total": 143655,
+    "complete": true
+  },
+  "integrity_check": "ok",
+  "license_gate": {
+    "public_eligible_sentences": 143049,
+    "total_sentences": 143655,
+    "local_only_sentences": 606
+  },
+  "storage": {
+    "corpus_db_bytes": 1226973184
+  },
+  "index_sizes": {
+    "token_analysis": 1204499,
+    "word_occurrences": 1054847
+  },
+  "core_pool_usage": {
+    "pool": "Core Learning Pool",
+    "total_headwords": 54989,
+    "no_corpus_evidence_yet": 31090,
+    "has_corpus_evidence": 23899,
+    "repeated_in_single_source_only": 5256,
+    "appears_in_multiple_sources": 9075
+  },
+  "unresolved_pool_usage": {
+    "pool": "Unresolved Pool",
+    "total_headwords": 20458,
+    "no_corpus_evidence_yet": 19596,
+    "has_corpus_evidence": 862,
+    "repeated_in_single_source_only": 193,
+    "appears_in_multiple_sources": 117
+  },
+  "core_pos_unit_gap_explained": {
+    "core_total": 54989,
+    "pos_units_recomputed": 46297,
+    "kaikki_only_no_wordnet_pos": 14399
+  },
+  "expression_coverage": {
+    "candidates_total": 225783,
+    "with_occurrence_evidence": 12098,
+    "dependency_patterns": {
+      "adj_noun": 47672,
+      "adv_adj": 8396,
+      "noun_prep": 25080,
+      "verb_dobj": 74419,
+      "verb_particle": 5906,
+      "verb_prep": 46770
+    }
+  },
+  "pilot_50_coverage": {
+    "shortage_count": 16,
+    "total": 50
+  }
+}

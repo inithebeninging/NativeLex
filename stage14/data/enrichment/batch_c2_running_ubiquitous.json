@@ -1,0 +1,722 @@
+{
+  "schemaVersion": "stage14-enrichment-v1",
+  "batchLabel": "pilot50_expansion_batch_c2_7words",
+  "words": [
+    {
+      "headwordId": "79d116a0c160c52732ff18be65ce4681d3bdf027cafd522cd1e076e816304379",
+      "spelling": "running",
+      "totalSensesInSource": 11,
+      "coreSenses": [
+        {
+          "senseId": "wn::79d116a0c160c52732ff18be65ce4681d3bdf027cafd522cd1e076e816304379::oewn-running__5.00.00.continual.00",
+          "pos": "adjective",
+          "sourceDefinition": "continually repeated over a period of time",
+          "coreGlossShort": "ongoing or continuing steadily over a period of time, without stopping",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: a 'running total' or 'running joke' is simply an ongoing thing, with no particular emotional weight attached.",
+          "tone": "Common in both everyday and business/technical writing -- 'running total', 'running commentary', 'running joke'.",
+          "nuance": "This adjective sense (ongoing/continuous) always comes BEFORE a noun (a running total, a running joke) and has nothing to do with the physical act of jogging -- it describes something that CONTINUES or ACCUMULATES over time.",
+          "naturalCollocations": [
+            {
+              "phrase": "running total",
+              "source": "editorial"
+            },
+            {
+              "phrase": "running joke",
+              "source": "editorial"
+            },
+            {
+              "phrase": "running commentary",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The spreadsheet keeps a running total of expenses as you add each receipt.",
+              "note": "shows the business/technical use of running as 'continuously updated', unrelated to jogging",
+              "source": "editorial"
+            },
+            {
+              "text": "It became a running joke in the office that the coffee machine was always broken on Mondays.",
+              "note": "shows the idiomatic chunk 'running joke', meaning a joke repeated and referenced over a long period",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "ongoing",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe something that continues without stopping.",
+              "distinction": "'Ongoing' is a general word for anything still in progress (an ongoing investigation, an ongoing debate), usable before or after the noun it describes in some constructions. 'Running' (in this sense) specifically suits things that ACCUMULATE or get UPDATED over time (a running total, a running tally) and almost always appears directly before the noun.",
+              "exampleContrast": {
+                "target": "The app keeps a running total of your daily calorie intake.",
+                "other": "The investigation into the fraud is still ongoing."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both words correctly describe something continuing over time; the real difference is that 'running' specifically fits things that accumulate/update (a total, a tally) while 'ongoing' is the more general word for anything still in progress, a usage-pattern distinction rather than a hard rule."
+              },
+              "registerChoice": {
+                "scenarioDescription": "Describing a criminal fraud investigation that has not yet concluded, with no sense of an accumulating number or tally involved.",
+                "correctSpelling": "ongoing",
+                "whyCorrect": "'Ongoing' is the standard word for an unfinished process like an investigation; 'running' would sound odd here since nothing is being numerically accumulated or updated the way a running total is."
+              },
+              "additionalDistractors": [
+                "scarce",
+                "stationary"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; the continuous/ongoing adjective sense was chosen as core over the literal 'act of jogging' noun sense per the advanced-sense-first methodology for common words.",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 145.4,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::79d116a0c160c52732ff18be65ce4681d3bdf027cafd522cd1e076e816304379::oewn-run__2.38.11..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 1.31
+          },
+          "level": "C1",
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "running has 11 senses across adjective (of fluids moving, continual, football-related, executed by running, lengthwise, functioning) and noun (the act of jogging, a football play, the state of being in operation, administering something). The literal 'act of jogging/running' noun sense -- the most obvious meaning -- was deliberately excluded as core in favor of the less obvious, more broadly useful 'ongoing/continuous' adjective sense, per the methodology; the football-specific and fluid-related senses were excluded as narrower.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "7da6e567ec3ea4bf1958c1ebcfcb3afb9021fd9e283ef8b64a6eedfa618f379d",
+      "spelling": "sentence",
+      "totalSensesInSource": 4,
+      "coreSenses": [
+        {
+          "senseId": "wn::7da6e567ec3ea4bf1958c1ebcfcb3afb9021fd9e283ef8b64a6eedfa618f379d::oewn-sentence__1.04.00..",
+          "pos": "noun",
+          "sourceDefinition": "(criminal law) a final judgment of guilty in a criminal case and the punishment that is imposed",
+          "coreGlossShort": "the punishment a court formally imposes on someone convicted of a crime",
+          "register": [
+            "official"
+          ],
+          "connotation": "Serious and consequential: a sentence marks a formal, weighty legal outcome, never used casually.",
+          "tone": "Legal/journalistic register -- common in news reporting on court cases ('received a five-year sentence').",
+          "nuance": "This legal noun sense is entirely unrelated in meaning to the far more commonly known grammar sense (a string of words) -- both senses also exist as the verb 'to sentence someone', which always uses this legal meaning, never the grammar one.",
+          "naturalCollocations": [
+            {
+              "phrase": "prison sentence",
+              "source": "corpus"
+            },
+            {
+              "phrase": "life sentence",
+              "source": "corpus"
+            },
+            {
+              "phrase": "serve a sentence",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Jonas got the longest jail sentence possible.",
+              "note": "shows the legal-punishment noun sense, unrelated to grammar",
+              "source": "corpus"
+            },
+            {
+              "text": "I sentence you to ten years.",
+              "note": "shows the related verb form -- a judge formally imposing punishment",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "verdict",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are outcomes of a criminal trial.",
+              "distinction": "A 'verdict' is the jury's or judge's DECISION about guilt or innocence (guilty/not guilty). A 'sentence' is the specific PUNISHMENT imposed after a guilty verdict -- they are two different, sequential stages of a trial, not two words for the same thing.",
+              "exampleContrast": {
+                "target": "After the guilty verdict, the judge handed down a ten-year sentence.",
+                "other": "The jury returned a verdict of not guilty."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Verdict' specifically names the guilt/innocence decision, which is incompatible with a sentence describing a specific NUMBER OF YEARS of punishment -- only 'sentence' correctly names a punishment duration; a verdict is never measured in years."
+              },
+              "blankFillTest": {
+                "sentence": "After the guilty verdict, the judge handed down a ten-year ____.",
+                "correctSpelling": "sentence"
+              },
+              "additionalDistractors": [
+                "discrepancy",
+                "caveat"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; the legal-punishment noun sense was chosen as core specifically because it is the LESS obvious of sentence's two main meanings (the grammar sense being already universally known), per the advanced-sense-first methodology.",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 113.95,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::7da6e567ec3ea4bf1958c1ebcfcb3afb9021fd9e283ef8b64a6eedfa618f379d::oewn-sentence__1.10.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.739
+          },
+          "level": "C1",
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "sentence has 4 senses: the grammar sense ('a string of words satisfying grammatical rules', deliberately excluded as core since already universally known), the chosen criminal-punishment noun sense, 'the period of time a prisoner is imprisoned' (a close near-duplicate of the chosen sense, merged in as the same underlying concept), and the verb form 'pronounce a sentence on somebody in a court of law' (directly related to the chosen noun sense, referenced via the context example rather than as a fully separate entry).",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "efe5a08eebcbbbb9b28cb8ca1800c728c378e1285d87af3b43ea93334f97c08b",
+      "spelling": "spring",
+      "totalSensesInSource": 11,
+      "coreSenses": [
+        {
+          "senseId": "wn::efe5a08eebcbbbb9b28cb8ca1800c728c378e1285d87af3b43ea93334f97c08b::oewn-spring__2.38.01..",
+          "pos": "verb",
+          "sourceDefinition": "move forward by leaps and bounds",
+          "coreGlossShort": "to move suddenly and quickly in one motion, often upward or forward",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Energetic and vivid: springing into action conveys readiness, urgency, and physical immediacy.",
+          "tone": "Common, vivid everyday verb -- 'spring into action', 'spring to one's feet', 'spring a surprise'.",
+          "nuance": "This figurative/physical sense (sudden movement) is entirely unrelated to the far more commonly known 'spring' meaning the SEASON -- confirmed by the real corpus example contrasting spring the season with fall, versus this separate sense describing abrupt motion.",
+          "naturalCollocations": [
+            {
+              "phrase": "spring into action",
+              "source": "editorial"
+            },
+            {
+              "phrase": "spring to one's feet",
+              "source": "editorial"
+            },
+            {
+              "phrase": "spring out",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I spring out of the darkness.",
+              "note": "shows the literal sudden-movement verb sense, unrelated to the season",
+              "source": "corpus"
+            },
+            {
+              "text": "The moment the alarm sounded, the whole team sprang into action.",
+              "note": "shows the common idiomatic chunk 'spring into action', meaning to react suddenly and energetically",
+              "source": "editorial"
+            },
+            {
+              "text": "And thereupon began a mighty combat between George and the dragon; and whenever the dragon came near to George his dog would spring at one of his paws, and when one of the heads reared back to deal with it George's horse would spring to that side, and George's sword would sweep that head away.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "jump",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe a sudden upward or forward motion.",
+              "distinction": "'Jump' is the general, neutral verb for any upward or forward leap, with no particular connotation of surprise or readiness. 'Spring' specifically implies a SUDDEN, often reactive motion -- usually a response to something (a sound, a signal, an opportunity) -- which gives it a more dynamic, reactive feel than the plain physical act of 'jumping'.",
+              "exampleContrast": {
+                "target": "She sprang out of her chair the moment she heard the news.",
+                "other": "The children were jumping on the trampoline for an hour."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both words can describe a sudden upward motion; the real difference is spring's reactive, surprise-triggered connotation versus jump's plain, repeatable physical action with no particular trigger, a connotation distinction rather than a hard incompatibility."
+              },
+              "registerChoice": {
+                "scenarioDescription": "Describing children playing on a trampoline for an extended, repeated, playful period of time with no particular trigger or surprise involved.",
+                "correctSpelling": "jump",
+                "whyCorrect": "'Jump' is the natural word for repeated, playful bouncing with no specific trigger; 'spring' would sound odd for a sustained, repetitive activity since it specifically implies one sudden, reactive motion."
+              },
+              "additionalDistractors": [
+                "bolt",
+                "pound"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; the sudden-movement verb sense was chosen as core over the far more obvious 'season' noun sense per the advanced/figurative-sense-first methodology for common words.",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 190.17,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::efe5a08eebcbbbb9b28cb8ca1800c728c378e1285d87af3b43ea93334f97c08b::oewn-spring__1.28.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 2.348
+          },
+          "level": "C1",
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "spring has 11 senses across noun (the season, a coiled metal device, a natural water source, elasticity, a light upward movement) and verb (move suddenly, develop suddenly, produce unexpectedly, spring back). The 'season' noun sense -- the most obvious, universally known meaning -- was deliberately excluded as core in favor of the sudden-movement verb sense, per the methodology; the coiled-metal-device and water-source noun senses were excluded as narrower, separate concepts covered only implicitly.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "1eef684eb3da83b959fd2c6d832ac5b035301f26cb4ec61e8e1e0b00ff39682c",
+      "spelling": "stationary",
+      "totalSensesInSource": 2,
+      "coreSenses": [
+        {
+          "senseId": "wn::1eef684eb3da83b959fd2c6d832ac5b035301f26cb4ec61e8e1e0b00ff39682c::oewn-stationary__5.00.00.nonmoving.00",
+          "pos": "adjective",
+          "sourceDefinition": "standing still",
+          "coreGlossShort": "not moving; staying in one fixed position",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral and purely descriptive -- no emotional weight, simply a statement of physical (or figurative) non-movement.",
+          "tone": "Common in both everyday and technical/scientific writing (a stationary bike, a stationary weather front, stationary tectonic plates).",
+          "nuance": "Stationary (ending -ary) describes something not MOVING -- a classic spelling-confusable with 'stationery' (ending -ery), which is writing paper and has no meaning connection at all, only a shared pronunciation and near-identical spelling. A simple memory aid: stationAry has A for 'stAys put'; stationEry has E for 'Envelopes/lEtters'.",
+          "naturalCollocations": [
+            {
+              "phrase": "remain stationary",
+              "source": "corpus"
+            },
+            {
+              "phrase": "stationary bike",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The albatross appeared to be stationary in the air.",
+              "note": "shows stationary describing something holding a fixed position, even while airborne",
+              "source": "corpus"
+            },
+            {
+              "text": "Geologists say the earth's tectonic plates are not stationary; they move and collide, creating faultlines.",
+              "note": "shows stationary used in a scientific context, confirming the 'not moving' meaning",
+              "source": "corpus"
+            },
+            {
+              "text": "the car remained stationary with the engine running",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Ziri jumped out of the stationary vehicle and began to flee.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The population remains stationary.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Saray Khumalo, the first black African woman to conquer Mt. Everest, appears to have set a Guinness World Record for the most money raised during an eight-hour stationary cycling fundraiser.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The ball crashed against the crossbar, slammed down and bounced up over stationary and onrushing players alike.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "There was a stationary lorry in the middle of the road.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "stationery",
+              "otherHeadwordId": "fe62aae8240cc41f1ed463d0a596c0aa6aac865d60bcf7c26a7c34cb0ec9f3b1",
+              "sharedMeaning": "None in meaning -- this is a classic near-homophone spelling-confusable pair, not synonyms at all.",
+              "distinction": "'Stationary' (this word, ending -ARY) means not moving. 'Stationery' (ending -ERY) means paper and envelopes for writing letters. They sound identical and are among the most commonly confused spellings in English, but share no meaning whatsoever.",
+              "exampleContrast": {
+                "target": "The car remained stationary at the red light.",
+                "other": "She bought some nice stationery for writing thank-you notes."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Stationery' (writing paper) cannot describe a car's physical position at a traffic light -- only 'stationary' (not moving) correctly fits a sentence about something staying in one place."
+              },
+              "blankFillTest": {
+                "sentence": "The car remained completely ____ at the red light for almost a minute.",
+                "correctSpelling": "stationary"
+              },
+              "additionalDistractors": [
+                "scarce",
+                "ambiguous"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; stationary/stationery cross-linked to the real stationery headword, with both entries carrying the same spelling-confusable discrimination (mirroring the existing compliment/complement pattern in the pilot batch).",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.85,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::1eef684eb3da83b959fd2c6d832ac5b035301f26cb4ec61e8e1e0b00ff39682c::oewn-stationary__5.00.00.nonmoving.00",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.689
+          },
+          "level": "C1",
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "stationary has 2 Wordnet senses that are near-duplicates of each other ('standing still' and 'not capable of being moved'); they were merged into a single core entry since the distinction (temporarily still vs. permanently fixed) rarely matters for a general learner.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "fe62aae8240cc41f1ed463d0a596c0aa6aac865d60bcf7c26a7c34cb0ec9f3b1",
+      "spelling": "stationery",
+      "totalSensesInSource": 1,
+      "coreSenses": [
+        {
+          "senseId": "wn::fe62aae8240cc41f1ed463d0a596c0aa6aac865d60bcf7c26a7c34cb0ec9f3b1::oewn-stationery__1.10.00..",
+          "pos": "noun",
+          "sourceDefinition": "paper cut to an appropriate size for writing letters; usually with matching envelopes",
+          "coreGlossShort": "writing paper and envelopes, especially a matching set used for letters",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral, slightly old-fashioned-genteel: stationery evokes a slightly formal, considered act of letter-writing rather than quick notes.",
+          "tone": "Common in everyday retail and office contexts ('stationery shop', 'office stationery').",
+          "nuance": "Stationery (ending -ERY) means paper/envelopes for writing -- a classic near-homophone spelling-confusable with 'stationary' (ending -ARY, meaning not moving), which shares no meaning connection at all. See the dedicated discrimination in the stationary entry.",
+          "naturalCollocations": [
+            {
+              "phrase": "stationery shop",
+              "source": "corpus"
+            },
+            {
+              "phrase": "buy stationery",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "We buy stationery in bulk.",
+              "note": "shows the plain everyday use of stationery as writing paper/supplies",
+              "source": "corpus"
+            },
+            {
+              "text": "For her birthday, she received a beautiful set of personalized stationery with matching envelopes.",
+              "note": "shows the characteristic 'matching set' framing that distinguishes stationery from loose paper",
+              "source": "editorial"
+            },
+            {
+              "text": "Mr. Tanaka makes a living by running a small stationery shop near the station.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Notebooks are on offer this week in the stationery shop.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "There's a special offer on notebooks in the stationery shop this week.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I buy stationery in bulk.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "But there were not enough personnel, stationery or cameras to cope with the hastily arranged conference.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I made copies of that book here in the stationery store.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I'm looking for a stationery store to buy some ballpoint pens.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "What stationery isn't worth buying?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "stationary",
+              "otherHeadwordId": "1eef684eb3da83b959fd2c6d832ac5b035301f26cb4ec61e8e1e0b00ff39682c",
+              "sharedMeaning": "None in meaning -- this is the same classic near-homophone spelling-confusable pair, viewed from stationery's side.",
+              "distinction": "'Stationery' (this word, ending -ERY) means paper and envelopes for writing letters. 'Stationary' (ending -ARY) means not moving. They sound identical and are frequently confused in spelling, but share no meaning.",
+              "exampleContrast": {
+                "target": "She bought some nice stationery for writing thank-you notes.",
+                "other": "The car remained stationary at the red light."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Stationary' (not moving) cannot describe something you 'buy' for 'writing thank-you notes' -- only 'stationery' (writing paper) fits a sentence about purchasing supplies for letter-writing."
+              },
+              "blankFillTest": {
+                "sentence": "She bought some beautiful ____ for writing her thank-you notes.",
+                "correctSpelling": "stationery"
+              },
+              "additionalDistractors": [
+                "discrepancy",
+                "caveat"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; mirrors the stationary entry's discrimination from the other direction, same pattern as the existing compliment/complement pair.",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.74,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::fe62aae8240cc41f1ed463d0a596c0aa6aac865d60bcf7c26a7c34cb0ec9f3b1::oewn-stationery__1.10.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.74
+          },
+          "level": "C1",
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "stationery has only 1 Wordnet sense -- no exclusion was needed.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "3eb9810d90d9957321787ba381c23730abce62667d462bd8f2ce8917d6dbea63",
+      "spelling": "table",
+      "totalSensesInSource": 8,
+      "coreSenses": [
+        {
+          "senseId": "wn::3eb9810d90d9957321787ba381c23730abce62667d462bd8f2ce8917d6dbea63::oewn-table__2.42.00..",
+          "pos": "verb",
+          "sourceDefinition": "hold back to a later time",
+          "coreGlossShort": "to postpone discussion or a decision on something, usually formally (in a meeting or legislative session)",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral-to-procedural: tabling something is a routine administrative action, not a judgment on its merit.",
+          "tone": "Formal/business/legislative register -- common in meeting minutes and parliamentary procedure.",
+          "nuance": "WARNING for learners: this verb sense is a genuine American/British English split. In American English, 'to table a motion' means to POSTPONE it (set it aside for later). In British English, 'to table a motion' means the OPPOSITE -- to formally PROPOSE it for immediate discussion. Always check context/dialect.",
+          "naturalCollocations": [
+            {
+              "phrase": "table the motion",
+              "source": "editorial"
+            },
+            {
+              "phrase": "table a proposal",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Given the late hour, the committee voted to table the budget discussion until next week.",
+              "note": "shows the American-English 'postpone' meaning clearly, with 'until next week' confirming the delay",
+              "source": "editorial"
+            },
+            {
+              "text": "The minister tabled the bill for debate on Thursday.",
+              "note": "shows the contrasting British-English meaning -- here 'tabled' means formally put forward for discussion, not postponed",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "postpone",
+              "otherHeadwordId": null,
+              "sharedMeaning": "In American English, both mean to delay something to a later time.",
+              "distinction": "'Postpone' is the plain, unambiguous word for delaying something, usable in any English dialect without confusion. 'Table' (as a verb meaning 'postpone') is specifically American-English committee/meeting jargon, and dangerously means the near-OPPOSITE in British English -- 'postpone' has no such dialect trap.",
+              "exampleContrast": {
+                "target": "The board decided to postpone the vote until all members could attend.",
+                "other": "Given the late hour, the American committee voted to table the discussion until next week."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both words can mean 'delay' in American usage; the real difference is that 'postpone' is dialect-safe and universally clear while 'table' is register-specific committee jargon that risks being misread by British-English readers, a register/dialect-safety distinction rather than a hard grammatical rule."
+              },
+              "registerChoice": {
+                "scenarioDescription": "Writing meeting minutes intended to be read clearly by both American and British colleagues, where the delay must not be misread as the opposite meaning.",
+                "correctSpelling": "postpone",
+                "whyCorrect": "'Postpone' is unambiguous across English dialects; 'table' risks being read backwards by British-English readers, who use it to mean 'propose for discussion now', the opposite of the intended delay."
+              },
+              "additionalDistractors": [
+                "mitigate",
+                "qualify"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; the procedural 'postpone' verb sense was chosen as core over the obvious furniture noun sense per the advanced/figurative-sense methodology, specifically because its genuine US/UK meaning split is a real, high-value trap for learners.",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "average",
+            "corpusPerMillion": 287.85,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::3eb9810d90d9957321787ba381c23730abce62667d462bd8f2ce8917d6dbea63::oewn-table__1.06.02..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.519
+          },
+          "level": "C1",
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "table has 8 senses across noun (furniture, a data grid, a company of diners, food in general, tableland) and verb (postpone, arrange in tabular form). The furniture noun sense -- the most obvious meaning -- was deliberately excluded as core in favor of the less obvious, genuinely tricky 'postpone' verb sense per the methodology; the data-grid noun sense and the 'arrange in tabular form' verb sense are related to each other and were treated as background context rather than a fully separate entry in this pass.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "e9fa2ddd033fcbd981b2d8fa6e77f66ee897b91cc78b10fbaa75f18089573fd6",
+      "spelling": "ubiquitous",
+      "totalSensesInSource": 1,
+      "coreSenses": [
+        {
+          "senseId": "wn::e9fa2ddd033fcbd981b2d8fa6e77f66ee897b91cc78b10fbaa75f18089573fd6::oewn-ubiquitous__5.00.00.present.02",
+          "pos": "adjective",
+          "sourceDefinition": "being present everywhere at once",
+          "coreGlossShort": "seeming to be present or appear everywhere; extremely widespread",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral-to-slightly-critical: ubiquitous often carries a hint of 'everywhere, maybe too much so' (ubiquitous ads, ubiquitous phones), though it can also be purely descriptive.",
+          "tone": "Formal/journalistic/academic register -- common in writing about technology, culture, and media saturation.",
+          "nuance": "Ubiquitous is a strong, absolute-sounding word -- it describes something so widespread it feels like it is EVERYWHERE at once, not merely 'very common'. It is usually applied to things that have become unavoidable in modern life.",
+          "naturalCollocations": [
+            {
+              "phrase": "ubiquitous in",
+              "source": "corpus"
+            },
+            {
+              "phrase": "be ubiquitous",
+              "source": "corpus"
+            },
+            {
+              "phrase": "ubiquitous presence",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Cellphones are now ubiquitous.",
+              "note": "shows the plain predicate-adjective use, describing near-universal presence",
+              "source": "corpus"
+            },
+            {
+              "text": "Surveillance cameras have become so ubiquitous in large cities that most people stop noticing them.",
+              "note": "shows the characteristic 'so common it's unnoticed' framing",
+              "source": "editorial"
+            },
+            {
+              "text": "The fridge was covered in the kid's artwork, an entire gallery of crayons, kraft paper and ubiquitous glitter.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "In Animism, there is credence in ubiquitous spirit entities pervading the totality of Nature.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Sparrows are ubiquitous in the Netherlands.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Help wanted signs are ubiquitous in storefronts across the city.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "In the shantytowns of Africa and India, many people have smartphones. Advanced technology is ubiquitous.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I only believe in Love — ubiquitous manifestation of Divinity; supreme law governing the atoms and galaxies; sublime mystery that generates and maintains the eternal miracle of life.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Sodium is an ubiquitous element.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "My tendency is to characterize much of this universe as a very vast desert with rare biology. Meanwhile, my friend Bratislav \"Brian\" Tepsa opines that forms of biology are ubiquitous throughout this universe. I remain receptive.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "common",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe something that occurs frequently or widely.",
+              "distinction": "'Common' is the plain, general word for anything frequent or ordinary, including things that are common but still have plenty of exceptions. 'Ubiquitous' is a much stronger, near-absolute claim -- it implies something is present almost EVERYWHERE, with few or no exceptions, and would be an overstatement applied to something merely 'common'.",
+              "exampleContrast": {
+                "target": "Smartphone cameras have become so ubiquitous that film cameras feel like relics.",
+                "other": "Rain is common in this region during autumn."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both words describe something frequent; the real difference is ubiquitous's much stronger, near-absolute 'everywhere' claim versus common's plain, moderate frequency claim, a matter of degree/register rather than a hard incompatibility."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A weather report noting that rain happens often during autumn in this region, without claiming it occurs literally everywhere or constantly.",
+                "correctSpelling": "common",
+                "whyCorrect": "'Common' is the appropriately moderate word for a frequent-but-not-constant weather pattern; 'ubiquitous' would overstate the claim, suggesting rain is present everywhere at once rather than just frequent."
+              },
+              "additionalDistractors": [
+                "scarce",
+                "pernicious"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; this word has only one sense in the bundle.",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.37,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::e9fa2ddd033fcbd981b2d8fa6e77f66ee897b91cc78b10fbaa75f18089573fd6::oewn-ubiquitous__5.00.00.present.02",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.37
+          },
+          "level": "C2",
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "ubiquitous has only 1 Wordnet sense -- no exclusion was needed.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    }
+  ]
+}

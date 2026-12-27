@@ -1,0 +1,3395 @@
+{
+  "schemaVersion": "stage14-enrichment-v1",
+  "batchLabel": "core220_extension_b08",
+  "words": [
+    {
+      "headwordId": "2d4211a0f2e96a71e3986ba7b43f3cfd03648d2826cd4ef49e7487a1d139ddfc",
+      "spelling": "obsolete",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::2d4211a0f2e96a71e3986ba7b43f3cfd03648d2826cd4ef49e7487a1d139ddfc::oewn-obsolete__5.00.01.noncurrent.00",
+          "pos": "adjective",
+          "sourceDefinition": "no longer in use",
+          "coreGlossShort": "no longer used because something newer exists",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Mildly negative; it presents the situation or person in an unfavourable light.",
+          "tone": "Formal and technology language.",
+          "nuance": "Obsolete technology / words / books; 'become obsolete'.",
+          "naturalCollocations": [
+            {
+              "phrase": "obsolete books",
+              "source": "corpus"
+            },
+            {
+              "phrase": "become obsolete",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "At school, he had to learn out of obsolete books.",
+              "note": "learning from obsolete books",
+              "source": "corpus"
+            },
+            {
+              "text": "For all practical purposes, that word is obsolete.",
+              "note": "a word that is obsolete",
+              "source": "corpus"
+            },
+            {
+              "text": "Television is obsolete as a medium in any case.",
+              "note": "television called obsolete",
+              "source": "corpus"
+            },
+            {
+              "text": "This use is obsolete.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "You're an obsolete species and destined as soon as possible to extinction.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "As worms and insects do not become obsolete in the ecology, with ascending Artificial Intelligence, maybe humans will not become obsolete in the ecology.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "If the provided plug does not fit into your outlet, consult an electrician for replacement of the obsolete outlet.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "This sentence is obsolete.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I call upon the scientific community in our country, those who gave us nuclear weapons, to turn their great talents now to the cause of mankind and world peace: to give us the means of rendering these nuclear weapons impotent and obsolete.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "He pungently derided attempts made, by pseudoscientists of the obsolete school, to popularize among mistaken but serious secularists the science of yesterday and the destructive criticism of the day before that.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "modern",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how up to date something is.",
+              "distinction": "Modern means new and current; obsolete means no longer used.",
+              "exampleContrast": {
+                "target": "Fax machines are almost obsolete.",
+                "other": "The office has modern equipment."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Something nobody uses any more is out of date, which contradicts 'modern'."
+              },
+              "blankFillTest": {
+                "sentence": "Smartphones have made many older devices ____; nobody uses them any more.",
+                "correctSpelling": "obsolete"
+              },
+              "additionalDistractors": [
+                "obedient",
+                "oval"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.48,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::2d4211a0f2e96a71e3986ba7b43f3cfd03648d2826cd4ef49e7487a1d139ddfc::oewn-obsolete__5.00.01.noncurrent.00",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.48
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "obsolete's two senses (no longer used / outdated) are kept as one.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "fdf0e4b0caf2211e47351f4eb08c224d80b0be936e5968cf0c3cf9a29eef5225",
+      "spelling": "ominous",
+      "totalSensesInSource": 4,
+      "coreSenses": [
+        {
+          "senseId": "wn::fdf0e4b0caf2211e47351f4eb08c224d80b0be936e5968cf0c3cf9a29eef5225::oewn-ominous__5.00.00.alarming.00",
+          "pos": "adjective",
+          "sourceDefinition": "threatening or foreshadowing evil or tragic developments",
+          "coreGlossShort": "suggesting that something bad is going to happen",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Negative, threatening.",
+          "tone": "Literary and descriptive.",
+          "nuance": "An ominous silence / sound / sign; often with weather or quiet before danger.",
+          "naturalCollocations": [
+            {
+              "phrase": "an ominous silence",
+              "source": "corpus"
+            },
+            {
+              "phrase": "an ominous rumble",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "There was an ominous silence.",
+              "note": "Shows this sense in context: an ominous silence",
+              "source": "corpus"
+            },
+            {
+              "text": "From somewhere in the distance came an ominous rumble.",
+              "note": "an ominous rumble in the distance",
+              "source": "corpus"
+            },
+            {
+              "text": "Somehow the silent snow, the waning traffic, the oncoming twilight, combined into a sense of ominous portent.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The sister of North Korean leader Kim Jong Un has issued an ominous military threat toward South Korea, vowing unspecified retaliation over South Korean activists who have floated anti-Pyongyang leaflets into the North.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The second film, The Two Towers, conjures a more ominous, atmospheric mood, with its chases and battles with the evil beings known as Orcs.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "After the doctor's ominous statement, it was clear that he had some gloomy news for the patient.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "They all interpreted the presence of that owl as an ominous premonition.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "It was on this ominous spot that Lucy Ashton first drew breath after her long and almost deadly swoon.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "It's a very ominous sign.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "All agreed that the spot was fatal to the Ravenswood family; and that to drink of the waters of the well, or even approach its brink, was ominous to a descendant of that house.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "cheerful",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe the mood something creates.",
+              "distinction": "Cheerful means happy and bright; ominous means threatening.",
+              "exampleContrast": {
+                "target": "Dark, ominous clouds gathered.",
+                "other": "The room was bright and cheerful."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Black clouds before a storm feel threatening, which contradicts 'cheerful'."
+              },
+              "blankFillTest": {
+                "sentence": "Black, ____ clouds gathered over the hills just before the storm.",
+                "correctSpelling": "ominous"
+              },
+              "additionalDistractors": [
+                "oily",
+                "honest"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 8.51,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::fdf0e4b0caf2211e47351f4eb08c224d80b0be936e5968cf0c3cf9a29eef5225::oewn-ominous__5.00.00.alarming.00",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 7.969
+          },
+          "tier": "C2_1"
+        }
+      ],
+      "excludedSenseRationale": "ominous's two close senses are kept as one.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "b9df817ebf4d3fbe0f02dec6b895dbdb58e7cca8ec2f78b62dfda1e12b79653f",
+      "spelling": "plausible",
+      "totalSensesInSource": 5,
+      "coreSenses": [
+        {
+          "senseId": "wn::b9df817ebf4d3fbe0f02dec6b895dbdb58e7cca8ec2f78b62dfda1e12b79653f::oewn-plausible__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "apparently reasonable and credible, and therefore convincing",
+          "coreGlossShort": "seeming reasonable and likely to be true",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral to positive.",
+          "tone": "Formal and everyday.",
+          "nuance": "A plausible explanation / excuse / proposal; implausible is the opposite.",
+          "naturalCollocations": [
+            {
+              "phrase": "a more plausible proposal",
+              "source": "corpus"
+            },
+            {
+              "phrase": "isn't plausible",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "A more plausible proposal is the one Leech presented in conjunction with Emmet's theory.",
+              "note": "a more plausible proposal",
+              "source": "corpus"
+            },
+            {
+              "text": "That isn't plausible.",
+              "note": "'That isn't plausible.'",
+              "source": "corpus"
+            },
+            {
+              "text": "That's not plausible.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I still think that's the most plausible reason.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Very simple was my explanation, and plausible enough—as most wrong theories are!",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "My explanation may be absolutely wrong. I still think it is the most plausible one.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I find it plausible.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "What is plausible?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "It's a plausible story.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The trick is to maintain plausible deniability.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "absurd",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how believable an idea is.",
+              "distinction": "Absurd means ridiculous and clearly impossible; plausible means seeming reasonable.",
+              "exampleContrast": {
+                "target": "Her excuse sounded plausible.",
+                "other": "The idea is absurd."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "An explanation the police accepted as reasonable contradicts 'absurd'."
+              },
+              "blankFillTest": {
+                "sentence": "His explanation was ____, so the police believed him and let him go.",
+                "correctSpelling": "plausible"
+              },
+              "additionalDistractors": [
+                "purple",
+                "playful"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 4.44,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::b9df817ebf4d3fbe0f02dec6b895dbdb58e7cca8ec2f78b62dfda1e12b79653f::oewn-plausible__3.00.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 4.44
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "plausible's second sense (presenting misleading arguments) is rare; kept is 'seeming reasonable and believable'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "f29cecc61b360f3687d890a3c43577d4ced111380f945e09d7e30c679498bff5",
+      "spelling": "pragmatic",
+      "totalSensesInSource": 11,
+      "coreSenses": [
+        {
+          "senseId": "wn::f29cecc61b360f3687d890a3c43577d4ced111380f945e09d7e30c679498bff5::oewn-pragmatic__5.00.00.practical.00",
+          "pos": "adjective",
+          "sourceDefinition": "concerned with practical matters",
+          "coreGlossShort": "dealing with problems in a practical, realistic way",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Positive or neutral.",
+          "tone": "Formal, business and political.",
+          "nuance": "A pragmatic approach / decision / person; similar to 'practical', more formal.",
+          "naturalCollocations": [
+            {
+              "phrase": "a pragmatic approach",
+              "source": "corpus"
+            },
+            {
+              "phrase": "on the pragmatic level",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "a matter-of-fact (or pragmatic) approach to the problem",
+              "note": "a matter-of-fact or pragmatic approach",
+              "source": "corpus"
+            },
+            {
+              "text": "I'm pragmatic.",
+              "note": "Shows this sense in context: 'I'm pragmatic.'",
+              "source": "corpus"
+            },
+            {
+              "text": "I agree on an emotional level, but on the pragmatic level I disagree.",
+              "note": "agreeing emotionally but not pragmatically",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "idealistic",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how someone approaches decisions.",
+              "distinction": "Idealistic means guided by perfect ideals; pragmatic means guided by what works in practice.",
+              "exampleContrast": {
+                "target": "She took a pragmatic approach to the budget.",
+                "other": "He's too idealistic about politics."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Choosing the plan that works 'even if not perfect' is practical, which contradicts 'idealistic'."
+              },
+              "blankFillTest": {
+                "sentence": "Instead of waiting for a perfect plan, she took a ____ approach and chose what would work now.",
+                "correctSpelling": "pragmatic"
+              },
+              "additionalDistractors": [
+                "poetic",
+                "plastic"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 19.61,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::f29cecc61b360f3687d890a3c43577d4ced111380f945e09d7e30c679498bff5::oewn-pragmatic__5.00.00.practical.00",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 14.006
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "pragmatic's philosophy and legal-decree senses are technical; kept is 'dealing with things in a practical, sensible way'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "3eeb3ce018e809c69bb003c2d53dd3d6894e8fc5edfa1f3c06aa326a02f4657c",
+      "spelling": "precarious",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::3eeb3ce018e809c69bb003c2d53dd3d6894e8fc5edfa1f3c06aa326a02f4657c::oewn-precarious__5.00.00.insecure.02",
+          "pos": "adjective",
+          "sourceDefinition": "not secure; beset with difficulties",
+          "coreGlossShort": "not safe or stable; likely to fall or get worse",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Negative, worrying; it presents the situation or person in an unfavourable light.",
+          "tone": "Formal and news language.",
+          "nuance": "A precarious position / job / balance; stronger than 'unstable'.",
+          "naturalCollocations": [
+            {
+              "phrase": "precarious life",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a precarious position",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "the precarious life of an undersea diver",
+              "note": "the precarious life of a diver",
+              "source": "corpus"
+            },
+            {
+              "text": "Once, these precarious dinghies were a rare sight in the Canary Islands.",
+              "note": "Shows this sense in context: precarious dinghies",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "secure",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how safe a situation is.",
+              "distinction": "Secure means safe and stable; precarious means dangerously unstable.",
+              "exampleContrast": {
+                "target": "The ladder looked precarious.",
+                "other": "She has a secure job."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A vase balanced on the edge that could fall any moment is unstable, which contradicts 'secure'."
+              },
+              "blankFillTest": {
+                "sentence": "The vase was balanced in a ____ position on the very edge of the shelf.",
+                "correctSpelling": "precarious"
+              },
+              "additionalDistractors": [
+                "previous",
+                "pleasant"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.22,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::3eeb3ce018e809c69bb003c2d53dd3d6894e8fc5edfa1f3c06aa326a02f4657c::oewn-precarious__5.00.00.uneasy.00",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.117
+          },
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "precarious's three close senses are kept as one.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "8bf07a9f15a076772c2dc321990ac0ca49fff539bd7dd0c1a2aaeb902a7eb669",
+      "spelling": "preliminary",
+      "totalSensesInSource": 7,
+      "coreSenses": [
+        {
+          "senseId": "wn::8bf07a9f15a076772c2dc321990ac0ca49fff539bd7dd0c1a2aaeb902a7eb669::oewn-preliminary__5.00.00.exploratory.00",
+          "pos": "adjective",
+          "sourceDefinition": "denoting an action or event preceding or in preparation for something more important",
+          "coreGlossShort": "coming before the main part, as a first step",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Formal, scientific and news language.",
+          "nuance": "Preliminary results / tests / talks are early and not final.",
+          "naturalCollocations": [
+            {
+              "phrase": "preliminary results",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a necessary preliminary",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "training is a necessary preliminary to employment",
+              "note": "training as a necessary preliminary to employment",
+              "source": "corpus"
+            },
+            {
+              "text": "Preliminary results suggest the new drug is safe.",
+              "note": "the 'early, not final' sense in research",
+              "source": "editorial"
+            },
+            {
+              "text": "On a global scale, there is more corruption in the construction trade than in the arms or energy sectors, and Transparency International has found that corruption can be found in every phase of construction—from the preliminary planning stage, to the awarding of contracts, to the employment of subcontractors, to the operation and maintenance of projects.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Europe’s indices soared on news from U.S.-based drug maker Moderna that its experimental coronavirus vaccine is more than 90% effective, based on preliminary data from its late-stage clinical trial.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Preliminary planning has begun, though a construction date is yet to be announced.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Before we begin, a number of preliminary remarks are in order.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom is already aware of the problem and has introduced preliminary countermeasures.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Officials say these preliminary suppositions are based upon forensic and circumstantial evidence, as well as intelligence analysis.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "There is still one preliminary topic on which I feel that it is desirable to touch before proceeding to give an account of my experiments, and this has reference to the vivisection which many of these experiments have entailed.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "He was first subjected to a preliminary test with the new electronic breathalyzer before he was sent for a laboratory test.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "final",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe a stage in a process.",
+              "distinction": "Final means at the end; preliminary means at the beginning, before the main part.",
+              "exampleContrast": {
+                "target": "These are only preliminary results.",
+                "other": "The final results come out in May."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Results 'before the full study is finished' are early, which contradicts 'final'."
+              },
+              "blankFillTest": {
+                "sentence": "These are only ____ results; the full study will finish next year.",
+                "correctSpelling": "preliminary"
+              },
+              "additionalDistractors": [
+                "purple",
+                "polite"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 7.77,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::8bf07a9f15a076772c2dc321990ac0ca49fff539bd7dd0c1a2aaeb902a7eb669::oewn-preliminary__5.00.00.exploratory.00",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 7.77
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "preliminary's noun senses (a minor match, an introduction) are kept in the nuance; the main sense kept is the adjective 'coming before the main part'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "ffca8896b62b0eb20174b430bef523fd2bbf5ccfaf880be6a880f04950447f16",
+      "spelling": "prevalent",
+      "totalSensesInSource": 4,
+      "coreSenses": [
+        {
+          "senseId": "wn::ffca8896b62b0eb20174b430bef523fd2bbf5ccfaf880be6a880f04950447f16::oewn-prevalent__5.00.00.frequent.00",
+          "pos": "adjective",
+          "sourceDefinition": "most frequent or common",
+          "coreGlossShort": "common or widespread in a place or time",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Formal, medical and academic.",
+          "nuance": "A prevalent disease / type / belief; 'more prevalent among' a group.",
+          "naturalCollocations": [
+            {
+              "phrase": "the most prevalent",
+              "source": "corpus"
+            },
+            {
+              "phrase": "still prevalent",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Plastic is the most prevalent type of marine debris.",
+              "note": "plastic as the most prevalent marine debris",
+              "source": "corpus"
+            },
+            {
+              "text": "The disease is still prevalent.",
+              "note": "a disease still prevalent",
+              "source": "corpus"
+            },
+            {
+              "text": "The problem is prevalent.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Dry weather with tropical temperatures is prevalent.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Spending time in nature is one of the best ways to improve your mood, especially if you’re living in the city, where stress is prevalent.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "This issue was much more prevalent back then.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "This was a very prevalent issue at the time.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "In contrast to the scorching hells prevalent in religions around the world, there are Buddhist texts that mention ice-covered hells and purgatories.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The patriarchal system has always been more prevalent.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Economic mismanagement is prevalent.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "rare",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how common something is.",
+              "distinction": "Rare means seldom found; prevalent means very common.",
+              "exampleContrast": {
+                "target": "Flu is prevalent in winter.",
+                "other": "This bird is very rare."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A disease that affects 'millions of people' is widespread, which contradicts 'rare'."
+              },
+              "blankFillTest": {
+                "sentence": "Malaria is still ____ in some regions, affecting millions of people each year.",
+                "correctSpelling": "prevalent"
+              },
+              "additionalDistractors": [
+                "polite",
+                "punctual"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.59,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::ffca8896b62b0eb20174b430bef523fd2bbf5ccfaf880be6a880f04950447f16::oewn-prevalent__5.00.00.frequent.00",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.59
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "prevalent has one WordNet sense, kept.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "fc486bba0c46d36cbbc58f02c767c08e0bc1c0348dfc6f6aca66d841ad30486c",
+      "spelling": "profound",
+      "totalSensesInSource": 15,
+      "coreSenses": [
+        {
+          "senseId": "wn::fc486bba0c46d36cbbc58f02c767c08e0bc1c0348dfc6f6aca66d841ad30486c::oewn-profound__5.00.00.significant.00",
+          "pos": "adjective",
+          "sourceDefinition": "far-reaching and thoroughgoing in effect especially on the nature of something",
+          "coreGlossShort": "very great or intense in effect",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral, serious; the word itself carries no strong positive or negative feeling.",
+          "tone": "Formal and academic.",
+          "nuance": "A profound effect / change / impact; 'profound insights' means deep understanding.",
+          "naturalCollocations": [
+            {
+              "phrase": "a profound effect",
+              "source": "corpus"
+            },
+            {
+              "phrase": "profound changes",
+              "source": "corpus"
+            },
+            {
+              "phrase": "profound insights",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "William's actions had a profound effect on the outcome of the project.",
+              "note": "actions having a profound effect",
+              "source": "corpus"
+            },
+            {
+              "text": "The global temperature then increased about five degrees Celsius, causing profound changes in the planet’s ecology, including mass extinctions.",
+              "note": "profound changes in ecology",
+              "source": "corpus"
+            },
+            {
+              "text": "The exhibition offers profound insights into ancient civilization.",
+              "note": "profound insights into an ancient civilization",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "minor",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe the size of an effect.",
+              "distinction": "Minor means small and unimportant; profound means very great.",
+              "exampleContrast": {
+                "target": "The war had a profound effect on her.",
+                "other": "It was a minor problem."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "An event that 'changed her whole life' had a very great effect, which contradicts 'minor'."
+              },
+              "blankFillTest": {
+                "sentence": "Her mother's death had a ____ effect on her and changed her whole life.",
+                "correctSpelling": "profound"
+              },
+              "additionalDistractors": [
+                "purple",
+                "punctual"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 14.06,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::fc486bba0c46d36cbbc58f02c767c08e0bc1c0348dfc6f6aca66d841ad30486c::oewn-profound__3.00.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.312
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "profound has six senses (deep sleep, great depth, coming from within); kept are 'very great in effect' and 'showing deep understanding', treated as one 'far-reaching' sense plus nuance.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "c863ba08c9450e6e9a3ddebe41f029a24a20aa5da758a155419458100bfb6b33",
+      "spelling": "prolific",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::c863ba08c9450e6e9a3ddebe41f029a24a20aa5da758a155419458100bfb6b33::oewn-prolific__5.00.00.productive.00",
+          "pos": "adjective",
+          "sourceDefinition": "intellectually productive",
+          "coreGlossShort": "producing a lot of work, especially books, art or music",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Positive; it presents the person or thing in a favourable light.",
+          "tone": "Formal and journalistic.",
+          "nuance": "A prolific writer / author / composer produces many works.",
+          "naturalCollocations": [
+            {
+              "phrase": "a prolific reader",
+              "source": "corpus"
+            },
+            {
+              "phrase": "prolific writer",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom is a prolific reader.",
+              "note": "Shows this sense in context: a prolific reader",
+              "source": "corpus"
+            },
+            {
+              "text": "he was a prolific submitter of proposals",
+              "note": "a prolific submitter of proposals",
+              "source": "corpus"
+            },
+            {
+              "text": "Agatha Christie was a prolific writer who published over sixty novels.",
+              "note": "the classic 'many works' use",
+              "source": "editorial"
+            },
+            {
+              "text": "Tom is a prolific fiction writer.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom is a prolific writer.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Dickens was a very prolific writer.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The prolific author wrote over 30 books and had more than a million followers on Facebook, according to her website.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Ronaldo is a prolific goal scorer and it’s almost guaranteed that he will score a goal in every match.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Kamlesh's prolific drug abuse was finally starting to take its toll on his health.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "He's prolific.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "lazy",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how much someone produces.",
+              "distinction": "Lazy means unwilling to work; prolific means producing a great deal.",
+              "exampleContrast": {
+                "target": "He is a prolific composer.",
+                "other": "He is too lazy to write."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Someone who wrote more than sixty novels produced a lot, which contradicts 'lazy'."
+              },
+              "blankFillTest": {
+                "sentence": "She was a ____ author who wrote more than sixty novels in her lifetime.",
+                "correctSpelling": "prolific"
+              },
+              "additionalDistractors": [
+                "previous",
+                "polite"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.37,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::c863ba08c9450e6e9a3ddebe41f029a24a20aa5da758a155419458100bfb6b33::oewn-prolific__5.00.00.productive.00",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.37
+          },
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "prolific's two senses (productive / bearing many offspring) are kept as one.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "f4f91e0cf4662dc13121be5447cc43b70525f5c3d28f9a2b19bc12a21b380800",
+      "spelling": "prudent",
+      "totalSensesInSource": 4,
+      "coreSenses": [
+        {
+          "senseId": "wn::f4f91e0cf4662dc13121be5447cc43b70525f5c3d28f9a2b19bc12a21b380800::oewn-prudent__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "careful and sensible; marked by sound judgment",
+          "coreGlossShort": "sensible and careful, avoiding unnecessary risks",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Positive; it presents the person or thing in a favourable light.",
+          "tone": "Formal, financial and advice language.",
+          "nuance": "It would be prudent to...; a prudent decision / investor.",
+          "naturalCollocations": [
+            {
+              "phrase": "a prudent and sensible person",
+              "source": "corpus"
+            },
+            {
+              "phrase": "more prudent",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Everyone considers Tom to be a prudent and sensible person.",
+              "note": "a prudent and sensible person",
+              "source": "corpus"
+            },
+            {
+              "text": "more prudent to hide than to fight",
+              "note": "'more prudent to hide than to fight'",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom wasn't very prudent.",
+              "note": "not being very prudent",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom knew that I'd be prudent.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "This is what I call \"prudent foresight\".",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Gradlon was a prudent prince, and defended his capital of Ys from the invasions of the sea by constructing an immense basin to receive the overflow of the water at high tide.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The Emperor, himself a Netherlander and familiar with the character of the people, had deemed it prudent to abolish the Inquisition (at least in name) and not to interfere too strongly with those personal rights of the inhabitants which their municipal or provincial statutes guaranteed to them.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom told me he thought that Mary would be prudent.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "A miser hoards money not because he is prudent but because he is greedy.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "When it squalls, a prudent sailor reefs his sails",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "reckless",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how carefully someone acts.",
+              "distinction": "Reckless means careless about danger; prudent means careful and sensible.",
+              "exampleContrast": {
+                "target": "It's prudent to save some money.",
+                "other": "His driving was reckless."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Saving money 'in case you lose your job' is careful, which contradicts 'reckless'."
+              },
+              "blankFillTest": {
+                "sentence": "It is ____ to save some money every month in case you lose your job.",
+                "correctSpelling": "prudent"
+              },
+              "additionalDistractors": [
+                "purple",
+                "proud"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 3.33,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::f4f91e0cf4662dc13121be5447cc43b70525f5c3d28f9a2b19bc12a21b380800::oewn-prudent__3.00.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 3.33
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "prudent has one WordNet sense, kept.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "e9511560fccf06d5be84e6f284e1e095524774d2814dba3091c248d4a22c1a9c",
+      "spelling": "redundant",
+      "totalSensesInSource": 8,
+      "coreSenses": [
+        {
+          "senseId": "wn::e9511560fccf06d5be84e6f284e1e095524774d2814dba3091c248d4a22c1a9c::oewn-redundant__5.00.00.unnecessary.00",
+          "pos": "adjective",
+          "sourceDefinition": "more than is needed, desired, or required",
+          "coreGlossShort": "not needed because something else does the same job",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Negative; it presents the situation or person in an unfavourable light.",
+          "tone": "Formal; in British English 'made redundant' = lost your job.",
+          "nuance": "Redundant words repeat meaning (e.g. 'free gift'); British 'made redundant' = dismissed because the job is no longer needed.",
+          "naturalCollocations": [
+            {
+              "phrase": "redundant words",
+              "source": "corpus"
+            },
+            {
+              "phrase": "be thought redundant",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "This sentence has a lot of redundant words.",
+              "note": "a sentence with a lot of redundant words",
+              "source": "corpus"
+            },
+            {
+              "text": "The bottles of beer that I brought to the party were redundant; the host's family owned a brewery.",
+              "note": "beer bottles that were redundant at a brewery family's party",
+              "source": "corpus"
+            },
+            {
+              "text": "yet another book on heraldry might be thought redundant",
+              "note": "another book on heraldry thought redundant",
+              "source": "corpus"
+            },
+            {
+              "text": "You were made redundant.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "She'll be made redundant.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "She has been made redundant.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "That's a redundant, caustic question.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "\"Teenage discontentment\" is redundant.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "essential",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how necessary something is.",
+              "distinction": "Essential means absolutely needed; redundant means not needed.",
+              "exampleContrast": {
+                "target": "Delete the redundant words.",
+                "other": "Water is essential for life."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Words that can be deleted 'without changing the meaning' are not needed, which contradicts 'essential'."
+              },
+              "blankFillTest": {
+                "sentence": "You can delete these ____ words without changing the meaning of the sentence.",
+                "correctSpelling": "redundant"
+              },
+              "additionalDistractors": [
+                "rapid",
+                "royal"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.48,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::e9511560fccf06d5be84e6f284e1e095524774d2814dba3091c248d4a22c1a9c::oewn-redundant__5.00.00.unnecessary.00",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.198
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "redundant's second sense (repeating meaning in different words) is a special case of 'more than needed'; both are kept as one. The British 'lose your job' meaning is mentioned in the nuance.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "d2e029510d61b321da78d47b8e15c06525cd78e44bc1f03e7b0a248a8e632d48",
+      "spelling": "resilient",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::d2e029510d61b321da78d47b8e15c06525cd78e44bc1f03e7b0a248a8e632d48::oewn-resilient__5.00.00.spirited.00",
+          "pos": "adjective",
+          "sourceDefinition": "recovering readily from adversity, depression, or the like",
+          "coreGlossShort": "able to recover quickly from difficulties",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive; it presents the person or thing in a favourable light.",
+          "tone": "Everyday and psychology.",
+          "nuance": "Resilient people / communities / economies; noun 'resilience'.",
+          "naturalCollocations": [
+            {
+              "phrase": "incredibly resilient",
+              "source": "corpus"
+            },
+            {
+              "phrase": "pretty resilient",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom is an incredibly resilient guy.",
+              "note": "an incredibly resilient guy",
+              "source": "corpus"
+            },
+            {
+              "text": "I'm pretty resilient.",
+              "note": "'I'm pretty resilient.'",
+              "source": "corpus"
+            },
+            {
+              "text": "The United Nations stands ready to collaborate with Algeria and other Member States to build resilient education systems that leave no one behind.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Researchers in New Zealand have developed new technology that could make bridges more resilient to earthquakes.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom is more resilient than me.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "On Saturday, World Cities Day, U.N. agencies urged governments to make cities more resilient and better able to bounce back from the adverse impact of COVID-19-induced health, environmental and other disasters.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom's very resilient and can always manage to smile, no matter what's going on in his life.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Benedito is proud of the fact that his goats are strong and resilient.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom is resilient, isn't he?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "It's amazing how resilient the human body and spirit can be.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "fragile",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how someone handles difficulties.",
+              "distinction": "Fragile means easily broken or hurt; resilient means bouncing back quickly.",
+              "exampleContrast": {
+                "target": "Children are often very resilient.",
+                "other": "Her health is fragile."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Someone who 'recovered quickly' after losing everything bounced back, which contradicts 'fragile'."
+              },
+              "blankFillTest": {
+                "sentence": "She was ____ and recovered quickly after losing her business in the fire.",
+                "correctSpelling": "resilient"
+              },
+              "additionalDistractors": [
+                "rusty",
+                "rural"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::d2e029510d61b321da78d47b8e15c06525cd78e44bc1f03e7b0a248a8e632d48::oewn-resilient__5.00.00.spirited.00",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "resilient's physical 'springy' sense is technical; kept is 'able to recover quickly from difficulties'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "9ba2bfbb91ab38ee49c98f4e239dab8f4906f4de246326c795b3254cd401fd4b",
+      "spelling": "rigorous",
+      "totalSensesInSource": 4,
+      "coreSenses": [
+        {
+          "senseId": "wn::9ba2bfbb91ab38ee49c98f4e239dab8f4906f4de246326c795b3254cd401fd4b::oewn-rigorous__5.00.00.demanding.01",
+          "pos": "adjective",
+          "sourceDefinition": "demanding strict attention to rules and procedures",
+          "coreGlossShort": "very careful, thorough and strict",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Positive or demanding.",
+          "tone": "Formal, academic and training contexts.",
+          "nuance": "Rigorous testing / training / investigation; stronger than 'careful'.",
+          "naturalCollocations": [
+            {
+              "phrase": "a rigorous training regimen",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a rigorous investigation",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom is following a rigorous training regimen.",
+              "note": "a rigorous training regimen",
+              "source": "corpus"
+            },
+            {
+              "text": "As I've already mentioned before, after a rigorous investigation, we have found nothing wrong with our company's management.",
+              "note": "a rigorous investigation",
+              "source": "corpus"
+            },
+            {
+              "text": "On the grammar of Esperanto Claude Piron noted \"It's very rigorous and requires discipline -- let us just think about the n-ending -- but within the framework of that rigor it gives us so much freedom!\"",
+              "note": "grammar that is very rigorous",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "casual",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how strict a process is.",
+              "distinction": "Casual means relaxed and not strict; rigorous means strict and thorough.",
+              "exampleContrast": {
+                "target": "The drug passed rigorous tests.",
+                "other": "It was a casual chat."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Testing 'every possible error' is thorough and strict, which contradicts 'casual'."
+              },
+              "blankFillTest": {
+                "sentence": "The new medicine went through ____ testing that checked for every possible side effect.",
+                "correctSpelling": "rigorous"
+              },
+              "additionalDistractors": [
+                "rusty",
+                "rural"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.37,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::9ba2bfbb91ab38ee49c98f4e239dab8f4906f4de246326c795b3254cd401fd4b::oewn-rigorous__5.00.00.exact.00",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.018
+          },
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "rigorous's two close senses are kept as one.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "b350cff5c91b437b7e85656b75de06b2b067995939a45864cac53d98a1d74363",
+      "spelling": "scrutiny",
+      "totalSensesInSource": 8,
+      "coreSenses": [
+        {
+          "senseId": "wn::b350cff5c91b437b7e85656b75de06b2b067995939a45864cac53d98a1d74363::oewn-scrutiny__1.04.00..",
+          "pos": "noun",
+          "sourceDefinition": "the act of examining something closely (as for mistakes)",
+          "coreGlossShort": "careful and detailed examination",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral, often uncomfortable for the person examined.",
+          "tone": "Formal, news and legal.",
+          "nuance": "Under scrutiny, close / intense / public scrutiny.",
+          "naturalCollocations": [
+            {
+              "phrase": "intense scrutiny",
+              "source": "editorial"
+            },
+            {
+              "phrase": "under scrutiny",
+              "source": "editorial"
+            },
+            {
+              "phrase": "scrutiny of",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "the intensified scrutiny of the candidate's background",
+              "note": "intensified scrutiny of a candidate's background",
+              "source": "corpus"
+            },
+            {
+              "text": "The new policy was under intense juridical scrutiny to ensure it complied with constitutional law.",
+              "note": "a policy under intense juridical scrutiny",
+              "source": "corpus"
+            },
+            {
+              "text": "Drug mules tend to be citizens of the countries they smuggle drugs into, as non-citizens are subjected to a higher level of scrutiny.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The statement seems to make sense, but under further scrutiny, it falls apart.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "In 2004, as scrutiny and criticism of the study intensified, ten of 13 co-authors of the 1998 autism article publicly disassociated themselves from from it.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "an exceedingly insular man, so deeply private as to seem inaccessible to the scrutiny of a novelist",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "neglect",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how much attention something gets.",
+              "distinction": "Neglect means a lack of attention; scrutiny means very close attention.",
+              "exampleContrast": {
+                "target": "The minister is under intense scrutiny.",
+                "other": "The garden suffered from neglect."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Journalists examining every detail of someone's life is close attention, which contradicts 'neglect'."
+              },
+              "blankFillTest": {
+                "sentence": "After the scandal, every detail of his life came under intense ____ from journalists.",
+                "correctSpelling": "scrutiny"
+              },
+              "additionalDistractors": [
+                "sunlight",
+                "silence"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 7.03,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::b350cff5c91b437b7e85656b75de06b2b067995939a45864cac53d98a1d74363::oewn-scrutiny__1.04.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 7.03
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "scrutiny's two senses (close examination / an intense look) are kept as one.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "cc6fc077c0e2c781d29f1f1526db47bf6b3eda2c6304d014126ecdabb0e00be8",
+      "spelling": "skeptical",
+      "totalSensesInSource": 4,
+      "coreSenses": [
+        {
+          "senseId": "wn::cc6fc077c0e2c781d29f1f1526db47bf6b3eda2c6304d014126ecdabb0e00be8::oewn-skeptical__5.00.00.distrustful.00",
+          "pos": "adjective",
+          "sourceDefinition": "marked by or given to doubt",
+          "coreGlossShort": "doubting that something is true or will work",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; can sound cautious or negative.",
+          "tone": "Everyday and formal; British spelling 'sceptical'.",
+          "nuance": "Skeptical of/about something; a skeptic.",
+          "naturalCollocations": [
+            {
+              "phrase": "skeptical of",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a skeptical approach",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Yanni is fairly skeptical of the paranormal.",
+              "note": "skeptical of the paranormal",
+              "source": "corpus"
+            },
+            {
+              "text": "Kalman is a pretty skeptical person when it comes to the paranormal.",
+              "note": "a skeptical person about the paranormal",
+              "source": "corpus"
+            },
+            {
+              "text": "a skeptical approach to the nature of miracles",
+              "note": "a skeptical approach to miracles",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "gullible",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how easily someone believes things.",
+              "distinction": "Gullible means believing things too easily; skeptical means doubting.",
+              "exampleContrast": {
+                "target": "Scientists were skeptical of the claim.",
+                "other": "He's so gullible he believes any rumour."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Wanting to see proof before believing is doubting, which contradicts 'gullible'."
+              },
+              "blankFillTest": {
+                "sentence": "Scientists were ____ of the claim and asked to see proof.",
+                "correctSpelling": "skeptical"
+              },
+              "additionalDistractors": [
+                "sleepy",
+                "sticky"
+              ]
+            }
+          ],
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "skeptical of",
+              "wrongPhrase": "skeptical on",
+              "whyWrong": "You are skeptical 'of' or 'about' something; 'skeptical on' is not standard."
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 9.99,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::cc6fc077c0e2c781d29f1f1526db47bf6b3eda2c6304d014126ecdabb0e00be8::oewn-skeptical__5.00.00.incredulous.00",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.666
+          },
+          "tier": "C2_2"
+        }
+      ],
+      "excludedSenseRationale": "skeptical's religious-questioning sense is kept within the general 'doubting' sense.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "c091d27af3098093e9dfd79b882b0915a7c4dc4ae3a08c49d129b0227f8f1f8e",
+      "spelling": "spontaneous",
+      "totalSensesInSource": 8,
+      "coreSenses": [
+        {
+          "senseId": "wn::c091d27af3098093e9dfd79b882b0915a7c4dc4ae3a08c49d129b0227f8f1f8e::oewn-spontaneous__5.00.00.unscripted.00",
+          "pos": "adjective",
+          "sourceDefinition": "said or done without having been planned or written in advance",
+          "coreGlossShort": "happening or done naturally, without planning",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive (natural, lively) or neutral.",
+          "tone": "Everyday and formal.",
+          "nuance": "A spontaneous decision / trip / laugh; 'spontaneous combustion' = catching fire with no outside cause.",
+          "naturalCollocations": [
+            {
+              "phrase": "agreeably spontaneous",
+              "source": "corpus"
+            },
+            {
+              "phrase": "spontaneous human combustion",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom isn't spontaneous.",
+              "note": "'Tom isn't spontaneous.'",
+              "source": "corpus"
+            },
+            {
+              "text": "Is spontaneous human combustion scientifically proven?",
+              "note": "spontaneous human combustion",
+              "source": "corpus"
+            },
+            {
+              "text": "On a spontaneous impulse, we drove to the beach at midnight.",
+              "note": "the 'unplanned' sense in a typical situation",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "planned",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how an action came about.",
+              "distinction": "Planned means organized in advance; spontaneous means not planned.",
+              "exampleContrast": {
+                "target": "It was a spontaneous decision.",
+                "other": "It was a carefully planned trip."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A trip decided 'at midnight with no preparation' was not planned in advance."
+              },
+              "blankFillTest": {
+                "sentence": "Our trip to the beach was completely ____; we decided at midnight and left at once.",
+                "correctSpelling": "spontaneous"
+              },
+              "additionalDistractors": [
+                "serious",
+                "silent"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.22,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::c091d27af3098093e9dfd79b882b0915a7c4dc4ae3a08c49d129b0227f8f1f8e::oewn-spontaneous__3.00.00..",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.23
+          },
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "spontaneous's two senses (with no outside cause / unplanned) are kept as one 'unplanned' sense; 'spontaneous combustion' is noted.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "a372ddd583ec5e1085b427569f7be223ec7de8e3dcfbf0701fbd715fd6b340fb",
+      "spelling": "subtle",
+      "totalSensesInSource": 24,
+      "coreSenses": [
+        {
+          "senseId": "wn::a372ddd583ec5e1085b427569f7be223ec7de8e3dcfbf0701fbd715fd6b340fb::oewn-subtle__5.00.00.impalpable.00",
+          "pos": "adjective",
+          "sourceDefinition": "difficult to detect or grasp by the mind or analyze",
+          "coreGlossShort": "small and not obvious, so it is hard to notice",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral, often positive (refined).",
+          "tone": "Everyday and formal; the b is silent.",
+          "nuance": "A subtle change / difference / hint / flavour; the opposite is 'obvious'.",
+          "naturalCollocations": [
+            {
+              "phrase": "a subtle change",
+              "source": "corpus"
+            },
+            {
+              "phrase": "subtle nuances",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a subtle breeze",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "his whole attitude had undergone a subtle change",
+              "note": "a subtle change in attitude",
+              "source": "corpus"
+            },
+            {
+              "text": "You need to be able to convey the subtle nuances of meaning of each word.",
+              "note": "the subtle nuances of a word's meaning",
+              "source": "corpus"
+            },
+            {
+              "text": "A subtle breeze whispered through the trees.",
+              "note": "Shows this sense in context: a subtle breeze",
+              "source": "corpus"
+            },
+            {
+              "text": "In vain my fatigued, my tortured attention strained to follow the increasingly subtle creations which, according to my dream, the Star Maker conceived. Cosmos after cosmos issued from his fervent imagination, each one with a distinctive spirit infinitely diversified, each in its fullest attainment more awakened than the last; but each one less comprehensible to me.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "We had all listened with the deepest interest to this sketch of the night's doings, which Holmes had deduced from signs so subtle and minute that, even when he had pointed them out to us, we could scarcely follow him in his reasoning.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Mary was a woman of subtle beauty.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The armchair was upholstered in a soft epinglé fabric with subtle stripes.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The armchair was upholstered in soft epinglé fabric with a subtle striped pattern.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Plants can react to sounds. University of Missouri chemical ecologists Heidi Appel and Jack Schultz recorded the subtle chewing noises of a caterpillar eating a plant. Being eaten stimulated the plant’s defenses. But when the sounds were played to another plant that was not being eaten, they triggered a defensive response.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Because their rapid pulse of radio emission is so predictable, a large array of well-understood pulsars can be used to measure extremely subtle abnormalities, such as gravitational waves.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "obvious",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how easy something is to notice.",
+              "distinction": "Obvious means very easy to notice; subtle means hard to notice.",
+              "exampleContrast": {
+                "target": "There is a subtle difference between the two.",
+                "other": "The mistake was obvious."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A difference 'only experts can notice' is hard to see, which contradicts 'obvious'."
+              },
+              "blankFillTest": {
+                "sentence": "The difference between the two colours is so ____ that only experts can see it.",
+                "correctSpelling": "subtle"
+              },
+              "additionalDistractors": [
+                "sudden",
+                "salty"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 25.53,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::a372ddd583ec5e1085b427569f7be223ec7de8e3dcfbf0701fbd715fd6b340fb::oewn-subtle__5.00.00.impalpable.00",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 25.069
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "subtle has three senses; 'working in a hidden harmful way' is rare. Kept is 'small and difficult to notice'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "7bad2928f38bbf4d55660a52ab5c21fd6929a545cded4bad8ef0cea8ba0ef58e",
+      "spelling": "superficial",
+      "totalSensesInSource": 13,
+      "coreSenses": [
+        {
+          "senseId": "wn::7bad2928f38bbf4d55660a52ab5c21fd6929a545cded4bad8ef0cea8ba0ef58e::oewn-superficial__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "concerned with or comprehending only what is apparent or obvious; not deep or penetrating emotionally or intellectually",
+          "coreGlossShort": "only on the surface; not deep or serious",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Usually negative; it presents the situation or person in an unfavourable light.",
+          "tone": "Formal and everyday.",
+          "nuance": "A superficial understanding / person / wound (on the surface only).",
+          "naturalCollocations": [
+            {
+              "phrase": "a superficial understanding",
+              "source": "editorial"
+            },
+            {
+              "phrase": "terribly superficial",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "In his paper, he showed a very superficial understanding of psychoanalytic theory",
+              "note": "a very superficial understanding of a theory",
+              "source": "corpus"
+            },
+            {
+              "text": "Mary, you're a terribly superficial woman! I thought you loved me because of my personality, not because of my appearance or my possessions.",
+              "note": "calling someone terribly superficial",
+              "source": "corpus"
+            },
+            {
+              "text": "If you have a complaint let me hear it. There's a difference between superficial obedience and honest loyalty you know.",
+              "note": "superficial obedience vs honest loyalty",
+              "source": "corpus"
+            },
+            {
+              "text": "the superficial report didn't give the true picture",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "There are a number of superficial reasons.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "He has only a superficial knowledge of the subject.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "We are all tattooed in our cradles with the beliefs of our tribe; the record may seem superficial, but it is indelible.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "She ends up making decisions based on superficial information because of her simplistic thinking.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The positions of eminence and authority in Congress are allotted in accordance with length of service, regardless of quality. Superficial observers have long criticized the United States for making a fetish of youth. This is unfair. Uniquely among modern organs of public and private administration, its national legislature rewards senility.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Popular lectures are the easiest to listen to, but they are necessarily both superficial and misleading, since they have to be graded to the comprehension of an ignorant audience.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "thorough",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how deep someone's knowledge or work is.",
+              "distinction": "Thorough means complete and detailed; superficial means only on the surface.",
+              "exampleContrast": {
+                "target": "He has only a superficial knowledge of history.",
+                "other": "She did a thorough check."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Knowledge that 'couldn't answer detailed questions' is shallow, which contradicts 'thorough'."
+              },
+              "blankFillTest": {
+                "sentence": "He had only a ____ knowledge of the topic and couldn't answer detailed questions.",
+                "correctSpelling": "superficial"
+              },
+              "additionalDistractors": [
+                "spicy",
+                "silent"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 5.18,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::7bad2928f38bbf4d55660a52ab5c21fd6929a545cded4bad8ef0cea8ba0ef58e::oewn-superficial__3.00.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 4.588
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "superficial has five senses (near the surface, of the skin, hasty); kept is 'not deep; only about what is obvious', which covers people and understanding.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "6072bdb1f18c6b12ec51319f618b30c82a87c4d20efc2c0c1fe2fd61d51f8b40",
+      "spelling": "sustain",
+      "totalSensesInSource": 17,
+      "coreSenses": [
+        {
+          "senseId": "wn::6072bdb1f18c6b12ec51319f618b30c82a87c4d20efc2c0c1fe2fd61d51f8b40::oewn-sustain__2.42.01..",
+          "pos": "verb",
+          "sourceDefinition": "lengthen or extend in duration or space",
+          "coreGlossShort": "to keep something going or existing over time",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral to positive.",
+          "tone": "Formal and academic: sustain growth, sustain life.",
+          "nuance": "Sustain effort / growth / life; adjective 'sustainable'. Also formal 'sustain an injury' = be injured.",
+          "naturalCollocations": [
+            {
+              "phrase": "sustain human life",
+              "source": "corpus"
+            },
+            {
+              "phrase": "sustain this kind of war",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The Shenzhou III is equipped to sustain human life and is carrying dummy astronauts, hooked up to monitors to measure physical changes in orbit.",
+              "note": "equipment to sustain human life",
+              "source": "corpus"
+            },
+            {
+              "text": "They can't sustain this kind of war.",
+              "note": "not being able to sustain a war",
+              "source": "corpus"
+            },
+            {
+              "text": "Our faith will sustain us.",
+              "note": "faith that will sustain people",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "stop",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe what happens to an activity.",
+              "distinction": "Stop means end it; sustain means keep it going.",
+              "exampleContrast": {
+                "target": "They can't sustain this speed.",
+                "other": "They stopped the car."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A runner who 'cannot keep this pace for the whole race' fails to keep it going, so 'stop' would mean the opposite."
+              },
+              "blankFillTest": {
+                "sentence": "The runner started fast but could not ____ that speed for the whole race.",
+                "correctSpelling": "sustain"
+              },
+              "additionalDistractors": [
+                "swallow",
+                "sing"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 11.84,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::6072bdb1f18c6b12ec51319f618b30c82a87c4d20efc2c0c1fe2fd61d51f8b40::oewn-sustain__2.34.00..",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 1.076
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "sustain has seven senses (suffer an injury, support weight, uphold an objection). Kept: 'keep something going over time', the most frequent general sense.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "0481cbd03bfad6c3e659b495bb59619233d64cbf9005944d8369fc222427f9ba",
+      "spelling": "tedious",
+      "totalSensesInSource": 3,
+      "coreSenses": [
+        {
+          "senseId": "wn::0481cbd03bfad6c3e659b495bb59619233d64cbf9005944d8369fc222427f9ba::oewn-tedious__5.00.00.uninteresting.00",
+          "pos": "adjective",
+          "sourceDefinition": "so lacking in interest as to cause mental weariness",
+          "coreGlossShort": "long, repetitive and boring",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Negative; it presents the situation or person in an unfavourable light.",
+          "tone": "Formal and everyday.",
+          "nuance": "Tedious work / tasks / journeys; stronger than 'boring' and stresses length and repetition.",
+          "naturalCollocations": [
+            {
+              "phrase": "tedious work",
+              "source": "corpus"
+            },
+            {
+              "phrase": "rather tedious",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Thanks to you, the backlog of tedious work has been completed.",
+              "note": "a backlog of tedious work",
+              "source": "corpus"
+            },
+            {
+              "text": "From infancy to manhood is rather a tedious period.",
+              "note": "a rather tedious period of life",
+              "source": "corpus"
+            },
+            {
+              "text": "This lawyer verbalizes and is rather tedious",
+              "note": "a rather tedious lawyer",
+              "source": "corpus"
+            },
+            {
+              "text": "Forty percent of the workforce are white-collar workers, most of whom have some of the most tedious and idiotic jobs ever concocted.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Your eccentricities can make you either charming or tedious.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Your language sounds tedious. Your brains are full of tedium.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "He's tedious.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "He is tedious.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tedious repetition kills unhappy teachers.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom finds formalities tedious.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "exciting",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how interesting an activity is.",
+              "distinction": "Exciting means thrilling; tedious means long and boring.",
+              "exampleContrast": {
+                "target": "Copying data is tedious.",
+                "other": "The game was exciting."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Typing the same numbers for hours is repetitive and boring, which contradicts 'exciting'."
+              },
+              "blankFillTest": {
+                "sentence": "Typing the same numbers into a spreadsheet for hours was ____ work.",
+                "correctSpelling": "tedious"
+              },
+              "additionalDistractors": [
+                "tiny",
+                "toxic"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 6.66,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::0481cbd03bfad6c3e659b495bb59619233d64cbf9005944d8369fc222427f9ba::oewn-tedious__5.00.00.uninteresting.00",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 6.399
+          },
+          "tier": "C2_1"
+        }
+      ],
+      "excludedSenseRationale": "tedious's second sense (too wordy) is a special case of the main one; kept as one: 'long and boring'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "d8dad58a954e6943f1052be9d34499bb1dfd9649defc843cfa9a2a454de41c50",
+      "spelling": "tentative",
+      "totalSensesInSource": 7,
+      "coreSenses": [
+        {
+          "senseId": "wn::d8dad58a954e6943f1052be9d34499bb1dfd9649defc843cfa9a2a454de41c50::oewn-tentative__5.00.00.conditional.00",
+          "pos": "adjective",
+          "sourceDefinition": "under terms not final or fully worked out or agreed upon",
+          "coreGlossShort": "not yet final or certain; may change",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Business and formal.",
+          "nuance": "A tentative agenda / plan / date; also a tentative smile = hesitant.",
+          "naturalCollocations": [
+            {
+              "phrase": "tentative agenda",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a tentative plan",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Attached is the tentative agenda.",
+              "note": "an attached tentative agenda",
+              "source": "corpus"
+            },
+            {
+              "text": "We've set a tentative date of May 3, but it may change.",
+              "note": "the 'not final' sense with planning",
+              "source": "editorial"
+            },
+            {
+              "text": "All dates are tentative.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The parties have reached a tentative agreement.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I have a tentative schedule.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "All the proposals are tentative.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "U.S President Joe Biden said early Thursday major railroads and workers’ unions had reached a tentative agreement on better pay and improved working conditions intended to avert a nationwide rail strike.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "definite",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how certain a plan is.",
+              "distinction": "Definite means fixed and certain; tentative means not yet final.",
+              "exampleContrast": {
+                "target": "We have a tentative plan.",
+                "other": "The date is definite."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A date that 'may still change' is not fixed, which contradicts 'definite'."
+              },
+              "blankFillTest": {
+                "sentence": "We've set a ____ date for the meeting, but it may still change.",
+                "correctSpelling": "tentative"
+              },
+              "additionalDistractors": [
+                "tropical",
+                "talented"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.85,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::d8dad58a954e6943f1052be9d34499bb1dfd9649defc843cfa9a2a454de41c50::oewn-tentative__5.00.00.conditional.00",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.565
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "tentative's two senses (not final / uncertain) are kept as one.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "0f5b91211124a1011072b598810b5a2cfa94763d85ef5e1769ab08ed1748e7c9",
+      "spelling": "trivial",
+      "totalSensesInSource": 14,
+      "coreSenses": [
+        {
+          "senseId": "wn::0f5b91211124a1011072b598810b5a2cfa94763d85ef5e1769ab08ed1748e7c9::oewn-trivial__5.00.00.unimportant.00",
+          "pos": "adjective",
+          "sourceDefinition": "(informal) small and of little importance",
+          "coreGlossShort": "small and not important",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Negative or dismissive.",
+          "tone": "Everyday and formal.",
+          "nuance": "A trivial error / matter / detail; noun 'trivia' = unimportant facts.",
+          "naturalCollocations": [
+            {
+              "phrase": "a trivial error",
+              "source": "corpus"
+            },
+            {
+              "phrase": "trivial details",
+              "source": "corpus"
+            },
+            {
+              "phrase": "trivial matters",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "That's a trivial error.",
+              "note": "'That's a trivial error.'",
+              "source": "corpus"
+            },
+            {
+              "text": "a dry lecture filled with trivial details",
+              "note": "a lecture filled with trivial details",
+              "source": "corpus"
+            },
+            {
+              "text": "With the deteriorating ethos, even seemingly trivial matters have caused a further degeneration of the situation.",
+              "note": "seemingly trivial matters",
+              "source": "corpus"
+            },
+            {
+              "text": "I’m not all that invested in the hindrance call itself – seems a pretty minor one that most of the time would go overlooked (as it was initially here), but also within the letter of the law to call it such. The problem is with the player being allowed to play out the point and only then asking for video review. That shouldn’t be allowed. It should be like the old HawkEye system where you have to stop play to initiate a challenge – otherwise they’re essentially giving players two opportunities to win the same point. (A player could also ask for video review of some trivial thing earlier in a point merely to stall and create a delay, with no downside to themselves since they don’t have to stop playing a live point to do so.) I know video review is still pretty new. I assume these kinks will be ironed out before too long.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Here was a chance—perhaps the only one they would have—to bring these men to justice for their cruel, underhanded way of getting even with Mr. Lewis for a trivial matter.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "serious",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how important a problem is.",
+              "distinction": "Serious means important and worrying; trivial means small and unimportant.",
+              "exampleContrast": {
+                "target": "Don't argue about trivial things.",
+                "other": "This is a serious problem."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Something 'not worth arguing about' is unimportant, which contradicts 'serious'."
+              },
+              "blankFillTest": {
+                "sentence": "Let's not argue about such ____ details; they don't really matter.",
+                "correctSpelling": "trivial"
+              },
+              "additionalDistractors": [
+                "tropical",
+                "tender"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 11.84,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::0f5b91211124a1011072b598810b5a2cfa94763d85ef5e1769ab08ed1748e7c9::oewn-trivial__5.00.00.unimportant.00",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 8.197
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "trivial's three close senses are kept as one.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "3282dfa3d5f923c6bafbb74e9e3aae9bf8e3a87fa66e848dfa8ba240ce4f5f91",
+      "spelling": "undermine",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::3282dfa3d5f923c6bafbb74e9e3aae9bf8e3a87fa66e848dfa8ba240ce4f5f91::oewn-undermine__2.41.00..",
+          "pos": "verb",
+          "sourceDefinition": "destroy property or hinder normal operations",
+          "coreGlossShort": "to gradually weaken someone's efforts, confidence or authority",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Negative; it presents the situation or person in an unfavourable light.",
+          "tone": "Formal and news language.",
+          "nuance": "Undermine confidence / efforts / authority; often happens gradually or secretly.",
+          "naturalCollocations": [
+            {
+              "phrase": "undermine the efforts",
+              "source": "corpus"
+            },
+            {
+              "phrase": "undermine activities",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Billy's cruel comments undermine the efforts of non-native speakers to communicate effectively.",
+              "note": "cruel comments undermining others' efforts",
+              "source": "corpus"
+            },
+            {
+              "text": "This could undermine Morocco's activities in the region.",
+              "note": "something that could undermine activities",
+              "source": "corpus"
+            },
+            {
+              "text": "Lysenko believed that modern genetics was a Western imperialist plot designed to undermine Russia.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I'll seek to undermine your confidence at every turn.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The West's consistent actions and policies demonstrate a deliberate effort to undermine the concept of a multipolar world.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "By burning copies of the Quran, these far-right extremists undermine the values of peaceful coexistence and interfaith harmony.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "We assess with high confidence that Russian President Vladimir Putin ordered an influence campaign in 2016 aimed at the U.S. presidential election, the consistent goals of which were to undermine public faith in the U.S. democratic process, denigrate Secretary Clinton, and harm her electability and potential presidency.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "If the smaller groups in the interstitial territory would unite their efforts, with the proper strategy and some punctual hits they were able to undermine the advancement of the more centralized sovereign powers.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The CIA used false flag operations to undermine Mohammad Mosaddegh.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "This could undermine Algeria's stability.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "support",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe effects on someone's efforts.",
+              "distinction": "Support means help and strengthen; undermine means weaken.",
+              "exampleContrast": {
+                "target": "His jokes undermined her confidence.",
+                "other": "Her friends supported her."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Constant criticism weakens confidence, which contradicts 'support'."
+              },
+              "blankFillTest": {
+                "sentence": "His constant criticism began to ____ her confidence.",
+                "correctSpelling": "undermine"
+              },
+              "additionalDistractors": [
+                "unpack",
+                "upload"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.37,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::3282dfa3d5f923c6bafbb74e9e3aae9bf8e3a87fa66e848dfa8ba240ce4f5f91::oewn-undermine__2.41.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.37
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "undermine's literal 'dig under' sense is rare; kept is 'gradually weaken something'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "23502d91fe9da83aefd71319e00f493f5af801e944d1dcb60ccccd4ce8512e9a",
+      "spelling": "unprecedented",
+      "totalSensesInSource": 2,
+      "coreSenses": [
+        {
+          "senseId": "wn::23502d91fe9da83aefd71319e00f493f5af801e944d1dcb60ccccd4ce8512e9a::oewn-unprecedented__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "having no precedent; novel; never seen before",
+          "coreGlossShort": "never having happened or existed before",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral; often dramatic in news.",
+          "tone": "Formal and news language.",
+          "nuance": "An unprecedented boom / crisis / level; stronger than 'unusual'.",
+          "naturalCollocations": [
+            {
+              "phrase": "an unprecedented boom",
+              "source": "corpus"
+            },
+            {
+              "phrase": "unprecedented expansion",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The Japanese economy was in an unprecedented boom at that time.",
+              "note": "an unprecedented economic boom",
+              "source": "corpus"
+            },
+            {
+              "text": "an unprecedented expansion in population and industry",
+              "note": "an unprecedented expansion in population",
+              "source": "corpus"
+            },
+            {
+              "text": "Unencumbered by Earth's blurring atmosphere, the space observatory unveils the universe in unprecedented crystal-clear sharpness across a broad range of wavelengths, from ultraviolet to near-infrared light.",
+              "note": "unprecedented clarity from space",
+              "source": "corpus"
+            },
+            {
+              "text": "The Tokyo stock market recorded an unprecedented loss.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "It's an unprecedented case.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Aid agencies find themselves dealing with a potentially huge humanitarian disaster and are struggling to cope with the unprecedented crisis.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "This winter, around 50 mountaineers converged on the peak, an unprecedented number.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Science and technology have come to pervade every aspect of our lives and, as a result, society is changing at a speed which is quite unprecedented.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "We're witnessing an unprecedented surge in Algerian nationalism.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The Hong Kong government has invoked emergency powers to fight unprecedented COVID-19 caseloads as other parts of the world see declines in transmission.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "typical",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how usual an event is.",
+              "distinction": "Typical means normal and expected; unprecedented means never seen before.",
+              "exampleContrast": {
+                "target": "The storm caused unprecedented damage.",
+                "other": "It was a typical day."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Something 'never seen before in the city's history' cannot be typical."
+              },
+              "blankFillTest": {
+                "sentence": "The flood caused ____ damage, never seen before in the city's history.",
+                "correctSpelling": "unprecedented"
+              },
+              "additionalDistractors": [
+                "ugly",
+                "unpaid"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.59,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::23502d91fe9da83aefd71319e00f493f5af801e944d1dcb60ccccd4ce8512e9a::oewn-unprecedented__3.00.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.59
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "unprecedented has one WordNet sense, kept.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "d7541cfb7d47c14dad1e2be54922f719ecf45c0546970d81d0bc29eb1aa5be13",
+      "spelling": "versatile",
+      "totalSensesInSource": 11,
+      "coreSenses": [
+        {
+          "senseId": "wn::d7541cfb7d47c14dad1e2be54922f719ecf45c0546970d81d0bc29eb1aa5be13::oewn-versatile__5.00.00.skilled.00",
+          "pos": "adjective",
+          "sourceDefinition": "competent in many areas and able to turn with ease from one thing to another",
+          "coreGlossShort": "able to do many different things or be used in many ways",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive; it presents the person or thing in a favourable light.",
+          "tone": "Everyday and formal.",
+          "nuance": "A versatile musician / actor / vegetable / tool.",
+          "naturalCollocations": [
+            {
+              "phrase": "a very versatile musician",
+              "source": "corpus"
+            },
+            {
+              "phrase": "highly versatile",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a versatile vegetable",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom is a very versatile musician.",
+              "note": "a very versatile musician",
+              "source": "corpus"
+            },
+            {
+              "text": "The programming language Java is highly versatile.",
+              "note": "a highly versatile programming language",
+              "source": "corpus"
+            },
+            {
+              "text": "The leek is a versatile vegetable that adds flavor to many dishes.",
+              "note": "a versatile vegetable",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "limited",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how many things someone or something can do.",
+              "distinction": "Limited means able to do only a few things; versatile means able to do many.",
+              "exampleContrast": {
+                "target": "She is a versatile actor.",
+                "other": "His skills are limited."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "An actor who plays 'comedy, drama and action' can do many things, which contradicts 'limited'."
+              },
+              "blankFillTest": {
+                "sentence": "She is a ____ actor who can play comedy, drama and action roles equally well.",
+                "correctSpelling": "versatile"
+              },
+              "additionalDistractors": [
+                "vacant",
+                "vertical"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.59,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::d7541cfb7d47c14dad1e2be54922f719ecf45c0546970d81d0bc29eb1aa5be13::oewn-versatile__5.00.00.varied.00",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.113
+          },
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "versatile's 'changeable' and 'moving in all directions' senses are rare; kept are 'able to do many things' and 'having many uses', treated as one.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "394096195eaf10d8d19749034c4c1a00d4452c025ec081a7e6adc5f7342e70d4",
+      "spelling": "viable",
+      "totalSensesInSource": 7,
+      "coreSenses": [
+        {
+          "senseId": "wn::394096195eaf10d8d19749034c4c1a00d4452c025ec081a7e6adc5f7342e70d4::oewn-viable__5.00.00.possible.00",
+          "pos": "adjective",
+          "sourceDefinition": "capable of being done with means at hand and circumstances as they are",
+          "coreGlossShort": "able to work or succeed in practice",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral to positive.",
+          "tone": "Formal and business.",
+          "nuance": "A viable alternative / option / plan; similar to 'feasible'.",
+          "naturalCollocations": [
+            {
+              "phrase": "a viable alternative",
+              "source": "corpus"
+            },
+            {
+              "phrase": "perfectly viable",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Putting the whole population at risk is not something I consider a viable alternative.",
+              "note": "not a viable alternative",
+              "source": "corpus"
+            },
+            {
+              "text": "What you're saying is perfectly viable, but I can't shake off my unease.",
+              "note": "something perfectly viable",
+              "source": "corpus"
+            },
+            {
+              "text": "We come here in search for a viable path towards a peaceful, amicable and negotiated solution, and to avert the dire consequences of our inability to reach a settlement to this matter.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "This activity is no charity but a viable business, servicing people who do not have access to electricity.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The British government announced Friday plans to fast-track any viable COVID-19 vaccine, allowing the emergency use of the drug before it goes through the formal licensing process, if it meets certain safety and quality standards.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Despite not thinking the project was viable, they decided to go ahead with it.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom didn't think that his boss's plan was a viable one.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "hopeless",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe whether a plan can succeed.",
+              "distinction": "Hopeless means sure to fail; viable means able to succeed.",
+              "exampleContrast": {
+                "target": "Solar power is a viable option.",
+                "other": "The situation is hopeless."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A plan that 'could make a profit within two years' can succeed, which contradicts 'hopeless'."
+              },
+              "blankFillTest": {
+                "sentence": "The bank thinks the business plan is ____ and could make a profit within two years.",
+                "correctSpelling": "viable"
+              },
+              "additionalDistractors": [
+                "violent",
+                "vacant"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::394096195eaf10d8d19749034c4c1a00d4452c025ec081a7e6adc5f7342e70d4::oewn-viable__5.00.00.possible.00",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "viable's biology sense (able to live and grow) is technical; kept is 'able to work successfully'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "68d57bb213814a51b2fcd4869c81adccc38551037be2c013f8bfe384473bce8a",
+      "spelling": "vivid",
+      "totalSensesInSource": 8,
+      "coreSenses": [
+        {
+          "senseId": "wn::68d57bb213814a51b2fcd4869c81adccc38551037be2c013f8bfe384473bce8a::oewn-vivid__5.00.00.colorful.00",
+          "pos": "adjective",
+          "sourceDefinition": "having strong or striking color",
+          "coreGlossShort": "(of colours) very bright and strong",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive; it presents the person or thing in a favourable light.",
+          "tone": "Everyday and descriptive.",
+          "nuance": "Vivid colours / red / green; the opposite is 'pale' or 'dull'.",
+          "naturalCollocations": [
+            {
+              "phrase": "vivid colors",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a vivid red",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I saw a flock of macaws flying. What vivid colors! Yellow, blue, red. Below, a river slowly crosses the green forest. Above, the blue sky. Nature is beautiful.",
+              "note": "macaws with vivid colours",
+              "source": "corpus"
+            },
+            {
+              "text": "Is the house a vivid red or a pale red?",
+              "note": "a vivid red or a pale red",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "pale",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe the strength of a colour.",
+              "distinction": "Pale means light and weak in colour; vivid means bright and strong.",
+              "exampleContrast": {
+                "target": "The parrot has vivid feathers.",
+                "other": "She wore a pale blue dress."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Bright reds and yellows are strong colours, which contradicts 'pale'."
+              },
+              "blankFillTest": {
+                "sentence": "The parrot's feathers were a ____ mix of bright red, yellow and blue.",
+                "correctSpelling": "vivid"
+              },
+              "additionalDistractors": [
+                "vacant",
+                "vertical"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 16.28,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::68d57bb213814a51b2fcd4869c81adccc38551037be2c013f8bfe384473bce8a::oewn-vivid__5.00.00.realistic.00",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.226
+          },
+          "tier": "C1_3"
+        },
+        {
+          "senseId": "wn::68d57bb213814a51b2fcd4869c81adccc38551037be2c013f8bfe384473bce8a::oewn-vivid__5.00.00.realistic.00",
+          "pos": "adjective",
+          "sourceDefinition": "evoking lifelike images within the mind",
+          "coreGlossShort": "(of a memory or description) very clear and detailed",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral to positive.",
+          "tone": "Everyday and literary.",
+          "nuance": "A vivid memory / dream / description / imagination.",
+          "naturalCollocations": [
+            {
+              "phrase": "vivid records",
+              "source": "corpus"
+            },
+            {
+              "phrase": "vivid sense",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Life's experiences make vivid records on the sensitive plate of his mind.",
+              "note": "experiences making vivid records in the mind",
+              "source": "corpus"
+            },
+            {
+              "text": "I shall never forget the vivid sense of slumbering fire that seemed to find expression only in those wonderful tawny eyes of hers.",
+              "note": "never forgetting a vivid sense of fire",
+              "source": "corpus"
+            },
+            {
+              "text": "I have a vivid memory of my first day at school.",
+              "note": "the clear-memory sense",
+              "source": "editorial"
+            },
+            {
+              "text": "adventures related … in a style both vivid and fulgurous",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I am pleased with this vivid portrait in particular.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Dickens' thoughts come across along with the vivid depiction of old London.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Emojis, those cute, vivid images that liven up emails and texts, come in all shapes, colors and sizes.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "While he was speaking there came a vivid flash of lightning which lit each of them up for the other—and the light seemed to be the terror of a hopeless love.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The Quran gives vivid descriptions of the Apocalypse.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "On the 12th of April of 2022, at the Lulu Island cafe, I talked to Hans the Netherlander about astronomy. The recent pictures of Jupiter's atmosphere are stunningly more distinct and vivid than ever before, like a swirling colourful cold soup.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "vague",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how clear a memory is.",
+              "distinction": "Vague means unclear; vivid means very clear and detailed.",
+              "exampleContrast": {
+                "target": "I have a vivid memory of that day.",
+                "other": "I have only a vague memory of it."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Remembering 'every detail' is a clear memory, which contradicts 'vague'."
+              },
+              "blankFillTest": {
+                "sentence": "I still have a ____ memory of my first day at school; I remember every detail.",
+                "correctSpelling": "vivid"
+              },
+              "additionalDistractors": [
+                "violent",
+                "vacant"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 16.28,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::68d57bb213814a51b2fcd4869c81adccc38551037be2c013f8bfe384473bce8a::oewn-vivid__5.00.00.realistic.00",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 13.792
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "vivid's four senses (lifelike images, fresh experience, strong colour, high saturation) are kept as two: bright colours and clear memories/descriptions.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "531bdd1f2d0b4589d0076811855e64eb4459974bcfd9625881e73ff993e9c617",
+      "spelling": "vulnerable",
+      "totalSensesInSource": 7,
+      "coreSenses": [
+        {
+          "senseId": "wn::531bdd1f2d0b4589d0076811855e64eb4459974bcfd9625881e73ff993e9c617::oewn-vulnerable__5.00.00.weak.00",
+          "pos": "adjective",
+          "sourceDefinition": "capable of being wounded or hurt",
+          "coreGlossShort": "easily hurt, harmed or attacked",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; often about people needing protection.",
+          "tone": "Everyday, news and social policy.",
+          "nuance": "The most vulnerable (people), vulnerable to disease / attack.",
+          "naturalCollocations": [
+            {
+              "phrase": "the most vulnerable",
+              "source": "corpus"
+            },
+            {
+              "phrase": "vulnerable members of the community",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Across the world, people are stepping forward to help the most vulnerable.",
+              "note": "helping the most vulnerable",
+              "source": "corpus"
+            },
+            {
+              "text": "In times of crisis it’s usually the most vulnerable members of the community who are most affected; the poor, the sick, the elderly. In these situations, it’s often the efforts of caring individuals and civic-minded businesses that can make a difference. Combine the two, and you get the kind of results that the DC Dream Center has always strived for.",
+              "note": "vulnerable members of a community",
+              "source": "corpus"
+            },
+            {
+              "text": "He had taken this woman when she was most vulnerable",
+              "note": "someone at her most vulnerable",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "immune",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how easily something can be harmed.",
+              "distinction": "Immune means protected and unable to be affected; vulnerable means easily harmed.",
+              "exampleContrast": {
+                "target": "Old people are vulnerable to flu.",
+                "other": "She is immune to the disease."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Babies and old people get sick from cold weather easily, which contradicts 'immune'."
+              },
+              "blankFillTest": {
+                "sentence": "Babies and elderly people are especially ____ to illness in cold weather.",
+                "correctSpelling": "vulnerable"
+              },
+              "additionalDistractors": [
+                "valuable",
+                "visible"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 7.03,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::531bdd1f2d0b4589d0076811855e64eb4459974bcfd9625881e73ff993e9c617::oewn-vulnerable__3.00.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.138
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "vulnerable's three close senses (open to attack / to criticism / to being hurt) are kept as one.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "b75239a6933fc1ce5e2e699906e52be22ad97162d3994cf709405daf6ef3ef46",
+      "spelling": "wary",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::b75239a6933fc1ce5e2e699906e52be22ad97162d3994cf709405daf6ef3ef46::oewn-wary__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "marked by keen caution and watchful prudence",
+          "coreGlossShort": "careful because you think something may be dangerous",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Cautious, slightly negative.",
+          "tone": "Everyday and formal.",
+          "nuance": "Wary of strangers / of new ideas; similar to cautious. Not 'weary' (tired).",
+          "naturalCollocations": [
+            {
+              "phrase": "still wary",
+              "source": "corpus"
+            },
+            {
+              "phrase": "right to be wary",
+              "source": "corpus"
+            },
+            {
+              "phrase": "wary of",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I was right to be wary.",
+              "note": "being right to be wary",
+              "source": "corpus"
+            },
+            {
+              "text": "they felt — at any rate Jim felt — relieved though still wary",
+              "note": "relieved though still wary",
+              "source": "corpus"
+            },
+            {
+              "text": "At first, the small cephalopod was wary.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "You should be wary of him.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "At first, the small cephalopod is wary. Over time, she reaches out to him with one tentacle and eventually trusts him enough to sit on his chest and let him stroke her.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom has been saying some strange things recently. I'm even a little wary of him now.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "a wary glance at the black clouds",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I'm a little wary of people who punctuate their text messages.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Mary used to be wary of Tom's oddities, but has since learned to trust him, knowing that he would always stand up for her.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Be wary of what you tell Tom.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "weary",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words look and sound similar.",
+              "distinction": "Weary means very tired; wary means cautious about danger.",
+              "exampleContrast": {
+                "target": "Be wary of strangers online.",
+                "other": "After the long walk, we were weary."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Being careful about 'people you don't know' is caution, not tiredness."
+              },
+              "blankFillTest": {
+                "sentence": "Children should be ____ of strangers who offer them sweets.",
+                "correctSpelling": "wary"
+              },
+              "additionalDistractors": [
+                "wealthy",
+                "wooden"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 3.7,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::b75239a6933fc1ce5e2e699906e52be22ad97162d3994cf709405daf6ef3ef46::oewn-wary__3.00.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 3.7
+          },
+          "tier": "C2_1"
+        }
+      ],
+      "excludedSenseRationale": "wary's two close senses are kept as one.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "68c9d01acc84799814072d919afdfec3c793345e62367d3f1e6769d042a2c0cb",
+      "spelling": "zealous",
+      "totalSensesInSource": 2,
+      "coreSenses": [
+        {
+          "senseId": "wn::68c9d01acc84799814072d919afdfec3c793345e62367d3f1e6769d042a2c0cb::oewn-zealous__5.00.00.enthusiastic.00",
+          "pos": "adjective",
+          "sourceDefinition": "marked by active interest and enthusiasm",
+          "coreGlossShort": "very enthusiastic and eager, sometimes too much",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Positive or critical (overly eager).",
+          "tone": "Formal; noun 'zeal'.",
+          "nuance": "A zealous worker / supporter / policeman; 'overzealous' = too eager.",
+          "naturalCollocations": [
+            {
+              "phrase": "a very zealous worker",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a zealous policeman",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "He's a very zealous worker.",
+              "note": "a very zealous worker",
+              "source": "corpus"
+            },
+            {
+              "text": "Last autumn, a zealous policeman from Marseilles wrote a best-selling expose of Socialist involvement in a huge embezzlement of public money in south-east France.",
+              "note": "a zealous policeman writing an exposé",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom was a bit too zealous about the questionable tradition of Zwarte Piet.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom is zealous, isn't he?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "She was a zealous worker for charity.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "He is very zealous in his study of English.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "He was zealous in satisfying his employer.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Zealous Algerians believe that by attacking peaceful Kabyle militants they are defending the honor of indivisible Algeria, but in fact, they are only supporting a politico-mafia and Islamo-fascist dictatorship.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The only thing worse than an idiot is a zealous idiot.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "That ineffable condescension of a God made man, shedding his blood for the redemption of all men, was the most powerful motive that induced the Church to take such a zealous interest in the manumission of slaves.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "indifferent",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how much someone cares about a task.",
+              "distinction": "Indifferent means not caring; zealous means extremely eager.",
+              "exampleContrast": {
+                "target": "She was a zealous supporter of the cause.",
+                "other": "He was indifferent to the result."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Working late every night for a cause shows great eagerness, which contradicts 'indifferent'."
+              },
+              "blankFillTest": {
+                "sentence": "She was a ____ volunteer who worked late every night for the campaign.",
+                "correctSpelling": "zealous"
+              },
+              "additionalDistractors": [
+                "zigzag",
+                "zero"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.37,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::68c9d01acc84799814072d919afdfec3c793345e62367d3f1e6769d042a2c0cb::oewn-zealous__5.00.00.enthusiastic.00",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.37
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "zealous has one WordNet sense, kept.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    }
+  ]
+}

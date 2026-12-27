@@ -1,0 +1,1828 @@
+{
+ "schemaVersion": "stage14-enrichment-v1",
+ "batchLabel": "expansion_b25",
+ "words": [
+  {
+   "headwordId": "5e2ab6c1b086b70015dd112dca61d6f5c6a3f6467f3894d3e21101a398542061",
+   "spelling": "gently",
+   "totalSensesInSource": 8,
+   "coreSenses": [
+    {
+     "senseId": "wn::5e2ab6c1b086b70015dd112dca61d6f5c6a3f6467f3894d3e21101a398542061::oewn-gently__4.02.03..",
+     "pos": "adverb",
+     "sourceDefinition": "with little weight or force",
+     "coreGlossShort": "softly and carefully, without using force",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Positive: suggests something good or admired.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "handle / hold / touch / speak gently.",
+     "naturalCollocations": [
+      {
+       "phrase": "Handle your parakeet gently",
+       "source": "corpus"
+      },
+      {
+       "phrase": "said gently",
+       "source": "corpus"
+      },
+      {
+       "phrase": "stirred gently",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Handle your parakeet gently and avoid squeezing it too tightly.",
+       "note": "don't squeeze the bird",
+       "source": "corpus"
+      },
+      {
+       "text": "\"I wish you would tell me about yourself,\" he said gently.",
+       "note": "Shows this sense in use: a soft voice.",
+       "source": "corpus"
+      },
+      {
+       "text": "The little girl gently and carefully split the match in two to pass a half to her friend.",
+       "note": "Shows this sense in use: split a match.",
+       "source": "corpus"
+      },
+      {
+       "text": "There was a dull sound of falling water not far off; and the leaves of the old tree stirred gently in the night wind.",
+       "note": "Shows this sense in use: leaves in the wind.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "roughly",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how you touch or handle something.",
+       "distinction": "Gently means softly and carefully; roughly means with force and without care.",
+       "exampleContrast": {
+        "target": "Hold the baby gently.",
+        "other": "He pushed the door roughly."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Holding a newborn baby must be done softly and carefully."
+       },
+       "blankFillTest": {
+        "sentence": "Hold the newborn baby ____ and support her head with your hand.",
+        "correctSpelling": "gently"
+       },
+       "additionalDistractors": [
+        "quickly",
+        "loudly"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: in a soft, careful way, without force. 'Gradually' (a gently sloping hill) is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b25"
+  },
+  {
+   "headwordId": "4b2791ba8f9e17c9fb4f0297a23de128a35ca80fb7e713bb6b640c3118a8c3ce",
+   "spelling": "veteran",
+   "totalSensesInSource": 9,
+   "coreSenses": [
+    {
+     "senseId": "wn::4b2791ba8f9e17c9fb4f0297a23de128a35ca80fb7e713bb6b640c3118a8c3ce::oewn-veteran__1.18.01..",
+     "pos": "noun",
+     "sourceDefinition": "a person who has served in the armed forces",
+     "coreGlossShort": "a person who has served in the armed forces, especially in a war",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral; respectful.",
+     "tone": "Used mainly in military and news contexts.",
+     "nuance": "a war / military / Vietnam veteran.",
+     "naturalCollocations": [
+      {
+       "phrase": "war veteran",
+       "source": "corpus"
+      },
+      {
+       "phrase": "military veteran",
+       "source": "corpus"
+      },
+      {
+       "phrase": "Vietnam veteran",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I know that Tom is a Vietnam veteran.",
+       "note": "Shows this sense in use: Vietnam.",
+       "source": "corpus"
+      },
+      {
+       "text": "The war veteran is a double amputee.",
+       "note": "Shows this sense in use: a double amputee.",
+       "source": "corpus"
+      },
+      {
+       "text": "A military veteran shows how his compost business helps to replenish precious topsoil.",
+       "note": "Shows this sense in use: a compost business.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "recruit",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are people in the army.",
+       "distinction": "A veteran has served for years or in a war; a recruit has just joined.",
+       "exampleContrast": {
+        "target": "The veterans marched on Remembrance Day.",
+        "other": "The new recruits began training."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "An old man who fought in a war decades ago is a veteran."
+       },
+       "blankFillTest": {
+        "sentence": "My grandfather is a war ____ who fought in Korea in the 1950s.",
+        "correctSpelling": "veteran"
+       },
+       "additionalDistractors": [
+        "general",
+        "civilian"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::4b2791ba8f9e17c9fb4f0297a23de128a35ca80fb7e713bb6b640c3118a8c3ce::oewn-veteran__1.18.00..",
+     "pos": "noun",
+     "sourceDefinition": "an experienced person who has been through many battles; someone who has given long service",
+     "coreGlossShort": "a person with a lot of experience in a job or activity",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Positive: suggests something good or admired.",
+     "tone": "Used mainly in work and sport contexts.",
+     "nuance": "a seasoned / long-time veteran; a veteran journalist / actor (adj.).",
+     "naturalCollocations": [
+      {
+       "phrase": "seasoned veteran",
+       "source": "corpus"
+      },
+      {
+       "phrase": "long-time veteran",
+       "source": "corpus"
+      },
+      {
+       "phrase": "veteran tracker",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Tom is a seasoned veteran. He's been making and selling pizzas since the eighties.",
+       "note": "making pizzas since the 80s",
+       "source": "corpus"
+      },
+      {
+       "text": "Perhaps due to his experience of the team's vicissitudes, the long-time veteran was unperturbed.",
+       "note": "Shows this sense in use: unperturbed.",
+       "source": "corpus"
+      },
+      {
+       "text": "We need a veteran tracker to find the lost child.",
+       "note": "Shows this sense in use: finding a child.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "newcomer",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how long someone has done something.",
+       "distinction": "A veteran has done it for a long time; a newcomer has only just started.",
+       "exampleContrast": {
+        "target": "She's a veteran of 30 marathons.",
+        "other": "He's a newcomer to the team."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A reporter with 40 years' experience is very experienced."
+       },
+       "blankFillTest": {
+        "sentence": "After forty years in the job, she is a ____ of television news.",
+        "correctSpelling": "veteran"
+       },
+       "additionalDistractors": [
+        "student",
+        "beginner"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: someone who served in the armed forces (war veteran), and someone with long experience (a seasoned veteran).",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b25"
+  },
+  {
+   "headwordId": "2fe2fba02e2c335c91d418283f472ee0ea84b8a37609a9d7bb106514d13cff44",
+   "spelling": "dramatically",
+   "totalSensesInSource": 4,
+   "coreSenses": [
+    {
+     "senseId": "wn::2fe2fba02e2c335c91d418283f472ee0ea84b8a37609a9d7bb106514d13cff44::oewn-dramatically__4.02.02..",
+     "pos": "adverb",
+     "sourceDefinition": "in a very impressive manner",
+     "coreGlossShort": "suddenly and by a large amount",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral; emphatic: the feeling this sense usually carries.",
+     "tone": "Used mainly in news and everyday contexts.",
+     "nuance": "increase / rise / fall / improve / change dramatically.",
+     "naturalCollocations": [
+      {
+       "phrase": "improved dramatically",
+       "source": "corpus"
+      },
+      {
+       "phrase": "increased dramatically",
+       "source": "corpus"
+      },
+      {
+       "phrase": "dramatically increase",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Tom's health has improved dramatically.",
+       "note": "Shows this sense in use: health.",
+       "source": "corpus"
+      },
+      {
+       "text": "That number has increased dramatically.",
+       "note": "Shows this sense in use: a number.",
+       "source": "corpus"
+      },
+      {
+       "text": "LED streetlights are more energy-efficient, but they dramatically increase light pollution.",
+       "note": "Shows this sense in use: light pollution.",
+       "source": "corpus"
+      },
+      {
+       "text": "The situation is deteriorating dramatically.",
+       "note": "Shows this sense in use: getting worse fast.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "slightly",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how much something changes.",
+       "distinction": "Dramatically means by a very large amount; slightly means by a small amount.",
+       "exampleContrast": {
+        "target": "Prices rose dramatically.",
+        "other": "Prices rose slightly."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "House prices doubling in two years rose by a huge amount."
+       },
+       "blankFillTest": {
+        "sentence": "House prices rose ____ last year, almost doubling in some cities.",
+        "correctSpelling": "dramatically"
+       },
+       "additionalDistractors": [
+        "hardly",
+        "rarely"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: suddenly and by a large amount. 'In a theatrical way' is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b25"
+  },
+  {
+   "headwordId": "8855233a0eba693696a41cfeda5ee29b535db82a64c521658514f94aa509be3f",
+   "spelling": "audit",
+   "totalSensesInSource": 15,
+   "coreSenses": [
+    {
+     "senseId": "wn::8855233a0eba693696a41cfeda5ee29b535db82a64c521658514f94aa509be3f::oewn-audit__1.21.00..",
+     "pos": "noun",
+     "sourceDefinition": "an inspection of the accounting procedures and records by a trained accountant or CPA",
+     "coreGlossShort": "an official examination of a company's financial records to check they are correct",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Business and finance.",
+     "nuance": "a financial / independent / tax audit; carry out an audit; auditor.",
+     "naturalCollocations": [
+      {
+       "phrase": "independent audit",
+       "source": "corpus"
+      },
+      {
+       "phrase": "financial audit",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "An independent audit revealed discrepancies between reported revenue and the company's actual cash receipts.",
+       "note": "Shows this sense in use: found discrepancies.",
+       "source": "corpus"
+      },
+      {
+       "text": "The audit revealed several accounting irregularities.",
+       "note": "Shows this sense in use: irregularities.",
+       "source": "corpus"
+      },
+      {
+       "text": "This financial audit also includes an evaluation of the company's assets.",
+       "note": "Shows this sense in use: assets evaluation.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "advertisement",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are things a company can pay for.",
+       "distinction": "An audit checks a company's accounts; an advertisement promotes its products.",
+       "exampleContrast": {
+        "target": "The audit found errors in the accounts.",
+        "other": "The advertisement was on TV."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Accountants checking a company's financial records do an audit."
+       },
+       "blankFillTest": {
+        "sentence": "An independent ____ of the company's accounts found that two million dollars was missing.",
+        "correctSpelling": "audit"
+       },
+       "additionalDistractors": [
+        "interview",
+        "election"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: an official check of a company's financial records (noun); verb 'audit' is close. 'Attend a class without credit' (AmE) is rare.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b25"
+  },
+  {
+   "headwordId": "9b08b924963cb1769f63a232faaeee7d566a79d7a42679ed3821d7d486fa969c",
+   "spelling": "compute",
+   "totalSensesInSource": 4,
+   "coreSenses": [
+    {
+     "senseId": "wn::9b08b924963cb1769f63a232faaeee7d566a79d7a42679ed3821d7d486fa969c::oewn-compute__2.31.00..",
+     "pos": "verb",
+     "sourceDefinition": "make a mathematical calculation or computation",
+     "coreGlossShort": "to calculate an amount or number, especially using a computer",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in technical contexts.",
+     "nuance": "compute the probability / cost / average.",
+     "naturalCollocations": [
+      {
+       "phrase": "compute the probability",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The software can compute the probability of equipment failure under different operating conditions.",
+       "note": "Shows this sense in use: equipment failure.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "estimate",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are ways of finding a number.",
+       "distinction": "To compute is to calculate exactly; to estimate is to guess roughly.",
+       "exampleContrast": {
+        "target": "The program computes the exact cost.",
+        "other": "I estimate it will cost about $50."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Software calculating the exact distance computes it."
+       },
+       "blankFillTest": {
+        "sentence": "The software can ____ the exact distance between any two cities in seconds.",
+        "correctSpelling": "compute"
+       },
+       "additionalDistractors": [
+        "guess",
+        "forget"
+       ]
+      },
+      {
+       "otherSpelling": "work out",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean calculate.",
+       "distinction": "Compute is formal and technical; work out is everyday.",
+       "exampleContrast": {
+        "target": "The system computes interest daily.",
+        "other": "Can you work out the bill?"
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "A technical manual about software uses the formal verb."
+       },
+       "registerChoice": {
+        "scenarioDescription": "A technical manual explains that the program automatically calculates each user's average score.",
+        "correctSpelling": "compute",
+        "whyCorrect": "'Compute' is formal and technical; 'work out' is everyday."
+       },
+       "additionalDistractors": [
+        "estimate"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b25"
+  },
+  {
+   "headwordId": "3b22a677c1ad7e2fbc8209d71c8fd9d61bbd250c2833349107873fb9cb614053",
+   "spelling": "missile",
+   "totalSensesInSource": 4,
+   "coreSenses": [
+    {
+     "senseId": "wn::3b22a677c1ad7e2fbc8209d71c8fd9d61bbd250c2833349107873fb9cb614053::oewn-missile__1.06.01..",
+     "pos": "noun",
+     "sourceDefinition": "a rocket carrying a warhead of conventional or nuclear explosives; may be ballistic or directed by remote control",
+     "coreGlossShort": "a flying weapon that carries explosives and can be aimed at a distant target",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Negative; danger: the feeling this sense usually carries.",
+     "tone": "Used mainly in military and news contexts.",
+     "nuance": "launch / fire a missile; missile program / silo / defence.",
+     "naturalCollocations": [
+      {
+       "phrase": "missile program",
+       "source": "corpus"
+      },
+      {
+       "phrase": "launch the missile",
+       "source": "corpus"
+      },
+      {
+       "phrase": "surface-to-surface missile",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "They dedicated 400 million dollars to their missile program.",
+       "note": "Shows this sense in use: 400 million dollars.",
+       "source": "corpus"
+      },
+      {
+       "text": "Martino prepared to launch the missile.",
+       "note": "Shows this sense in use: prepared to launch.",
+       "source": "corpus"
+      },
+      {
+       "text": "A torpedo is an underwater missile.",
+       "note": "Shows this sense in use: a torpedo.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "tank",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are military weapons.",
+       "distinction": "A missile flies through the air to a target; a tank is a heavy vehicle that moves on the ground.",
+       "exampleContrast": {
+        "target": "The missile hit the target 500 km away.",
+        "other": "The tank crossed the river."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A weapon fired 1,000 km across the sea flies through the air."
+       },
+       "blankFillTest": {
+        "sentence": "The country tested a ____ that can fly over 1,000 kilometres before hitting its target.",
+        "correctSpelling": "missile"
+       },
+       "additionalDistractors": [
+        "helmet",
+        "soldier"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a flying weapon with explosives (a rocket weapon). 'Thrown object' is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b25"
+  },
+  {
+   "headwordId": "c77260f596b6793c510a3e4c2676d78e4b6af0fa229c882174c141de9b5dd63e",
+   "spelling": "grin",
+   "totalSensesInSource": 8,
+   "coreSenses": [
+    {
+     "senseId": "wn::c77260f596b6793c510a3e4c2676d78e4b6af0fa229c882174c141de9b5dd63e::oewn-grin__1.10.00..",
+     "pos": "noun",
+     "sourceDefinition": "a facial expression characterized by turning up the corners of the mouth; usually shows pleasure or amusement",
+     "coreGlossShort": "a wide smile that shows your teeth",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Usually positive: the feeling this sense usually carries.",
+     "tone": "Everyday and stories.",
+     "nuance": "a big / wide / cheeky grin; a grin on your face; grin and bear it.",
+     "naturalCollocations": [
+      {
+       "phrase": "big grin",
+       "source": "corpus"
+      },
+      {
+       "phrase": "charming grin",
+       "source": "corpus"
+      },
+      {
+       "phrase": "crooked grin",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "He had a big grin on his face.",
+       "note": "Shows this sense in use: on his face.",
+       "source": "corpus"
+      },
+      {
+       "text": "He gave her a charming grin.",
+       "note": "Shows this sense in use: a charming one.",
+       "source": "corpus"
+      },
+      {
+       "text": "Claudio just stared back at Isabella with a crooked grin.",
+       "note": "Shows this sense in use: a crooked one.",
+       "source": "corpus"
+      },
+      {
+       "text": "I don't care if you don't like your Aunt Mary. You'll just have to grin and bear it while she's here.",
+       "note": "Shows this sense in use: accept it.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "frown",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are expressions on your face.",
+       "distinction": "A grin is a big happy smile; a frown is a look of worry or anger.",
+       "exampleContrast": {
+        "target": "He had a big grin on his face.",
+        "other": "She looked at me with a frown."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Getting the best present makes a child smile widely."
+       },
+       "blankFillTest": {
+        "sentence": "When he opened his birthday present, a huge ____ spread across his face.",
+        "correctSpelling": "grin"
+       },
+       "additionalDistractors": [
+        "tear",
+        "yawn"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a big wide smile (noun and verb). Idiom: grin and bear it (accept something unpleasant).",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b25"
+  },
+  {
+   "headwordId": "510134fd3e63d63cf88772e36968973f2267ee67bf6c7b55371263abe90705ab",
+   "spelling": "stimulate",
+   "totalSensesInSource": 9,
+   "coreSenses": [
+    {
+     "senseId": "wn::510134fd3e63d63cf88772e36968973f2267ee67bf6c7b55371263abe90705ab::oewn-stimulate__2.36.00..",
+     "pos": "verb",
+     "sourceDefinition": "cause to occur rapidly",
+     "coreGlossShort": "to make something grow, develop or happen more",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Positive: suggests something good or admired.",
+     "tone": "Economics and science.",
+     "nuance": "stimulate growth / the economy / research / the appetite / conversation.",
+     "naturalCollocations": [
+      {
+       "phrase": "stimulate dynamic economic growth",
+       "source": "corpus"
+      },
+      {
+       "phrase": "stimulate the appetite",
+       "source": "corpus"
+      },
+      {
+       "phrase": "stimulate research",
+       "source": "corpus"
+      },
+      {
+       "phrase": "stimulate conversation",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "China's leaders believe that by producing more energy, the country can stimulate dynamic economic growth.",
+       "note": "Shows this sense in use: producing energy.",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom often encourages Mary to ask more questions to stimulate conversation.",
+       "note": "Shows this sense in use: ask questions.",
+       "source": "corpus"
+      },
+      {
+       "text": "This is moderately spicy, but it does stimulate the appetite.",
+       "note": "Shows this sense in use: spicy food.",
+       "source": "corpus"
+      },
+      {
+       "text": "But the latest findings may stimulate research into cures for the parasitic illnesses.",
+       "note": "Shows this sense in use: new findings.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "discourage",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe an effect on an activity.",
+       "distinction": "To stimulate something is to make it grow or happen more; to discourage it is to make it less likely.",
+       "exampleContrast": {
+        "target": "Low taxes stimulate investment.",
+        "other": "High taxes discourage investment."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Lower interest rates help the economy grow."
+       },
+       "blankFillTest": {
+        "sentence": "The bank cut interest rates to ____ the economy and create more jobs.",
+        "correctSpelling": "stimulate"
+       },
+       "additionalDistractors": [
+        "damage",
+        "measure"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: encourage something to grow or happen (stimulate growth / conversation), and make someone interested or excited. The WordNet senses share these ideas.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b25"
+  },
+  {
+   "headwordId": "dfa11b56dbf9f8b925c86282b494b76a5a8e6f98feb12924e11349a987bd0b73",
+   "spelling": "scan",
+   "totalSensesInSource": 23,
+   "coreSenses": [
+    {
+     "senseId": "wn::dfa11b56dbf9f8b925c86282b494b76a5a8e6f98feb12924e11349a987bd0b73::oewn-scan__1.06.00..",
+     "pos": "noun",
+     "sourceDefinition": "an image produced by scanning",
+     "coreGlossShort": "a medical test that produces an image of the inside of the body",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in medical contexts.",
+     "nuance": "an MRI / CT / brain scan; have a scan.",
+     "naturalCollocations": [
+      {
+       "phrase": "MRI scan",
+       "source": "corpus"
+      },
+      {
+       "phrase": "brain scan",
+       "source": "corpus"
+      },
+      {
+       "phrase": "CT scan",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I was a little bit nervous the first time that I had an MRI scan.",
+       "note": "nervous the first time",
+       "source": "corpus"
+      },
+      {
+       "text": "A routine brain scan revealed an abnormality unrelated to the original reason for admission.",
+       "note": "Shows this sense in use: routine brain scan.",
+       "source": "corpus"
+      },
+      {
+       "text": "But computerized axial tomography, better known as a helical CT scan, provided doctors with far greater detail.",
+       "note": "Shows this sense in use: more detail.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "injection",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are things done to patients in hospital.",
+       "distinction": "A scan takes a picture of the inside of the body; an injection puts medicine in with a needle.",
+       "exampleContrast": {
+        "target": "The scan showed a broken bone.",
+        "other": "The nurse gave him an injection."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A picture of the baby inside the mother's body is a scan."
+       },
+       "blankFillTest": {
+        "sentence": "The ultrasound ____ showed that the baby was healthy and growing well.",
+        "correctSpelling": "scan"
+       },
+       "additionalDistractors": [
+        "operation",
+        "bandage"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::dfa11b56dbf9f8b925c86282b494b76a5a8e6f98feb12924e11349a987bd0b73::oewn-scan__2.39.00..",
+     "pos": "verb",
+     "sourceDefinition": "examine hastily",
+     "coreGlossShort": "to look at something quickly, or read it with a machine (e.g. a QR code)",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Everyday and technology.",
+     "nuance": "scan a page / the room / a QR code / a document.",
+     "naturalCollocations": [
+      {
+       "phrase": "Scan the QR code",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Scan the QR code.",
+       "note": "Shows this sense in use: with your phone.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "study",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are ways of reading a text.",
+       "distinction": "To scan is to look quickly for key information; to study is to read carefully in detail.",
+       "exampleContrast": {
+        "target": "I scanned the list for my name.",
+        "other": "I studied the report carefully."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Quickly looking down the results list for your name is scanning."
+       },
+       "blankFillTest": {
+        "sentence": "I quickly ____ned the list of exam results, looking for my name.",
+        "correctSpelling": "scan"
+       },
+       "additionalDistractors": [
+        "write",
+        "translate"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: an image of the inside of the body (MRI / CT scan), and read or look quickly (scan a QR code / a page). Other senses are close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b25"
+  },
+  {
+   "headwordId": "047817f9220ce52cebd8094f14e4603d20129c6f371695d14c9f0af7443c3736",
+   "spelling": "supplement",
+   "totalSensesInSource": 14,
+   "coreSenses": [
+    {
+     "senseId": "wn::047817f9220ce52cebd8094f14e4603d20129c6f371695d14c9f0af7443c3736::oewn-supplement__2.40.00..",
+     "pos": "verb",
+     "sourceDefinition": "add as a supplement to what seems insufficient",
+     "coreGlossShort": "to add something to make it bigger or better, or to make up for what is missing",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Everyday and formal.",
+     "nuance": "supplement your income / diet (with).",
+     "naturalCollocations": [
+      {
+       "phrase": "supplement my income",
+       "source": "corpus"
+      },
+      {
+       "phrase": "supplement their income",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I'm looking for an easy way to supplement my income.",
+       "note": "Shows this sense in use: an easy way.",
+       "source": "corpus"
+      },
+      {
+       "text": "Many freelance musicians teach private lessons to supplement their income during the winter months.",
+       "note": "Shows this sense in use: musicians teaching.",
+       "source": "corpus"
+      },
+      {
+       "text": "Many countries supplement pregnancy and maternity leave with at least a few weeks of paternity leave.",
+       "note": "Shows this sense in use: paternity leave.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "replace",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe adding something to an existing thing.",
+       "distinction": "To supplement something is to add to it; to replace it is to take it away and use something else instead.",
+       "exampleContrast": {
+        "target": "She supplements her salary by tutoring.",
+        "other": "She replaced her old job with a new one."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A teacher doing extra work at weekends adds to her salary."
+       },
+       "blankFillTest": {
+        "sentence": "She works in a café at weekends to ____ her teacher's salary.",
+        "correctSpelling": "supplement"
+       },
+       "additionalDistractors": [
+        "spend",
+        "lose"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::047817f9220ce52cebd8094f14e4603d20129c6f371695d14c9f0af7443c3736::oewn-supplement__1.07.00..",
+     "pos": "noun",
+     "sourceDefinition": "a quantity added (e.g. to make up for a deficiency)",
+     "coreGlossShort": "something added to your diet, such as vitamins, to improve health",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in health contexts.",
+     "nuance": "dietary / vitamin / iron supplement.",
+     "naturalCollocations": [
+      {
+       "phrase": "dietary supplement",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Belladonna is sold as a dietary supplement, one that I cannot imagine ever taking.",
+       "note": "Shows this sense in use: belladonna.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "prescription",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are related to medicines and health.",
+       "distinction": "A supplement is something extra you take to improve your diet; a prescription is a doctor's order for medicine.",
+       "exampleContrast": {
+        "target": "She takes a vitamin D supplement.",
+        "other": "The doctor wrote a prescription."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Taking vitamin pills in winter adds to your diet."
+       },
+       "blankFillTest": {
+        "sentence": "Many people take a vitamin D ____ in winter, when there is little sunlight.",
+        "correctSpelling": "supplement"
+       },
+       "additionalDistractors": [
+        "vaccine",
+        "bandage"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: add something extra to make it enough (verb), and something added, such as a vitamin pill (noun). Publication senses are close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b25"
+  },
+  {
+   "headwordId": "8dd5a687cf844b6ae6070a04a7733258c83301ce7459ffbc40f3e2697fd196b6",
+   "spelling": "inappropriate",
+   "totalSensesInSource": 6,
+   "coreSenses": [
+    {
+     "senseId": "wn::8dd5a687cf844b6ae6070a04a7733258c83301ce7459ffbc40f3e2697fd196b6::oewn-inappropriate__3.00.00..",
+     "pos": "adjective",
+     "sourceDefinition": "not suitable for a particular occasion etc",
+     "coreGlossShort": "not suitable or acceptable for a particular situation",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+     "tone": "Used mainly in everyday and work contexts.",
+     "nuance": "inappropriate behaviour / comments / clothes / questions; inappropriate for (children).",
+     "naturalCollocations": [
+      {
+       "phrase": "very inappropriate",
+       "source": "corpus"
+      },
+      {
+       "phrase": "inappropriate questions",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I thought what Tom said was very inappropriate.",
+       "note": "Shows this sense in use: what Tom said.",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom always asks me inappropriate questions when he's drunk.",
+       "note": "Shows this sense in use: when drunk.",
+       "source": "corpus"
+      },
+      {
+       "text": "I think that what you're wearing is inappropriate.",
+       "note": "Shows this sense in use: what you're wearing.",
+       "source": "corpus"
+      },
+      {
+       "text": "I hope that I haven't done anything inappropriate.",
+       "note": "Shows this sense in use: hope I didn't.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "suitable",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe whether something fits a situation.",
+       "distinction": "Inappropriate means not suitable; suitable means right for the situation.",
+       "exampleContrast": {
+        "target": "Shorts are inappropriate for a funeral.",
+        "other": "This film is suitable for children."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Jokes about death at a funeral are not acceptable."
+       },
+       "blankFillTest": {
+        "sentence": "His jokes were completely ____ at a funeral, and people looked shocked.",
+        "correctSpelling": "inappropriate"
+       },
+       "additionalDistractors": [
+        "polite",
+        "formal"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: not suitable or acceptable for a situation. The two WordNet senses share this idea.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b25"
+  },
+  {
+   "headwordId": "a59e4c0254ce43eaa85a779acaef0cae4391c8d0a485a6d724ab2751c5db4ecb",
+   "spelling": "circulate",
+   "totalSensesInSource": 12,
+   "coreSenses": [
+    {
+     "senseId": "wn::a59e4c0254ce43eaa85a779acaef0cae4391c8d0a485a6d724ab2751c5db4ecb::oewn-circulate__2.32.01..",
+     "pos": "verb",
+     "sourceDefinition": "become widely known and passed on",
+     "coreGlossShort": "(of news, rumours etc.) to spread from person to person",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in news and everyday contexts.",
+     "nuance": "rumours / reports circulate; circulate widely.",
+     "naturalCollocations": [
+      {
+       "phrase": "began to circulate",
+       "source": "corpus"
+      },
+      {
+       "phrase": "started to circulate",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Unverified reports began to circulate widely before officials could establish what had happened.",
+       "note": "Shows this sense in use: unverified reports.",
+       "source": "corpus"
+      },
+      {
+       "text": "Rumors started to circulate in town about Yanni having an affair.",
+       "note": "Shows this sense in use: rumours in town.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "disappear",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe what happens to a story over time.",
+       "distinction": "To circulate is to spread around; to disappear is to go away.",
+       "exampleContrast": {
+        "target": "Rumours circulated about the actor.",
+        "other": "The rumours soon disappeared."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Rumours spreading on social media move from person to person."
+       },
+       "blankFillTest": {
+        "sentence": "Rumours began to ____ on social media that the singer was getting married.",
+        "correctSpelling": "circulate"
+       },
+       "additionalDistractors": [
+        "vote",
+        "shout"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::a59e4c0254ce43eaa85a779acaef0cae4391c8d0a485a6d724ab2751c5db4ecb::oewn-circulate__2.38.01..",
+     "pos": "verb",
+     "sourceDefinition": "move through a space, circuit or system, returning to the starting point",
+     "coreGlossShort": "to move around continuously through a system or space",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in science and home contexts.",
+     "nuance": "blood / air / water circulates; circulation.",
+     "naturalCollocations": [
+      {
+       "phrase": "water to circulate",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Avoid stacking dishes too closely together in the dishwasher; they need space for water to circulate.",
+       "note": "Shows this sense in use: dishwasher space.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "leak",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how a liquid moves.",
+       "distinction": "To circulate is to move around inside a system; to leak is to escape through a hole.",
+       "exampleContrast": {
+        "target": "Blood circulates around the body.",
+        "other": "Water leaked from the pipe."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "The heart pumps blood around the body."
+       },
+       "blankFillTest": {
+        "sentence": "The heart pumps blood so that it can ____ around the whole body.",
+        "correctSpelling": "circulate"
+       },
+       "additionalDistractors": [
+        "freeze",
+        "boil"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: spread from person to person (rumours / reports circulate), and move around a system (blood / water / air circulates).",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b25"
+  },
+  {
+   "headwordId": "ac94b7d676460dc9b636a1dd3889ad0c46b10bae087f1847e5fee445de2fe5d2",
+   "spelling": "equivalence",
+   "totalSensesInSource": 14,
+   "coreSenses": [
+    {
+     "senseId": "wn::ac94b7d676460dc9b636a1dd3889ad0c46b10bae087f1847e5fee445de2fe5d2::oewn-equivalence__1.26.00..",
+     "pos": "noun",
+     "sourceDefinition": "a state of being essentially equal or equivalent; equally balanced",
+     "coreGlossShort": "the state of being equal in value, meaning or effect",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in academic and legal contexts.",
+     "nuance": "legal / translation / semantic equivalence; equivalence between A and B.",
+     "naturalCollocations": [
+      {
+       "phrase": "legal equivalence",
+       "source": "corpus"
+      },
+      {
+       "phrase": "translation equivalence",
+       "source": "corpus"
+      },
+      {
+       "phrase": "denote equivalence",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The treaty establishes legal equivalence between digital signatures and those written by hand.",
+       "note": "Shows this sense in use: digital signatures.",
+       "source": "corpus"
+      },
+      {
+       "text": "What does translation equivalence involve?",
+       "note": "what does it involve?",
+       "source": "corpus"
+      },
+      {
+       "text": "The tilde is used in math to denote equivalence.",
+       "note": "Shows this sense in use: the tilde.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "contrast",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe a relationship between two things.",
+       "distinction": "Equivalence means they are equal; a contrast means they are clearly different.",
+       "exampleContrast": {
+        "target": "There is equivalence between the two degrees.",
+        "other": "There is a sharp contrast between rich and poor."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A law treating online and paper documents as equal creates equality of value."
+       },
+       "blankFillTest": {
+        "sentence": "The new law gives ____ to online and paper documents, so both are legally the same.",
+        "correctSpelling": "equivalence"
+       },
+       "additionalDistractors": [
+        "priority",
+        "access"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the state of being equal in value or meaning. The WordNet senses share this idea.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b25"
+  },
+  {
+   "headwordId": "a84eee32c48a34363f0dcfbc9f6b252499978b8220c444bbce48b4b80a7dd6b5",
+   "spelling": "instructional",
+   "totalSensesInSource": 4,
+   "coreSenses": [
+    {
+     "senseId": "wn::a84eee32c48a34363f0dcfbc9f6b252499978b8220c444bbce48b4b80a7dd6b5::oewn-instructional__3.01.00..",
+     "pos": "adjective",
+     "sourceDefinition": "of or relating to or used in instruction",
+     "coreGlossShort": "used for teaching or giving instructions",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in education contexts.",
+     "nuance": "instructional video / materials / design.",
+     "naturalCollocations": [
+      {
+       "phrase": "instructional materials",
+       "source": "corpus"
+      },
+      {
+       "phrase": "instructional video",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Teachers can adapt the instructional materials to accommodate pupils with widely varying reading abilities.",
+       "note": "Shows this sense in use: adapted by teachers.",
+       "source": "corpus"
+      },
+      {
+       "text": "I watched a satirical instructional video on becoming a cult leader.",
+       "note": "Shows this sense in use: a satirical one.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "entertaining",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe the purpose of a video.",
+       "distinction": "Instructional means made to teach; entertaining means made for fun.",
+       "exampleContrast": {
+        "target": "an instructional video on first aid",
+        "other": "an entertaining comedy video"
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A video showing step by step how to change a tyre teaches."
+       },
+       "blankFillTest": {
+        "sentence": "The company made a short ____ video showing workers how to use the new machine safely.",
+        "correctSpelling": "instructional"
+       },
+       "additionalDistractors": [
+        "musical",
+        "funny"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b25"
+  },
+  {
+   "headwordId": "278ccd7515ea2206b51f97ff2cc608bde32123c32d5b89c719252f70484cbccf",
+   "spelling": "postgraduate",
+   "totalSensesInSource": 4,
+   "coreSenses": [
+    {
+     "senseId": "wn::278ccd7515ea2206b51f97ff2cc608bde32123c32d5b89c719252f70484cbccf::oewn-postgraduate__5.00.00.high.02",
+     "pos": "adjective",
+     "sourceDefinition": "of or relating to studies beyond a bachelor's degree",
+     "coreGlossShort": "relating to study done after a first university degree",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in university contexts.",
+     "nuance": "postgraduate degree / student / study / research (AmE: graduate).",
+     "naturalCollocations": [
+      {
+       "phrase": "postgraduate degree",
+       "source": "corpus"
+      },
+      {
+       "phrase": "postgraduate student",
+       "source": "corpus"
+      },
+      {
+       "phrase": "postgraduate level",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I intend to study the subject at postgraduate level.",
+       "note": "Shows this sense in use: study at that level.",
+       "source": "corpus"
+      },
+      {
+       "text": "Postgraduate research is much more demanding than research at undergraduate level.",
+       "note": "Shows this sense in use: more demanding.",
+       "source": "corpus"
+      },
+      {
+       "text": "Our department has about one hundred postgraduate students, but entry is highly selective.",
+       "note": "Shows this sense in use: highly selective.",
+       "source": "corpus"
+      },
+      {
+       "text": "There are several ways to fund postgraduate study.",
+       "note": "Shows this sense in use: funding.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "undergraduate",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe levels of university study.",
+       "distinction": "Undergraduate is study for a first degree; postgraduate is study after it (master's, PhD).",
+       "exampleContrast": {
+        "target": "She's an undergraduate studying history.",
+        "other": "He's doing a postgraduate degree in law."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A master's degree after a bachelor's is study after the first degree."
+       },
+       "blankFillTest": {
+        "sentence": "After her bachelor's degree, she began a ____ course leading to a master's in economics.",
+        "correctSpelling": "postgraduate"
+       },
+       "additionalDistractors": [
+        "primary",
+        "secondary"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: relating to study after a first degree (postgraduate student / degree). AmE often 'graduate'.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b25"
+  },
+  {
+   "headwordId": "a4c8417553c634e513beb632fa76f894c88435e4b13041489750ad359184faea",
+   "spelling": "marrow",
+   "totalSensesInSource": 15,
+   "coreSenses": [
+    {
+     "senseId": "wn::a4c8417553c634e513beb632fa76f894c88435e4b13041489750ad359184faea::oewn-marrow__1.08.00..",
+     "pos": "noun",
+     "sourceDefinition": "the fatty network of connective tissue that fills the cavities of bones",
+     "coreGlossShort": "the soft substance inside bones, where blood cells are made",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Medical and biology.",
+     "nuance": "bone marrow; bone marrow transplant / donor; chilled to the marrow.",
+     "naturalCollocations": [
+      {
+       "phrase": "bone marrow",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Blood cells are made in the bone marrow.",
+       "note": "Shows this sense in use: blood cells made.",
+       "source": "corpus"
+      },
+      {
+       "text": "I am donating bone marrow.",
+       "note": "Shows this sense in use: donating it.",
+       "source": "corpus"
+      },
+      {
+       "text": "Mesenchymal stem cells are found in the bone marrow.",
+       "note": "Shows this sense in use: stem cells.",
+       "source": "corpus"
+      },
+      {
+       "text": "The cold has already struck us to the marrow.",
+       "note": "Shows this sense in use: cold to the bone.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "muscle",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are body tissues.",
+       "distinction": "Marrow is soft tissue inside bones that makes blood cells; muscle is tissue that makes the body move.",
+       "exampleContrast": {
+        "target": "Blood cells form in the bone marrow.",
+        "other": "Exercise builds muscle."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A transplant to help a leukaemia patient make blood cells uses bone marrow."
+       },
+       "blankFillTest": {
+        "sentence": "The leukaemia patient needed a bone ____ transplant from a matching donor.",
+        "correctSpelling": "marrow"
+       },
+       "additionalDistractors": [
+        "skin",
+        "tooth"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: bone marrow (soft tissue inside bones). The vegetable (BrE) and 'to the marrow' (deeply) are close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b25"
+  },
+  {
+   "headwordId": "6d587d116a417a9fad2495e34c421244fc09a40f921b18d5285a479d198ebf5d",
+   "spelling": "connotation",
+   "totalSensesInSource": 4,
+   "coreSenses": [
+    {
+     "senseId": "wn::6d587d116a417a9fad2495e34c421244fc09a40f921b18d5285a479d198ebf5d::oewn-connotation__1.09.00..",
+     "pos": "noun",
+     "sourceDefinition": "an idea that is implied or suggested",
+     "coreGlossShort": "a feeling or idea that a word suggests in addition to its basic meaning",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Language and literature.",
+     "nuance": "a negative / positive connotation; have connotations of...",
+     "naturalCollocations": [
+      {
+       "phrase": "negative connotation",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "This word has a negative connotation.",
+       "note": "Shows this sense in use: this word.",
+       "source": "corpus"
+      },
+      {
+       "text": "The expression acquired a negative connotation after politicians began using it to dismiss legitimate criticism.",
+       "note": "Shows this sense in use: politicians used it.",
+       "source": "corpus"
+      },
+      {
+       "text": "In the first paragraph, she describes the labels she was tagged with, which have a negative connotation.",
+       "note": "Shows this sense in use: labels.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "definition",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both relate to word meaning.",
+       "distinction": "A definition is the basic dictionary meaning; a connotation is the extra feeling a word suggests.",
+       "exampleContrast": {
+        "target": "'Home' has a connotation of warmth.",
+        "other": "The definition of 'home' is 'where you live'."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "'Cheap' suggesting low quality, not just low price, is an extra feeling."
+       },
+       "blankFillTest": {
+        "sentence": "'Cheap' has a negative ____: it suggests poor quality, not just a low price.",
+        "correctSpelling": "connotation"
+       },
+       "additionalDistractors": [
+        "spelling",
+        "pronunciation"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a feeling or idea a word suggests in addition to its basic meaning. The logic sense is technical.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b25"
+  },
+  {
+   "headwordId": "a6461a43366d1201ca74471e96e39eb4cdd3670e9a794ae9b32c191adebf0018",
+   "spelling": "scripture",
+   "totalSensesInSource": 5,
+   "coreSenses": [
+    {
+     "senseId": "wn::a6461a43366d1201ca74471e96e39eb4cdd3670e9a794ae9b32c191adebf0018::oewn-scripture__1.10.01..",
+     "pos": "noun",
+     "sourceDefinition": "any writing that is regarded as sacred by a religious group",
+     "coreGlossShort": "the holy writings of a religion",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral; respectful.",
+     "tone": "Used mainly in religion contexts.",
+     "nuance": "holy / sacred scripture; the scriptures.",
+     "naturalCollocations": [
+      {
+       "phrase": "holy scripture",
+       "source": "corpus"
+      },
+      {
+       "phrase": "sacred scripture",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The Quran is the holy scripture of Muslims.",
+       "note": "Shows this sense in use: the Quran.",
+       "source": "corpus"
+      },
+      {
+       "text": "The preacher quoted sacred scripture to challenge the prevailing interpretation of religious duty.",
+       "note": "a preacher quoted it",
+       "source": "corpus"
+      },
+      {
+       "text": "Then they believed the scripture and the words that Jesus had spoken.",
+       "note": "Shows this sense in use: they believed it.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "novel",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are kinds of books or writing.",
+       "distinction": "Scripture is the holy writing of a religion; a novel is a long fictional story.",
+       "exampleContrast": {
+        "target": "The priest read from scripture.",
+        "other": "She's reading a crime novel."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "The priest reading holy writings in church reads scripture."
+       },
+       "blankFillTest": {
+        "sentence": "During the service, the priest read a passage from holy ____.",
+        "correctSpelling": "scripture"
+       },
+       "additionalDistractors": [
+        "newspaper",
+        "diary"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b25"
+  },
+  {
+   "headwordId": "e66dc57c274ad81e18003094a2b829a95ba2432297bb6299332f5d84b6109ffa",
+   "spelling": "syllabus",
+   "totalSensesInSource": 3,
+   "coreSenses": [
+    {
+     "senseId": "wn::e66dc57c274ad81e18003094a2b829a95ba2432297bb6299332f5d84b6109ffa::oewn-syllabus__1.10.00..",
+     "pos": "noun",
+     "sourceDefinition": "an integrated course of academic studies",
+     "coreGlossShort": "a list of the topics in a course of study",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in education contexts.",
+     "nuance": "on the syllabus; the school syllabus; read the syllabus.",
+     "naturalCollocations": [
+      {
+       "phrase": "school syllabus",
+       "source": "corpus"
+      },
+      {
+       "phrase": "on the syllabus",
+       "source": "corpus"
+      },
+      {
+       "phrase": "read the syllabus",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "There's lots of war poetry on the syllabus.",
+       "note": "Shows this sense in use: war poetry on it.",
+       "source": "corpus"
+      },
+      {
+       "text": "Many parents lamented the new school syllabus, which had completely removed the teaching of foreign languages.",
+       "note": "Shows this sense in use: parents complained.",
+       "source": "corpus"
+      },
+      {
+       "text": "I watched the first lecture and read the syllabus.",
+       "note": "Shows this sense in use: first lecture.",
+       "source": "corpus"
+      },
+      {
+       "text": "Most students don't read the syllabus very carefully.",
+       "note": "students don't read it",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "timetable",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are documents students get at school.",
+       "distinction": "A syllabus lists the topics of a course; a timetable shows when classes happen.",
+       "exampleContrast": {
+        "target": "Shakespeare is on the syllabus.",
+        "other": "Check the timetable for Monday's classes."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "The list of books to study this year is the syllabus."
+       },
+       "blankFillTest": {
+        "sentence": "Two Shakespeare plays are on the English ____ this year.",
+        "correctSpelling": "syllabus"
+       },
+       "additionalDistractors": [
+        "menu",
+        "calendar"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b25"
+  },
+  {
+   "headwordId": "97e10dbe43932e2f5f45a68d041420ed1338e062e526fc33b155e36d5c0a09b2",
+   "spelling": "denominator",
+   "totalSensesInSource": 3,
+   "coreSenses": [
+    {
+     "senseId": "wn::97e10dbe43932e2f5f45a68d041420ed1338e062e526fc33b155e36d5c0a09b2::oewn-denominator__1.23.00..",
+     "pos": "noun",
+     "sourceDefinition": "the divisor of a fraction",
+     "coreGlossShort": "the number below the line in a fraction (the 4 in ¾)",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in mathematics contexts.",
+     "nuance": "common / lowest common denominator; idiom: appeal to the lowest common denominator.",
+     "naturalCollocations": [
+      {
+       "phrase": "common denominator",
+       "source": "corpus"
+      },
+      {
+       "phrase": "denominator of 1",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The common denominator of a half and a third would be six.",
+       "note": "Shows this sense in use: a half and a third.",
+       "source": "corpus"
+      },
+      {
+       "text": "Fractions with a denominator of 1 are equivalent to the numerator.",
+       "note": "equal to the numerator",
+       "source": "corpus"
+      },
+      {
+       "text": "You need to find the lowest common denominator.",
+       "note": "Shows this sense in use: find the lowest.",
+       "source": "corpus"
+      },
+      {
+       "text": "Appealing to the lowest common denominator is a failproof way to get sales or votes.",
+       "note": "appealing to the masses",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "numerator",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are parts of a fraction.",
+       "distinction": "The denominator is the bottom number; the numerator is the top number.",
+       "exampleContrast": {
+        "target": "In 3/8, the denominator is 8.",
+        "other": "In 3/8, the numerator is 3."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "In 2/5, the bottom number 5 is the denominator."
+       },
+       "blankFillTest": {
+        "sentence": "In the fraction 2/5, the number 5 is the ____.",
+        "correctSpelling": "denominator"
+       },
+       "additionalDistractors": [
+        "decimal",
+        "percentage"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the bottom number in a fraction. Idiom: the lowest common denominator (what appeals to the most people, often low quality).",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b25"
+  }
+ ]
+}

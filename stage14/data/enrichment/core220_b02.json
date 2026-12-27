@@ -1,0 +1,2731 @@
+{
+  "schemaVersion": "stage14-enrichment-v1",
+  "batchLabel": "core220_extension_b02",
+  "words": [
+    {
+      "headwordId": "6403d742dd3b2c3057824808325fa33bf51bd2508d294e9d2204b12a7e0cf79f",
+      "spelling": "frame",
+      "totalSensesInSource": 61,
+      "coreSenses": [
+        {
+          "senseId": "wn::6403d742dd3b2c3057824808325fa33bf51bd2508d294e9d2204b12a7e0cf79f::oewn-frame__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "a framework that supports and protects a picture or a mirror",
+          "coreGlossShort": "the border of wood or metal around a picture or mirror",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Everyday home and art contexts.",
+          "nuance": "A frame surrounds and holds a picture; the verb 'frame' means put a picture in one.",
+          "naturalCollocations": [
+            {
+              "phrase": "a fancy frame",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a frame for this painting",
+              "source": "corpus"
+            },
+            {
+              "phrase": "picture frame",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I need a frame for this painting.",
+              "note": "needing a frame for a painting",
+              "source": "corpus"
+            },
+            {
+              "text": "The drawing was mounted in a fancy frame.",
+              "note": "a drawing mounted in a fancy frame",
+              "source": "corpus"
+            },
+            {
+              "text": "The frame still needs to be sanded.",
+              "note": "a wooden frame that still needs sanding",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "lid",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are parts that go around or on top of something to protect it.",
+              "distinction": "A lid covers the top of a box or jar; a frame goes around the edges of a picture.",
+              "exampleContrast": {
+                "target": "The photo is in a silver frame.",
+                "other": "Put the lid back on the jar."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A drawing is mounted in a frame; a lid closes containers and cannot hold a drawing."
+              },
+              "blankFillTest": {
+                "sentence": "The drawing was mounted in a fancy ____ with gold edges.",
+                "correctSpelling": "frame"
+              },
+              "additionalDistractors": [
+                "spoon",
+                "ladder"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 44.77,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::6403d742dd3b2c3057824808325fa33bf51bd2508d294e9d2204b12a7e0cf79f::oewn-frame__1.06.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 17.218
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "frame has senses for film frames, comic panels, eyeglass frames, body build, baseball innings, computer windows and 'frame of reference'. The physical 'picture frame' sense is kept: it is concrete, common and matches most examples.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "f80768a970467c673a886f7ac8b8f76daebf2b800c8083d65699e9eccf45751c",
+      "spelling": "issue",
+      "totalSensesInSource": 62,
+      "coreSenses": [
+        {
+          "senseId": "wn::f80768a970467c673a886f7ac8b8f76daebf2b800c8083d65699e9eccf45751c::oewn-issue__1.09.01..",
+          "pos": "noun",
+          "sourceDefinition": "an important question that is in dispute and must be settled",
+          "coreGlossShort": "an important topic or problem that people discuss or argue about",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; softer than 'problem'.",
+          "tone": "News, politics, workplace and everyday speech.",
+          "nuance": "Issue names a matter to be dealt with or debated and sounds more neutral than 'problem'. 'Have an issue with someone' means disagree with or object to them.",
+          "naturalCollocations": [
+            {
+              "phrase": "a big issue",
+              "source": "corpus"
+            },
+            {
+              "phrase": "address the issue",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a controversial issue",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Air pollution is a big issue in that country.",
+              "note": "air pollution as a big national issue",
+              "source": "corpus"
+            },
+            {
+              "text": "Parliamentary immunity is a controversial issue.",
+              "note": "a controversial political issue",
+              "source": "corpus"
+            },
+            {
+              "text": "Is that the only way to address the issue?",
+              "note": "Shows this sense in context: addressing an issue",
+              "source": "corpus"
+            },
+            {
+              "text": "the economy was a considerable issue in the campaign",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "problem",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both can name a difficult matter that needs attention.",
+              "distinction": "Problem clearly says something is wrong; issue can be a neutral subject of debate without saying it is bad.",
+              "exampleContrast": {
+                "target": "Immigration is a key issue in the election.",
+                "other": "Our car has a problem with its brakes."
+              },
+              "answerSafety": {
+                "basis": "speaker_intent_or_impression",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both words can fit many sentences; the difference is whether the speaker signals something is wrong (problem) or only a matter for debate (issue)."
+              },
+              "impressionChoice": {
+                "impressionDescription": "A neutral TV host introduces a topic for debate between two candidates and does not want to suggest it is something bad.",
+                "correctSpelling": "issue",
+                "whyCorrect": "'Issue' presents the topic as a matter for discussion; 'problem' would already judge it negatively."
+              },
+              "additionalDistractors": [
+                "recipe",
+                "holiday"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 46.25,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::f80768a970467c673a886f7ac8b8f76daebf2b800c8083d65699e9eccf45751c::oewn-issue__1.09.01..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 39.198
+          },
+          "tier": "B2_1"
+        },
+        {
+          "senseId": "wn::f80768a970467c673a886f7ac8b8f76daebf2b800c8083d65699e9eccf45751c::oewn-issue__1.10.00..",
+          "pos": "noun",
+          "sourceDefinition": "one of a series published periodically",
+          "coreGlossShort": "one edition of a magazine or newspaper",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Publishing and everyday reading.",
+          "nuance": "Magazines come out in issues: the current issue, the latest issue, an old issue.",
+          "naturalCollocations": [
+            {
+              "phrase": "the current issue",
+              "source": "corpus"
+            },
+            {
+              "phrase": "an old issue",
+              "source": "corpus"
+            },
+            {
+              "phrase": "the latest issue",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Have you read the current issue of this magazine?",
+              "note": "the current issue of a magazine",
+              "source": "corpus"
+            },
+            {
+              "text": "she found an old issue of the magazine in her dentist's waiting room",
+              "note": "an old issue in a waiting room",
+              "source": "corpus"
+            },
+            {
+              "text": "The next issue of the magazine is long overdue.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "chapter",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are parts of a larger set of printed material.",
+              "distinction": "A chapter is a section of a book; an issue is one complete edition of a magazine.",
+              "exampleContrast": {
+                "target": "Have you read the latest issue of the magazine?",
+                "other": "I have read the first chapter of the book."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Magazines are published in issues, not chapters."
+              },
+              "blankFillTest": {
+                "sentence": "Have you read the latest ____ of this magazine?",
+                "correctSpelling": "issue"
+              },
+              "additionalDistractors": [
+                "shelf",
+                "author"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 46.25,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::f80768a970467c673a886f7ac8b8f76daebf2b800c8083d65699e9eccf45751c::oewn-issue__1.09.01..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 1.974
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "issue also means distributing supplies, offspring, an outflow and profit; kept are 'an important topic or problem' and 'one edition of a magazine', the two senses in most examples.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "6164c16405ffad14780cca15e85cf8688c355069ccb5b8dfa55b25603379a449",
+      "spelling": "launch",
+      "totalSensesInSource": 24,
+      "coreSenses": [
+        {
+          "senseId": "wn::6164c16405ffad14780cca15e85cf8688c355069ccb5b8dfa55b25603379a449::oewn-launch__2.41.01..",
+          "pos": "verb",
+          "sourceDefinition": "set up or found",
+          "coreGlossShort": "to start something new, such as a business, product or campaign",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive and energetic.",
+          "tone": "Business, news and everyday use.",
+          "nuance": "Launch suggests a public, planned start: launch a business, a product, a campaign.",
+          "naturalCollocations": [
+            {
+              "phrase": "launch a business",
+              "source": "corpus"
+            },
+            {
+              "phrase": "launch a new organization",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "My friend made the suggestion that we launch a business together.",
+              "note": "launching a business together",
+              "source": "corpus"
+            },
+            {
+              "text": "It's an auspicious time to launch a new organization.",
+              "note": "launching a new organization",
+              "source": "corpus"
+            },
+            {
+              "text": "Algeria needs to launch comprehensive public awareness campaigns to educate citizens about the negative impacts of littering on health, environment, and aesthetics.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "lunch",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words look and sound similar.",
+              "distinction": "Lunch is the midday meal; launch means start something new.",
+              "exampleContrast": {
+                "target": "They launched a small business.",
+                "other": "They had lunch at noon."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A business is started (launched), not eaten; 'lunch a business' is meaningless."
+              },
+              "blankFillTest": {
+                "sentence": "The two friends decided to ____ a small online business together.",
+                "correctSpelling": "launch"
+              },
+              "additionalDistractors": [
+                "swallow",
+                "sneeze"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 14.06,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::6164c16405ffad14780cca15e85cf8688c355069ccb5b8dfa55b25603379a449::oewn-launch__2.41.01..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 5.021
+          },
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::6164c16405ffad14780cca15e85cf8688c355069ccb5b8dfa55b25603379a449::oewn-launch__1.04.00..",
+          "pos": "noun",
+          "sourceDefinition": "the act of propelling with force",
+          "coreGlossShort": "the act of sending a rocket or spacecraft into the sky",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; often exciting.",
+          "tone": "Science and news language.",
+          "nuance": "The launch is the start of a flight upward; the landing is the end.",
+          "naturalCollocations": [
+            {
+              "phrase": "the launch of",
+              "source": "corpus"
+            },
+            {
+              "phrase": "rocket launch",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "When did the launch of the first satellite take place?",
+              "note": "the launch of the first satellite",
+              "source": "corpus"
+            },
+            {
+              "text": "Another step forward in the search for extrasolar planets began with the launch in 2009 of the Kepler space observatory, NASA's first extrasolar mission. Kepler's goal was to search hundreds of thousands of stars for signs of planets.",
+              "note": "a space observatory's launch in 2009",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "landing",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are stages of a flight.",
+              "distinction": "Launch is when a rocket leaves the ground; landing is when it comes down.",
+              "exampleContrast": {
+                "target": "The launch was delayed by bad weather.",
+                "other": "The landing was smooth."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A rocket rising into the sky is being launched; 'landing' means coming down, which contradicts 'rose'."
+              },
+              "blankFillTest": {
+                "sentence": "Millions watched the ____ of the rocket as it rose into the sky.",
+                "correctSpelling": "launch"
+              },
+              "additionalDistractors": [
+                "harbor",
+                "sunset"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 14.06,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::6164c16405ffad14780cca15e85cf8688c355069ccb5b8dfa55b25603379a449::oewn-launch__2.41.01..",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 1.004
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "launch also names a motorboat, 'smooth a surface' and a ship's first voyage; kept are the verb 'start a business or project' and the noun 'sending a rocket into the air'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "f1898790b4f9d2a5835729cdca2021128c279d2a0c3b144eba8c2961abc21f67",
+      "spelling": "lean",
+      "totalSensesInSource": 26,
+      "coreSenses": [
+        {
+          "senseId": "wn::f1898790b4f9d2a5835729cdca2021128c279d2a0c3b144eba8c2961abc21f67::oewn-lean__2.38.00..",
+          "pos": "verb",
+          "sourceDefinition": "to incline or bend from a vertical position",
+          "coreGlossShort": "to bend your body or rest it against something",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Everyday speech and safety signs.",
+          "nuance": "Typical patterns: lean on, lean against, lean back, lean out of (a window).",
+          "naturalCollocations": [
+            {
+              "phrase": "lean on",
+              "source": "corpus"
+            },
+            {
+              "phrase": "lean out of the window",
+              "source": "corpus"
+            },
+            {
+              "phrase": "lean back against",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Don't lean on my desk.",
+              "note": "'Don't lean on my desk.'",
+              "source": "corpus"
+            },
+            {
+              "text": "Do not lean out of the window.",
+              "note": "a warning not to lean out of the window",
+              "source": "corpus"
+            },
+            {
+              "text": "Lean back against the wall.",
+              "note": "leaning back against a wall",
+              "source": "corpus"
+            },
+            {
+              "text": "Don't lean over the railing.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "learn",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words look alike.",
+              "distinction": "Learn means get knowledge; lean means bend or rest your body.",
+              "exampleContrast": {
+                "target": "Don't lean out of the window.",
+                "other": "I want to learn Spanish."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Bending out of a train window is leaning; 'learn out of the window' is meaningless."
+              },
+              "blankFillTest": {
+                "sentence": "Please don't ____ out of the window while the train is moving.",
+                "correctSpelling": "lean"
+              },
+              "additionalDistractors": [
+                "melt",
+                "drown"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 118.02,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::f1898790b4f9d2a5835729cdca2021128c279d2a0c3b144eba8c2961abc21f67::oewn-lean__3.00.04..",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 5.365
+          },
+          "tier": "C1_1"
+        },
+        {
+          "senseId": "wn::f1898790b4f9d2a5835729cdca2021128c279d2a0c3b144eba8c2961abc21f67::oewn-lean__3.00.04..",
+          "pos": "adjective",
+          "sourceDefinition": "lacking excess flesh",
+          "coreGlossShort": "(of meat or a body) having little fat",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive for meat and fitness; for people, slim and strong.",
+          "tone": "Food, health and descriptive writing.",
+          "nuance": "Lean meat has little fat; a lean person is thin but healthy-looking.",
+          "naturalCollocations": [
+            {
+              "phrase": "lean meat",
+              "source": "corpus"
+            },
+            {
+              "phrase": "lean and hungry",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom only eats lean meats and vegetables.",
+              "note": "eating only lean meats and vegetables",
+              "source": "corpus"
+            },
+            {
+              "text": "The chicken is lean.",
+              "note": "'The chicken is lean.'",
+              "source": "corpus"
+            },
+            {
+              "text": "Yon Cassius has a lean and hungry look",
+              "note": "Shakespeare's 'lean and hungry look'",
+              "source": "corpus"
+            },
+            {
+              "text": "Your worm is your only emperor for diet. We fat all creatures else to fat us, and we fat ourselves for maggots. Your fat king and your lean beggar is but variable service—two dishes, but to one table. That's the end.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Birds maiden-faced, but trailing filth obscene, / with taloned hands and looks for ever pale and lean.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "greasy",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how much fat food contains.",
+              "distinction": "Greasy food is covered in or full of oil and fat; lean meat has very little.",
+              "exampleContrast": {
+                "target": "She cooks lean chicken.",
+                "other": "The fries were greasy."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Low cholesterol requires meat with little fat, which contradicts 'greasy'."
+              },
+              "blankFillTest": {
+                "sentence": "The doctor told him to choose ____ cuts of meat to keep his cholesterol low.",
+                "correctSpelling": "lean"
+              },
+              "additionalDistractors": [
+                "sugary",
+                "noisy"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 118.02,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::f1898790b4f9d2a5835729cdca2021128c279d2a0c3b144eba8c2961abc21f67::oewn-lean__3.00.04..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 76.895
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "lean also means 'having little ore', 'not profitable' and 'rely on'; kept are the verb 'bend your body against or toward something' and the adjective 'with little fat' (of meat or people).",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "839ad40585f204ddb942826a0147efd032b63e1fa24c131e3b463e53e7a56448",
+      "spelling": "mark",
+      "totalSensesInSource": 91,
+      "coreSenses": [
+        {
+          "senseId": "wn::839ad40585f204ddb942826a0147efd032b63e1fa24c131e3b463e53e7a56448::oewn-mark__1.09.01..",
+          "pos": "noun",
+          "sourceDefinition": "a number or letter indicating quality (especially of a student's performance)",
+          "coreGlossShort": "a number or letter given for the quality of school work (British; American 'grade')",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "British school English.",
+          "nuance": "British students get 'marks'; American students get 'grades'. 'Full marks' means a perfect score.",
+          "naturalCollocations": [
+            {
+              "phrase": "a bad mark",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a good mark",
+              "source": "corpus"
+            },
+            {
+              "phrase": "full marks",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I got a bad mark because I didn't study.",
+              "note": "a bad mark after not studying",
+              "source": "corpus"
+            },
+            {
+              "text": "You cannot make a good mark without working hard.",
+              "note": "working hard for a good mark",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "grade",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean the score a teacher gives for school work.",
+              "distinction": "'Mark' is the usual British word; 'grade' is the usual American word.",
+              "exampleContrast": {
+                "target": "I got a good mark in maths.",
+                "other": "I got a good grade in math."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both words correctly name a score; the difference is British vs American usage, so a blank would have two right answers."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A student in London tells her mum what score her teacher gave her history essay.",
+                "correctSpelling": "mark",
+                "whyCorrect": "'Mark' is the normal word in British schools."
+              },
+              "additionalDistractors": [
+                "stamp",
+                "ticket"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 106.18,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::839ad40585f204ddb942826a0147efd032b63e1fa24c131e3b463e53e7a56448::oewn-mark__1.10.04..",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 11.061
+          },
+          "tier": "C1_1"
+        },
+        {
+          "senseId": "wn::839ad40585f204ddb942826a0147efd032b63e1fa24c131e3b463e53e7a56448::oewn-mark__1.10.03..",
+          "pos": "noun",
+          "sourceDefinition": "a visible indication made on a surface",
+          "coreGlossShort": "a small spot, line or scratch on a surface",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral, sometimes slightly negative (damage).",
+          "tone": "Everyday description.",
+          "nuance": "Mark is a general word for a visible sign left on something: a claw mark, a burn mark.",
+          "naturalCollocations": [
+            {
+              "phrase": "a claw mark",
+              "source": "editorial"
+            },
+            {
+              "phrase": "a mark on his chest",
+              "source": "corpus"
+            },
+            {
+              "phrase": "leave a mark",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Ziri saw a large claw mark on the oak tree.",
+              "note": "a claw mark on an oak tree",
+              "source": "corpus"
+            },
+            {
+              "text": "Ziri had a mark on his chest.",
+              "note": "a mark on someone's chest",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "marker",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are connected with making visible signs.",
+              "distinction": "A marker is a pen you write with; a mark is the sign left on the surface.",
+              "exampleContrast": {
+                "target": "There's a mark on the wall.",
+                "other": "Write it with a red marker."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A bear's claw leaves a mark; 'claw marker' is not a thing."
+              },
+              "blankFillTest": {
+                "sentence": "Ziri saw a large claw ____ on the oak tree.",
+                "correctSpelling": "mark"
+              },
+              "additionalDistractors": [
+                "handle",
+                "leaf"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 106.18,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::839ad40585f204ddb942826a0147efd032b63e1fa24c131e3b463e53e7a56448::oewn-mark__1.10.04..",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 2.212
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "mark has many senses (a target, a symbol of disgrace, the old German currency, a gullible victim, a punctuation sign). Kept: 'a school grade' (British) and 'a visible spot or line on a surface'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "7c820ad751d2e934e299eae80bc7dffb3f2227912a81d617b43ddf66af613a58",
+      "spelling": "match",
+      "totalSensesInSource": 39,
+      "coreSenses": [
+        {
+          "senseId": "wn::7c820ad751d2e934e299eae80bc7dffb3f2227912a81d617b43ddf66af613a58::oewn-match__1.11.00..",
+          "pos": "noun",
+          "sourceDefinition": "a formal contest in which two or more persons or teams compete",
+          "coreGlossShort": "a sports game between two players or teams",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Sports language; British English uses 'match' more than American English.",
+          "nuance": "Common in tennis match, football match, rugby match; 'win/lose the match'.",
+          "naturalCollocations": [
+            {
+              "phrase": "tennis match",
+              "source": "corpus"
+            },
+            {
+              "phrase": "win the match",
+              "source": "editorial"
+            },
+            {
+              "phrase": "the next match",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I watched a tennis match on TV.",
+              "note": "watching a tennis match on TV",
+              "source": "corpus"
+            },
+            {
+              "text": "Did you see yesterday's match against Australia?",
+              "note": "a match against Australia",
+              "source": "corpus"
+            },
+            {
+              "text": "The next match will be between Brazil and Korea.",
+              "note": "the next match between Brazil and Korea",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "meeting",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are events where people come together.",
+              "distinction": "A meeting is a gathering to talk or decide things; a match is a sports competition.",
+              "exampleContrast": {
+                "target": "I watched a tennis match.",
+                "other": "We have a staff meeting at nine."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Tennis players compete in a match, not a meeting."
+              },
+              "blankFillTest": {
+                "sentence": "I watched an exciting tennis ____ on TV last night.",
+                "correctSpelling": "match"
+              },
+              "additionalDistractors": [
+                "court",
+                "net"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 59.57,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::7c820ad751d2e934e299eae80bc7dffb3f2227912a81d617b43ddf66af613a58::oewn-match__1.23.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.608
+          },
+          "tier": "C1_3"
+        },
+        {
+          "senseId": "wn::7c820ad751d2e934e299eae80bc7dffb3f2227912a81d617b43ddf66af613a58::oewn-match__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "lighter consisting of a thin piece of wood or cardboard tipped with combustible chemical; ignites with friction",
+          "coreGlossShort": "a small stick that makes a flame when you strike it",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Used in everyday speech and writing.",
+          "nuance": "You 'strike' or 'light' a match; matches come in a 'box of matches'.",
+          "naturalCollocations": [
+            {
+              "phrase": "strike a match",
+              "source": "editorial"
+            },
+            {
+              "phrase": "light a match",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Take the match and strike it against your shoe.",
+              "note": "striking a match against a shoe",
+              "source": "corpus"
+            },
+            {
+              "text": "The little girl gently and carefully split the match in two to pass a half to her friend.",
+              "note": "splitting a match in two",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "candle",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are used to make light or fire.",
+              "distinction": "A candle is wax that burns slowly once lit; a match is the small stick you strike to make the first flame.",
+              "exampleContrast": {
+                "target": "She struck a match.",
+                "other": "She lit a candle."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "You strike a match to light it; a candle is not struck against a box."
+              },
+              "blankFillTest": {
+                "sentence": "Take the ____ and strike it against the side of the box.",
+                "correctSpelling": "match"
+              },
+              "additionalDistractors": [
+                "spoon",
+                "coin"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 59.57,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::7c820ad751d2e934e299eae80bc7dffb3f2227912a81d617b43ddf66af613a58::oewn-match__1.23.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 27.352
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "match also means an exact copy, a marriage prospect, an equal and something that goes well with something else; kept are 'a sports contest' and 'a stick for lighting a fire'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "bcf1564235cdad00eb3ca47331e08aa5e1283d82462ea081edb6d9eaa57206ee",
+      "spelling": "novel",
+      "totalSensesInSource": 10,
+      "coreSenses": [
+        {
+          "senseId": "wn::bcf1564235cdad00eb3ca47331e08aa5e1283d82462ea081edb6d9eaa57206ee::oewn-novel__1.10.00..",
+          "pos": "noun",
+          "sourceDefinition": "an extended fictional work in prose; usually in the form of a story",
+          "coreGlossShort": "a long written story about imaginary people and events",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Literature and everyday reading.",
+          "nuance": "A novel is one book-length story (countable); 'fiction' is the general uncountable category.",
+          "naturalCollocations": [
+            {
+              "phrase": "latest novel",
+              "source": "corpus"
+            },
+            {
+              "phrase": "first novel",
+              "source": "corpus"
+            },
+            {
+              "phrase": "write a novel",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Have you ever read an American novel?",
+              "note": "reading an American novel",
+              "source": "corpus"
+            },
+            {
+              "text": "Have you read his latest novel?",
+              "note": "someone's latest novel",
+              "source": "corpus"
+            },
+            {
+              "text": "he is busy at present writing a new novel",
+              "note": "Shows this sense in context: writing a new novel",
+              "source": "corpus"
+            },
+            {
+              "text": "I don't like a novel without a hero.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "fiction",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are about imaginary stories in writing.",
+              "distinction": "Fiction is uncountable (the type of writing); a novel is one countable book. You cannot say 'her first fiction'.",
+              "exampleContrast": {
+                "target": "She published her first novel.",
+                "other": "She prefers fiction to biography."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Fiction' is uncountable and cannot follow 'her first'; only 'novel' is grammatical."
+              },
+              "blankFillTest": {
+                "sentence": "She has just published her first ____, a story about a family in Seoul.",
+                "correctSpelling": "novel"
+              },
+              "additionalDistractors": [
+                "poetry",
+                "library"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 41.81,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::bcf1564235cdad00eb3ca47331e08aa5e1283d82462ea081edb6d9eaa57206ee::oewn-novel__1.06.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 23.864
+          },
+          "tier": "B2_2"
+        },
+        {
+          "senseId": "wn::bcf1564235cdad00eb3ca47331e08aa5e1283d82462ea081edb6d9eaa57206ee::oewn-novel__5.00.00.original.00",
+          "pos": "adjective",
+          "sourceDefinition": "original and of a kind not seen before",
+          "coreGlossShort": "new and original, not like anything before",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Positive or neutral: new in an interesting way.",
+          "tone": "Formal, academic and news language ('a novel approach', 'novel coronavirus').",
+          "nuance": "Novel stresses that something has never existed before; it is more formal than 'new'.",
+          "naturalCollocations": [
+            {
+              "phrase": "novel ideas",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a novel approach",
+              "source": "editorial"
+            },
+            {
+              "phrase": "novel coronavirus",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "the computer produced a completely novel proof of a well-known theorem",
+              "note": "a completely novel proof of a theorem",
+              "source": "corpus"
+            },
+            {
+              "text": "Her novel ideas are time and again getting her into trouble with her more conservative colleagues.",
+              "note": "novel ideas that worry conservative colleagues",
+              "source": "corpus"
+            },
+            {
+              "text": "The capacity to produce novel utterances is an attribute of every natural language.",
+              "note": "novel utterances in natural language",
+              "source": "corpus"
+            },
+            {
+              "text": "The paper presented a novel algorithm that was technically more efficient than the state of the art, though only for input sizes far exceeding the number of atoms in the universe.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Due to constant seismic activity, Japanese engineers have come up with novel construction techniques.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "new",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe something that did not exist before.",
+              "distinction": "New is the everyday word; novel is formal and stresses originality.",
+              "exampleContrast": {
+                "target": "The researchers proposed a novel method.",
+                "other": "I bought a new phone."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both are correct; 'novel' is the formal academic choice and 'new' the everyday one, so a blank would accept both."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A scientist writes in a research paper that her method has never been tried before.",
+                "correctSpelling": "novel",
+                "whyCorrect": "Formal academic writing prefers 'novel' for 'new and original'."
+              },
+              "additionalDistractors": [
+                "ancient",
+                "elderly"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 41.81,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::bcf1564235cdad00eb3ca47331e08aa5e1283d82462ea081edb6d9eaa57206ee::oewn-novel__1.06.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 2.405
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "novel has only four senses; both noun senses mean a long fictional book and are kept as one, plus the adjective 'new and original'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "ab037c09d7df9a3c7a164a9a6956575beaf29b2d7a12b75b4ac5ab8753e30663",
+      "spelling": "patient",
+      "totalSensesInSource": 9,
+      "coreSenses": [
+        {
+          "senseId": "wn::ab037c09d7df9a3c7a164a9a6956575beaf29b2d7a12b75b4ac5ab8753e30663::oewn-patient__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "enduring trying circumstances with even temper or characterized by such endurance",
+          "coreGlossShort": "able to wait or deal with problems calmly",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive; it presents the person or thing in a favourable light.",
+          "tone": "Used in everyday speech and writing.",
+          "nuance": "Patient is the adjective; 'patience' is the noun. Pattern: be patient with someone.",
+          "naturalCollocations": [
+            {
+              "phrase": "very patient",
+              "source": "corpus"
+            },
+            {
+              "phrase": "be patient with",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I knew Tom was a very patient man.",
+              "note": "Shows this sense in context: a very patient man",
+              "source": "corpus"
+            },
+            {
+              "text": "Can't you be a little more patient?",
+              "note": "'Can't you be a little more patient?'",
+              "source": "corpus"
+            },
+            {
+              "text": "I'm a very patient person.",
+              "note": "a very patient person",
+              "source": "corpus"
+            },
+            {
+              "text": "Teachers should be very patient with students.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "We need to be more patient.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I'm not very patient.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "patience",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words share the same root and meaning.",
+              "distinction": "Patience is the noun; after 'be' you need the adjective 'patient'.",
+              "exampleContrast": {
+                "target": "Be patient with him.",
+                "other": "She has a lot of patience."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Be a little more patience' is ungrammatical; 'be' needs the adjective."
+              },
+              "blankFillTest": {
+                "sentence": "Can't you be a little more ____ with your little brother?",
+                "correctSpelling": "patient"
+              },
+              "additionalDistractors": [
+                "quietly",
+                "kindness"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 52.91,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::ab037c09d7df9a3c7a164a9a6956575beaf29b2d7a12b75b4ac5ab8753e30663::oewn-patient__3.00.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 20.663
+          },
+          "tier": "B2_2"
+        },
+        {
+          "senseId": "wn::ab037c09d7df9a3c7a164a9a6956575beaf29b2d7a12b75b4ac5ab8753e30663::oewn-patient__1.18.00..",
+          "pos": "noun",
+          "sourceDefinition": "a person who requires medical care",
+          "coreGlossShort": "a person who is receiving medical care",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Medical and everyday contexts.",
+          "nuance": "Doctors and hospitals have patients; shops have customers, lawyers have clients.",
+          "naturalCollocations": [
+            {
+              "phrase": "doctor-patient relationship",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a patient of yours",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The tired paramedic handed over his patient for surgery.",
+              "note": "a paramedic handing over a patient for surgery",
+              "source": "corpus"
+            },
+            {
+              "text": "The doctor informed his patient of the name of his disease.",
+              "note": "a doctor telling a patient the name of a disease",
+              "source": "corpus"
+            },
+            {
+              "text": "the doctor-patient relationship is based on trust",
+              "note": "the doctor-patient relationship",
+              "source": "corpus"
+            },
+            {
+              "text": "The nurse attended the patient.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Take the patient to the operating theatre immediately.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "They took the patient on a trolley.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "customer",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both name people who receive a service.",
+              "distinction": "A customer buys goods in a shop; a patient receives medical treatment.",
+              "exampleContrast": {
+                "target": "The nurse checked on the patient.",
+                "other": "The shop assistant helped a customer."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A nurse checking temperature after surgery is caring for a patient, not a shop customer."
+              },
+              "blankFillTest": {
+                "sentence": "The nurse checked the ____'s temperature every hour after the surgery.",
+                "correctSpelling": "patient"
+              },
+              "additionalDistractors": [
+                "passenger",
+                "tenant"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 52.91,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::ab037c09d7df9a3c7a164a9a6956575beaf29b2d7a12b75b4ac5ab8753e30663::oewn-patient__3.00.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 32.245
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "patient also names a grammatical role (the thing affected by an action), which is technical; kept are the adjective 'calm when waiting' and the noun 'person receiving medical care'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "bc761759f7acf58c430cb975b42aa1879ee238a553052d7a7a5acfd1ebc8ce76",
+      "spelling": "pitch",
+      "totalSensesInSource": 84,
+      "coreSenses": [
+        {
+          "senseId": "wn::bc761759f7acf58c430cb975b42aa1879ee238a553052d7a7a5acfd1ebc8ce76::oewn-pitch__2.35.01..",
+          "pos": "verb",
+          "sourceDefinition": "erect and fasten",
+          "coreGlossShort": "to set up a tent in a place",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Camping and outdoor language.",
+          "nuance": "'Pitch a tent' is the fixed collocation; you 'put up' a tent as well.",
+          "naturalCollocations": [
+            {
+              "phrase": "pitch a tent",
+              "source": "editorial"
+            },
+            {
+              "phrase": "pitch our tent",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I haven't found a good place to pitch our tent yet.",
+              "note": "looking for a place to pitch a tent",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom found himself a place to pitch his tent.",
+              "note": "finding a place to pitch his tent",
+              "source": "corpus"
+            },
+            {
+              "text": "We can pitch our tent anywhere we want.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "pinch",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words look and sound similar.",
+              "distinction": "Pinch means squeeze skin between fingers; pitch a tent means set it up.",
+              "exampleContrast": {
+                "target": "We pitched our tent by the lake.",
+                "other": "He pinched my arm."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A tent is set up (pitched); 'pinch a tent' is meaningless."
+              },
+              "blankFillTest": {
+                "sentence": "We found a flat spot by the lake to ____ our tent for the night.",
+                "correctSpelling": "pitch"
+              },
+              "additionalDistractors": [
+                "swim",
+                "cook"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 30.34,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::bc761759f7acf58c430cb975b42aa1879ee238a553052d7a7a5acfd1ebc8ce76::oewn-pitch__2.35.01..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 11.6
+          },
+          "tier": "B2_2"
+        },
+        {
+          "senseId": "wn::bc761759f7acf58c430cb975b42aa1879ee238a553052d7a7a5acfd1ebc8ce76::oewn-pitch__1.15.03..",
+          "pos": "noun",
+          "sourceDefinition": "a sports field with predetermined dimensions for playing soccer",
+          "coreGlossShort": "a field where football, rugby or cricket is played (British)",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "British sports English; American English says 'field'.",
+          "nuance": "British: football pitch, 'sent off the pitch'. American: soccer field.",
+          "naturalCollocations": [
+            {
+              "phrase": "football pitch",
+              "source": "editorial"
+            },
+            {
+              "phrase": "off the pitch",
+              "source": "corpus"
+            },
+            {
+              "phrase": "soccer pitch",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "How big is a soccer pitch?",
+              "note": "the size of a soccer pitch",
+              "source": "corpus"
+            },
+            {
+              "text": "He has been sent off the pitch.",
+              "note": "being sent off the pitch",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "field",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both name the grass area where football is played.",
+              "distinction": "'Pitch' is the usual British word; 'field' is the usual American word.",
+              "exampleContrast": {
+                "target": "The players ran onto the pitch.",
+                "other": "The players ran onto the field."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both are correct; the difference is British vs American usage."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A British TV commentator describes the players walking onto the grass at Wembley Stadium.",
+                "correctSpelling": "pitch",
+                "whyCorrect": "British football commentary says 'pitch'."
+              },
+              "additionalDistractors": [
+                "court",
+                "pool"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 30.34,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::bc761759f7acf58c430cb975b42aa1879ee238a553052d7a7a5acfd1ebc8ce76::oewn-pitch__2.35.01..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 2.677
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "pitch has many senses (sound frequency, a baseball throw, a sales talk, tar, a slope, a golf shot). Kept: 'set up a tent' and the British 'sports field', both clear in the examples.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "945603a8f587786b463c3f94fce115c0fae88fac2728cc96ddf5981cf7f61741",
+      "spelling": "plain",
+      "totalSensesInSource": 34,
+      "coreSenses": [
+        {
+          "senseId": "wn::945603a8f587786b463c3f94fce115c0fae88fac2728cc96ddf5981cf7f61741::oewn-plain__5.00.00.obvious.00",
+          "pos": "adjective",
+          "sourceDefinition": "clearly revealed to the mind or the senses or judgment",
+          "coreGlossShort": "clear and easy to see or understand",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral, direct; the word itself carries no strong positive or negative feeling.",
+          "tone": "Everyday and formal.",
+          "nuance": "Common patterns: make it plain that..., it is plain that..., plain English.",
+          "naturalCollocations": [
+            {
+              "phrase": "make it plain",
+              "source": "editorial"
+            },
+            {
+              "phrase": "plain English",
+              "source": "corpus"
+            },
+            {
+              "phrase": "quite plain",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "It's quite plain that you haven't been paying attention.",
+              "note": "'It's quite plain that you haven't been paying attention.'",
+              "source": "corpus"
+            },
+            {
+              "text": "Mary made it plain that she didn't want to do that.",
+              "note": "making it plain that she didn't want to do it",
+              "source": "corpus"
+            },
+            {
+              "text": "Written in plain English, this book is easy to read.",
+              "note": "a book written in plain English",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "plane",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words sound exactly the same.",
+              "distinction": "A plane is an aircraft (or a flat surface in maths); plain means clear.",
+              "exampleContrast": {
+                "target": "She made it plain that she was angry.",
+                "other": "The plane landed at noon."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Made it plane that...' is meaningless; only the adjective 'plain' fits."
+              },
+              "blankFillTest": {
+                "sentence": "Mary made it ____ that she didn't want to come.",
+                "correctSpelling": "plain"
+              },
+              "additionalDistractors": [
+                "quiet",
+                "heavy"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 80.29,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::945603a8f587786b463c3f94fce115c0fae88fac2728cc96ddf5981cf7f61741::oewn-plain__1.17.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 25.156
+          },
+          "tier": "C1_1"
+        },
+        {
+          "senseId": "wn::945603a8f587786b463c3f94fce115c0fae88fac2728cc96ddf5981cf7f61741::oewn-plain__1.17.00..",
+          "pos": "noun",
+          "sourceDefinition": "extensive tract of level open land",
+          "coreGlossShort": "a large area of flat land with few trees",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral, often scenic.",
+          "tone": "Geography and descriptive writing.",
+          "nuance": "Plains are wide, open and flat; 'the Great Plains' is a famous example.",
+          "naturalCollocations": [
+            {
+              "phrase": "a vast open plain",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a wide plain",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "they emerged from the woods onto a vast open plain",
+              "note": "coming out of the woods onto a vast open plain",
+              "source": "corpus"
+            },
+            {
+              "text": "A solitary birch tree stands on a wide plain in the winter wind.",
+              "note": "a lone tree on a wide plain",
+              "source": "corpus"
+            },
+            {
+              "text": "Rapid urbanization in the Metidja Plain has gobbled up the region's fertile lands.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The plain is entirely flooded.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "plane",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words sound the same.",
+              "distinction": "A plane is an aircraft; a plain is a wide flat area of land.",
+              "exampleContrast": {
+                "target": "They rode across the plain.",
+                "other": "They flew in a plane."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Cowboys ride across land; you cannot ride for days across a grassy aircraft."
+              },
+              "blankFillTest": {
+                "sentence": "The cowboys rode for days across the wide, grassy ____.",
+                "correctSpelling": "plain"
+              },
+              "additionalDistractors": [
+                "ceiling",
+                "tunnel"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 80.29,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::945603a8f587786b463c3f94fce115c0fae88fac2728cc96ddf5981cf7f61741::oewn-plain__1.17.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 40.143
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "plain has many adjective senses (unpatterned, unmixed, not beautiful, frank) and a knitting stitch. Kept: 'clear and easy to understand' and the noun 'large flat area of land'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "afa266913e9793ec7a774e538e05f70df859d4a3c2898f161c743c6c7cf47000",
+      "spelling": "plant",
+      "totalSensesInSource": 38,
+      "coreSenses": [
+        {
+          "senseId": "wn::afa266913e9793ec7a774e538e05f70df859d4a3c2898f161c743c6c7cf47000::oewn-plant__1.06.01..",
+          "pos": "noun",
+          "sourceDefinition": "buildings for carrying on industrial labor",
+          "coreGlossShort": "a factory or large industrial building",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Business and news language: power plant, industrial plant.",
+          "nuance": "This plant is a factory, not a living thing: car plant, power plant, chemical plant.",
+          "naturalCollocations": [
+            {
+              "phrase": "industrial plant",
+              "source": "corpus"
+            },
+            {
+              "phrase": "power plant",
+              "source": "corpus"
+            },
+            {
+              "phrase": "build a plant",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "There's a new industrial plant in the north of the city.",
+              "note": "a new industrial plant in the city",
+              "source": "corpus"
+            },
+            {
+              "text": "they built a large plant to manufacture automobiles",
+              "note": "a plant built to manufacture cars",
+              "source": "corpus"
+            },
+            {
+              "text": "During the war years, the Ural Plant was among the largest Soviet manufacturers of heavy machinery and armored vehicles.",
+              "note": "the Ural Plant making heavy machinery",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "planet",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words look similar.",
+              "distinction": "A planet is a world like Earth or Mars; a plant here is a factory.",
+              "exampleContrast": {
+                "target": "The company built a car plant.",
+                "other": "Mars is a planet."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Companies build factories (plants), not planets."
+              },
+              "blankFillTest": {
+                "sentence": "The company built a large ____ to manufacture cars.",
+                "correctSpelling": "plant"
+              },
+              "additionalDistractors": [
+                "garden",
+                "hospital"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 81.03,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::afa266913e9793ec7a774e538e05f70df859d4a3c2898f161c743c6c7cf47000::oewn-plant__2.35.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 33.062
+          },
+          "tier": "C1_1"
+        },
+        {
+          "senseId": "wn::afa266913e9793ec7a774e538e05f70df859d4a3c2898f161c743c6c7cf47000::oewn-plant__2.35.00..",
+          "pos": "verb",
+          "sourceDefinition": "put or set (seeds, seedlings, or plants) into the ground",
+          "coreGlossShort": "to put seeds or young plants into the soil to grow",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Everyday and gardening.",
+          "nuance": "Plant a tree, plant seeds, plant carrots; the result grows later.",
+          "naturalCollocations": [
+            {
+              "phrase": "plant a tree",
+              "source": "corpus"
+            },
+            {
+              "phrase": "plant the carrots",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Ziri wants to plant a medlar tree in that corner of the garden.",
+              "note": "wanting to plant a tree in a garden corner",
+              "source": "corpus"
+            },
+            {
+              "text": "Could you please plant the carrots in the garden?",
+              "note": "Shows this sense in context: planting carrots",
+              "source": "corpus"
+            },
+            {
+              "text": "Is this a good place to plant a tree?",
+              "note": "a good place to plant a tree",
+              "source": "corpus"
+            },
+            {
+              "text": "Let's plant flowers in the garden",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "pick",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are things gardeners do.",
+              "distinction": "Pick means take fruit or flowers off a plant; plant means put seeds into the ground.",
+              "exampleContrast": {
+                "target": "We plant tomatoes in spring.",
+                "other": "We pick tomatoes in summer."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Sprouts appear after seeds are put in the ground, not after they are picked."
+              },
+              "blankFillTest": {
+                "sentence": "We ____ the seeds in April, and the first sprouts appeared two weeks later.",
+                "correctSpelling": "plant"
+              },
+              "additionalDistractors": [
+                "swallow",
+                "freeze"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 81.03,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::afa266913e9793ec7a774e538e05f70df859d4a3c2898f161c743c6c7cf47000::oewn-plant__2.35.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 36.788
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "plant also means a secret informer, something hidden as false evidence, and 'set up'. Kept: the noun 'factory' and the verb 'put seeds or plants in the ground'; the living-organism sense is basic vocabulary.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "751c1407721fe6e0c45cf5f05f59954b8aa75364595ba6b32abb051a6b0dc09e",
+      "spelling": "post",
+      "totalSensesInSource": 65,
+      "coreSenses": [
+        {
+          "senseId": "wn::751c1407721fe6e0c45cf5f05f59954b8aa75364595ba6b32abb051a6b0dc09e::oewn-post__1.10.03..",
+          "pos": "noun",
+          "sourceDefinition": "A message on a social media website",
+          "coreGlossShort": "a message or picture someone puts on social media or a website",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Internet and everyday language.",
+          "nuance": "Blog post, forum post; the verb is also 'post' (post something online).",
+          "naturalCollocations": [
+            {
+              "phrase": "blog post",
+              "source": "corpus"
+            },
+            {
+              "phrase": "forum post",
+              "source": "corpus"
+            },
+            {
+              "phrase": "post online",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "After reading Tom's forum post, Mary resisted the impulse to post a crude reply.",
+              "note": "a forum post and a crude reply",
+              "source": "corpus"
+            },
+            {
+              "text": "Yesterday she made a blog post.",
+              "note": "Shows this sense in context: making a blog post",
+              "source": "corpus"
+            },
+            {
+              "text": "I will send you the post which Tom posted on Facebook yesterday.",
+              "note": "Shows this sense in context: a post on Facebook",
+              "source": "corpus"
+            },
+            {
+              "text": "Fung imagines a scenario where a social media post with a celebrity in a red dress gets 500,000 \"likes.\" An alert goes to a retailer that this item is trending. Within hours, a digital sample of a similar dress is on its website. A factory can start to produce the dress in days.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "poster",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are things that show information to others.",
+              "distinction": "A poster is a large printed picture on a wall; a post is a message on a website.",
+              "exampleContrast": {
+                "target": "She wrote a blog post.",
+                "other": "She hung a poster in her room."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A blog contains written posts, not printed wall posters."
+              },
+              "blankFillTest": {
+                "sentence": "Yesterday she wrote a long blog ____ about her trip to Japan.",
+                "correctSpelling": "post"
+              },
+              "additionalDistractors": [
+                "mailbox",
+                "stamp"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 86.58,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::751c1407721fe6e0c45cf5f05f59954b8aa75364595ba6b32abb051a6b0dc09e::oewn-post__1.04.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 3.548
+          },
+          "tier": "C1_2"
+        },
+        {
+          "senseId": "wn::751c1407721fe6e0c45cf5f05f59954b8aa75364595ba6b32abb051a6b0dc09e::oewn-post__1.14.00..",
+          "pos": "noun",
+          "sourceDefinition": "any particular collection of letters or packages that is delivered",
+          "coreGlossShort": "the letters and packages delivered to you (British; American 'mail')",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "British English contexts.",
+          "nuance": "British 'Is there any post?' = American 'Is there any mail?'",
+          "naturalCollocations": [
+            {
+              "phrase": "any post for me",
+              "source": "corpus"
+            },
+            {
+              "phrase": "by post",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "is there any post for me?",
+              "note": "'is there any post for me?'",
+              "source": "corpus"
+            },
+            {
+              "text": "The post usually arrives before nine in the morning.",
+              "note": "the day's delivered letters in British usage",
+              "source": "editorial"
+            },
+            {
+              "text": "Yesterday she made a blog post.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "mail",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean letters and packages delivered.",
+              "distinction": "'Post' is the usual British word; 'mail' is the usual American word.",
+              "exampleContrast": {
+                "target": "Has the post come yet?",
+                "other": "Has the mail come yet?"
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both are correct; the difference is British vs American usage."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A flatmate in Manchester asks whether any letters arrived for her today.",
+                "correctSpelling": "post",
+                "whyCorrect": "British speakers usually say 'post' for delivered letters."
+              },
+              "additionalDistractors": [
+                "traffic",
+                "weather"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 86.58,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::751c1407721fe6e0c45cf5f05f59954b8aa75364595ba6b32abb051a6b0dc09e::oewn-post__1.04.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 16.322
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "post also means a job, a soldier's position, a wooden pole and a military base. Kept: 'a message on social media' and the British 'letters delivered', both shown in the examples.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "e6f9696c8a766ee8c3cd0016078905cddaeb24d54be50406b2faa7a5d211b74a",
+      "spelling": "press",
+      "totalSensesInSource": 52,
+      "coreSenses": [
+        {
+          "senseId": "wn::e6f9696c8a766ee8c3cd0016078905cddaeb24d54be50406b2faa7a5d211b74a::oewn-press__1.10.00..",
+          "pos": "noun",
+          "sourceDefinition": "the print media responsible for gathering and publishing news in the form of newspapers or magazines",
+          "coreGlossShort": "newspapers, magazines and journalists as a group",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "News and political language.",
+          "nuance": "'The press' is the news media; 'a free press' is one the government does not control. 'Bad press' means negative news coverage.",
+          "naturalCollocations": [
+            {
+              "phrase": "a free press",
+              "source": "corpus"
+            },
+            {
+              "phrase": "the press",
+              "source": "corpus"
+            },
+            {
+              "phrase": "bad press",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "We need a free press in Algeria.",
+              "note": "calling for a free press",
+              "source": "corpus"
+            },
+            {
+              "text": "Algeria doesn't have bad press.",
+              "note": "not having bad press",
+              "source": "corpus"
+            },
+            {
+              "text": "There is no such thing, at this stage of the world’s history in The United States of America, as an independent press. You know it and I know it. There is not one of you who dare write your honest opinions, and if you did, you know beforehand that it would never appear in print. I am paid weekly for keeping my honest opinions out of the paper I am connected with. Others of you are paid similar salaries for similar things, and any of you who would be foolish as to write honest opinions would be out on the streets looking for another job. If I allowed my honest opinions to appear in one issue of my papers, before twenty-four hours my occupation would be gone. The business of the journalist is to destroy the truth, to lie outright, to pervert, to vilify, to fawn at the feet of Mammon, and to sell his country and his race for his daily bread. You know it and I know it, and what folly is this toasting an independent press? We are the jumping jacks, they pull the strings and we dance. Our talents, our possibilities and our lives are all the property of other men. We are intellectual prostitutes.",
+              "note": "the idea of an independent press",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "pressure",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words come from the same root.",
+              "distinction": "Pressure is force or stress; the press is news media.",
+              "exampleContrast": {
+                "target": "A free press protects democracy.",
+                "other": "She works under a lot of pressure."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Democracy needs free news media; 'a free pressure' is not meaningful here."
+              },
+              "blankFillTest": {
+                "sentence": "Journalists argue that a free ____ is essential for democracy.",
+                "correctSpelling": "press"
+              },
+              "additionalDistractors": [
+                "prison",
+                "kitchen"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 101.01,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::e6f9696c8a766ee8c3cd0016078905cddaeb24d54be50406b2faa7a5d211b74a::oewn-press__1.26.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 2.612
+          },
+          "tier": "C1_2"
+        },
+        {
+          "senseId": "wn::e6f9696c8a766ee8c3cd0016078905cddaeb24d54be50406b2faa7a5d211b74a::oewn-press__2.35.00..",
+          "pos": "verb",
+          "sourceDefinition": "exert pressure or force to or upon",
+          "coreGlossShort": "to push something firmly with your finger or hand",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Everyday instructions.",
+          "nuance": "Press a button, press a key; 'push' is also used for buttons.",
+          "naturalCollocations": [
+            {
+              "phrase": "press this button",
+              "source": "corpus"
+            },
+            {
+              "phrase": "press against",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "All you have to do is press this button.",
+              "note": "'All you have to do is press this button.'",
+              "source": "corpus"
+            },
+            {
+              "text": "Press this button if you need me.",
+              "note": "pressing a button to call someone",
+              "source": "corpus"
+            },
+            {
+              "text": "All you have to do to take a picture is press this button.",
+              "note": "pressing a button to take a picture",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "pull",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both apply force with your hand.",
+              "distinction": "Pull moves something toward you; press pushes down on it. Buttons are pressed.",
+              "exampleContrast": {
+                "target": "Press the green button.",
+                "other": "Pull the door open."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Buttons are pushed down, not pulled."
+              },
+              "blankFillTest": {
+                "sentence": "To take a photo, just ____ the round button on the top.",
+                "correctSpelling": "press"
+              },
+              "additionalDistractors": [
+                "drink",
+                "fold"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 101.01,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::e6f9696c8a766ee8c3cd0016078905cddaeb24d54be50406b2faa7a5d211b74a::oewn-press__1.26.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 13.061
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "press also means a crowd, a cupboard, a printing machine and a weightlifting move. Kept: 'newspapers and journalists' and the verb 'push with your finger or hand'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "d37b4cb06465c4847b38fbcb15a47516b2b2c97a2ddf611bd6f7fd2adf479fd1",
+      "spelling": "ring",
+      "totalSensesInSource": 66,
+      "coreSenses": [
+        {
+          "senseId": "wn::d37b4cb06465c4847b38fbcb15a47516b2b2c97a2ddf611bd6f7fd2adf479fd1::oewn-ring__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "jewelry consisting of a circlet of precious metal (often set with jewels) worn on the finger",
+          "coreGlossShort": "a small circle of metal worn on a finger",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; often romantic (engagement, wedding).",
+          "tone": "Used in everyday speech and writing.",
+          "nuance": "Rings are worn on fingers; necklaces around the neck, bracelets on the wrist.",
+          "naturalCollocations": [
+            {
+              "phrase": "wedding ring",
+              "source": "editorial"
+            },
+            {
+              "phrase": "a big ring",
+              "source": "corpus"
+            },
+            {
+              "phrase": "take off this ring",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom slid the ring on Mary's finger.",
+              "note": "sliding a ring onto a finger",
+              "source": "corpus"
+            },
+            {
+              "text": "His fiancée gave him a big ring.",
+              "note": "a fiancée giving a big ring",
+              "source": "corpus"
+            },
+            {
+              "text": "I'll never take off this ring.",
+              "note": "promising never to take off a ring",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "necklace",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are pieces of jewellery worn on the body.",
+              "distinction": "A necklace is worn around the neck; a ring goes on a finger.",
+              "exampleContrast": {
+                "target": "He gave her a diamond ring.",
+                "other": "She wore a pearl necklace."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Only a ring fits on a finger."
+              },
+              "blankFillTest": {
+                "sentence": "Tom slid the ____ onto Mary's finger.",
+                "correctSpelling": "ring"
+              },
+              "additionalDistractors": [
+                "belt",
+                "scarf"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 163.9,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::d37b4cb06465c4847b38fbcb15a47516b2b2c97a2ddf611bd6f7fd2adf479fd1::oewn-ring__1.06.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 102.638
+          },
+          "tier": "B2_1"
+        },
+        {
+          "senseId": "wn::d37b4cb06465c4847b38fbcb15a47516b2b2c97a2ddf611bd6f7fd2adf479fd1::oewn-ring__2.32.00..",
+          "pos": "verb",
+          "sourceDefinition": "get or try to get into communication (with someone) by telephone",
+          "coreGlossShort": "to phone someone (British)",
+          "register": [
+            "informal"
+          ],
+          "connotation": "Neutral, friendly; the word itself carries no strong positive or negative feeling.",
+          "tone": "British informal speech; 'call' is used everywhere.",
+          "nuance": "British 'ring someone (up)', 'ring back' = 'call someone', 'call back'.",
+          "naturalCollocations": [
+            {
+              "phrase": "ring me",
+              "source": "corpus"
+            },
+            {
+              "phrase": "ring back",
+              "source": "editorial"
+            },
+            {
+              "phrase": "ring the police",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Can you ring me tomorrow at about eight?",
+              "note": "asking someone to ring at eight",
+              "source": "corpus"
+            },
+            {
+              "text": "I forgot to ring my friend back.",
+              "note": "forgetting to ring a friend back",
+              "source": "corpus"
+            },
+            {
+              "text": "The hotel telephone is in the hall and Harriet is trying to ring the police now.",
+              "note": "trying to ring the police",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "call",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean phone someone.",
+              "distinction": "'Call' is used in all varieties; 'ring' is typically British and informal.",
+              "exampleContrast": {
+                "target": "I'll ring you tomorrow.",
+                "other": "I'll call you tomorrow."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both are correct; the difference is British informal vs general usage."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A woman in Liverpool tells her friend, in a casual chat, that she will phone her this evening.",
+                "correctSpelling": "ring",
+                "whyCorrect": "Casual British speech often uses 'ring' for 'phone'."
+              },
+              "additionalDistractors": [
+                "sing",
+                "knock"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 163.9,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::d37b4cb06465c4847b38fbcb15a47516b2b2c97a2ddf611bd6f7fd2adf479fd1::oewn-ring__1.06.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 7.161
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "ring has many senses (a boxing ring, a criminal gang, a chemical ring, a bird band, the sound of a bell). Kept: 'a band of metal worn on the finger' and the British verb 'to phone'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "afc7b4dcb3fe8575e4e55fad5d6001d2e17229ae0c39b650bb7d6439becdb2d1",
+      "spelling": "rock",
+      "totalSensesInSource": 50,
+      "coreSenses": [
+        {
+          "senseId": "wn::afc7b4dcb3fe8575e4e55fad5d6001d2e17229ae0c39b650bb7d6439becdb2d1::oewn-rock__1.17.01..",
+          "pos": "noun",
+          "sourceDefinition": "a lump or mass of hard consolidated mineral matter",
+          "coreGlossShort": "a large piece of stone",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Used in everyday speech and writing.",
+          "nuance": "A rock is countable (a rock); 'sand' and 'stone' as material are uncountable.",
+          "naturalCollocations": [
+            {
+              "phrase": "a large rock",
+              "source": "corpus"
+            },
+            {
+              "phrase": "throw a rock",
+              "source": "editorial"
+            },
+            {
+              "phrase": "behind a rock",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I have a rock in my shoe.",
+              "note": "Shows this sense in context: a rock in a shoe",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom and Mary hid themselves behind a large rock.",
+              "note": "hiding behind a large rock",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom picked up a rock and threw it at the wolf.",
+              "note": "throwing a rock at a wolf",
+              "source": "corpus"
+            },
+            {
+              "text": "A weird man with orange-framed glasses was walking barefoot on the trail while holding a large rock in each hand.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "on one side of the island was a huge rock, almost detached",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "sand",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are natural material from the ground.",
+              "distinction": "Sand is uncountable tiny grains; a rock is one solid piece you can pick up and throw.",
+              "exampleContrast": {
+                "target": "He threw a rock into the river.",
+                "other": "The beach is covered in sand."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "'A heavy sand' is ungrammatical (sand is uncountable), and sand cannot be thrown as one object."
+              },
+              "blankFillTest": {
+                "sentence": "Tom picked up a heavy ____ and threw it at the wolf.",
+                "correctSpelling": "rock"
+              },
+              "additionalDistractors": [
+                "water",
+                "smoke"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 117.28,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::afc7b4dcb3fe8575e4e55fad5d6001d2e17229ae0c39b650bb7d6439becdb2d1::oewn-rock__1.17.01..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 71.865
+          },
+          "tier": "B2_1"
+        },
+        {
+          "senseId": "wn::afc7b4dcb3fe8575e4e55fad5d6001d2e17229ae0c39b650bb7d6439becdb2d1::oewn-rock__2.38.06..",
+          "pos": "verb",
+          "sourceDefinition": "cause to move back and forth",
+          "coreGlossShort": "to move something gently from side to side",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Gentle and soothing for babies; risky in 'rock the boat'.",
+          "tone": "Everyday; 'don't rock the boat' is also an idiom for 'don't cause trouble'.",
+          "nuance": "Rock is a smooth, gentle back-and-forth movement; shake is fast and rough.",
+          "naturalCollocations": [
+            {
+              "phrase": "rock the baby",
+              "source": "corpus"
+            },
+            {
+              "phrase": "rock the boat",
+              "source": "corpus"
+            },
+            {
+              "phrase": "rock back and forth",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Rock the baby to sleep.",
+              "note": "rocking a baby to sleep",
+              "source": "corpus"
+            },
+            {
+              "text": "Don't rock the boat or it will capsize!",
+              "note": "rocking a boat until it might capsize",
+              "source": "corpus"
+            },
+            {
+              "text": "When the bomb was dropped, I felt the house rock back and forth.",
+              "note": "a house rocking back and forth",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "shake",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean move something back and forth.",
+              "distinction": "Shake is fast and rough; rock is slow and gentle. You never shake a baby to sleep.",
+              "exampleContrast": {
+                "target": "She rocked the baby gently.",
+                "other": "Shake the bottle before use."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Gently putting a baby to sleep is rocking; shaking contradicts 'gently'."
+              },
+              "blankFillTest": {
+                "sentence": "Can you gently ____ the baby to sleep while I cook?",
+                "correctSpelling": "rock"
+              },
+              "additionalDistractors": [
+                "kick",
+                "boil"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 117.28,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::afc7b4dcb3fe8575e4e55fad5d6001d2e17229ae0c39b650bb7d6439becdb2d1::oewn-rock__1.17.01..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 2.875
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "rock also means rock music, candy, a dependable person, and 'be excellent' (slang). Kept: 'a large stone' and the verb 'move gently back and forth'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "58fee802997c811cb417f6088514c2f27a04ce787febc3ee31376d491f20ff0e",
+      "spelling": "scale",
+      "totalSensesInSource": 52,
+      "coreSenses": [
+        {
+          "senseId": "wn::58fee802997c811cb417f6088514c2f27a04ce787febc3ee31376d491f20ff0e::oewn-scale__1.24.00..",
+          "pos": "noun",
+          "sourceDefinition": "relative magnitude",
+          "coreGlossShort": "the size or extent of something",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "News, business and academic language.",
+          "nuance": "Typical: on a large scale, large-scale, industrial-scale.",
+          "naturalCollocations": [
+            {
+              "phrase": "large-scale",
+              "source": "corpus"
+            },
+            {
+              "phrase": "on a larger scale",
+              "source": "corpus"
+            },
+            {
+              "phrase": "industrial-scale",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I've always aimed to do things on a larger scale than everyone else in my life.",
+              "note": "doing things on a larger scale",
+              "source": "corpus"
+            },
+            {
+              "text": "The weather conditions across the Taiwan Strait aren't ideal for a Chinese large-scale amphibious assault.",
+              "note": "a large-scale assault",
+              "source": "corpus"
+            },
+            {
+              "text": "heavy industry involves large-scale production of basic products (such as steel) used by other industries",
+              "note": "large-scale production in heavy industry",
+              "source": "corpus"
+            },
+            {
+              "text": "Five tremors in excess of magnitude 5.0 on the Richter scale have shaken Japan just this week, but scientists are warning that the largest expected aftershock has yet to hit.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "size",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how big something is.",
+              "distinction": "Size is the measurement of an object; scale is how big an activity or operation is. 'On a larger size' is ungrammatical.",
+              "exampleContrast": {
+                "target": "They produce steel on a large scale.",
+                "other": "What size are your shoes?"
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "The fixed phrase is 'on a ... scale'; 'on a larger size' is ungrammatical."
+              },
+              "blankFillTest": {
+                "sentence": "The company plans to expand its operations on a much larger ____ next year.",
+                "correctSpelling": "scale"
+              },
+              "additionalDistractors": [
+                "weight",
+                "height"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 16.28,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::58fee802997c811cb417f6088514c2f27a04ce787febc3ee31376d491f20ff0e::oewn-scale__1.24.03..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 6.887
+          },
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::58fee802997c811cb417f6088514c2f27a04ce787febc3ee31376d491f20ff0e::oewn-scale__1.24.03..",
+          "pos": "noun",
+          "sourceDefinition": "an ordered reference standard",
+          "coreGlossShort": "a system of numbers or levels for measuring something",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Science, surveys and everyday ratings.",
+          "nuance": "'On a scale of 1 to 10' is the common rating frame; named scales measure tornadoes, earthquakes etc.",
+          "naturalCollocations": [
+            {
+              "phrase": "on a scale of 1 to 10",
+              "source": "corpus"
+            },
+            {
+              "phrase": "the Fujita Scale",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "judging on a scale of 1 to 10",
+              "note": "judging on a scale of 1 to 10",
+              "source": "corpus"
+            },
+            {
+              "text": "Fujita Scale is the scale that measures the strength of tornadoes based upon wind speed.",
+              "note": "the Fujita Scale for tornado strength",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "ruler",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are used for measuring.",
+              "distinction": "A ruler is a physical strip for measuring length; a scale here is a system of levels for rating.",
+              "exampleContrast": {
+                "target": "On a scale of 1 to 10, I'd give it an 8.",
+                "other": "Measure the line with a ruler."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A rating from 1 to 10 uses a scale; a ruler is a physical tool."
+              },
+              "blankFillTest": {
+                "sentence": "On a ____ of 1 to 10, how would you rate the movie?",
+                "correctSpelling": "scale"
+              },
+              "additionalDistractors": [
+                "list",
+                "clock"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 16.28,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::58fee802997c811cb417f6088514c2f27a04ce787febc3ee31376d491f20ff0e::oewn-scale__1.24.03..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 6.887
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "scale has many senses (fish scales, a weighing machine, a musical scale, a map ratio, a bud scale). Kept: 'size or extent' (large-scale) and 'a system for measuring' (a scale of 1 to 10).",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    }
+  ]
+}

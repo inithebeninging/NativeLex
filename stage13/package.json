@@ -1,0 +1,31 @@
+{
+  "name": "nativelex-webapp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Stage 13 NativeLex Web App - connects Stage9-12 real engines, offline-first, Supabase sync optional",
+  "type": "module",
+  "scripts": {
+    "prepare-assets": "node scripts/prepare_assets.mjs",
+    "dev": "vite",
+    "build": "tsc -p tsconfig.json --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "validate": "tsx src/validate.ts",
+    "e2e": "node scripts/e2e_smoke.mjs",
+    "e2e:12day": "node scripts/e2e_12day_wave.mjs",
+    "screenshots": "node scripts/screenshots.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.45.4",
+    "ts-fsrs": "6.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "fake-indexeddb": "6.0.0",
+    "playwright": "1.49.1",
+    "tsx": "4.19.2",
+    "typescript": "5.6.3",
+    "vite": "5.4.11",
+    "vitest": "2.1.8"
+  }
+}

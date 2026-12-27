@@ -1,0 +1,2084 @@
+{
+  "schemaVersion": "stage14-enrichment-v1",
+  "batchLabel": "expansion_b04",
+  "words": [
+    {
+      "headwordId": "05207076896b5b2416f725b9157b3dc9138750db74ddab286b71866f95da1ce3",
+      "spelling": "dose",
+      "totalSensesInSource": 16,
+      "coreSenses": [
+        {
+          "senseId": "wn::05207076896b5b2416f725b9157b3dc9138750db74ddab286b71866f95da1ce3::oewn-dose__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "a measured portion of medicine taken at any one time",
+          "coreGlossShort": "an amount of medicine taken at one time",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Medical and everyday.",
+          "nuance": "a dose of (medicine); first/second dose; a daily dose. Figurative: a healthy dose of skepticism.",
+          "naturalCollocations": [
+            {
+              "phrase": "first dose",
+              "source": "corpus"
+            },
+            {
+              "phrase": "dose of",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I got my first dose of the vaccine.",
+              "note": "Shows this sense in use: first vaccine shot.",
+              "source": "corpus"
+            },
+            {
+              "text": "First, swallow one dose of barium.",
+              "note": "one amount of barium",
+              "source": "corpus"
+            },
+            {
+              "text": "You may need a supplementary dose after six months.",
+              "note": "Shows this sense in use: an extra amount.",
+              "source": "corpus"
+            },
+            {
+              "text": "Damn, where's her daily dose of insulin?",
+              "note": "Shows this sense in use: daily insulin.",
+              "source": "corpus"
+            },
+            {
+              "text": "the doctor prescribed the tapering of the dose",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Researchers at the City of Hope Comprehensive Cancer Center noted an overall 16 percent reduction in breast-cancer risk among the 57,000 women who took an 81-milligram dose of aspirin three or more times a week.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "This dose of anaesthetic is able to put down an elephant.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "High-dose magnesium is often used as an antidote in cardiac arrest protocols.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "A healthy dose of skepticism is vital when listening to a politician speak.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "A meningitis vaccine that costs 50 cents a dose and can be transported and stored for as long as four days without refrigeration or an icepack is available in Africa, and has already had a dramatic impact in fighting the disease in the parts of Burkina Faso and Chad where it has been administered.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "symptom",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are words used when talking about illness.",
+              "distinction": "A dose is an amount of medicine; a symptom is a sign of illness.",
+              "exampleContrast": {
+                "target": "Take one dose every eight hours.",
+                "other": "A fever is a common symptom."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "What you take every eight hours is an amount of medicine."
+              },
+              "blankFillTest": {
+                "sentence": "Take one ____ of this medicine every eight hours, with food.",
+                "correctSpelling": "dose"
+              },
+              "additionalDistractors": [
+                "fever",
+                "cure"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 7.77,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::05207076896b5b2416f725b9157b3dc9138750db74ddab286b71866f95da1ce3::oewn-dose__1.06.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 7.77
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: an amount of medicine taken at one time. Slang and verb senses are left out.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b04"
+    },
+    {
+      "headwordId": "df5e663cf1430e6e84648cb7a659867d4cf7779c62f24e2ad924c946004323b3",
+      "spelling": "servant",
+      "totalSensesInSource": 8,
+      "coreSenses": [
+        {
+          "senseId": "wn::df5e663cf1430e6e84648cb7a659867d4cf7779c62f24e2ad924c946004323b3::oewn-servant__1.18.00..",
+          "pos": "noun",
+          "sourceDefinition": "a person working in the service of another (especially in the household)",
+          "coreGlossShort": "a person who works for another person, especially doing jobs in their house",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; historical.",
+          "tone": "Everyday and historical.",
+          "nuance": "civil servant / public servant = a government employee.",
+          "naturalCollocations": [
+            {
+              "phrase": "civil servant",
+              "source": "corpus"
+            },
+            {
+              "phrase": "public servant",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "He's a civil servant with the Algerian justice department.",
+              "note": "a government employee",
+              "source": "corpus"
+            },
+            {
+              "text": "The following May, she was farmed out on the first of four work details as a servant in white households.",
+              "note": "worked in households",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom was a public servant.",
+              "note": "Shows this sense in use: a government worker.",
+              "source": "corpus"
+            },
+            {
+              "text": "The servant led me to a very beautiful room, which served simultaneously as a living room and office in the engineer's house.",
+              "note": "led the guest to a room",
+              "source": "corpus"
+            },
+            {
+              "text": "A manservant is a man who works as a servant in a private house.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "She played the servant to her husband's master",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tell your sister to follow those rules. I'm not your servant.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "\"If you're thirsty,\" said the maid, \"dismount yourself, and lie down by the water and drink; I don't mean to be your servant any longer.\"",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "master",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are people in a household with a working relationship.",
+              "distinction": "A servant does the work; the master employs and gives orders.",
+              "exampleContrast": {
+                "target": "The servant opened the door.",
+                "other": "The master gave orders."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "The person who cooks, cleans and opens the door for guests is the worker."
+              },
+              "blankFillTest": {
+                "sentence": "In rich households a hundred years ago, a ____ cooked, cleaned and opened the door for guests.",
+                "correctSpelling": "servant"
+              },
+              "additionalDistractors": [
+                "tenant",
+                "landlord"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 56.61,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::df5e663cf1430e6e84648cb7a659867d4cf7779c62f24e2ad924c946004323b3::oewn-servant__1.18.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 56.607
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a person who works for another, especially in a house; also civil/public servant.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b04"
+    },
+    {
+      "headwordId": "ab791cbd5cbe5956dfc36c5ef10ce14d6ae77838adcca50a9667de91795cf991",
+      "spelling": "carbon",
+      "totalSensesInSource": 13,
+      "coreSenses": [
+        {
+          "senseId": "wn::ab791cbd5cbe5956dfc36c5ef10ce14d6ae77838adcca50a9667de91795cf991::oewn-carbon__1.27.00..",
+          "pos": "noun",
+          "sourceDefinition": "an abundant nonmetallic tetravalent element occurring in three allotropic forms: amorphous carbon and graphite and diamond; occurs in all organic compounds",
+          "coreGlossShort": "a chemical element found in all living things, coal and diamonds",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Science and environment.",
+          "nuance": "carbon dioxide (CO2), carbon monoxide (CO), carbon emissions, carbon neutral.",
+          "naturalCollocations": [
+            {
+              "phrase": "carbon monoxide",
+              "source": "corpus"
+            },
+            {
+              "phrase": "carbon pollution",
+              "source": "corpus"
+            },
+            {
+              "phrase": "carbon dioxide",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "All living things on Earth contain carbon. Even you contain carbon.",
+              "note": "Shows this sense in use: all living things.",
+              "source": "corpus"
+            },
+            {
+              "text": "Every house should have at least one carbon monoxide detector.",
+              "note": "Shows this sense in use: a gas detector.",
+              "source": "corpus"
+            },
+            {
+              "text": "Carbon pollution is the biggest driver of climate change.",
+              "note": "Shows this sense in use: climate change.",
+              "source": "corpus"
+            },
+            {
+              "text": "This company plans to become carbon neutral within five years.",
+              "note": "Shows this sense in use: no net emissions.",
+              "source": "corpus"
+            },
+            {
+              "text": "Analysts for the European Project for Ice Coring in Antarctica say carbon dioxide levels in the atmosphere are currently 27 percent higher than the highest levels in the past 650-thousand years.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Graphene is the first man-made two-dimensional material. It is actually only a one-atom-thick layer of pure carbon. It is closely related to nanotubes, and microscopic graphite balls called fullerenes.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "oxygen",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are chemical elements in the air and in living things.",
+              "distinction": "Carbon combines with oxygen to form carbon dioxide; oxygen is the gas we breathe.",
+              "exampleContrast": {
+                "target": "Coal is mostly carbon.",
+                "other": "We need oxygen to breathe."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "The gas released by burning coal is carbon dioxide."
+              },
+              "blankFillTest": {
+                "sentence": "Burning coal and oil releases large amounts of ____ dioxide into the air.",
+                "correctSpelling": "carbon"
+              },
+              "additionalDistractors": [
+                "hydrogen",
+                "helium"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 4.44,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::ab791cbd5cbe5956dfc36c5ef10ce14d6ae77838adcca50a9667de91795cf991::oewn-carbon__1.27.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 4.44
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: the chemical element (and carbon dioxide/monoxide, carbon emissions). Carbon paper and copies are dated.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b04"
+    },
+    {
+      "headwordId": "d4dfdc8fa613cf61831eccd31997a4ee409d4a97c02bf6db5a3fe793e08445c5",
+      "spelling": "neglect",
+      "totalSensesInSource": 16,
+      "coreSenses": [
+        {
+          "senseId": "wn::d4dfdc8fa613cf61831eccd31997a4ee409d4a97c02bf6db5a3fe793e08445c5::oewn-neglect__1.09.00..",
+          "pos": "noun",
+          "sourceDefinition": "lack of attention and due care",
+          "coreGlossShort": "a failure to give something or someone the care or attention it needs",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+          "tone": "Formal; news and social reports.",
+          "nuance": "years of neglect; neglect of duty; suffer from neglect.",
+          "naturalCollocations": [
+            {
+              "phrase": "years of neglect",
+              "source": "corpus"
+            },
+            {
+              "phrase": "neglect of duty",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Today's land problems are the product of years of neglect by successive governments.",
+              "note": "governments failed to care",
+              "source": "corpus"
+            },
+            {
+              "text": "What a starved, unloved life she had had—a life of drudgery and poverty and neglect.",
+              "note": "a hard, uncared-for life",
+              "source": "corpus"
+            },
+            {
+              "text": "He taxed me with neglect of duty.",
+              "note": "failing in one's duty",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "care",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how something is looked after.",
+              "distinction": "Care is looking after something well; neglect is failing to look after it.",
+              "exampleContrast": {
+                "target": "The garden needs care.",
+                "other": "The garden suffered from neglect."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A house left empty for decades suffers from lack of care."
+              },
+              "blankFillTest": {
+                "sentence": "The old house stood empty for decades, and years of ____ had left it falling apart.",
+                "correctSpelling": "neglect"
+              },
+              "additionalDistractors": [
+                "repair",
+                "attention"
+              ]
+            }
+          ],
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "neglect of duty",
+              "wrongPhrase": "neglect for duty",
+              "whyWrong": "The pattern is 'neglect of' something."
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 37.37,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::d4dfdc8fa613cf61831eccd31997a4ee409d4a97c02bf6db5a3fe793e08445c5::oewn-neglect__1.09.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 37.368
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: lack of care (noun). The verb (neglect your health, neglect to do) is close and left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b04"
+    },
+    {
+      "headwordId": "a59a904543ca7f205898721a8cfc52550e5cfc350e1dcb162ca297904e75cd00",
+      "spelling": "rear",
+      "totalSensesInSource": 33,
+      "coreSenses": [
+        {
+          "senseId": "wn::a59a904543ca7f205898721a8cfc52550e5cfc350e1dcb162ca297904e75cd00::oewn-rear__5.00.00.back.00",
+          "pos": "adjective",
+          "sourceDefinition": "located in or toward the back or rear",
+          "coreGlossShort": "at the back of something, especially a vehicle",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in cars and transport contexts.",
+          "nuance": "rear seat / tyre / window / rear-view mirror. More formal than 'back'.",
+          "naturalCollocations": [
+            {
+              "phrase": "rear tire",
+              "source": "corpus"
+            },
+            {
+              "phrase": "rear car",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I'm in the rear car.",
+              "note": "Shows this sense in use: the back carriage.",
+              "source": "corpus"
+            },
+            {
+              "text": "My left rear tire has a slow leak.",
+              "note": "Shows this sense in use: the back tyre.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom looked at himself in the rear-view mirror.",
+              "note": "the mirror for looking back",
+              "source": "corpus"
+            },
+            {
+              "text": "Smokers are asked to occupy the rear seats.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "front",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe a position in a car.",
+              "distinction": "Rear means at the back; front means at the front.",
+              "exampleContrast": {
+                "target": "Sit in the rear seat.",
+                "other": "Sit in the front seat."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Not next to the driver means the back seat."
+              },
+              "blankFillTest": {
+                "sentence": "Young children should always sit in the ____ seat of the car, not next to the driver.",
+                "correctSpelling": "rear"
+              },
+              "additionalDistractors": [
+                "upper",
+                "inner"
+              ]
+            },
+            {
+              "otherSpelling": "back",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean at the back.",
+              "distinction": "Rear is formal and technical (car manuals, signs); back is everyday.",
+              "exampleContrast": {
+                "target": "Rear exit only",
+                "other": "Let's sit in the back."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "A car manual uses the technical word."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A car manual explains how to check the pressure of the tyres at the back of the car.",
+                "correctSpelling": "rear",
+                "whyCorrect": "'Rear' is the formal, technical word; 'back' is everyday."
+              },
+              "additionalDistractors": [
+                "front"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 53.65,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::a59a904543ca7f205898721a8cfc52550e5cfc350e1dcb162ca297904e75cd00::oewn-rear__5.00.00.back.00",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 53.647
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: at the back (adjective: rear seat, rear tyre). The noun and the verbs (rear children; a horse rears) are left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b04"
+    },
+    {
+      "headwordId": "505e3371e26f47b2ee6bf7f512e081dcff18bcc63ac342d57558bb34f3f1818c",
+      "spelling": "snap",
+      "totalSensesInSource": 90,
+      "coreSenses": [
+        {
+          "senseId": "wn::505e3371e26f47b2ee6bf7f512e081dcff18bcc63ac342d57558bb34f3f1818c::oewn-snap__1.28.00..",
+          "pos": "noun",
+          "sourceDefinition": "a spell of cold weather",
+          "coreGlossShort": "(cold snap) a sudden short period of very cold weather",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in weather reports contexts.",
+          "nuance": "Almost always 'a cold snap'.",
+          "naturalCollocations": [
+            {
+              "phrase": "cold snap",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "A cold snap is coming to the capital.",
+              "note": "cold weather is coming",
+              "source": "corpus"
+            },
+            {
+              "text": "a cold snap in the middle of May",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "heatwave",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are short periods of unusual weather.",
+              "distinction": "A cold snap is a short spell of very cold weather; a heatwave is a spell of very hot weather.",
+              "exampleContrast": {
+                "target": "A cold snap froze the pipes.",
+                "other": "A heatwave dried the rivers."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Snow and freezing temperatures come with a cold snap."
+              },
+              "blankFillTest": {
+                "sentence": "A sudden cold ____ brought snow and freezing temperatures to the city for a week.",
+                "correctSpelling": "snap"
+              },
+              "additionalDistractors": [
+                "breeze",
+                "shower"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 29.6,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::505e3371e26f47b2ee6bf7f512e081dcff18bcc63ac342d57558bb34f3f1818c::oewn-snap__1.28.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 29.599
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: 'cold snap' (a short spell of cold weather). Verb senses (snap your fingers, snap out of it, a branch snaps) are many and left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b04"
+    },
+    {
+      "headwordId": "3cabdfe58f10846b6ab617bf1596d9ad4fc7ec1005d28b654575dc6a6b1ddb28",
+      "spelling": "adjustment",
+      "totalSensesInSource": 10,
+      "coreSenses": [
+        {
+          "senseId": "wn::3cabdfe58f10846b6ab617bf1596d9ad4fc7ec1005d28b654575dc6a6b1ddb28::oewn-adjustment__1.04.00..",
+          "pos": "noun",
+          "sourceDefinition": "the act of making something different (as e.g. the size of a garment)",
+          "coreGlossShort": "a small change made to improve something or make it fit",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Everyday and technical.",
+          "nuance": "make a (minor/small) adjustment to something.",
+          "naturalCollocations": [
+            {
+              "phrase": "minor adjustment",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I think that a minor adjustment is necessary.",
+              "note": "a small change is needed",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "mistake",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both can describe something done to a piece of work.",
+              "distinction": "An adjustment is a small change to improve something; a mistake is something done wrong.",
+              "exampleContrast": {
+                "target": "The tailor made an adjustment.",
+                "other": "The tailor made a mistake."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A suit that almost fits needs a small change."
+              },
+              "blankFillTest": {
+                "sentence": "The suit fits almost perfectly; it only needs a small ____ at the waist.",
+                "correctSpelling": "adjustment"
+              },
+              "additionalDistractors": [
+                "stain",
+                "price"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 8.51,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::3cabdfe58f10846b6ab617bf1596d9ad4fc7ec1005d28b654575dc6a6b1ddb28::oewn-adjustment__1.04.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 8.51
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a small change to make something work or fit better. Accounting and 'adapting' senses are close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b04"
+    },
+    {
+      "headwordId": "13fee0252976f33634626fe567cf6bec4d42e5ee51cf028c4336d82a2ce204d9",
+      "spelling": "resign",
+      "totalSensesInSource": 8,
+      "coreSenses": [
+        {
+          "senseId": "wn::13fee0252976f33634626fe567cf6bec4d42e5ee51cf028c4336d82a2ce204d9::oewn-resign__2.41.00..",
+          "pos": "verb",
+          "sourceDefinition": "leave (a job, post, or position) voluntarily",
+          "coreGlossShort": "to officially leave your job or position",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral; often after a scandal.",
+          "tone": "Used mainly in news and workplace contexts.",
+          "nuance": "resign from a job / as director; demand that someone resign.",
+          "naturalCollocations": [
+            {
+              "phrase": "resign from",
+              "source": "corpus"
+            },
+            {
+              "phrase": "decided to resign",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "There's a rumor that the President will resign.",
+              "note": "the president may leave office",
+              "source": "corpus"
+            },
+            {
+              "text": "The minister had to resign from his office.",
+              "note": "the minister left office",
+              "source": "corpus"
+            },
+            {
+              "text": "They demanded that the mayor resign.",
+              "note": "people wanted the mayor to go",
+              "source": "corpus"
+            },
+            {
+              "text": "The prime minister didn't resign despite the scandal.",
+              "note": "stayed despite a scandal",
+              "source": "corpus"
+            },
+            {
+              "text": "The young worker was asked to resign.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "appoint",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are about a person and a job.",
+              "distinction": "To resign is to leave a job yourself; to appoint someone is to give them a job.",
+              "exampleContrast": {
+                "target": "The minister resigned.",
+                "other": "The president appointed a new minister."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "After a scandal, a minister is forced to leave the government."
+              },
+              "blankFillTest": {
+                "sentence": "After the scandal, the minister was forced to ____ from the government.",
+                "correctSpelling": "resign"
+              },
+              "additionalDistractors": [
+                "elect",
+                "hire"
+              ]
+            },
+            {
+              "otherSpelling": "quit",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean leave a job.",
+              "distinction": "Resign is formal and official; quit is informal.",
+              "exampleContrast": {
+                "target": "The CEO resigned yesterday.",
+                "other": "I'm going to quit my job!"
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "A formal letter to an employer uses the formal verb."
+              },
+              "registerChoice": {
+                "scenarioDescription": "An employee writes a formal letter to the board announcing that she is leaving her position.",
+                "correctSpelling": "resign",
+                "whyCorrect": "'Resign' is formal; 'quit' is informal."
+              },
+              "additionalDistractors": [
+                "appoint"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 20.72,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::13fee0252976f33634626fe567cf6bec4d42e5ee51cf028c4336d82a2ce204d9::oewn-resign__2.41.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 20.719
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: leave a job by choice. 'Resign oneself to' (accept) is left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b04"
+    },
+    {
+      "headwordId": "a4cfd986e8805814fdbe7d7cddc93ab036d7454039ef39d917add438bc89e632",
+      "spelling": "concrete",
+      "totalSensesInSource": 23,
+      "coreSenses": [
+        {
+          "senseId": "wn::a4cfd986e8805814fdbe7d7cddc93ab036d7454039ef39d917add438bc89e632::oewn-concrete__1.27.00..",
+          "pos": "noun",
+          "sourceDefinition": "a strong hard building material composed of sand and gravel and cement and water",
+          "coreGlossShort": "a hard building material made of cement, sand, small stones and water",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in building contexts.",
+          "nuance": "made of concrete; a concrete floor/wall.",
+          "naturalCollocations": [
+            {
+              "phrase": "made of concrete",
+              "source": "corpus"
+            },
+            {
+              "phrase": "concrete floor",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Cracks split the concrete.",
+              "note": "Shows this sense in use: cracks in it.",
+              "source": "corpus"
+            },
+            {
+              "text": "Sami was sleeping on a concrete floor in the dark.",
+              "note": "Shows this sense in use: a hard floor.",
+              "source": "corpus"
+            },
+            {
+              "text": "This bridge is made of concrete.",
+              "note": "Shows this sense in use: a bridge material.",
+              "source": "corpus"
+            },
+            {
+              "text": "A splitter is used for thick wood; a pin chisel is used for concrete.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The structure is reinforced concrete.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "reinforced concrete contains steel bars or metal netting",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The amount of concrete needed to make this slab is immense.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "glass",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are building materials.",
+              "distinction": "Concrete is heavy, grey and very strong; glass is clear and breaks easily.",
+              "exampleContrast": {
+                "target": "The bridge is made of concrete.",
+                "other": "The window is made of glass."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Carrying heavy trucks needs a strong, heavy material."
+              },
+              "blankFillTest": {
+                "sentence": "The new bridge is made of steel and ____, so it can carry heavy trucks.",
+                "correctSpelling": "concrete"
+              },
+              "additionalDistractors": [
+                "paper",
+                "cotton"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 24.05,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::a4cfd986e8805814fdbe7d7cddc93ab036d7454039ef39d917add438bc89e632::oewn-concrete__1.27.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 12.024
+          },
+          "tier": "B2_2"
+        },
+        {
+          "senseId": "wn::a4cfd986e8805814fdbe7d7cddc93ab036d7454039ef39d917add438bc89e632::oewn-concrete__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "capable of being perceived by the senses; not abstract or imaginary",
+          "coreGlossShort": "specific and real, not general or abstract",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive: clear and practical.",
+          "tone": "Discussion and writing.",
+          "nuance": "a concrete example / proposal / evidence; in concrete terms.",
+          "naturalCollocations": [
+            {
+              "phrase": "concrete terms",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Could you put your question in concrete terms?",
+              "note": "ask more specifically",
+              "source": "corpus"
+            },
+            {
+              "text": "more importantly, Weber held that the manifold meaning attached to the event by the social scientist could alter his definition of the concrete event itself",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "57 is known at the \"Grothendieck prime\": aside from itself and 1, it is also divisible by 3 and 19 and hence not prime at all, but as the story goes, the famous mathematician Alexander Grothendieck, whose name represents an even higher level of abstraction than the already abstract, is said to have given it as a (mistaken) concrete example, which is shocking coming from such a prominent mathematician. It shows how very little he cared for the concrete.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Looking down, we saw a concrete jungle.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Mary says she has no concrete plans.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "abstract",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how specific an idea is.",
+              "distinction": "Concrete is specific and real; abstract is general and theoretical.",
+              "exampleContrast": {
+                "target": "Give me a concrete example.",
+                "other": "Love is an abstract idea."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Instead of general ideas, the speaker wants a specific example."
+              },
+              "blankFillTest": {
+                "sentence": "Can you give me a ____ example instead of just talking about general ideas?",
+                "correctSpelling": "concrete"
+              },
+              "additionalDistractors": [
+                "vague",
+                "theoretical"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 24.05,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::a4cfd986e8805814fdbe7d7cddc93ab036d7454039ef39d917add438bc89e632::oewn-concrete__1.27.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 12.024
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: the building material, and 'specific, real' (concrete example). Verbs are rare.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b04"
+    },
+    {
+      "headwordId": "13a6d7af39a54009358b622efdf725281cd337eb760a7a45b2c2346446468245",
+      "spelling": "grip",
+      "totalSensesInSource": 31,
+      "coreSenses": [
+        {
+          "senseId": "wn::13a6d7af39a54009358b622efdf725281cd337eb760a7a45b2c2346446468245::oewn-grip__1.04.00..",
+          "pos": "noun",
+          "sourceDefinition": "the act of grasping",
+          "coreGlossShort": "a firm hold on something with your hand",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "a firm/tight/weak grip; tighten/loosen your grip; in the grip of (fear).",
+          "naturalCollocations": [
+            {
+              "phrase": "firm grip",
+              "source": "corpus"
+            },
+            {
+              "phrase": "loosened her grip",
+              "source": "corpus"
+            },
+            {
+              "phrase": "tightened his grip",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Don't climb that ladder in those shoes. They won't give you a firm grip.",
+              "note": "Shows this sense in use: shoes that hold.",
+              "source": "corpus"
+            },
+            {
+              "text": "Mary loosened her grip.",
+              "note": "Shows this sense in use: held less tightly.",
+              "source": "corpus"
+            },
+            {
+              "text": "Stefan had a weak grip.",
+              "note": "Shows this sense in use: a weak hold.",
+              "source": "corpus"
+            },
+            {
+              "text": "The sheriff tightened his grip on his gun.",
+              "note": "held the gun tighter",
+              "source": "corpus"
+            },
+            {
+              "text": "he has a strong grip for an old man",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Fyodor lost grip of the canoe.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "A joist pull up is an especially difficult, grip-intensive variant of that exercise where you grip two parallel exposed joists from below, palms up, and pull yourself up.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "glance",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe a quick action with part of the body.",
+              "distinction": "A grip is a firm hold with the hand; a glance is a quick look.",
+              "exampleContrast": {
+                "target": "Keep a firm grip on the rope.",
+                "other": "She gave him a quick glance."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Holding a rope tightly with both hands is a firm hold."
+              },
+              "blankFillTest": {
+                "sentence": "Hold the rope with both hands and keep a firm ____ so you don't fall.",
+                "correctSpelling": "grip"
+              },
+              "additionalDistractors": [
+                "smile",
+                "step"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 34.04,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::13a6d7af39a54009358b622efdf725281cd337eb760a7a45b2c2346446468245::oewn-grip__1.04.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 34.038
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a firm hold with the hand. Tyre grip, bag and film-crew senses are left out.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b04"
+    },
+    {
+      "headwordId": "2f3fb7206ef4def7233fdff4f0326f4e4ac62a12b31dd8d6d20d448b7bd9f252",
+      "spelling": "cart",
+      "totalSensesInSource": 14,
+      "coreSenses": [
+        {
+          "senseId": "wn::2f3fb7206ef4def7233fdff4f0326f4e4ac62a12b31dd8d6d20d448b7bd9f252::oewn-cart__1.06.01..",
+          "pos": "noun",
+          "sourceDefinition": "wheeled vehicle that can be pushed by a person; may have one or two or four wheels",
+          "coreGlossShort": "a small vehicle with wheels that you push, such as a shopping cart",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Everyday (American 'shopping cart'; British 'trolley').",
+          "nuance": "shopping cart; idiom: put the cart before the horse.",
+          "naturalCollocations": [
+            {
+              "phrase": "shopping cart",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom left the shopping cart in the parking lot outside the supermarket.",
+              "note": "left in the parking lot",
+              "source": "corpus"
+            },
+            {
+              "text": "We should get a shopping cart.",
+              "note": "get one for shopping",
+              "source": "corpus"
+            },
+            {
+              "text": "He began his career with a small vegetable cart which he took around from house to house.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "list",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are things used when shopping.",
+              "distinction": "A cart is a vehicle you push to carry things; a list is a written note of what to buy.",
+              "exampleContrast": {
+                "target": "He pushed the cart to the car.",
+                "other": "She forgot her shopping list."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Something you push full of food is a cart."
+              },
+              "blankFillTest": {
+                "sentence": "Tom pushed the shopping ____ full of food out to the car park.",
+                "correctSpelling": "cart"
+              },
+              "additionalDistractors": [
+                "wallet",
+                "receipt"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 28.12,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::2f3fb7206ef4def7233fdff4f0326f4e4ac62a12b31dd8d6d20d448b7bd9f252::oewn-cart__1.06.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 28.119
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a vehicle you push (shopping cart) or that an animal pulls. The verbs are informal and left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b04"
+    },
+    {
+      "headwordId": "80ecb68f8fd9d914d31b972a0d615be1f27e1ad82bd51bcdd9a0a03e1f161b23",
+      "spelling": "prey",
+      "totalSensesInSource": 11,
+      "coreSenses": [
+        {
+          "senseId": "wn::80ecb68f8fd9d914d31b972a0d615be1f27e1ad82bd51bcdd9a0a03e1f161b23::oewn-prey__1.05.00..",
+          "pos": "noun",
+          "sourceDefinition": "animal hunted or caught for food",
+          "coreGlossShort": "an animal that is hunted and eaten by another animal",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in nature contexts.",
+          "nuance": "hunt/catch/locate prey; birds of prey. Uncountable.",
+          "naturalCollocations": [
+            {
+              "phrase": "locate prey",
+              "source": "corpus"
+            },
+            {
+              "phrase": "find camouflaged prey",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Cats are able to locate prey at close range by sound alone.",
+              "note": "cats find animals by sound",
+              "source": "corpus"
+            },
+            {
+              "text": "Researchers wanted to know how color vision affected an animal's ability to find camouflaged prey.",
+              "note": "Shows this sense in use: hidden animals.",
+              "source": "corpus"
+            },
+            {
+              "text": "The bat's sonar abilities allow it to locate prey.",
+              "note": "Shows this sense in use: bats find food.",
+              "source": "corpus"
+            },
+            {
+              "text": "Many venomous animals paralyse their prey.",
+              "note": "paralyse their victims",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "predator",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are animals in a hunt.",
+              "distinction": "A predator hunts; prey is the animal that is hunted.",
+              "exampleContrast": {
+                "target": "The lion is a predator.",
+                "other": "The zebra is the lion's prey."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "The animal a hiding lion waits for is the one it hunts."
+              },
+              "blankFillTest": {
+                "sentence": "The lion hid in the tall grass, waiting for its ____ to come closer.",
+                "correctSpelling": "prey"
+              },
+              "additionalDistractors": [
+                "shadow",
+                "owner"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "average",
+            "corpusPerMillion": 18.87,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::80ecb68f8fd9d914d31b972a0d615be1f27e1ad82bd51bcdd9a0a03e1f161b23::oewn-prey__1.05.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 18.869
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: an animal hunted for food (noun). The verb 'prey on' and 'victim' sense are close and left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b04"
+    },
+    {
+      "headwordId": "90d2772868d89eef3fabb3e9f6b35c8ade008e78496dbd51b4bf2045c37af591",
+      "spelling": "halfway",
+      "totalSensesInSource": 7,
+      "coreSenses": [
+        {
+          "senseId": "wn::90d2772868d89eef3fabb3e9f6b35c8ade008e78496dbd51b4bf2045c37af591::oewn-halfway__4.02.00..",
+          "pos": "adverb",
+          "sourceDefinition": "at half the distance; at the middle",
+          "coreGlossShort": "at the middle point between two places, or in the middle of an activity",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "halfway through (a book/film); halfway home; halfway to (a place).",
+          "naturalCollocations": [
+            {
+              "phrase": "halfway through",
+              "source": "corpus"
+            },
+            {
+              "phrase": "halfway home",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Halfway through the second chapter I realized I hadn't taken anything in.",
+              "note": "in the middle of a chapter",
+              "source": "corpus"
+            },
+            {
+              "text": "I'm halfway home.",
+              "note": "half the journey home",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom should be about halfway to Boston by now.",
+              "note": "half the way to a city",
+              "source": "corpus"
+            },
+            {
+              "text": "I am halfway through this detective story.",
+              "note": "in the middle of a story",
+              "source": "corpus"
+            },
+            {
+              "text": "He dropped out halfway into the race.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "the old dog was so spry it was halfway up the stairs before we could stop it",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Halfway the stairs, Paul stopped and called Amelia.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Diego was halfway hiding behind the wall.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Sami's cup was halfway empty.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The marquee collapsed halfway through the band's set.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "completely",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both say how much of something is done.",
+              "distinction": "Halfway means at the middle; completely means all of it.",
+              "exampleContrast": {
+                "target": "I'm halfway through the book.",
+                "other": "I've completely finished the book."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Someone who doesn't want the ending spoiled has read only part of the book."
+              },
+              "blankFillTest": {
+                "sentence": "I'm only ____ through the book, so don't tell me how it ends!",
+                "correctSpelling": "halfway"
+              },
+              "additionalDistractors": [
+                "finally",
+                "already"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 13.32,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::90d2772868d89eef3fabb3e9f6b35c8ade008e78496dbd51b4bf2045c37af591::oewn-halfway__4.02.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 13.319
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: at the middle point (adverb). The adjective use (a halfway point) is the same idea.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b04"
+    },
+    {
+      "headwordId": "f151f6edc900327476e59f0d2ef68e9d2f6fab4be409111a87f487bad7cfb85d",
+      "spelling": "grocery",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::f151f6edc900327476e59f0d2ef68e9d2f6fab4be409111a87f487bad7cfb85d::oewn-grocery__1.06.01..",
+          "pos": "noun",
+          "sourceDefinition": "(usually plural) consumer goods sold by a grocer",
+          "coreGlossShort": "food and household goods bought regularly; (groceries) the things themselves",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "grocery store / list / bag / shopping; buy groceries.",
+          "naturalCollocations": [
+            {
+              "phrase": "grocery list",
+              "source": "corpus"
+            },
+            {
+              "phrase": "grocery shopping",
+              "source": "corpus"
+            },
+            {
+              "phrase": "grocery store",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Mary forgot her grocery list.",
+              "note": "Shows this sense in use: a shopping list.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom walked into the room carrying a brown paper grocery bag.",
+              "note": "a paper shopping bag",
+              "source": "corpus"
+            },
+            {
+              "text": "Ziri went grocery shopping.",
+              "note": "Shows this sense in use: went food shopping.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "guest",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both can come before 'list'.",
+              "distinction": "A grocery list is the food you need to buy; a guest list is the people invited.",
+              "exampleContrast": {
+                "target": "Milk is on the grocery list.",
+                "other": "She is on the guest list."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A list of milk and eggs is a grocery list."
+              },
+              "blankFillTest": {
+                "sentence": "Mary forgot her ____ list, so she couldn't remember whether to buy milk or eggs.",
+                "correctSpelling": "grocery"
+              },
+              "additionalDistractors": [
+                "reading",
+                "waiting"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 24.42,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::f151f6edc900327476e59f0d2ef68e9d2f6fab4be409111a87f487bad7cfb85d::oewn-grocery__1.06.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 24.419
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: food and household goods, mainly as a modifier (grocery store, grocery list) and plural 'groceries'.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b04"
+    },
+    {
+      "headwordId": "742a3cd8876e09370b5c43204fe09489dcbede9b398f1d80b4ffd5f4ec991b7b",
+      "spelling": "irony",
+      "totalSensesInSource": 10,
+      "coreSenses": [
+        {
+          "senseId": "wn::742a3cd8876e09370b5c43204fe09489dcbede9b398f1d80b4ffd5f4ec991b7b::oewn-irony__1.07.00..",
+          "pos": "noun",
+          "sourceDefinition": "incongruity between what might be expected and what actually occurs",
+          "coreGlossShort": "a situation that is strange or funny because it is the opposite of what you would expect",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; can be bitter or amusing.",
+          "tone": "Everyday and literary.",
+          "nuance": "the irony is that...; get / see the irony.",
+          "naturalCollocations": [
+            {
+              "phrase": "get the irony",
+              "source": "corpus"
+            },
+            {
+              "phrase": "aware of the irony",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom didn't get the irony.",
+              "note": "didn't understand the contrast",
+              "source": "corpus"
+            },
+            {
+              "text": "She doesn't understand irony.",
+              "note": "doesn't understand it",
+              "source": "corpus"
+            },
+            {
+              "text": "He's aware of the irony.",
+              "note": "Shows this sense in use: knows it is ironic.",
+              "source": "corpus"
+            },
+            {
+              "text": "the irony of Ireland's copying the nation she most hated",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "honesty",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both relate what is said or expected to what is true.",
+              "distinction": "Irony is when the opposite of what you expect happens; honesty is saying what is true.",
+              "exampleContrast": {
+                "target": "The irony is that the fire station burned down.",
+                "other": "I appreciate your honesty."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A fire station burning down is the opposite of what you would expect."
+              },
+              "blankFillTest": {
+                "sentence": "The ____ of the situation was that the fire station itself burned down.",
+                "correctSpelling": "irony"
+              },
+              "additionalDistractors": [
+                "cost",
+                "size"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 12.21,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::742a3cd8876e09370b5c43204fe09489dcbede9b398f1d80b4ffd5f4ec991b7b::oewn-irony__1.07.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 12.209
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a situation where the opposite of what you expect happens. Ironic speech (sarcasm) is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b04"
+    },
+    {
+      "headwordId": "3d71fda3dc98c6f0206a4f1b68bd93f7bce9546567f6f80f5936e303d0f19029",
+      "spelling": "polar",
+      "totalSensesInSource": 13,
+      "coreSenses": [
+        {
+          "senseId": "wn::3d71fda3dc98c6f0206a4f1b68bd93f7bce9546567f6f80f5936e303d0f19029::oewn-polar__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "of or existing at or near a geographical pole or within the Arctic or Antarctic Circles",
+          "coreGlossShort": "near or relating to the North or South Pole",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Nature and geography.",
+          "nuance": "polar bear; polar ice caps; polar regions.",
+          "naturalCollocations": [
+            {
+              "phrase": "polar bear",
+              "source": "corpus"
+            },
+            {
+              "phrase": "polar ice caps",
+              "source": "corpus"
+            },
+            {
+              "phrase": "polar region",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Polar bears are threatened by climate change.",
+              "note": "Shows this sense in use: bears in danger.",
+              "source": "corpus"
+            },
+            {
+              "text": "At the Martian poles are polar ice caps which shrink in size during the Martian spring and summer.",
+              "note": "ice at the poles of Mars",
+              "source": "corpus"
+            },
+            {
+              "text": "I saw a polar bear yesterday.",
+              "note": "Shows this sense in use: saw a white bear.",
+              "source": "corpus"
+            },
+            {
+              "text": "The seal is an animal from the polar region.",
+              "note": "an animal from the Arctic",
+              "source": "corpus"
+            },
+            {
+              "text": "The Arctic ecosystem is home to a variety of animals such as polar bears, arctic foxes, and walruses.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "tropical",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe regions of the Earth by climate.",
+              "distinction": "Polar regions are near the Poles and very cold; tropical regions are near the equator and hot.",
+              "exampleContrast": {
+                "target": "Polar bears live in the Arctic.",
+                "other": "Parrots live in tropical forests."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "The Arctic, where the sea is frozen, is a polar region."
+              },
+              "blankFillTest": {
+                "sentence": "White ____ bears live in the Arctic, where the sea is frozen most of the year.",
+                "correctSpelling": "polar"
+              },
+              "additionalDistractors": [
+                "desert",
+                "coastal"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.59,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::3d71fda3dc98c6f0206a4f1b68bd93f7bce9546567f6f80f5936e303d0f19029::oewn-polar__3.00.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.59
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: relating to the North or South Pole. 'Completely opposite' (polar opposites) and the physics sense are left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b04"
+    },
+    {
+      "headwordId": "b20eebec1fcdc6185cf46e2bd68ba573262870c8d8ffcfe467c75005418cda3a",
+      "spelling": "incumbent",
+      "totalSensesInSource": 15,
+      "coreSenses": [
+        {
+          "senseId": "wn::b20eebec1fcdc6185cf46e2bd68ba573262870c8d8ffcfe467c75005418cda3a::oewn-incumbent__5.00.00.current.00",
+          "pos": "adjective",
+          "sourceDefinition": "currently holding an office",
+          "coreGlossShort": "currently holding an official position",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Politics and business.",
+          "nuance": "the incumbent president / mayor / chairman.",
+          "naturalCollocations": [
+            {
+              "phrase": "incumbent chairman",
+              "source": "corpus"
+            },
+            {
+              "phrase": "incumbent Democrats",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The company was established in 1950 by the incumbent chairman.",
+              "note": "the current chairman",
+              "source": "corpus"
+            },
+            {
+              "text": "Nineteen incumbent Democrats retired.",
+              "note": "current members retired",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "former",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe someone's relation to an office.",
+              "distinction": "The incumbent holds the office now; a former one held it in the past.",
+              "exampleContrast": {
+                "target": "The incumbent mayor is running again.",
+                "other": "The former mayor retired."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Someone in office for eight years and running again holds the office now."
+              },
+              "blankFillTest": {
+                "sentence": "The ____ mayor, who has been in office for eight years, is running for a third term.",
+                "correctSpelling": "incumbent"
+              },
+              "additionalDistractors": [
+                "future",
+                "retired"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.11,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::b20eebec1fcdc6185cf46e2bd68ba573262870c8d8ffcfe467c75005418cda3a::oewn-incumbent__5.00.00.current.00",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.11
+          },
+          "tier": "C2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: currently holding an office (adjective). The noun (the incumbent) is close; 'incumbent on someone' (a duty) is formal and left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b04"
+    },
+    {
+      "headwordId": "e7095a32a73cf5742a7116034e151f0dc821de89b1de08924a7e13dccd5ccbac",
+      "spelling": "qualitative",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::e7095a32a73cf5742a7116034e151f0dc821de89b1de08924a7e13dccd5ccbac::oewn-qualitative__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "involving distinctions based on qualities",
+          "coreGlossShort": "based on qualities and descriptions rather than numbers",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in academic research contexts.",
+          "nuance": "qualitative research / analysis / data. Opposite: quantitative.",
+          "naturalCollocations": [
+            {
+              "phrase": "qualitative research",
+              "source": "corpus"
+            },
+            {
+              "phrase": "qualitative analysis",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "She focuses on qualitative research.",
+              "note": "Shows this sense in use: research method.",
+              "source": "corpus"
+            },
+            {
+              "text": "While a quantitative approach may be useful in certain situations, I think this case necessitates a qualitative analysis.",
+              "note": "analysis not based on numbers",
+              "source": "corpus"
+            },
+            {
+              "text": "In science, one cannot cheat on quantitative or qualitative data, or outright lie about information, unlike science fiction, which likes to play with hypotheticals for not just entertainment.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "qualitative analysis determines the chemical constituents of a substance or mixture",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Indices for the economy are quantitative measures and don't account for qualitative aspects of lifestyle. The indices are from a Western perspective.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "quantitative",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe types of research.",
+              "distinction": "Qualitative research studies qualities through interviews and descriptions; quantitative research measures numbers.",
+              "exampleContrast": {
+                "target": "We used qualitative interviews.",
+                "other": "We used quantitative surveys with statistics."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Long interviews about feelings, not counting, is the quality-based approach."
+              },
+              "blankFillTest": {
+                "sentence": "Instead of counting numbers, the study used ____ research: long interviews about people's feelings.",
+                "correctSpelling": "qualitative"
+              },
+              "additionalDistractors": [
+                "statistical",
+                "numerical"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::e7095a32a73cf5742a7116034e151f0dc821de89b1de08924a7e13dccd5ccbac::oewn-qualitative__3.00.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: based on qualities rather than numbers. The two WordNet senses share one meaning.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b04"
+    },
+    {
+      "headwordId": "bd58d079219e45586ba93b833d1e49f913ec4cb8c08d62723440831c45ff8e61",
+      "spelling": "degrade",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::bd58d079219e45586ba93b833d1e49f913ec4cb8c08d62723440831c45ff8e61::oewn-degrade__2.30.00..",
+          "pos": "verb",
+          "sourceDefinition": "lower the grade of something; reduce its worth",
+          "coreGlossShort": "to become or make something worse in quality",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+          "tone": "Technical and formal.",
+          "nuance": "degrade over time (batteries, materials).",
+          "naturalCollocations": [
+            {
+              "phrase": "degrade over time",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Batteries degrade over time.",
+              "note": "Shows this sense in use: batteries get worse.",
+              "source": "corpus"
+            },
+            {
+              "text": "After years of disrepair, the building had begun to degrade.",
+              "note": "a building got worse",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "improve",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe a change in quality.",
+              "distinction": "To degrade is to become worse; to improve is to become better.",
+              "exampleContrast": {
+                "target": "Batteries degrade over time.",
+                "other": "Wine improves with age."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A battery that holds less charge each year is getting worse."
+              },
+              "blankFillTest": {
+                "sentence": "Old phone batteries slowly ____ and hold less charge each year.",
+                "correctSpelling": "degrade"
+              },
+              "additionalDistractors": [
+                "recover",
+                "expand"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 5.55,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::bd58d079219e45586ba93b833d1e49f913ec4cb8c08d62723440831c45ff8e61::oewn-degrade__2.30.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 5.55
+          },
+          "tier": "C2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: become worse in quality. 'Treat with disrespect' (degrade someone) is close and left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b04"
+    },
+    {
+      "headwordId": "86117a7cad9deb9ff70fa0d25d9f71eb1012d3402c4d1740c91513ef87b32da2",
+      "spelling": "franchise",
+      "totalSensesInSource": 20,
+      "coreSenses": [
+        {
+          "senseId": "wn::86117a7cad9deb9ff70fa0d25d9f71eb1012d3402c4d1740c91513ef87b32da2::oewn-franchise__1.14.00..",
+          "pos": "noun",
+          "sourceDefinition": "a business established or operated under an authorization to sell or distribute a company's goods or services in a particular area",
+          "coreGlossShort": "a business that has permission to sell a company's products or services using its name",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in business contexts.",
+          "nuance": "a fast-food / national franchise; run a franchise; also (media): a film franchise.",
+          "naturalCollocations": [
+            {
+              "phrase": "national franchise",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The cafe owner rejected an offer to join a national franchise last summer.",
+              "note": "a café owner's offer",
+              "source": "corpus"
+            },
+            {
+              "text": "who is the operator of this franchise?",
+              "note": "Shows this sense in use: who operates it?.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "charity",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are kinds of organisations.",
+              "distinction": "A franchise is a business using another company's brand to make money; a charity raises money to help people.",
+              "exampleContrast": {
+                "target": "He owns a pizza franchise.",
+                "other": "She works for a children's charity."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A local shop selling under a famous burger brand is a franchise."
+              },
+              "blankFillTest": {
+                "sentence": "She opened a burger ____ in her town, paying the famous brand a share of the profits.",
+                "correctSpelling": "franchise"
+              },
+              "additionalDistractors": [
+                "museum",
+                "factory"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "average",
+            "corpusPerMillion": 2.96,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::86117a7cad9deb9ff70fa0d25d9f71eb1012d3402c4d1740c91513ef87b32da2::oewn-franchise__1.14.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.96
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a business that sells another company's products under its name (a fast-food franchise). The media sense (a film franchise) is common but not in WordNet; the voting right sense is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b04"
+    }
+  ]
+}

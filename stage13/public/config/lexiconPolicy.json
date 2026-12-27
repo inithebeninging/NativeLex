@@ -1,0 +1,19 @@
+{
+  "statusList": ["know_it_dont_use_it", "new_to_me", "forgotten"],
+  "typeList": ["word", "phrasal_verb", "idiom", "collocation", "chunk", "sentence", "other"],
+  "statusInitialWeight": {
+    "new_to_me": 1.6,
+    "forgotten": 1.8,
+    "know_it_dont_use_it": 0.8,
+    "note": "new_to_me/forgotten은 집중학습처럼 노출을 늘리고, know_it_dont_use_it은 인식은 되므로 빈도를 낮추되 contextual_usage/collocation_chunk 유형 비중을 올린다(실제 비중 조정은 adaptivePractice 재사용 쪽에서 처리)."
+  },
+  "matching": {
+    "exactSpellingSingleSenseConfidence": "auto_high",
+    "exactSpellingMultipleSenseConfidence": "needs_confirmation",
+    "fuzzyMatchConfidence": "needs_confirmation",
+    "noMatchConfidence": "unmatched_manual",
+    "fuzzyMatchMaxEditDistance": 1,
+    "note": "다의어(여러 sense)에 걸치는 매칭은 절대 자동으로 하나의 sense를 단정하지 않고 needs_confirmation으로 분류한다."
+  },
+  "maxOriginalContextsStored": 20
+}

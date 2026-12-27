@@ -1,0 +1,778 @@
+{
+  "schemaVersion": "stage14-enrichment-v1",
+  "batchLabel": "pilot50_expansion_batch_b1_7words",
+  "words": [
+    {
+      "headwordId": "ba17e1ac67cbb2607a9c71ffd02fefb88575086c10ce097c7d834bcaeeeaca45",
+      "spelling": "ephemeral",
+      "totalSensesInSource": 2,
+      "coreSenses": [
+        {
+          "senseId": "wn::ba17e1ac67cbb2607a9c71ffd02fefb88575086c10ce097c7d834bcaeeeaca45::oewn-ephemeral__5.00.00.impermanent.00",
+          "pos": "adjective",
+          "sourceDefinition": "lasting a very short time",
+          "coreGlossShort": "lasting only a short time; fleeting",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Often wistful or reflective -- ephemeral things are usually described with a tone of appreciating or mourning their brevity, not criticizing them.",
+          "tone": "Formal/literary register -- common in essays, art/design criticism, and reflective writing; rare in casual speech, where 'short-lived' or 'temporary' would be used instead.",
+          "nuance": "Ephemeral specifically evokes beauty or significance that is heightened BECAUSE of its brevity (a sunset, a flower, an emotion) -- it carries an aesthetic or emotional weight that a flatter word like 'temporary' does not.",
+          "naturalCollocations": [
+            {
+              "phrase": "ephemeral beauty",
+              "source": "editorial"
+            },
+            {
+              "phrase": "ephemeral nature of",
+              "source": "editorial"
+            },
+            {
+              "phrase": "fleeting and ephemeral",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "There are two worlds: one immediately perceptible to the senses, an ephemeral shadow of a more concealed, eternal one.",
+              "note": "shows ephemeral contrasted directly with 'eternal', confirming the core 'brief/fleeting' meaning",
+              "source": "corpus"
+            },
+            {
+              "text": "Cherry blossoms are prized in part because their beauty is so ephemeral, gone within a week or two.",
+              "note": "shows the characteristic aesthetic appreciation of brevity that distinguishes ephemeral from a neutral word like 'temporary'",
+              "source": "editorial"
+            },
+            {
+              "text": "There are two worlds: one immediately perceptible to the senses, world of appearances, ephemeral shadow of a more concealed one, accessible only through the reason; this is the true and eternal world.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "What is eternal in nature when everything is so ephemeral?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Life is ephemeral.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Love's pleasure is ephemeral; regret eternal.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "All dreams are ephemeral.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Today is the 14th of January of 2025. It was night at Time Hortons café. I ate Sea Salt Potato Wedges with Wildberry Hibiscus Lemonade Quencher. Joban the South Asian was my vendor. In the morning, I had a couple or more cups of Green Tea with Oat Milk, which, someone expressed, \"tastes like ice cream.\" It was night at Starbucks café. I ate two Belgian Liège Waffles. The Brown Sugar Oat Cortado interestingly tasted like jackfruit. I was going to tell the Japanese-Anglo hybrid Chris the barista or Jess the Anglo barista. Money is just an inhibitor, sometimes. Money is poverty, sometimes. Life should always be sensual, a sensory wonderland. Life is ephemeral, full of fleeting experiences. Do I believe in the Akashic Records, the memory compendium about everything? The following day of the 15th, I saw Hans the Netherlander in his motorized wheelchair at Tim Hortons. We sat near the sun-drenched bay window, as we chatted and ate Sea Salt Potato Wedges. I was drinking Orange Pekoe tea with Oat Milk for a change.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "\"It is a time which gives stern warning to those who worship transient, ephemeral beloveds.\"",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Don and I discussed religion on many occasions. We both generally agreed that neither of us really liked what we called \"shrink-wrapped\" religions. Those religions were packaged deals created by other humans. Those religions came right \"off the shelf\" in the Religion Store. We both thought that religion should be a very dynamic and individualistic pursuit. Hong Kong-born Don had some past ephemeral experience with a Christian sect, probably Fundamentalist, which irked him. He knew that I was exploring Buddhism, but he found it too difficult to gulp down when I tried to explain it to him. I showed him to my temple where my fellow meditators sat on a hardwood floor and meditated in the dark spacious hall with only candlelight. He was a bit scared. At the restaurant, he wanted me to explain the different branches or types of Christianity. And so I did. But Don still preferred, I thought, Star Trekky freedom over religion.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "temporary",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe something that does not last permanently.",
+              "distinction": "'Temporary' is a plain, practical word for anything not meant to be permanent (a temporary job, a temporary fix) with no particular emotional weight. 'Ephemeral' specifically implies something strikingly brief, often beautiful or poignant BECAUSE of that brevity -- it would sound oddly dramatic applied to something mundane like a temporary job assignment.",
+              "exampleContrast": {
+                "target": "The ephemeral beauty of the cherry blossoms drew crowds every spring.",
+                "other": "She took a temporary job at the warehouse over the holidays."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both words correctly describe something non-permanent; the real difference is that 'ephemeral' carries literary, aesthetic weight while 'temporary' is the plain, everyday word for the same underlying idea of non-permanence, which is a register/connotation distinction, not a hard rule."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A company memo announcing that a staffing arrangement will only last through the holiday season, with no particular emotional or aesthetic framing.",
+                "correctSpelling": "temporary",
+                "whyCorrect": "'Temporary' is the plain, standard business word for a short-term, non-permanent arrangement; 'ephemeral' would sound strangely literary and out of place in a staffing memo."
+              },
+              "additionalDistractors": [
+                "ambiguous",
+                "reticent"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle.",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.74,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::ba17e1ac67cbb2607a9c71ffd02fefb88575086c10ce097c7d834bcaeeeaca45::oewn-ephemeral__5.00.00.impermanent.00",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.74
+          },
+          "level": "C2",
+          "tier": "C2_2"
+        }
+      ],
+      "excludedSenseRationale": "ephemeral has 2 Wordnet senses: the dominant adjective 'lasting a very short time' (chosen) and a narrow biological noun sense ('anything short-lived, as an insect that lives only a day in its winged form' -- specifically referring to mayflies), excluded as a specialist entomology term rarely needed by general learners.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "217dd41c572f0f3e0ab99ac7da68a2a94476ad471d489b217ee14cfdb1f03293",
+      "spelling": "equivocal",
+      "totalSensesInSource": 3,
+      "coreSenses": [
+        {
+          "senseId": "wn::217dd41c572f0f3e0ab99ac7da68a2a94476ad471d489b217ee14cfdb1f03293::oewn-equivocal__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "open to two or more interpretations; or of uncertain nature or significance; or (often) intended to mislead",
+          "coreGlossShort": "deliberately or suspiciously unclear, often to avoid committing to a position",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Mildly critical: calling a statement equivocal often implies the speaker is being evasive on purpose, not just naturally vague.",
+          "tone": "Formal register -- common in political and journalistic writing describing evasive official statements.",
+          "nuance": "Equivocal often carries a suspicion of DELIBERATE evasion -- a politician's equivocal answer is read as strategically non-committal, which is a stronger and more pointed claim than simply saying the answer was 'ambiguous' (which only claims multiple genuine readings exist, without implying intent to dodge).",
+          "naturalCollocations": [
+            {
+              "phrase": "equivocal answer",
+              "source": "editorial"
+            },
+            {
+              "phrase": "equivocal response",
+              "source": "editorial"
+            },
+            {
+              "phrase": "remain equivocal",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The prime minister's answer was equivocal.",
+              "note": "shows the classic political-evasion use of equivocal",
+              "source": "corpus"
+            },
+            {
+              "text": "Asked directly whether he would run again, the senator gave a carefully equivocal reply that committed him to nothing.",
+              "note": "shows the deliberate, strategic evasiveness equivocal typically implies",
+              "source": "editorial"
+            },
+            {
+              "text": "the officer's equivocal behavior increased the victim's uneasiness",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Research in this area is somewhat equivocal.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "the equivocal (or indeterminate) objects painted by surrealists",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "the polling had a complex and equivocal (or ambiguous) message for potential female candidates",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "an equivocal response to an embarrassing question",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "ambiguous",
+              "otherHeadwordId": "951a61449ba2cf661f1efebaf5a71ef838059cb5fec57eaf862e4701a5a60955",
+              "sharedMeaning": "Both describe language open to more than one interpretation.",
+              "distinction": "'Ambiguous' is the neutral, general term -- a sentence can be genuinely ambiguous by accident, with no one to blame. 'Equivocal' leans specifically toward describing someone's STATEMENT OR BEHAVIOR as suspiciously non-committal, often deliberately so, especially in answers to direct questions.",
+              "exampleContrast": {
+                "target": "The senator's equivocal reply avoided committing to anything.",
+                "other": "The pronoun 'it' was ambiguous -- it could refer to either the car or the garage."
+              },
+              "answerSafety": {
+                "basis": "speaker_intent_or_impression",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both words can describe language that supports more than one reading; the real difference is the impression of deliberate evasion 'equivocal' adds, which 'ambiguous' does not necessarily carry -- a matter of implied intent, not a hard semantic or grammatical fact."
+              },
+              "impressionChoice": {
+                "impressionDescription": "The speaker wants to suggest the senator was being deliberately evasive and non-committal when answering a direct question, not that the sentence structure itself accidentally allows two readings.",
+                "correctSpelling": "equivocal",
+                "whyCorrect": "'Equivocal' carries the suspicion of deliberate evasion the speaker wants to convey; 'ambiguous' would only claim the answer supported multiple readings, without suggesting it was evasive on purpose."
+              },
+              "additionalDistractors": [
+                "reticent",
+                "hesitant"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; equivocal/ambiguous cross-linked to the real ambiguous headword.",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.37,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::217dd41c572f0f3e0ab99ac7da68a2a94476ad471d489b217ee14cfdb1f03293::oewn-equivocal__3.00.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.264
+          },
+          "level": "C2",
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "equivocal has 3 Wordnet senses that are close near-duplicates of each other (open to multiple interpretations / open to question / uncertain as a sign or indication); they were merged into a single core entry since no genuinely separate distinction exists between them for a general learner.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "c06c8ad583c1b6b4cb461c6b65ad1b8ffdfbdf9d43cc427c1346b71b95104ba7",
+      "spelling": "except",
+      "totalSensesInSource": 2,
+      "coreSenses": [
+        {
+          "senseId": "wn::c06c8ad583c1b6b4cb461c6b65ad1b8ffdfbdf9d43cc427c1346b71b95104ba7::oewn-except__2.31.00..",
+          "pos": "verb",
+          "sourceDefinition": "prevent from being included or considered or accepted",
+          "coreGlossShort": "to leave out or exclude something from a general statement or rule",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: excepting something is a precise, careful act of exclusion, not a judgment on the thing excluded.",
+          "tone": "This VERB sense is formal and relatively rare in speech -- most learners only know 'except' as a preposition/conjunction ('everyone except Tom'); the verb is common mainly in formal/legal writing ('present company excepted').",
+          "nuance": "This is the verb sense (to exclude), not the far more common preposition/conjunction sense ('all of them except one'). The verb often appears in the fixed phrase 'present company excepted' and in formal clauses explicitly excluding a case from a rule.",
+          "naturalCollocations": [
+            {
+              "phrase": "present company excepted",
+              "source": "editorial"
+            },
+            {
+              "phrase": "except for",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The new policy applies to all employees, with part-time staff specifically excepted.",
+              "note": "shows the verb sense -- a deliberate act of excluding a category from a rule, in formal policy language",
+              "source": "editorial"
+            },
+            {
+              "text": "Except for Tom, everyone has left.",
+              "note": "shows the far more common preposition use for contrast -- included here to mark the boundary the learner must recognize, not confuse with the verb sense",
+              "source": "corpus"
+            },
+            {
+              "text": "This is a good report, except for this mistake.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Everyone except the judge left the courtroom.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The whole crew left except for Tom.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "exclude",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean to leave something out of a group or rule.",
+              "distinction": "'Exclude' is the common, general verb for leaving something out, usable in almost any context (exclude a topic, exclude a guest). 'Except' as a verb is far more formal and specifically tied to excluding a case from a RULE or STATEMENT being made, rarely used for excluding people from social situations the way 'exclude' commonly is.",
+              "exampleContrast": {
+                "target": "The new rule excepts anyone already enrolled before January.",
+                "other": "They excluded him from the party guest list."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both verbs can mean to leave something out; the real difference is that 'except' (as a verb) is confined to formal rule-making language while 'exclude' is the common, general-purpose word, which is a register/frequency distinction rather than a hard incompatibility."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A formal written policy statement carving out one specific category of people from a general new rule.",
+                "correctSpelling": "except",
+                "whyCorrect": "'Except' (as a verb) is the standard formal/legal word for carving a case out of a general rule in written policy; 'exclude' would be grammatically fine but reads as more general-purpose and less precisely tied to rule-making language."
+              },
+              "additionalDistractors": [
+                "grant",
+                "concede"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; deliberately paired a contextExample using the far more common preposition use to mark the boundary learners most need, per the grounding discipline against formulaic/incomplete coverage.",
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "except for",
+              "wrongPhrase": "except of",
+              "whyWrong": "\"except\" takes \"for\" when excluding something from a statement; \"except of\" is a common learner error -- English has no \"except of\" construction."
+            }
+          ],
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 117.65,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::c06c8ad583c1b6b4cb461c6b65ad1b8ffdfbdf9d43cc427c1346b71b95104ba7::oewn-except__2.32.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 6.716
+          },
+          "level": "C1",
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "except has 2 Wordnet verb senses ('object to' and the chosen 'prevent from being included', which are the only two Wordnet entries) -- the 'object to' sense (as in 'I except to that characterization') is an archaic/rare legal usage excluded as too narrow; by far the most common real-world use of 'except' is as a preposition/conjunction, which Wordnet does not even list as a separate verb sense, so it is covered here only as a contrasting context example rather than a separate core sense entry.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "5db424549e2f314c9e1381403a8a9dfbb1c3275c8764739fe385b4754788b865",
+      "spelling": "fine",
+      "totalSensesInSource": 11,
+      "coreSenses": [
+        {
+          "senseId": "wn::5db424549e2f314c9e1381403a8a9dfbb1c3275c8764739fe385b4754788b865::oewn-fine__5.00.00.precise.00",
+          "pos": "adjective",
+          "sourceDefinition": "minutely precise especially in differences in meaning",
+          "coreGlossShort": "extremely precise or subtle, especially when describing a small but important distinction",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral-to-admiring: drawing a 'fine distinction' is usually presented as careful, intelligent precision, not pedantry.",
+          "tone": "Common in academic, legal, and analytical writing -- 'a fine distinction', 'a fine line between X and Y'.",
+          "nuance": "This advanced sense (precise/subtle) is distinct from the everyday 'fine' meaning 'okay/good' ('that's fine') -- confusing the two can make a sentence like 'a fine point' ambiguous between 'a good point' and 'a subtle, precise point'. Context (a distinction, a line, a detail) signals this sense.",
+          "naturalCollocations": [
+            {
+              "phrase": "fine distinction",
+              "source": "editorial"
+            },
+            {
+              "phrase": "fine line",
+              "source": "editorial"
+            },
+            {
+              "phrase": "fine detail",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "There is a fine distinction between confidence and arrogance that's easy to miss.",
+              "note": "shows fine meaning 'precise/subtle', not 'good' -- a learner reading only the common sense would misunderstand this",
+              "source": "editorial"
+            },
+            {
+              "text": "Lawyers often draw a fine line between aggressive negotiation and bad faith.",
+              "note": "shows the common idiomatic chunk 'a fine line between', built on this precise/subtle sense",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; the precise/subtle sense was prioritized over the everyday 'okay/good' adverb sense and the 'thin' or 'elegant' senses per the advanced-sense-first methodology for common words.",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 227.91,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::5db424549e2f314c9e1381403a8a9dfbb1c3275c8764739fe385b4754788b865::oewn-fine__5.00.00.satisfactory.00",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.371
+          },
+          "level": "C1",
+          "tier": "C1_3"
+        },
+        {
+          "senseId": "wn::5db424549e2f314c9e1381403a8a9dfbb1c3275c8764739fe385b4754788b865::oewn-fine__1.21.00..",
+          "pos": "noun",
+          "sourceDefinition": "money extracted as a penalty",
+          "coreGlossShort": "a sum of money someone is ordered to pay as punishment for breaking a rule or law",
+          "register": [
+            "official"
+          ],
+          "connotation": "Negative/punitive: a fine is unambiguously a penalty, never a positive or neutral payment.",
+          "tone": "Common, plain-spoken even though it refers to a legal/administrative penalty -- used in everyday contexts like parking fines as much as in formal legal writing.",
+          "nuance": "This noun sense (a monetary penalty) is a completely different word-class and meaning from the adjective 'fine' meaning 'good' or 'precise' -- only context (a verb like 'pay'/'impose', or 'for' naming the violation) distinguishes them.",
+          "naturalCollocations": [
+            {
+              "phrase": "parking fine",
+              "source": "editorial"
+            },
+            {
+              "phrase": "pay a fine",
+              "source": "editorial"
+            },
+            {
+              "phrase": "impose a fine",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "She had to pay a $200 fine for the parking violation.",
+              "note": "shows the unambiguous monetary-penalty noun sense",
+              "source": "editorial"
+            },
+            {
+              "text": "The company was hit with a record fine for violating environmental regulations.",
+              "note": "shows fine used for a much larger, institutional-scale penalty, not just small personal infractions",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; kept as a second core sense specifically because its word-class (noun) and meaning are entirely unrelated to the far more commonly known adjective senses, making confusion genuinely likely without an explicit, separate entry.",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 227.91,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::5db424549e2f314c9e1381403a8a9dfbb1c3275c8764739fe385b4754788b865::oewn-fine__5.00.00.satisfactory.00",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.371
+          },
+          "level": "C1",
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "fine has 11 senses across adjective (satisfactory, precise, thin, elegant, textured, pure), noun (the penalty), adverb (an agreement interjection, delicately), and verb (to impose/record a fine). The common 'satisfactory/okay' adjective sense was deliberately excluded as core since it is already universally known; the 'thin', 'elegant', and 'pure' adjective senses were excluded as narrower/less frequently needed. Two core senses were kept (the advanced precise/subtle adjective, and the unrelated penalty noun) because together they cover the two genuinely confusable gaps in a learner's existing knowledge.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "a01ccfe02fd7ec93b6f09d6008751e715befbefa1d8c99f6ff6bcf8eb238e0a3",
+      "spelling": "grant",
+      "totalSensesInSource": 12,
+      "coreSenses": [
+        {
+          "senseId": "wn::a01ccfe02fd7ec93b6f09d6008751e715befbefa1d8c99f6ff6bcf8eb238e0a3::oewn-grant__2.32.00..",
+          "pos": "verb",
+          "sourceDefinition": "be willing to concede",
+          "coreGlossShort": "to accept or admit something as true, often while still disagreeing about the bigger point",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Slightly concessive/diplomatic: granting a point signals open-mindedness and fairness, especially in an argument or debate.",
+          "tone": "Common in formal argument, debate, and academic writing -- 'I grant you that point, but...' is a classic concessive move.",
+          "nuance": "This sense (to concede a point) is distinct from the more obvious 'give/allow' sense (grant a wish, grant permission) -- granting a POINT in an argument means admitting it is true or fair, not giving someone something they asked for.",
+          "naturalCollocations": [
+            {
+              "phrase": "grant you that",
+              "source": "editorial"
+            },
+            {
+              "phrase": "I'll grant",
+              "source": "editorial"
+            },
+            {
+              "phrase": "granted, but",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I'll grant you that the plan has some merit, but the cost is still too high.",
+              "note": "shows the classic concessive-argument use of grant, admitting a point while maintaining an overall disagreement",
+              "source": "editorial"
+            },
+            {
+              "text": "Granted, the new software is faster, but it's also far less reliable.",
+              "note": "shows the fixed sentence-opener 'granted,' conceding a point before pivoting to a counterargument",
+              "source": "editorial"
+            },
+            {
+              "text": "If God is willing to grant me success, he knows where to find me.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "concede",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean to admit something is true, often reluctantly, in an argument.",
+              "distinction": "'Concede' and 'grant' (in this sense) are very close in meaning, but 'concede' leans slightly more reluctant/defeated (conceding a point can feel like losing ground), while 'grant' sounds more generous and voluntary, as if the speaker is choosing fairness rather than being forced to back down.",
+              "exampleContrast": {
+                "target": "I'll grant you that the argument has some merit.",
+                "other": "After a long debate, she reluctantly conceded that his numbers were correct."
+              },
+              "answerSafety": {
+                "basis": "speaker_intent_or_impression",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both words can correctly fill most concessive-argument sentences; the real difference is the warmer, more voluntary impression 'grant' gives versus the more reluctant, defeated impression 'concede' gives, which is a matter of speaker intent rather than a hard rule."
+              },
+              "impressionChoice": {
+                "impressionDescription": "The speaker wants to sound generous and fair-minded, voluntarily acknowledging a good point rather than sounding like they were forced to back down after resisting.",
+                "correctSpelling": "grant",
+                "whyCorrect": "'Grant' conveys the voluntary, generous impression the speaker wants; 'concede' would suggest they were reluctantly forced to give ground, a more defeated-sounding impression."
+              },
+              "additionalDistractors": [
+                "harbor",
+                "except"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; the concessive-argument sense was chosen as core over the more obvious 'give/allow' sense per the advanced-sense-first methodology.",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 42.92,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::a01ccfe02fd7ec93b6f09d6008751e715befbefa1d8c99f6ff6bcf8eb238e0a3::oewn-grant__2.32.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 29.962
+          },
+          "level": "B2",
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "grant has 12 senses, mostly close near-duplicates around 'give/allow/bestow' (let have, allow to have, bestow officially, give over) and a legal 'transfer by deed' sense; these were all excluded or merged as the already-obvious, most-basic meaning of grant, in favor of the less obvious concessive-argument sense ('be willing to concede') per the methodology for common words.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "cbf4236acc46ca1be88d9fbd9d8af66704be61708b6cec5496ec70413ab3e5b8",
+      "spelling": "harbor",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::cbf4236acc46ca1be88d9fbd9d8af66704be61708b6cec5496ec70413ab3e5b8::oewn-harbor__2.37.00..",
+          "pos": "verb",
+          "sourceDefinition": "maintain (a theory, thoughts, or feelings)",
+          "coreGlossShort": "to hold onto a feeling, thought, or suspicion over time, often secretly",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Often negative or guarded: harboring a feeling usually implies something uncomfortable being quietly held onto -- resentment, doubt, suspicion -- rather than openly expressed joy.",
+          "tone": "Formal, slightly literary register -- common in writing about psychology, relationships, or politics ('harbor doubts', 'harbor resentment').",
+          "nuance": "This figurative sense (built on the literal 'shelter a ship' meaning) implies a feeling is being privately SHELTERED or KEPT, often for a long time and without full disclosure -- it is rarely used for feelings that are openly and immediately expressed.",
+          "naturalCollocations": [
+            {
+              "phrase": "harbor doubts",
+              "source": "editorial"
+            },
+            {
+              "phrase": "harbor resentment",
+              "source": "editorial"
+            },
+            {
+              "phrase": "harbor suspicions",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Some Westerners harbor the notion that their own cultural achievements are inherently superior.",
+              "note": "shows harbor describing a belief quietly held and maintained over time",
+              "source": "corpus"
+            },
+            {
+              "text": "She had secretly harbored doubts about the plan for weeks before finally voicing them.",
+              "note": "shows the characteristic secrecy/duration of harbor -- a feeling kept private before being revealed",
+              "source": "editorial"
+            },
+            {
+              "text": "Some Westerners harbor the notion that their cultural achievements, such as individualism, are inherently superior and should be adopted by all societies.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "hold",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both can describe keeping a belief or feeling.",
+              "distinction": "'Hold' is a completely general, neutral verb for having any belief (hold an opinion, hold a view) with no particular connotation of secrecy or discomfort. 'Harbor' specifically implies the feeling is being privately sheltered, often for a long time, and often something uncomfortable like suspicion or resentment -- it would sound oddly dramatic applied to a plainly-stated, comfortable opinion.",
+              "exampleContrast": {
+                "target": "He has long harbored a quiet resentment toward his former business partner.",
+                "other": "She holds the view that remote work improves productivity."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both verbs can describe maintaining a belief or feeling; the real difference is harbor's connotation of secrecy/discomfort and its more literary register versus hold's completely neutral, general-purpose register, not a hard incompatibility."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A neutral workplace survey report stating an employee's openly and comfortably expressed opinion about remote work policy.",
+                "correctSpelling": "hold",
+                "whyCorrect": "'Hold' is the plain, neutral word for an openly stated opinion in a survey report; 'harbor' would wrongly suggest the opinion was secretive or uncomfortable, which a neutral survey finding is not."
+              },
+              "additionalDistractors": [
+                "grant",
+                "except"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; figurative sense chosen over the literal 'sheltered port' noun sense per the common-word methodology (harbor's figurative use is less obvious to a learner who only knows the 'ship harbor' meaning).",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 6.29,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::cbf4236acc46ca1be88d9fbd9d8af66704be61708b6cec5496ec70413ab3e5b8::oewn-harbor__1.15.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.419
+          },
+          "level": "C1",
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "harbor has 6 senses: the literal noun (a sheltered port, excluded as the already-obvious meaning), 'a place of refuge and comfort' (a related but more abstract noun sense, excluded as narrower), the chosen figurative 'maintain a feeling' verb, 'secretly shelter fugitives/criminals' (a related but more specific legal-jeopardy verb sense, excluded as narrower), and 'keep in one's possession, of animals' (a rare specialist usage, excluded).",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "6bdc3c5f070b416fb1191f937d3a8b6a40648da4c9f7aa9a217a9c59647da845",
+      "spelling": "illicit",
+      "totalSensesInSource": 2,
+      "coreSenses": [
+        {
+          "senseId": "wn::6bdc3c5f070b416fb1191f937d3a8b6a40648da4c9f7aa9a217a9c59647da845::oewn-illicit__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "contrary to accepted morality (especially sexual morality) or convention",
+          "coreGlossShort": "forbidden by law, rule, or social convention, often with a hint of secrecy",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Negative and slightly dramatic: illicit activities are framed as both wrong and hidden, carrying more narrative weight than a flat word like 'illegal'.",
+          "tone": "Formal/journalistic register -- common in news writing about crime, affairs, and black markets ('illicit drug trade', 'illicit affair').",
+          "nuance": "Illicit specifically connotes something forbidden that is also being done SECRETLY or illicitly enjoyed -- an illicit affair or illicit drug deal has a narrative charge of concealment that a plain legal term like 'illegal' (e.g. 'an illegal U-turn') does not carry.",
+          "naturalCollocations": [
+            {
+              "phrase": "illicit affair",
+              "source": "corpus"
+            },
+            {
+              "phrase": "illicit drug trade",
+              "source": "editorial"
+            },
+            {
+              "phrase": "illicit relationship",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Sami was too involved in an illicit relationship.",
+              "note": "shows illicit describing a secret, socially forbidden relationship, carrying moral/social weight beyond simple illegality",
+              "source": "corpus"
+            },
+            {
+              "text": "Investigators uncovered an illicit trade network smuggling the drug across state lines.",
+              "note": "shows illicit applied to organized, secretive criminal activity",
+              "source": "editorial"
+            },
+            {
+              "text": "Sami was having an illicit affair.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Sami didn't stop the illicit relationship.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Fadil and Layla had an illicit affair.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Sami and Layla continued their illicit love relationship.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "It's illicit to have sex outside of marriage.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Their illicit romance was both dangerous and exciting.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Every stolen glance and secret encounter only fuels the fire of this illicit passion.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "illegal",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe something forbidden by law or rule.",
+              "distinction": "'Illegal' is the plain, neutral legal term for anything against the law, with no particular narrative weight (an illegal parking spot, an illegal download). 'Illicit' specifically carries a sense of secrecy and moral/social transgression, and is rarely used for minor technical legal infractions -- 'an illicit parking spot' would sound strange, almost comic.",
+              "exampleContrast": {
+                "target": "The affair was illicit, hidden from both of their spouses.",
+                "other": "Parking here without a permit is illegal."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both words correctly describe something forbidden; the real difference is illicit's added connotation of secrecy/moral weight versus illegal's plain, neutral legal register, which is a connotation distinction, not a hard incompatibility."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A city parking-enforcement notice stating that parking without a permit in this zone is against municipal rules.",
+                "correctSpelling": "illegal",
+                "whyCorrect": "'Illegal' is the plain, neutral legal term appropriate for a parking notice; 'illicit' would sound oddly dramatic and moralizing for a routine municipal parking rule."
+              },
+              "additionalDistractors": [
+                "pernicious",
+                "ambiguous"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; illicit/elicit spelling-confusable pair cross-linked in the existing elicit entry.",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.74,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::6bdc3c5f070b416fb1191f937d3a8b6a40648da4c9f7aa9a217a9c59647da845::oewn-illicit__3.00.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.74
+          },
+          "level": "C2",
+          "tier": "C2_2"
+        }
+      ],
+      "excludedSenseRationale": "illicit has 2 Wordnet senses that are close near-duplicates ('contrary to accepted morality or convention', chosen, and 'contrary to or forbidden by law'); they were merged into one core entry since the distinction between social-convention and strict-legal framing rarely matters for a general learner's purposes.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    }
+  ]
+}

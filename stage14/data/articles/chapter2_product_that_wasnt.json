@@ -1,0 +1,166 @@
+{
+  "articleId": "article.chapter2.product_that_wasnt",
+  "title": "The Product That Wasn't",
+  "unlockChapterIndex": 1,
+  "text": "The press conference promised a paradigm shift in home security. What the company actually delivered, reviewers say, was something far more ephemeral: a product that worked beautifully in the demo and barely functioned a week later.\n\nThree independent labs tested the device over the past month. Their verdict was equivocal at best -- two called the core sensor reliable, one called it unreliable, and none could substantiate the company's claim that the camera's battery lasted \"thirty days on a single charge.\" In practice, most testers reported five to seven.\n\nNone of this seems to have slowed sales. The device has become almost ubiquitous in smart-home starter kits sold at major retailers, notwithstanding a wave of one-star reviews describing dropped connections and false alerts.\n\nIndustry analysts remain hesitant to call the flaws fatal. \"A buggy sensor is annoying,\" one analyst said. \"A pernicious one -- the kind that quietly fails exactly when you need it, like during a break-in -- is a different category of problem, and that's the one customers are actually reporting.\"\n\nThe company's support team has been notably reluctant to issue a public statement beyond a short notice promising a \"future firmware update.\" Competing manufacturers, for their part, have proven resistant to the temptation to gloat publicly, though at least two have quietly rushed out comparison charts of their own devices' uptime.",
+  "mentions": [
+    {
+      "headwordId": "a55d92f0ea1f4e33fe947c3d4253b6bc22a4562a5a4f4bf65e48d5709bf2d812",
+      "spelling": "paradigm",
+      "charStart": 32,
+      "charEnd": 40
+    },
+    {
+      "headwordId": "ba17e1ac67cbb2607a9c71ffd02fefb88575086c10ce097c7d834bcaeeeaca45",
+      "spelling": "ephemeral",
+      "charStart": 140,
+      "charEnd": 149
+    },
+    {
+      "headwordId": "217dd41c572f0f3e0ab99ac7da68a2a94476ad471d489b217ee14cfdb1f03293",
+      "spelling": "equivocal",
+      "charStart": 314,
+      "charEnd": 323
+    },
+    {
+      "headwordId": "b4fb1a1c23a56b6d7505a0b44dc00c449060238f987a094d2f4d32c21e640754",
+      "spelling": "substantiate",
+      "charStart": 413,
+      "charEnd": 425
+    },
+    {
+      "headwordId": "e9fa2ddd033fcbd981b2d8fa6e77f66ee897b91cc78b10fbaa75f18089573fd6",
+      "spelling": "ubiquitous",
+      "charStart": 634,
+      "charEnd": 644
+    },
+    {
+      "headwordId": "2ea05f4d4520388a5e45bef25a88dec4d045a1cadf7b5d36343cb186daa3569d",
+      "spelling": "notwithstanding",
+      "charStart": 697,
+      "charEnd": 712
+    },
+    {
+      "headwordId": "2a1f1d6ea6caf13408d8d9f16d89c9154ed03ce58f7368e2db44dcffaec1f9b4",
+      "spelling": "hesitant",
+      "charStart": 815,
+      "charEnd": 823
+    },
+    {
+      "headwordId": "432783a964809fde7df899c5dfd7576a02f62e5ce2e5e8e911afabe75e516c82",
+      "spelling": "pernicious",
+      "charStart": 900,
+      "charEnd": 910
+    },
+    {
+      "headwordId": "596f18dff22e57699b07aea49901ae74a1622fa276d4aa852a5fc760c6c39c88",
+      "spelling": "reluctant",
+      "charStart": 1133,
+      "charEnd": 1142
+    },
+    {
+      "headwordId": "d2f2ba226c280724f65123af50f737e5cc5e94527aa6230ca91d35d59ba1da60",
+      "spelling": "resistant",
+      "charStart": 1284,
+      "charEnd": 1293
+    }
+  ],
+  "comprehensionQuestions": [
+    {
+      "id": "q1_main_idea",
+      "prompt": "What is this review mainly about?",
+      "options": [
+        {
+          "id": "a",
+          "label": "A home-security device that performed well in its demo but has shown real reliability problems since reaching customers, without stopping it from selling widely.",
+          "isCorrect": true,
+          "whyWrong": null
+        },
+        {
+          "id": "b",
+          "label": "A device that has been recalled by the manufacturer.",
+          "isCorrect": false,
+          "whyWrong": "The passage never mentions a recall -- it says the company issued only a short notice about a future firmware update, which is not the same as pulling the product from shelves."
+        },
+        {
+          "id": "c",
+          "label": "A device that every lab agreed was completely reliable.",
+          "isCorrect": false,
+          "whyWrong": "The passage says the labs' verdict was equivocal -- two called the sensor reliable and one called it unreliable, which is not full agreement."
+        },
+        {
+          "id": "d",
+          "label": "A product that failed to sell at all.",
+          "isCorrect": false,
+          "whyWrong": "The passage says the opposite -- the device \"has become almost ubiquitous in smart-home starter kits,\" meaning it sold very widely, not poorly."
+        }
+      ],
+      "explanation": "The passage opens with the gap between the demo and real-world performance, then spends the rest of its length on test results, continued strong sales, and the company's muted response -- all pieces of that same central story."
+    },
+    {
+      "id": "q2_inference",
+      "prompt": "Why does the analyst distinguish between a \"buggy\" sensor and a \"pernicious\" one?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Because a pernicious flaw fails silently at the worst possible moment (like during a break-in), which is more dangerous than an ordinary annoying bug.",
+          "isCorrect": true,
+          "whyWrong": null
+        },
+        {
+          "id": "b",
+          "label": "Because \"pernicious\" just means the same thing as \"buggy,\" said for emphasis.",
+          "isCorrect": false,
+          "whyWrong": "The analyst explicitly calls it \"a different category of problem,\" not a restatement of the same idea -- the two words are being contrasted, not equated."
+        },
+        {
+          "id": "c",
+          "label": "Because pernicious sensors are cheaper to manufacture.",
+          "isCorrect": false,
+          "whyWrong": "Cost and manufacturing are never mentioned anywhere in the passage -- the analyst's distinction is entirely about when and how a flaw fails, not what it costs to make."
+        },
+        {
+          "id": "d",
+          "label": "Because only pernicious devices come with a warranty.",
+          "isCorrect": false,
+          "whyWrong": "Warranties are never mentioned in the passage at all -- this distinction is invented, not found in the text."
+        }
+      ],
+      "explanation": "The analyst's quote draws the line directly: an annoying bug is one thing, but one that \"quietly fails exactly when you need it, like during a break-in\" is a more serious, dangerous kind of failure."
+    },
+    {
+      "id": "q3_detail",
+      "prompt": "How has the company responded to the criticism, according to the passage?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Its support team has been reluctant to say much publicly, beyond a short notice promising a future firmware update.",
+          "isCorrect": true,
+          "whyWrong": null
+        },
+        {
+          "id": "b",
+          "label": "It issued a full public apology and a refund program.",
+          "isCorrect": false,
+          "whyWrong": "No apology or refund program is mentioned anywhere in the passage -- the only response described is a short notice about a future firmware update."
+        },
+        {
+          "id": "c",
+          "label": "It denied that any of the test results were accurate.",
+          "isCorrect": false,
+          "whyWrong": "The passage never says the company disputed the lab results -- it only describes the company staying quiet beyond the brief notice, not making any counter-claim."
+        },
+        {
+          "id": "d",
+          "label": "It lowered the price of the device in response.",
+          "isCorrect": false,
+          "whyWrong": "Pricing is never mentioned in the passage -- there is no statement about the device's price changing at all."
+        }
+      ],
+      "explanation": "The passage states this directly: the support team \"has been notably reluctant to issue a public statement beyond a short notice promising a 'future firmware update.'\""
+    }
+  ],
+  "authoredAtUtc": "2026-12-19T00:00:00.000Z",
+  "source": "editorial_authored",
+  "lengthCategory": "general"
+}

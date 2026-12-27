@@ -1,0 +1,4804 @@
+{
+  "headwordId": "0f8392b8b754aa9f968ed3b8af54135229db83498bfc12321a9f071f5e9c53af",
+  "spelling": "shed",
+  "posList": [
+    "adjective",
+    "noun",
+    "verb"
+  ],
+  "usPronunciationArpabet": [
+    "SH",
+    "EH1",
+    "D"
+  ],
+  "totalSensesInSource": 27,
+  "senseDraftsWithDefinition": 27,
+  "aiTier": {
+    "core": false,
+    "polysemous": true,
+    "confusable": false,
+    "aiPriority": true
+  },
+  "synonymClusterId": 1,
+  "senseDrafts": [
+    {
+      "senseId": "wn::0f8392b8b754aa9f968ed3b8af54135229db83498bfc12321a9f071f5e9c53af::oewn-shed__3.00.00..",
+      "pos": "adjective",
+      "sourceDefinition": "shed at an early stage of development",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "shed",
+          "dependent": "tear",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.89,
+          "confidence": "high"
+        },
+        {
+          "head": "shed",
+          "dependent": "blood",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.0,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "light",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.8,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 9.9,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "68090c31d89ba91e6bc3deb1",
+          "text": "Can you shed light on that?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "ab39196e99e03920cd1cca95",
+          "text": "Did you lock the shed?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "59652547588efa9a3a82f4a6",
+          "text": "Snakes shed their skin.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2ddd1a8a97b7fa4a8a6aaccb",
+          "text": "You see the words that I typed on the screen, but you don't see the tears that I shed over the keyboard.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 22,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "17cc552253605606d5b44471",
+          "text": "Most trees shed their leaves in autumn.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "a715209c37e313257016fb2b",
+          "text": "can you shed light on this problem?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 5,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+          "otherSpelling": "cast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [
+            "the actors in a play",
+            "container into which liquid is poured to create a given shape when it hardens",
+            "the distinctive form in which a thing is made"
+          ],
+          "otherCardAvailableInBundle": true
+        },
+        {
+          "otherHeadwordId": "73dbb564bcbe8296297d68e95589b0e1b7f0cb9da983e5849554edcf17ab86c5",
+          "otherSpelling": "drop",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6f05504f2f99b70fca1854b82ac1e3d904653c88d1a75d47354353b8c6afe526",
+          "otherSpelling": "lost",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a8ae35eaddff8b9970e3075d77d711798ddfa511a5391581aef83e1a8ebbf64f",
+          "otherSpelling": "throw",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "1dae8f38ec0a9638e48ecabcc99daed7ed72137c626fdbf7551e25834f5a5a88",
+          "otherSpelling": "spill",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "88af4950939e18469528fb49f051db43cc9751286617094506da426f515016c3",
+          "otherSpelling": "disgorge",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 1,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::0f8392b8b754aa9f968ed3b8af54135229db83498bfc12321a9f071f5e9c53af::oewn-shed__1.06.00..",
+      "pos": "noun",
+      "sourceDefinition": "an outbuilding with a single story; used for shelter or storage",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "shed",
+          "dependent": "tear",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.89,
+          "confidence": "high"
+        },
+        {
+          "head": "shed",
+          "dependent": "blood",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.0,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "light",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.8,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 9.9,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "68090c31d89ba91e6bc3deb1",
+          "text": "Can you shed light on that?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "ab39196e99e03920cd1cca95",
+          "text": "Did you lock the shed?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "59652547588efa9a3a82f4a6",
+          "text": "Snakes shed their skin.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2ddd1a8a97b7fa4a8a6aaccb",
+          "text": "You see the words that I typed on the screen, but you don't see the tears that I shed over the keyboard.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 22,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "17cc552253605606d5b44471",
+          "text": "Most trees shed their leaves in autumn.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "a715209c37e313257016fb2b",
+          "text": "can you shed light on this problem?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 5,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+          "otherSpelling": "cast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [
+            "the actors in a play",
+            "container into which liquid is poured to create a given shape when it hardens",
+            "the distinctive form in which a thing is made"
+          ],
+          "otherCardAvailableInBundle": true
+        },
+        {
+          "otherHeadwordId": "73dbb564bcbe8296297d68e95589b0e1b7f0cb9da983e5849554edcf17ab86c5",
+          "otherSpelling": "drop",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6f05504f2f99b70fca1854b82ac1e3d904653c88d1a75d47354353b8c6afe526",
+          "otherSpelling": "lost",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a8ae35eaddff8b9970e3075d77d711798ddfa511a5391581aef83e1a8ebbf64f",
+          "otherSpelling": "throw",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "1dae8f38ec0a9638e48ecabcc99daed7ed72137c626fdbf7551e25834f5a5a88",
+          "otherSpelling": "spill",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "88af4950939e18469528fb49f051db43cc9751286617094506da426f515016c3",
+          "otherSpelling": "disgorge",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 1,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::0f8392b8b754aa9f968ed3b8af54135229db83498bfc12321a9f071f5e9c53af::oewn-shed__2.35.01..",
+      "pos": "verb",
+      "sourceDefinition": "to remove",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "shed",
+          "dependent": "tear",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.89,
+          "confidence": "high"
+        },
+        {
+          "head": "shed",
+          "dependent": "blood",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.0,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "light",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.8,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 9.9,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "68090c31d89ba91e6bc3deb1",
+          "text": "Can you shed light on that?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "ab39196e99e03920cd1cca95",
+          "text": "Did you lock the shed?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "59652547588efa9a3a82f4a6",
+          "text": "Snakes shed their skin.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2ddd1a8a97b7fa4a8a6aaccb",
+          "text": "You see the words that I typed on the screen, but you don't see the tears that I shed over the keyboard.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 22,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "17cc552253605606d5b44471",
+          "text": "Most trees shed their leaves in autumn.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "a715209c37e313257016fb2b",
+          "text": "can you shed light on this problem?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 5,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+          "otherSpelling": "cast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [
+            "the actors in a play",
+            "container into which liquid is poured to create a given shape when it hardens",
+            "the distinctive form in which a thing is made"
+          ],
+          "otherCardAvailableInBundle": true
+        },
+        {
+          "otherHeadwordId": "73dbb564bcbe8296297d68e95589b0e1b7f0cb9da983e5849554edcf17ab86c5",
+          "otherSpelling": "drop",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6f05504f2f99b70fca1854b82ac1e3d904653c88d1a75d47354353b8c6afe526",
+          "otherSpelling": "lost",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a8ae35eaddff8b9970e3075d77d711798ddfa511a5391581aef83e1a8ebbf64f",
+          "otherSpelling": "throw",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "1dae8f38ec0a9638e48ecabcc99daed7ed72137c626fdbf7551e25834f5a5a88",
+          "otherSpelling": "spill",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "88af4950939e18469528fb49f051db43cc9751286617094506da426f515016c3",
+          "otherSpelling": "disgorge",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 1,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::0f8392b8b754aa9f968ed3b8af54135229db83498bfc12321a9f071f5e9c53af::oewn-shed__2.35.02..",
+      "pos": "verb",
+      "sourceDefinition": "pour out in drops or small quantities or as if in drops or small quantities",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "shed",
+          "dependent": "tear",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.89,
+          "confidence": "high"
+        },
+        {
+          "head": "shed",
+          "dependent": "blood",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.0,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "light",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.8,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 9.9,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "68090c31d89ba91e6bc3deb1",
+          "text": "Can you shed light on that?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "ab39196e99e03920cd1cca95",
+          "text": "Did you lock the shed?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "59652547588efa9a3a82f4a6",
+          "text": "Snakes shed their skin.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2ddd1a8a97b7fa4a8a6aaccb",
+          "text": "You see the words that I typed on the screen, but you don't see the tears that I shed over the keyboard.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 22,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "17cc552253605606d5b44471",
+          "text": "Most trees shed their leaves in autumn.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "a715209c37e313257016fb2b",
+          "text": "can you shed light on this problem?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 5,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+          "otherSpelling": "cast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [
+            "the actors in a play",
+            "container into which liquid is poured to create a given shape when it hardens",
+            "the distinctive form in which a thing is made"
+          ],
+          "otherCardAvailableInBundle": true
+        },
+        {
+          "otherHeadwordId": "73dbb564bcbe8296297d68e95589b0e1b7f0cb9da983e5849554edcf17ab86c5",
+          "otherSpelling": "drop",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6f05504f2f99b70fca1854b82ac1e3d904653c88d1a75d47354353b8c6afe526",
+          "otherSpelling": "lost",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a8ae35eaddff8b9970e3075d77d711798ddfa511a5391581aef83e1a8ebbf64f",
+          "otherSpelling": "throw",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "1dae8f38ec0a9638e48ecabcc99daed7ed72137c626fdbf7551e25834f5a5a88",
+          "otherSpelling": "spill",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "88af4950939e18469528fb49f051db43cc9751286617094506da426f515016c3",
+          "otherSpelling": "disgorge",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 1,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::0f8392b8b754aa9f968ed3b8af54135229db83498bfc12321a9f071f5e9c53af::oewn-shed__2.35.00..",
+      "pos": "verb",
+      "sourceDefinition": "cause or allow (a solid substance) to flow or run out or over",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "shed",
+          "dependent": "tear",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.89,
+          "confidence": "high"
+        },
+        {
+          "head": "shed",
+          "dependent": "blood",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.0,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "light",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.8,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 9.9,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "68090c31d89ba91e6bc3deb1",
+          "text": "Can you shed light on that?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "ab39196e99e03920cd1cca95",
+          "text": "Did you lock the shed?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "59652547588efa9a3a82f4a6",
+          "text": "Snakes shed their skin.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2ddd1a8a97b7fa4a8a6aaccb",
+          "text": "You see the words that I typed on the screen, but you don't see the tears that I shed over the keyboard.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 22,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "17cc552253605606d5b44471",
+          "text": "Most trees shed their leaves in autumn.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "a715209c37e313257016fb2b",
+          "text": "can you shed light on this problem?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 5,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+          "otherSpelling": "cast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [
+            "the actors in a play",
+            "container into which liquid is poured to create a given shape when it hardens",
+            "the distinctive form in which a thing is made"
+          ],
+          "otherCardAvailableInBundle": true
+        },
+        {
+          "otherHeadwordId": "73dbb564bcbe8296297d68e95589b0e1b7f0cb9da983e5849554edcf17ab86c5",
+          "otherSpelling": "drop",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6f05504f2f99b70fca1854b82ac1e3d904653c88d1a75d47354353b8c6afe526",
+          "otherSpelling": "lost",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a8ae35eaddff8b9970e3075d77d711798ddfa511a5391581aef83e1a8ebbf64f",
+          "otherSpelling": "throw",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "1dae8f38ec0a9638e48ecabcc99daed7ed72137c626fdbf7551e25834f5a5a88",
+          "otherSpelling": "spill",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "88af4950939e18469528fb49f051db43cc9751286617094506da426f515016c3",
+          "otherSpelling": "disgorge",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 1,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::0f8392b8b754aa9f968ed3b8af54135229db83498bfc12321a9f071f5e9c53af::oewn-shed__2.29.00..",
+      "pos": "verb",
+      "sourceDefinition": "cast off hair, skin, horn, or feathers",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "shed",
+          "dependent": "tear",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.89,
+          "confidence": "high"
+        },
+        {
+          "head": "shed",
+          "dependent": "blood",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.0,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "light",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.8,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 9.9,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "68090c31d89ba91e6bc3deb1",
+          "text": "Can you shed light on that?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "ab39196e99e03920cd1cca95",
+          "text": "Did you lock the shed?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "59652547588efa9a3a82f4a6",
+          "text": "Snakes shed their skin.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2ddd1a8a97b7fa4a8a6aaccb",
+          "text": "You see the words that I typed on the screen, but you don't see the tears that I shed over the keyboard.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 22,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "17cc552253605606d5b44471",
+          "text": "Most trees shed their leaves in autumn.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "a715209c37e313257016fb2b",
+          "text": "can you shed light on this problem?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 5,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+          "otherSpelling": "cast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [
+            "the actors in a play",
+            "container into which liquid is poured to create a given shape when it hardens",
+            "the distinctive form in which a thing is made"
+          ],
+          "otherCardAvailableInBundle": true
+        },
+        {
+          "otherHeadwordId": "73dbb564bcbe8296297d68e95589b0e1b7f0cb9da983e5849554edcf17ab86c5",
+          "otherSpelling": "drop",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6f05504f2f99b70fca1854b82ac1e3d904653c88d1a75d47354353b8c6afe526",
+          "otherSpelling": "lost",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a8ae35eaddff8b9970e3075d77d711798ddfa511a5391581aef83e1a8ebbf64f",
+          "otherSpelling": "throw",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "1dae8f38ec0a9638e48ecabcc99daed7ed72137c626fdbf7551e25834f5a5a88",
+          "otherSpelling": "spill",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "88af4950939e18469528fb49f051db43cc9751286617094506da426f515016c3",
+          "otherSpelling": "disgorge",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 1,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::b601942485b130642c5f3d37::0",
+      "pos": null,
+      "sourceDefinition": "To part, separate or divide.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "shed",
+          "dependent": "tear",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.89,
+          "confidence": "high"
+        },
+        {
+          "head": "shed",
+          "dependent": "blood",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.0,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "light",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.8,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 9.9,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "68090c31d89ba91e6bc3deb1",
+          "text": "Can you shed light on that?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "ab39196e99e03920cd1cca95",
+          "text": "Did you lock the shed?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "59652547588efa9a3a82f4a6",
+          "text": "Snakes shed their skin.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2ddd1a8a97b7fa4a8a6aaccb",
+          "text": "You see the words that I typed on the screen, but you don't see the tears that I shed over the keyboard.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 22,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "17cc552253605606d5b44471",
+          "text": "Most trees shed their leaves in autumn.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "a715209c37e313257016fb2b",
+          "text": "can you shed light on this problem?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 5,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+          "otherSpelling": "cast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [
+            "the actors in a play",
+            "container into which liquid is poured to create a given shape when it hardens",
+            "the distinctive form in which a thing is made"
+          ],
+          "otherCardAvailableInBundle": true
+        },
+        {
+          "otherHeadwordId": "73dbb564bcbe8296297d68e95589b0e1b7f0cb9da983e5849554edcf17ab86c5",
+          "otherSpelling": "drop",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6f05504f2f99b70fca1854b82ac1e3d904653c88d1a75d47354353b8c6afe526",
+          "otherSpelling": "lost",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a8ae35eaddff8b9970e3075d77d711798ddfa511a5391581aef83e1a8ebbf64f",
+          "otherSpelling": "throw",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "1dae8f38ec0a9638e48ecabcc99daed7ed72137c626fdbf7551e25834f5a5a88",
+          "otherSpelling": "spill",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "88af4950939e18469528fb49f051db43cc9751286617094506da426f515016c3",
+          "otherSpelling": "disgorge",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 1,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::b601942485b130642c5f3d37::1",
+      "pos": null,
+      "sourceDefinition": "To part with, separate from, leave off; cast off, cast, let fall, be divested of.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "shed",
+          "dependent": "tear",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.89,
+          "confidence": "high"
+        },
+        {
+          "head": "shed",
+          "dependent": "blood",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.0,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "light",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.8,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 9.9,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "68090c31d89ba91e6bc3deb1",
+          "text": "Can you shed light on that?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "ab39196e99e03920cd1cca95",
+          "text": "Did you lock the shed?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "59652547588efa9a3a82f4a6",
+          "text": "Snakes shed their skin.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2ddd1a8a97b7fa4a8a6aaccb",
+          "text": "You see the words that I typed on the screen, but you don't see the tears that I shed over the keyboard.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 22,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "17cc552253605606d5b44471",
+          "text": "Most trees shed their leaves in autumn.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "a715209c37e313257016fb2b",
+          "text": "can you shed light on this problem?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 5,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+          "otherSpelling": "cast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [
+            "the actors in a play",
+            "container into which liquid is poured to create a given shape when it hardens",
+            "the distinctive form in which a thing is made"
+          ],
+          "otherCardAvailableInBundle": true
+        },
+        {
+          "otherHeadwordId": "73dbb564bcbe8296297d68e95589b0e1b7f0cb9da983e5849554edcf17ab86c5",
+          "otherSpelling": "drop",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6f05504f2f99b70fca1854b82ac1e3d904653c88d1a75d47354353b8c6afe526",
+          "otherSpelling": "lost",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a8ae35eaddff8b9970e3075d77d711798ddfa511a5391581aef83e1a8ebbf64f",
+          "otherSpelling": "throw",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "1dae8f38ec0a9638e48ecabcc99daed7ed72137c626fdbf7551e25834f5a5a88",
+          "otherSpelling": "spill",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "88af4950939e18469528fb49f051db43cc9751286617094506da426f515016c3",
+          "otherSpelling": "disgorge",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 1,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::b601942485b130642c5f3d37::2",
+      "pos": null,
+      "sourceDefinition": "To pour; to make flow.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "shed",
+          "dependent": "tear",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.89,
+          "confidence": "high"
+        },
+        {
+          "head": "shed",
+          "dependent": "blood",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.0,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "light",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.8,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 9.9,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "68090c31d89ba91e6bc3deb1",
+          "text": "Can you shed light on that?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "ab39196e99e03920cd1cca95",
+          "text": "Did you lock the shed?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "59652547588efa9a3a82f4a6",
+          "text": "Snakes shed their skin.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2ddd1a8a97b7fa4a8a6aaccb",
+          "text": "You see the words that I typed on the screen, but you don't see the tears that I shed over the keyboard.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 22,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "17cc552253605606d5b44471",
+          "text": "Most trees shed their leaves in autumn.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "a715209c37e313257016fb2b",
+          "text": "can you shed light on this problem?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 5,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+          "otherSpelling": "cast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [
+            "the actors in a play",
+            "container into which liquid is poured to create a given shape when it hardens",
+            "the distinctive form in which a thing is made"
+          ],
+          "otherCardAvailableInBundle": true
+        },
+        {
+          "otherHeadwordId": "73dbb564bcbe8296297d68e95589b0e1b7f0cb9da983e5849554edcf17ab86c5",
+          "otherSpelling": "drop",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6f05504f2f99b70fca1854b82ac1e3d904653c88d1a75d47354353b8c6afe526",
+          "otherSpelling": "lost",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a8ae35eaddff8b9970e3075d77d711798ddfa511a5391581aef83e1a8ebbf64f",
+          "otherSpelling": "throw",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "1dae8f38ec0a9638e48ecabcc99daed7ed72137c626fdbf7551e25834f5a5a88",
+          "otherSpelling": "spill",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "88af4950939e18469528fb49f051db43cc9751286617094506da426f515016c3",
+          "otherSpelling": "disgorge",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 1,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::b601942485b130642c5f3d37::3",
+      "pos": null,
+      "sourceDefinition": "To allow to flow or fall.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "shed",
+          "dependent": "tear",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.89,
+          "confidence": "high"
+        },
+        {
+          "head": "shed",
+          "dependent": "blood",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.0,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "light",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.8,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 9.9,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "68090c31d89ba91e6bc3deb1",
+          "text": "Can you shed light on that?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "ab39196e99e03920cd1cca95",
+          "text": "Did you lock the shed?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "59652547588efa9a3a82f4a6",
+          "text": "Snakes shed their skin.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2ddd1a8a97b7fa4a8a6aaccb",
+          "text": "You see the words that I typed on the screen, but you don't see the tears that I shed over the keyboard.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 22,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "17cc552253605606d5b44471",
+          "text": "Most trees shed their leaves in autumn.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "a715209c37e313257016fb2b",
+          "text": "can you shed light on this problem?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 5,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+          "otherSpelling": "cast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [
+            "the actors in a play",
+            "container into which liquid is poured to create a given shape when it hardens",
+            "the distinctive form in which a thing is made"
+          ],
+          "otherCardAvailableInBundle": true
+        },
+        {
+          "otherHeadwordId": "73dbb564bcbe8296297d68e95589b0e1b7f0cb9da983e5849554edcf17ab86c5",
+          "otherSpelling": "drop",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6f05504f2f99b70fca1854b82ac1e3d904653c88d1a75d47354353b8c6afe526",
+          "otherSpelling": "lost",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a8ae35eaddff8b9970e3075d77d711798ddfa511a5391581aef83e1a8ebbf64f",
+          "otherSpelling": "throw",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "1dae8f38ec0a9638e48ecabcc99daed7ed72137c626fdbf7551e25834f5a5a88",
+          "otherSpelling": "spill",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "88af4950939e18469528fb49f051db43cc9751286617094506da426f515016c3",
+          "otherSpelling": "disgorge",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 1,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::b601942485b130642c5f3d37::4",
+      "pos": null,
+      "sourceDefinition": "To radiate, cast, give off (light).",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "shed",
+          "dependent": "tear",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.89,
+          "confidence": "high"
+        },
+        {
+          "head": "shed",
+          "dependent": "blood",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.0,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "light",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.8,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 9.9,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "68090c31d89ba91e6bc3deb1",
+          "text": "Can you shed light on that?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "ab39196e99e03920cd1cca95",
+          "text": "Did you lock the shed?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "59652547588efa9a3a82f4a6",
+          "text": "Snakes shed their skin.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2ddd1a8a97b7fa4a8a6aaccb",
+          "text": "You see the words that I typed on the screen, but you don't see the tears that I shed over the keyboard.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 22,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "17cc552253605606d5b44471",
+          "text": "Most trees shed their leaves in autumn.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "a715209c37e313257016fb2b",
+          "text": "can you shed light on this problem?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 5,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+          "otherSpelling": "cast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [
+            "the actors in a play",
+            "container into which liquid is poured to create a given shape when it hardens",
+            "the distinctive form in which a thing is made"
+          ],
+          "otherCardAvailableInBundle": true
+        },
+        {
+          "otherHeadwordId": "73dbb564bcbe8296297d68e95589b0e1b7f0cb9da983e5849554edcf17ab86c5",
+          "otherSpelling": "drop",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6f05504f2f99b70fca1854b82ac1e3d904653c88d1a75d47354353b8c6afe526",
+          "otherSpelling": "lost",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a8ae35eaddff8b9970e3075d77d711798ddfa511a5391581aef83e1a8ebbf64f",
+          "otherSpelling": "throw",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "1dae8f38ec0a9638e48ecabcc99daed7ed72137c626fdbf7551e25834f5a5a88",
+          "otherSpelling": "spill",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "88af4950939e18469528fb49f051db43cc9751286617094506da426f515016c3",
+          "otherSpelling": "disgorge",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 1,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::b601942485b130642c5f3d37::5",
+      "pos": null,
+      "sourceDefinition": "To pour forth, give off, impart.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "shed",
+          "dependent": "tear",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.89,
+          "confidence": "high"
+        },
+        {
+          "head": "shed",
+          "dependent": "blood",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.0,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "light",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.8,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 9.9,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "68090c31d89ba91e6bc3deb1",
+          "text": "Can you shed light on that?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "ab39196e99e03920cd1cca95",
+          "text": "Did you lock the shed?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "59652547588efa9a3a82f4a6",
+          "text": "Snakes shed their skin.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2ddd1a8a97b7fa4a8a6aaccb",
+          "text": "You see the words that I typed on the screen, but you don't see the tears that I shed over the keyboard.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 22,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "17cc552253605606d5b44471",
+          "text": "Most trees shed their leaves in autumn.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "a715209c37e313257016fb2b",
+          "text": "can you shed light on this problem?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 5,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+          "otherSpelling": "cast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [
+            "the actors in a play",
+            "container into which liquid is poured to create a given shape when it hardens",
+            "the distinctive form in which a thing is made"
+          ],
+          "otherCardAvailableInBundle": true
+        },
+        {
+          "otherHeadwordId": "73dbb564bcbe8296297d68e95589b0e1b7f0cb9da983e5849554edcf17ab86c5",
+          "otherSpelling": "drop",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6f05504f2f99b70fca1854b82ac1e3d904653c88d1a75d47354353b8c6afe526",
+          "otherSpelling": "lost",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a8ae35eaddff8b9970e3075d77d711798ddfa511a5391581aef83e1a8ebbf64f",
+          "otherSpelling": "throw",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "1dae8f38ec0a9638e48ecabcc99daed7ed72137c626fdbf7551e25834f5a5a88",
+          "otherSpelling": "spill",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "88af4950939e18469528fb49f051db43cc9751286617094506da426f515016c3",
+          "otherSpelling": "disgorge",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 1,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::b601942485b130642c5f3d37::6",
+      "pos": null,
+      "sourceDefinition": "To fall in drops; to pour.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "shed",
+          "dependent": "tear",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.89,
+          "confidence": "high"
+        },
+        {
+          "head": "shed",
+          "dependent": "blood",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.0,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "light",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.8,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 9.9,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "68090c31d89ba91e6bc3deb1",
+          "text": "Can you shed light on that?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "ab39196e99e03920cd1cca95",
+          "text": "Did you lock the shed?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "59652547588efa9a3a82f4a6",
+          "text": "Snakes shed their skin.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2ddd1a8a97b7fa4a8a6aaccb",
+          "text": "You see the words that I typed on the screen, but you don't see the tears that I shed over the keyboard.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 22,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "17cc552253605606d5b44471",
+          "text": "Most trees shed their leaves in autumn.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "a715209c37e313257016fb2b",
+          "text": "can you shed light on this problem?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 5,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+          "otherSpelling": "cast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [
+            "the actors in a play",
+            "container into which liquid is poured to create a given shape when it hardens",
+            "the distinctive form in which a thing is made"
+          ],
+          "otherCardAvailableInBundle": true
+        },
+        {
+          "otherHeadwordId": "73dbb564bcbe8296297d68e95589b0e1b7f0cb9da983e5849554edcf17ab86c5",
+          "otherSpelling": "drop",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6f05504f2f99b70fca1854b82ac1e3d904653c88d1a75d47354353b8c6afe526",
+          "otherSpelling": "lost",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a8ae35eaddff8b9970e3075d77d711798ddfa511a5391581aef83e1a8ebbf64f",
+          "otherSpelling": "throw",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "1dae8f38ec0a9638e48ecabcc99daed7ed72137c626fdbf7551e25834f5a5a88",
+          "otherSpelling": "spill",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "88af4950939e18469528fb49f051db43cc9751286617094506da426f515016c3",
+          "otherSpelling": "disgorge",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 1,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::b601942485b130642c5f3d37::7",
+      "pos": null,
+      "sourceDefinition": "To sprinkle; to intersperse; to cover.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "shed",
+          "dependent": "tear",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.89,
+          "confidence": "high"
+        },
+        {
+          "head": "shed",
+          "dependent": "blood",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.0,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "light",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.8,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 9.9,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "68090c31d89ba91e6bc3deb1",
+          "text": "Can you shed light on that?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "ab39196e99e03920cd1cca95",
+          "text": "Did you lock the shed?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "59652547588efa9a3a82f4a6",
+          "text": "Snakes shed their skin.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2ddd1a8a97b7fa4a8a6aaccb",
+          "text": "You see the words that I typed on the screen, but you don't see the tears that I shed over the keyboard.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 22,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "17cc552253605606d5b44471",
+          "text": "Most trees shed their leaves in autumn.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "a715209c37e313257016fb2b",
+          "text": "can you shed light on this problem?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 5,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+          "otherSpelling": "cast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [
+            "the actors in a play",
+            "container into which liquid is poured to create a given shape when it hardens",
+            "the distinctive form in which a thing is made"
+          ],
+          "otherCardAvailableInBundle": true
+        },
+        {
+          "otherHeadwordId": "73dbb564bcbe8296297d68e95589b0e1b7f0cb9da983e5849554edcf17ab86c5",
+          "otherSpelling": "drop",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6f05504f2f99b70fca1854b82ac1e3d904653c88d1a75d47354353b8c6afe526",
+          "otherSpelling": "lost",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a8ae35eaddff8b9970e3075d77d711798ddfa511a5391581aef83e1a8ebbf64f",
+          "otherSpelling": "throw",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "1dae8f38ec0a9638e48ecabcc99daed7ed72137c626fdbf7551e25834f5a5a88",
+          "otherSpelling": "spill",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "88af4950939e18469528fb49f051db43cc9751286617094506da426f515016c3",
+          "otherSpelling": "disgorge",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 1,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::b601942485b130642c5f3d37::8",
+      "pos": null,
+      "sourceDefinition": "To divide, as the warp threads, so as to form a shed, or passageway, for the shuttle.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "shed",
+          "dependent": "tear",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.89,
+          "confidence": "high"
+        },
+        {
+          "head": "shed",
+          "dependent": "blood",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.0,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "light",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.8,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 9.9,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "68090c31d89ba91e6bc3deb1",
+          "text": "Can you shed light on that?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "ab39196e99e03920cd1cca95",
+          "text": "Did you lock the shed?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "59652547588efa9a3a82f4a6",
+          "text": "Snakes shed their skin.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2ddd1a8a97b7fa4a8a6aaccb",
+          "text": "You see the words that I typed on the screen, but you don't see the tears that I shed over the keyboard.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 22,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "17cc552253605606d5b44471",
+          "text": "Most trees shed their leaves in autumn.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "a715209c37e313257016fb2b",
+          "text": "can you shed light on this problem?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 5,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+          "otherSpelling": "cast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [
+            "the actors in a play",
+            "container into which liquid is poured to create a given shape when it hardens",
+            "the distinctive form in which a thing is made"
+          ],
+          "otherCardAvailableInBundle": true
+        },
+        {
+          "otherHeadwordId": "73dbb564bcbe8296297d68e95589b0e1b7f0cb9da983e5849554edcf17ab86c5",
+          "otherSpelling": "drop",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6f05504f2f99b70fca1854b82ac1e3d904653c88d1a75d47354353b8c6afe526",
+          "otherSpelling": "lost",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a8ae35eaddff8b9970e3075d77d711798ddfa511a5391581aef83e1a8ebbf64f",
+          "otherSpelling": "throw",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "1dae8f38ec0a9638e48ecabcc99daed7ed72137c626fdbf7551e25834f5a5a88",
+          "otherSpelling": "spill",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "88af4950939e18469528fb49f051db43cc9751286617094506da426f515016c3",
+          "otherSpelling": "disgorge",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 1,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::ae0783e03994209c0092e269::0",
+      "pos": null,
+      "sourceDefinition": "An opening between upper and lower warp yarns through which the weft is woven.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "shed",
+          "dependent": "tear",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.89,
+          "confidence": "high"
+        },
+        {
+          "head": "shed",
+          "dependent": "blood",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.0,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "light",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.8,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 9.9,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "68090c31d89ba91e6bc3deb1",
+          "text": "Can you shed light on that?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "ab39196e99e03920cd1cca95",
+          "text": "Did you lock the shed?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "59652547588efa9a3a82f4a6",
+          "text": "Snakes shed their skin.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2ddd1a8a97b7fa4a8a6aaccb",
+          "text": "You see the words that I typed on the screen, but you don't see the tears that I shed over the keyboard.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 22,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "17cc552253605606d5b44471",
+          "text": "Most trees shed their leaves in autumn.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "a715209c37e313257016fb2b",
+          "text": "can you shed light on this problem?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 5,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+          "otherSpelling": "cast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [
+            "the actors in a play",
+            "container into which liquid is poured to create a given shape when it hardens",
+            "the distinctive form in which a thing is made"
+          ],
+          "otherCardAvailableInBundle": true
+        },
+        {
+          "otherHeadwordId": "73dbb564bcbe8296297d68e95589b0e1b7f0cb9da983e5849554edcf17ab86c5",
+          "otherSpelling": "drop",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6f05504f2f99b70fca1854b82ac1e3d904653c88d1a75d47354353b8c6afe526",
+          "otherSpelling": "lost",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a8ae35eaddff8b9970e3075d77d711798ddfa511a5391581aef83e1a8ebbf64f",
+          "otherSpelling": "throw",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "1dae8f38ec0a9638e48ecabcc99daed7ed72137c626fdbf7551e25834f5a5a88",
+          "otherSpelling": "spill",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "88af4950939e18469528fb49f051db43cc9751286617094506da426f515016c3",
+          "otherSpelling": "disgorge",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 1,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::ae0783e03994209c0092e269::1",
+      "pos": null,
+      "sourceDefinition": "A distinction or dividing-line.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "shed",
+          "dependent": "tear",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.89,
+          "confidence": "high"
+        },
+        {
+          "head": "shed",
+          "dependent": "blood",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.0,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "light",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.8,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 9.9,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "68090c31d89ba91e6bc3deb1",
+          "text": "Can you shed light on that?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "ab39196e99e03920cd1cca95",
+          "text": "Did you lock the shed?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "59652547588efa9a3a82f4a6",
+          "text": "Snakes shed their skin.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2ddd1a8a97b7fa4a8a6aaccb",
+          "text": "You see the words that I typed on the screen, but you don't see the tears that I shed over the keyboard.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 22,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "17cc552253605606d5b44471",
+          "text": "Most trees shed their leaves in autumn.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "a715209c37e313257016fb2b",
+          "text": "can you shed light on this problem?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 5,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+          "otherSpelling": "cast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [
+            "the actors in a play",
+            "container into which liquid is poured to create a given shape when it hardens",
+            "the distinctive form in which a thing is made"
+          ],
+          "otherCardAvailableInBundle": true
+        },
+        {
+          "otherHeadwordId": "73dbb564bcbe8296297d68e95589b0e1b7f0cb9da983e5849554edcf17ab86c5",
+          "otherSpelling": "drop",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6f05504f2f99b70fca1854b82ac1e3d904653c88d1a75d47354353b8c6afe526",
+          "otherSpelling": "lost",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a8ae35eaddff8b9970e3075d77d711798ddfa511a5391581aef83e1a8ebbf64f",
+          "otherSpelling": "throw",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "1dae8f38ec0a9638e48ecabcc99daed7ed72137c626fdbf7551e25834f5a5a88",
+          "otherSpelling": "spill",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "88af4950939e18469528fb49f051db43cc9751286617094506da426f515016c3",
+          "otherSpelling": "disgorge",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 1,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::ae0783e03994209c0092e269::2",
+      "pos": null,
+      "sourceDefinition": "A parting in the hair.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "shed",
+          "dependent": "tear",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.89,
+          "confidence": "high"
+        },
+        {
+          "head": "shed",
+          "dependent": "blood",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.0,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "light",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.8,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 9.9,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "68090c31d89ba91e6bc3deb1",
+          "text": "Can you shed light on that?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "ab39196e99e03920cd1cca95",
+          "text": "Did you lock the shed?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "59652547588efa9a3a82f4a6",
+          "text": "Snakes shed their skin.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2ddd1a8a97b7fa4a8a6aaccb",
+          "text": "You see the words that I typed on the screen, but you don't see the tears that I shed over the keyboard.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 22,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "17cc552253605606d5b44471",
+          "text": "Most trees shed their leaves in autumn.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "a715209c37e313257016fb2b",
+          "text": "can you shed light on this problem?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 5,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+          "otherSpelling": "cast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [
+            "the actors in a play",
+            "container into which liquid is poured to create a given shape when it hardens",
+            "the distinctive form in which a thing is made"
+          ],
+          "otherCardAvailableInBundle": true
+        },
+        {
+          "otherHeadwordId": "73dbb564bcbe8296297d68e95589b0e1b7f0cb9da983e5849554edcf17ab86c5",
+          "otherSpelling": "drop",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6f05504f2f99b70fca1854b82ac1e3d904653c88d1a75d47354353b8c6afe526",
+          "otherSpelling": "lost",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a8ae35eaddff8b9970e3075d77d711798ddfa511a5391581aef83e1a8ebbf64f",
+          "otherSpelling": "throw",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "1dae8f38ec0a9638e48ecabcc99daed7ed72137c626fdbf7551e25834f5a5a88",
+          "otherSpelling": "spill",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "88af4950939e18469528fb49f051db43cc9751286617094506da426f515016c3",
+          "otherSpelling": "disgorge",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 1,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::ae0783e03994209c0092e269::3",
+      "pos": null,
+      "sourceDefinition": "The top of the head.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "shed",
+          "dependent": "tear",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.89,
+          "confidence": "high"
+        },
+        {
+          "head": "shed",
+          "dependent": "blood",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.0,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "light",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.8,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 9.9,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "68090c31d89ba91e6bc3deb1",
+          "text": "Can you shed light on that?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "ab39196e99e03920cd1cca95",
+          "text": "Did you lock the shed?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "59652547588efa9a3a82f4a6",
+          "text": "Snakes shed their skin.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2ddd1a8a97b7fa4a8a6aaccb",
+          "text": "You see the words that I typed on the screen, but you don't see the tears that I shed over the keyboard.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 22,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "17cc552253605606d5b44471",
+          "text": "Most trees shed their leaves in autumn.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "a715209c37e313257016fb2b",
+          "text": "can you shed light on this problem?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 5,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+          "otherSpelling": "cast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [
+            "the actors in a play",
+            "container into which liquid is poured to create a given shape when it hardens",
+            "the distinctive form in which a thing is made"
+          ],
+          "otherCardAvailableInBundle": true
+        },
+        {
+          "otherHeadwordId": "73dbb564bcbe8296297d68e95589b0e1b7f0cb9da983e5849554edcf17ab86c5",
+          "otherSpelling": "drop",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6f05504f2f99b70fca1854b82ac1e3d904653c88d1a75d47354353b8c6afe526",
+          "otherSpelling": "lost",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a8ae35eaddff8b9970e3075d77d711798ddfa511a5391581aef83e1a8ebbf64f",
+          "otherSpelling": "throw",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "1dae8f38ec0a9638e48ecabcc99daed7ed72137c626fdbf7551e25834f5a5a88",
+          "otherSpelling": "spill",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "88af4950939e18469528fb49f051db43cc9751286617094506da426f515016c3",
+          "otherSpelling": "disgorge",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 1,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::ae0783e03994209c0092e269::4",
+      "pos": null,
+      "sourceDefinition": "An area of land as distinguished from those around it.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "shed",
+          "dependent": "tear",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.89,
+          "confidence": "high"
+        },
+        {
+          "head": "shed",
+          "dependent": "blood",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.0,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "light",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.8,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 9.9,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "68090c31d89ba91e6bc3deb1",
+          "text": "Can you shed light on that?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "ab39196e99e03920cd1cca95",
+          "text": "Did you lock the shed?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "59652547588efa9a3a82f4a6",
+          "text": "Snakes shed their skin.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2ddd1a8a97b7fa4a8a6aaccb",
+          "text": "You see the words that I typed on the screen, but you don't see the tears that I shed over the keyboard.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 22,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "17cc552253605606d5b44471",
+          "text": "Most trees shed their leaves in autumn.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "a715209c37e313257016fb2b",
+          "text": "can you shed light on this problem?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 5,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+          "otherSpelling": "cast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [
+            "the actors in a play",
+            "container into which liquid is poured to create a given shape when it hardens",
+            "the distinctive form in which a thing is made"
+          ],
+          "otherCardAvailableInBundle": true
+        },
+        {
+          "otherHeadwordId": "73dbb564bcbe8296297d68e95589b0e1b7f0cb9da983e5849554edcf17ab86c5",
+          "otherSpelling": "drop",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6f05504f2f99b70fca1854b82ac1e3d904653c88d1a75d47354353b8c6afe526",
+          "otherSpelling": "lost",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a8ae35eaddff8b9970e3075d77d711798ddfa511a5391581aef83e1a8ebbf64f",
+          "otherSpelling": "throw",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "1dae8f38ec0a9638e48ecabcc99daed7ed72137c626fdbf7551e25834f5a5a88",
+          "otherSpelling": "spill",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "88af4950939e18469528fb49f051db43cc9751286617094506da426f515016c3",
+          "otherSpelling": "disgorge",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 1,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::29e1ef64d5e316b780450b51::0",
+      "pos": null,
+      "sourceDefinition": "A slight or temporary structure built to shade or shelter something; a structure usually open in front; an outbuilding, especially a smallish one; a hut.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "shed",
+          "dependent": "tear",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.89,
+          "confidence": "high"
+        },
+        {
+          "head": "shed",
+          "dependent": "blood",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.0,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "light",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.8,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 9.9,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "68090c31d89ba91e6bc3deb1",
+          "text": "Can you shed light on that?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "ab39196e99e03920cd1cca95",
+          "text": "Did you lock the shed?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "59652547588efa9a3a82f4a6",
+          "text": "Snakes shed their skin.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2ddd1a8a97b7fa4a8a6aaccb",
+          "text": "You see the words that I typed on the screen, but you don't see the tears that I shed over the keyboard.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 22,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "17cc552253605606d5b44471",
+          "text": "Most trees shed their leaves in autumn.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "a715209c37e313257016fb2b",
+          "text": "can you shed light on this problem?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 5,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+          "otherSpelling": "cast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [
+            "the actors in a play",
+            "container into which liquid is poured to create a given shape when it hardens",
+            "the distinctive form in which a thing is made"
+          ],
+          "otherCardAvailableInBundle": true
+        },
+        {
+          "otherHeadwordId": "73dbb564bcbe8296297d68e95589b0e1b7f0cb9da983e5849554edcf17ab86c5",
+          "otherSpelling": "drop",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6f05504f2f99b70fca1854b82ac1e3d904653c88d1a75d47354353b8c6afe526",
+          "otherSpelling": "lost",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a8ae35eaddff8b9970e3075d77d711798ddfa511a5391581aef83e1a8ebbf64f",
+          "otherSpelling": "throw",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "1dae8f38ec0a9638e48ecabcc99daed7ed72137c626fdbf7551e25834f5a5a88",
+          "otherSpelling": "spill",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "88af4950939e18469528fb49f051db43cc9751286617094506da426f515016c3",
+          "otherSpelling": "disgorge",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 1,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::29e1ef64d5e316b780450b51::1",
+      "pos": null,
+      "sourceDefinition": "A large temporary open structure for reception of goods.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "shed",
+          "dependent": "tear",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.89,
+          "confidence": "high"
+        },
+        {
+          "head": "shed",
+          "dependent": "blood",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.0,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "light",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.8,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 9.9,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "68090c31d89ba91e6bc3deb1",
+          "text": "Can you shed light on that?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "ab39196e99e03920cd1cca95",
+          "text": "Did you lock the shed?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "59652547588efa9a3a82f4a6",
+          "text": "Snakes shed their skin.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2ddd1a8a97b7fa4a8a6aaccb",
+          "text": "You see the words that I typed on the screen, but you don't see the tears that I shed over the keyboard.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 22,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "17cc552253605606d5b44471",
+          "text": "Most trees shed their leaves in autumn.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "a715209c37e313257016fb2b",
+          "text": "can you shed light on this problem?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 5,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+          "otherSpelling": "cast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [
+            "the actors in a play",
+            "container into which liquid is poured to create a given shape when it hardens",
+            "the distinctive form in which a thing is made"
+          ],
+          "otherCardAvailableInBundle": true
+        },
+        {
+          "otherHeadwordId": "73dbb564bcbe8296297d68e95589b0e1b7f0cb9da983e5849554edcf17ab86c5",
+          "otherSpelling": "drop",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6f05504f2f99b70fca1854b82ac1e3d904653c88d1a75d47354353b8c6afe526",
+          "otherSpelling": "lost",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a8ae35eaddff8b9970e3075d77d711798ddfa511a5391581aef83e1a8ebbf64f",
+          "otherSpelling": "throw",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "1dae8f38ec0a9638e48ecabcc99daed7ed72137c626fdbf7551e25834f5a5a88",
+          "otherSpelling": "spill",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "88af4950939e18469528fb49f051db43cc9751286617094506da426f515016c3",
+          "otherSpelling": "disgorge",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 1,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::29e1ef64d5e316b780450b51::2",
+      "pos": null,
+      "sourceDefinition": "An automobile which is old, worn-out, slow, or otherwise of poor quality.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "shed",
+          "dependent": "tear",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.89,
+          "confidence": "high"
+        },
+        {
+          "head": "shed",
+          "dependent": "blood",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.0,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "light",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.8,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 9.9,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "68090c31d89ba91e6bc3deb1",
+          "text": "Can you shed light on that?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "ab39196e99e03920cd1cca95",
+          "text": "Did you lock the shed?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "59652547588efa9a3a82f4a6",
+          "text": "Snakes shed their skin.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2ddd1a8a97b7fa4a8a6aaccb",
+          "text": "You see the words that I typed on the screen, but you don't see the tears that I shed over the keyboard.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 22,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "17cc552253605606d5b44471",
+          "text": "Most trees shed their leaves in autumn.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "a715209c37e313257016fb2b",
+          "text": "can you shed light on this problem?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 5,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+          "otherSpelling": "cast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [
+            "the actors in a play",
+            "container into which liquid is poured to create a given shape when it hardens",
+            "the distinctive form in which a thing is made"
+          ],
+          "otherCardAvailableInBundle": true
+        },
+        {
+          "otherHeadwordId": "73dbb564bcbe8296297d68e95589b0e1b7f0cb9da983e5849554edcf17ab86c5",
+          "otherSpelling": "drop",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6f05504f2f99b70fca1854b82ac1e3d904653c88d1a75d47354353b8c6afe526",
+          "otherSpelling": "lost",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a8ae35eaddff8b9970e3075d77d711798ddfa511a5391581aef83e1a8ebbf64f",
+          "otherSpelling": "throw",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "1dae8f38ec0a9638e48ecabcc99daed7ed72137c626fdbf7551e25834f5a5a88",
+          "otherSpelling": "spill",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "88af4950939e18469528fb49f051db43cc9751286617094506da426f515016c3",
+          "otherSpelling": "disgorge",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 1,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::29e1ef64d5e316b780450b51::3",
+      "pos": null,
+      "sourceDefinition": "A British Rail Class 66 locomotive.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "shed",
+          "dependent": "tear",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.89,
+          "confidence": "high"
+        },
+        {
+          "head": "shed",
+          "dependent": "blood",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.0,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "light",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.8,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 9.9,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "68090c31d89ba91e6bc3deb1",
+          "text": "Can you shed light on that?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "ab39196e99e03920cd1cca95",
+          "text": "Did you lock the shed?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "59652547588efa9a3a82f4a6",
+          "text": "Snakes shed their skin.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2ddd1a8a97b7fa4a8a6aaccb",
+          "text": "You see the words that I typed on the screen, but you don't see the tears that I shed over the keyboard.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 22,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "17cc552253605606d5b44471",
+          "text": "Most trees shed their leaves in autumn.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "a715209c37e313257016fb2b",
+          "text": "can you shed light on this problem?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 5,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+          "otherSpelling": "cast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [
+            "the actors in a play",
+            "container into which liquid is poured to create a given shape when it hardens",
+            "the distinctive form in which a thing is made"
+          ],
+          "otherCardAvailableInBundle": true
+        },
+        {
+          "otherHeadwordId": "73dbb564bcbe8296297d68e95589b0e1b7f0cb9da983e5849554edcf17ab86c5",
+          "otherSpelling": "drop",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6f05504f2f99b70fca1854b82ac1e3d904653c88d1a75d47354353b8c6afe526",
+          "otherSpelling": "lost",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a8ae35eaddff8b9970e3075d77d711798ddfa511a5391581aef83e1a8ebbf64f",
+          "otherSpelling": "throw",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "1dae8f38ec0a9638e48ecabcc99daed7ed72137c626fdbf7551e25834f5a5a88",
+          "otherSpelling": "spill",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "88af4950939e18469528fb49f051db43cc9751286617094506da426f515016c3",
+          "otherSpelling": "disgorge",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 1,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::29e1ef64d5e316b780450b51::4",
+      "pos": null,
+      "sourceDefinition": "A unit of area equivalent to 10⁻⁵² square meters.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "shed",
+          "dependent": "tear",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.89,
+          "confidence": "high"
+        },
+        {
+          "head": "shed",
+          "dependent": "blood",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.0,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "light",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.8,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 9.9,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "68090c31d89ba91e6bc3deb1",
+          "text": "Can you shed light on that?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "ab39196e99e03920cd1cca95",
+          "text": "Did you lock the shed?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "59652547588efa9a3a82f4a6",
+          "text": "Snakes shed their skin.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2ddd1a8a97b7fa4a8a6aaccb",
+          "text": "You see the words that I typed on the screen, but you don't see the tears that I shed over the keyboard.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 22,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "17cc552253605606d5b44471",
+          "text": "Most trees shed their leaves in autumn.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "a715209c37e313257016fb2b",
+          "text": "can you shed light on this problem?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 5,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+          "otherSpelling": "cast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [
+            "the actors in a play",
+            "container into which liquid is poured to create a given shape when it hardens",
+            "the distinctive form in which a thing is made"
+          ],
+          "otherCardAvailableInBundle": true
+        },
+        {
+          "otherHeadwordId": "73dbb564bcbe8296297d68e95589b0e1b7f0cb9da983e5849554edcf17ab86c5",
+          "otherSpelling": "drop",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6f05504f2f99b70fca1854b82ac1e3d904653c88d1a75d47354353b8c6afe526",
+          "otherSpelling": "lost",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a8ae35eaddff8b9970e3075d77d711798ddfa511a5391581aef83e1a8ebbf64f",
+          "otherSpelling": "throw",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "1dae8f38ec0a9638e48ecabcc99daed7ed72137c626fdbf7551e25834f5a5a88",
+          "otherSpelling": "spill",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "88af4950939e18469528fb49f051db43cc9751286617094506da426f515016c3",
+          "otherSpelling": "disgorge",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 1,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::0af60178123d56bbdadff2e4::0",
+      "pos": null,
+      "sourceDefinition": "To place or allocate a vehicle, such as a locomotive, in or to a depot or shed.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "shed",
+          "dependent": "tear",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.89,
+          "confidence": "high"
+        },
+        {
+          "head": "shed",
+          "dependent": "blood",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.0,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "light",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.8,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 9.9,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "68090c31d89ba91e6bc3deb1",
+          "text": "Can you shed light on that?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "ab39196e99e03920cd1cca95",
+          "text": "Did you lock the shed?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "59652547588efa9a3a82f4a6",
+          "text": "Snakes shed their skin.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2ddd1a8a97b7fa4a8a6aaccb",
+          "text": "You see the words that I typed on the screen, but you don't see the tears that I shed over the keyboard.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 22,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "17cc552253605606d5b44471",
+          "text": "Most trees shed their leaves in autumn.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "a715209c37e313257016fb2b",
+          "text": "can you shed light on this problem?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 5,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+          "otherSpelling": "cast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [
+            "the actors in a play",
+            "container into which liquid is poured to create a given shape when it hardens",
+            "the distinctive form in which a thing is made"
+          ],
+          "otherCardAvailableInBundle": true
+        },
+        {
+          "otherHeadwordId": "73dbb564bcbe8296297d68e95589b0e1b7f0cb9da983e5849554edcf17ab86c5",
+          "otherSpelling": "drop",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6f05504f2f99b70fca1854b82ac1e3d904653c88d1a75d47354353b8c6afe526",
+          "otherSpelling": "lost",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a8ae35eaddff8b9970e3075d77d711798ddfa511a5391581aef83e1a8ebbf64f",
+          "otherSpelling": "throw",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "1dae8f38ec0a9638e48ecabcc99daed7ed72137c626fdbf7551e25834f5a5a88",
+          "otherSpelling": "spill",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "88af4950939e18469528fb49f051db43cc9751286617094506da426f515016c3",
+          "otherSpelling": "disgorge",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 1,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::0af60178123d56bbdadff2e4::1",
+      "pos": null,
+      "sourceDefinition": "To woodshed.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "shed",
+          "dependent": "tear",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.89,
+          "confidence": "high"
+        },
+        {
+          "head": "shed",
+          "dependent": "blood",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.0,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "light",
+          "pattern_type": "verb_dobj",
+          "logdice": 11.8,
+          "confidence": "medium"
+        },
+        {
+          "head": "shed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 9.9,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "68090c31d89ba91e6bc3deb1",
+          "text": "Can you shed light on that?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "ab39196e99e03920cd1cca95",
+          "text": "Did you lock the shed?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "59652547588efa9a3a82f4a6",
+          "text": "Snakes shed their skin.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2ddd1a8a97b7fa4a8a6aaccb",
+          "text": "You see the words that I typed on the screen, but you don't see the tears that I shed over the keyboard.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 22,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "17cc552253605606d5b44471",
+          "text": "Most trees shed their leaves in autumn.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "a715209c37e313257016fb2b",
+          "text": "can you shed light on this problem?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 5,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+          "otherSpelling": "cast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [
+            "the actors in a play",
+            "container into which liquid is poured to create a given shape when it hardens",
+            "the distinctive form in which a thing is made"
+          ],
+          "otherCardAvailableInBundle": true
+        },
+        {
+          "otherHeadwordId": "73dbb564bcbe8296297d68e95589b0e1b7f0cb9da983e5849554edcf17ab86c5",
+          "otherSpelling": "drop",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6f05504f2f99b70fca1854b82ac1e3d904653c88d1a75d47354353b8c6afe526",
+          "otherSpelling": "lost",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a8ae35eaddff8b9970e3075d77d711798ddfa511a5391581aef83e1a8ebbf64f",
+          "otherSpelling": "throw",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "1dae8f38ec0a9638e48ecabcc99daed7ed72137c626fdbf7551e25834f5a5a88",
+          "otherSpelling": "spill",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "88af4950939e18469528fb49f051db43cc9751286617094506da426f515016c3",
+          "otherSpelling": "disgorge",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 1,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    }
+  ]
+}

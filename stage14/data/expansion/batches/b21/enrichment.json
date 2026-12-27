@@ -1,0 +1,1762 @@
+{
+ "schemaVersion": "stage14-enrichment-v1",
+ "batchLabel": "expansion_b21",
+ "words": [
+  {
+   "headwordId": "220bc04944408b837aa7acf0d214b16bc7114ad57749d3aaf1d05fbdf5cad323",
+   "spelling": "cord",
+   "totalSensesInSource": 17,
+   "coreSenses": [
+    {
+     "senseId": "wn::220bc04944408b837aa7acf0d214b16bc7114ad57749d3aaf1d05fbdf5cad323::oewn-cord__1.06.02..",
+     "pos": "noun",
+     "sourceDefinition": "a light insulated conductor for household use",
+     "coreGlossShort": "an electrical wire covered in plastic, connecting a machine to the power",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Home and technology.",
+     "nuance": "power / extension / electrical cord (BrE often 'lead' or 'flex').",
+     "naturalCollocations": [
+      {
+       "phrase": "electrical cord",
+       "source": "corpus"
+      },
+      {
+       "phrase": "power cord",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Mary took the iron off the shelf, unwrapped the electrical cord, plugged in the iron and chose a heat setting.",
+       "note": "unwrapped it to iron",
+       "source": "corpus"
+      },
+      {
+       "text": "He connected the cord to the machine.",
+       "note": "connected to the machine",
+       "source": "corpus"
+      },
+      {
+       "text": "Do not use a power cord other than the supplied AC adaptor and AC power cord.",
+       "note": "use the supplied one",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "battery",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both give power to a device.",
+       "distinction": "A cord connects a device to a socket; a battery stores power inside the device.",
+       "exampleContrast": {
+        "target": "Plug in the power cord.",
+        "other": "The remote needs a new battery."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "The lamp doesn't work because the wire to the socket is broken."
+       },
+       "blankFillTest": {
+        "sentence": "The lamp stopped working because its electrical ____ was damaged by the dog.",
+        "correctSpelling": "cord"
+       },
+       "additionalDistractors": [
+        "bulb",
+        "switch"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::220bc04944408b837aa7acf0d214b16bc7114ad57749d3aaf1d05fbdf5cad323::oewn-cord__1.06.00..",
+     "pos": "noun",
+     "sourceDefinition": "a line made of twisted fibers or threads",
+     "coreGlossShort": "a thin rope or thick string",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "a length of cord; the umbilical cord.",
+     "naturalCollocations": [
+      {
+       "phrase": "umbilical cord",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "A developing embryo connects to the placenta via the umbilical cord.",
+       "note": "Shows this sense in use: embryo and placenta.",
+       "source": "corpus"
+      },
+      {
+       "text": "Can you disentangle the cord?",
+       "note": "Shows this sense in use: untangle it.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "chain",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are long things used to tie or hold.",
+       "distinction": "A cord is made of twisted threads; a chain is made of metal rings.",
+       "exampleContrast": {
+        "target": "Tie the package with cord.",
+        "other": "Lock the bike with a chain."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A thin rope used to tie a parcel is a cord."
+       },
+       "blankFillTest": {
+        "sentence": "She tied the parcel with a piece of thin ____ before posting it.",
+        "correctSpelling": "cord"
+       },
+       "additionalDistractors": [
+        "tape",
+        "glue"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a thin rope or string, and an electrical cable (power cord). 'Umbilical cord' is a fixed phrase. Fabric and wood senses are left out.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b21"
+  },
+  {
+   "headwordId": "3597e2db8fcf854e1fb789d68a13676446686e2874cf784ff0c8adc00e67ad44",
+   "spelling": "canvas",
+   "totalSensesInSource": 17,
+   "coreSenses": [
+    {
+     "senseId": "wn::3597e2db8fcf854e1fb789d68a13676446686e2874cf784ff0c8adc00e67ad44::oewn-canvas__1.06.04..",
+     "pos": "noun",
+     "sourceDefinition": "an oil painting on canvas fabric",
+     "coreGlossShort": "a piece of strong cloth that artists paint on; an oil painting",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in art contexts.",
+     "nuance": "paint on canvas; oil on canvas.",
+     "naturalCollocations": [
+      {
+       "phrase": "across the canvas",
+       "source": "corpus"
+      },
+      {
+       "phrase": "to the canvas",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I applied a fat daub of paint to the canvas.",
+       "note": "Shows this sense in use: a daub of paint.",
+       "source": "corpus"
+      },
+      {
+       "text": "He swept his brush across the canvas.",
+       "note": "Shows this sense in use: brush across it.",
+       "source": "corpus"
+      },
+      {
+       "text": "Each brushstroke on the canvas reflects my unwavering passion for art.",
+       "note": "Shows this sense in use: each brushstroke.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "frame",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are parts of a painting.",
+       "distinction": "The canvas is the cloth the picture is painted on; the frame goes around the edge.",
+       "exampleContrast": {
+        "target": "She painted on canvas.",
+        "other": "The painting has a gold frame."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Oil paint goes onto the cloth surface."
+       },
+       "blankFillTest": {
+        "sentence": "The artist put the first colours of oil paint onto the white ____.",
+        "correctSpelling": "canvas"
+       },
+       "additionalDistractors": [
+        "wall",
+        "glass"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::3597e2db8fcf854e1fb789d68a13676446686e2874cf784ff0c8adc00e67ad44::oewn-canvas__1.06.00..",
+     "pos": "noun",
+     "sourceDefinition": "a heavy, closely woven fabric",
+     "coreGlossShort": "a strong heavy cloth used for tents, bags, sails and shoes",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "a canvas bag / tent / cover / shoes.",
+     "naturalCollocations": [
+      {
+       "phrase": "canvas cover",
+       "source": "corpus"
+      },
+      {
+       "phrase": "canvas of Fyodor's tent",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "This durable oak deckchair comes with a floral canvas cover.",
+       "note": "Shows this sense in use: a deckchair cover.",
+       "source": "corpus"
+      },
+      {
+       "text": "Something scratched the canvas of Fyodor's tent.",
+       "note": "something scratched the tent",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "silk",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are kinds of cloth.",
+       "distinction": "Canvas is thick and strong; silk is thin, smooth and soft.",
+       "exampleContrast": {
+        "target": "a canvas tent",
+        "other": "a silk scarf"
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A strong tent is made of heavy cloth."
+       },
+       "blankFillTest": {
+        "sentence": "Old army tents were made of heavy ____ that kept the rain out.",
+        "correctSpelling": "canvas"
+       },
+       "additionalDistractors": [
+        "lace",
+        "paper"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: strong cloth (canvas bag / tent), and a painting surface. Sail and boxing senses are close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b21"
+  },
+  {
+   "headwordId": "1314d3691a56cd1291fb9aa461070abbae3f70d272ddffdfd34a6b570d7ff4e2",
+   "spelling": "passionate",
+   "totalSensesInSource": 6,
+   "coreSenses": [
+    {
+     "senseId": "wn::1314d3691a56cd1291fb9aa461070abbae3f70d272ddffdfd34a6b570d7ff4e2::oewn-passionate__3.00.00..",
+     "pos": "adjective",
+     "sourceDefinition": "having or expressing strong emotions",
+     "coreGlossShort": "having or showing very strong feelings, especially enthusiasm or love",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Positive: suggests something good or admired.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "passionate about (something); a passionate speech / supporter.",
+     "naturalCollocations": [
+      {
+       "phrase": "passionate about",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "You're very passionate about your work.",
+       "note": "Shows this sense in use: about your work.",
+       "source": "corpus"
+      },
+      {
+       "text": "Most people are very passionate about something.",
+       "note": "Shows this sense in use: most people are.",
+       "source": "corpus"
+      },
+      {
+       "text": "I have always been very passionate about mathematics.",
+       "note": "Shows this sense in use: about mathematics.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "indifferent",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how much someone cares about something.",
+       "distinction": "Passionate means caring very strongly; indifferent means not caring at all.",
+       "exampleContrast": {
+        "target": "She is passionate about music.",
+        "other": "He is indifferent to music."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Someone who spends every weekend cleaning beaches cares very strongly."
+       },
+       "blankFillTest": {
+        "sentence": "She is ____ about the environment and spends every weekend cleaning beaches.",
+        "correctSpelling": "passionate"
+       },
+       "additionalDistractors": [
+        "bored",
+        "nervous"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b21"
+  },
+  {
+   "headwordId": "7db89a5a7958e9585312fec3879c1fb106f4f07cac6278ea9383ee857e8d08d4",
+   "spelling": "sergeant",
+   "totalSensesInSource": 11,
+   "coreSenses": [
+    {
+     "senseId": "wn::7db89a5a7958e9585312fec3879c1fb106f4f07cac6278ea9383ee857e8d08d4::oewn-sergeant__1.18.01..",
+     "pos": "noun",
+     "sourceDefinition": "any of several noncommissioned officer ranks in the Army or Air Force or Marines ranking above a corporal",
+     "coreGlossShort": "an officer of middle rank in the army, air force or police",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Military and police.",
+     "nuance": "police sergeant; staff sergeant; Sergeant Smith.",
+     "naturalCollocations": [
+      {
+       "phrase": "police sergeant",
+       "source": "corpus"
+      },
+      {
+       "phrase": "old sergeant",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Tom is a police sergeant.",
+       "note": "Shows this sense in use: Tom's rank.",
+       "source": "corpus"
+      },
+      {
+       "text": "A captain is above a sergeant.",
+       "note": "Shows this sense in use: below a captain.",
+       "source": "corpus"
+      },
+      {
+       "text": "Who goes there? shouted the sergeant in a hoarse voice.",
+       "note": "Shows this sense in use: shouted hoarsely.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "general",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are military ranks.",
+       "distinction": "A sergeant is a middle rank who directly leads soldiers; a general is one of the highest ranks.",
+       "exampleContrast": {
+        "target": "The sergeant shouted orders at the soldiers.",
+        "other": "The general planned the whole war."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "The officer training new soldiers every morning is a middle rank."
+       },
+       "blankFillTest": {
+        "sentence": "Every morning the ____ shouted orders at the new soldiers on the training ground.",
+        "correctSpelling": "sergeant"
+       },
+       "additionalDistractors": [
+        "king",
+        "pilot"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a rank in the army or police. The English barrister sense is historical.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b21"
+  },
+  {
+   "headwordId": "46ecc31aeae99b880f681bc9832afbb4948ada98728b837cc1119bb7cb224fd0",
+   "spelling": "restrain",
+   "totalSensesInSource": 8,
+   "coreSenses": [
+    {
+     "senseId": "wn::46ecc31aeae99b880f681bc9832afbb4948ada98728b837cc1119bb7cb224fd0::oewn-restrain__2.30.01..",
+     "pos": "verb",
+     "sourceDefinition": "prevent the action or expression of",
+     "coreGlossShort": "to stop yourself from showing a feeling or doing something",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Everyday and formal.",
+     "nuance": "restrain yourself (from); restrain your anger / laughter.",
+     "naturalCollocations": [
+      {
+       "phrase": "restrain her anger",
+       "source": "corpus"
+      },
+      {
+       "phrase": "restrain herself",
+       "source": "corpus"
+      },
+      {
+       "phrase": "restrain your laughter",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Mary couldn't restrain her anger.",
+       "note": "Shows this sense in use: couldn't hide anger.",
+       "source": "corpus"
+      },
+      {
+       "text": "Restrain your laughter.",
+       "note": "Shows this sense in use: don't laugh.",
+       "source": "corpus"
+      },
+      {
+       "text": "She couldn't restrain herself.",
+       "note": "couldn't control herself",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "express",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe what you do with your feelings.",
+       "distinction": "To restrain a feeling is to hold it back; to express it is to show it.",
+       "exampleContrast": {
+        "target": "He restrained his anger.",
+        "other": "He expressed his anger."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Not laughing at a funeral means holding laughter back."
+       },
+       "blankFillTest": {
+        "sentence": "It was a serious ceremony, so I had to ____ myself from laughing.",
+        "correctSpelling": "restrain"
+       },
+       "additionalDistractors": [
+        "enjoy",
+        "share"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::46ecc31aeae99b880f681bc9832afbb4948ada98728b837cc1119bb7cb224fd0::oewn-restrain__2.35.01..",
+     "pos": "verb",
+     "sourceDefinition": "restrict (someone or something) so as to make free movement difficult",
+     "coreGlossShort": "to physically hold someone to stop them moving or attacking",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in police and news contexts.",
+     "nuance": "police restrained the man; restraining order.",
+     "naturalCollocations": [
+      {
+       "phrase": "restrain him",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Two police officers tried to restrain him, but he broke away and ran into a nearby house.",
+       "note": "Shows this sense in use: two officers tried.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "release",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe what police do with someone.",
+       "distinction": "To restrain someone is to hold them back; to release them is to let them go.",
+       "exampleContrast": {
+        "target": "Guards restrained the prisoner.",
+        "other": "The prisoner was released."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Holding an angry fan back from the pitch restrains him."
+       },
+       "blankFillTest": {
+        "sentence": "Three security guards had to ____ the angry fan who tried to run onto the pitch.",
+        "correctSpelling": "restrain"
+       },
+       "additionalDistractors": [
+        "cheer",
+        "follow"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: stop yourself from showing a feeling (restrain your anger), and physically hold someone back.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b21"
+  },
+  {
+   "headwordId": "a9db404fd67a6e69189ab5499ba6762305f09def2f3d3e0b16047b8f6131f80c",
+   "spelling": "revenge",
+   "totalSensesInSource": 7,
+   "coreSenses": [
+    {
+     "senseId": "wn::a9db404fd67a6e69189ab5499ba6762305f09def2f3d3e0b16047b8f6131f80c::oewn-revenge__1.04.00..",
+     "pos": "noun",
+     "sourceDefinition": "action taken in return for an injury or offense",
+     "coreGlossShort": "something you do to hurt or punish someone because they hurt you",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+     "tone": "Everyday and stories.",
+     "nuance": "get / take revenge (on someone); in revenge for; plan your revenge.",
+     "naturalCollocations": [
+      {
+       "phrase": "took swift revenge",
+       "source": "corpus"
+      },
+      {
+       "phrase": "get revenge",
+       "source": "corpus"
+      },
+      {
+       "phrase": "planned my revenge",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Tom took swift revenge on Johnny for beating his son at basketball.",
+       "note": "Shows this sense in use: basketball revenge.",
+       "source": "corpus"
+      },
+      {
+       "text": "Ziri desired revenge more than anything else in the world.",
+       "note": "Shows this sense in use: wanted it most.",
+       "source": "corpus"
+      },
+      {
+       "text": "Every day I planned my revenge.",
+       "note": "Shows this sense in use: every day.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "forgiveness",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are reactions to being hurt.",
+       "distinction": "Revenge is hurting someone back; forgiveness is stopping being angry with them.",
+       "exampleContrast": {
+        "target": "He wanted revenge.",
+        "other": "She asked for forgiveness."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Wanting to hurt someone who lied about you is wanting to get back at them."
+       },
+       "blankFillTest": {
+        "sentence": "After his friend lied about him, he wanted ____ and planned to embarrass him.",
+        "correctSpelling": "revenge"
+       },
+       "additionalDistractors": [
+        "advice",
+        "comfort"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: hurting someone because they hurt you (noun). The verb 'revenge' is rare.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b21"
+  },
+  {
+   "headwordId": "4a7a548a25543b60b37dbfb0cca0e540d1f51bcb310e00b66f886f264284e6b7",
+   "spelling": "infinite",
+   "totalSensesInSource": 15,
+   "coreSenses": [
+    {
+     "senseId": "wn::4a7a548a25543b60b37dbfb0cca0e540d1f51bcb310e00b66f886f264284e6b7::oewn-infinite__3.00.00..",
+     "pos": "adjective",
+     "sourceDefinition": "having no limits or boundaries in time or space or extent or magnitude",
+     "coreGlossShort": "without limits or end; extremely large",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in science and formal contexts.",
+     "nuance": "an infinite number of; infinite patience; infinite scrolling. Opposite: finite.",
+     "naturalCollocations": [
+      {
+       "phrase": "infinite number",
+       "source": "corpus"
+      },
+      {
+       "phrase": "infinite capacity",
+       "source": "corpus"
+      },
+      {
+       "phrase": "infinite scrolling",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Most human beings have an almost infinite capacity for taking things for granted.",
+       "note": "taking things for granted",
+       "source": "corpus"
+      },
+      {
+       "text": "Is the cosmos infinite?",
+       "note": "Shows this sense in use: is the cosmos?.",
+       "source": "corpus"
+      },
+      {
+       "text": "Human language is capable of forming an infinite number of sentences.",
+       "note": "Shows this sense in use: sentences.",
+       "source": "corpus"
+      },
+      {
+       "text": "Utilizing infinite scrolling on your website is a sign of either ignorance or sociopathy.",
+       "note": "Shows this sense in use: on websites.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "limited",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how much of something there is.",
+       "distinction": "Infinite means without limit; limited means there is only a certain amount.",
+       "exampleContrast": {
+        "target": "Space may be infinite.",
+        "other": "We have limited time."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Numbers that never end go on without limit."
+       },
+       "blankFillTest": {
+        "sentence": "There is an ____ number of whole numbers: you can always add one more.",
+        "correctSpelling": "infinite"
+       },
+       "additionalDistractors": [
+        "small",
+        "exact"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: without limits or end. Grammar and 'the infinite' senses are close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b21"
+  },
+  {
+   "headwordId": "b95075982c282964e1900f0d274081370acc01d817b31e4f710717172f4cb100",
+   "spelling": "navy",
+   "totalSensesInSource": 8,
+   "coreSenses": [
+    {
+     "senseId": "wn::b95075982c282964e1900f0d274081370acc01d817b31e4f710717172f4cb100::oewn-navy__1.14.00..",
+     "pos": "noun",
+     "sourceDefinition": "an organization of military vessels belonging to a country and available for sea warfare",
+     "coreGlossShort": "the part of a country's armed forces that fights at sea",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in military contexts.",
+     "nuance": "join the navy; the Royal Navy; navy ships.",
+     "naturalCollocations": [
+      {
+       "phrase": "join the navy",
+       "source": "corpus"
+      },
+      {
+       "phrase": "joined the navy",
+       "source": "corpus"
+      },
+      {
+       "phrase": "bigger navy",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Algeria needs to develop a bigger navy.",
+       "note": "Shows this sense in use: a bigger one.",
+       "source": "corpus"
+      },
+      {
+       "text": "Mary joined the navy after finishing college.",
+       "note": "Shows this sense in use: after college.",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom isn't really going to join the navy, is he?",
+       "note": "Shows this sense in use: really join?.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "air force",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are parts of the armed forces.",
+       "distinction": "The navy fights at sea with ships; the air force fights with planes.",
+       "exampleContrast": {
+        "target": "He joined the navy to work on ships.",
+        "other": "She flies jets in the air force."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Wanting to sail on warships means joining the navy."
+       },
+       "blankFillTest": {
+        "sentence": "He loved the sea, so he joined the ____ and served on a warship for ten years.",
+        "correctSpelling": "navy"
+       },
+       "additionalDistractors": [
+        "police",
+        "army"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::b95075982c282964e1900f0d274081370acc01d817b31e4f710717172f4cb100::oewn-navy__1.07.00..",
+     "pos": "noun",
+     "sourceDefinition": "a dark shade of blue",
+     "coreGlossShort": "(also navy blue) a very dark blue colour",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in clothes contexts.",
+     "nuance": "navy blue; a navy suit.",
+     "naturalCollocations": [
+      {
+       "phrase": "navy blue",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Mary was wearing a navy blue dress.",
+       "note": "Shows this sense in use: a dress.",
+       "source": "corpus"
+      },
+      {
+       "text": "He bought a very nice navy blue suit.",
+       "note": "Shows this sense in use: a suit.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "beige",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are colours used for clothes.",
+       "distinction": "Navy is a very dark blue; beige is a light brown.",
+       "exampleContrast": {
+        "target": "a navy jacket",
+        "other": "a beige coat"
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A dark blue school uniform is navy."
+       },
+       "blankFillTest": {
+        "sentence": "Our school uniform was a ____ blue blazer, almost black in colour.",
+        "correctSpelling": "navy"
+       },
+       "additionalDistractors": [
+        "sky",
+        "baby"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a country's military ships and sailors, and the dark blue colour (navy blue).",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b21"
+  },
+  {
+   "headwordId": "6cfa8340f51bd4fb2ae8122c93583349f7e0c238470aca6970982ff6bcdc3058",
+   "spelling": "trajectory",
+   "totalSensesInSource": 5,
+   "coreSenses": [
+    {
+     "senseId": "wn::6cfa8340f51bd4fb2ae8122c93583349f7e0c238470aca6970982ff6bcdc3058::oewn-trajectory__1.19.00..",
+     "pos": "noun",
+     "sourceDefinition": "the path followed by an object moving through space",
+     "coreGlossShort": "the path of a moving object through the air or space; the way something develops over time",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Science and business.",
+     "nuance": "the trajectory of a missile; career / growth trajectory.",
+     "naturalCollocations": [
+      {
+       "phrase": "career trajectory",
+       "source": "corpus"
+      },
+      {
+       "phrase": "growth trajectory",
+       "source": "corpus"
+      },
+      {
+       "phrase": "ship's trajectory",
+       "source": "editorial"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "This could slow down your career trajectory.",
+       "note": "slow down your career",
+       "source": "corpus"
+      },
+      {
+       "text": "The trajectory of our history over the last 50, 100 years has been remarkable.",
+       "note": "Shows this sense in use: our history.",
+       "source": "corpus"
+      },
+      {
+       "text": "Algeria was on an extremely strong growth trajectory.",
+       "note": "Shows this sense in use: strong growth.",
+       "source": "corpus"
+      },
+      {
+       "text": "Damiano changed the ship’s trajectory.",
+       "note": "changed the ship's path",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "destination",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both relate to a journey.",
+       "distinction": "A trajectory is the path something follows; a destination is where it ends.",
+       "exampleContrast": {
+        "target": "The ball's trajectory was high.",
+        "other": "Paris was our destination."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Calculating the path of a rocket through space is its trajectory."
+       },
+       "blankFillTest": {
+        "sentence": "Scientists calculated the exact ____ of the rocket as it flew towards the Moon.",
+        "correctSpelling": "trajectory"
+       },
+       "additionalDistractors": [
+        "speed",
+        "weight"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense. Common figurative use: career / growth trajectory.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b21"
+  },
+  {
+   "headwordId": "65a2f3896ded00a2c1471f2489f329b335e3aed458b54800f184bf662df1fb5d",
+   "spelling": "quantitative",
+   "totalSensesInSource": 6,
+   "coreSenses": [
+    {
+     "senseId": "wn::65a2f3896ded00a2c1471f2489f329b335e3aed458b54800f184bf662df1fb5d::oewn-quantitative__3.01.00..",
+     "pos": "adjective",
+     "sourceDefinition": "relating to the measurement of quantity",
+     "coreGlossShort": "relating to amounts or numbers, rather than quality",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Research and economics.",
+     "nuance": "quantitative data / research / evidence; quantitative easing.",
+     "naturalCollocations": [
+      {
+       "phrase": "quantitative evidence",
+       "source": "corpus"
+      },
+      {
+       "phrase": "quantitative evaluation",
+       "source": "corpus"
+      },
+      {
+       "phrase": "quantitative easing",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "There are added political risks to quantitative easing in the eurozone, said Brooks.",
+       "note": "Shows this sense in use: economic policy.",
+       "source": "corpus"
+      },
+      {
+       "text": "The approach is worthwhile, but there is a serious lack of stringent quantitative evaluation.",
+       "note": "Shows this sense in use: lacking measurement.",
+       "source": "corpus"
+      },
+      {
+       "text": "The report offers little quantitative evidence to support its most controversial policy recommendation.",
+       "note": "Shows this sense in use: little evidence.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "qualitative",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe types of research.",
+       "distinction": "Quantitative research uses numbers and measurements; qualitative research uses descriptions and opinions.",
+       "exampleContrast": {
+        "target": "We collected quantitative data (test scores).",
+        "other": "We collected qualitative data (interviews)."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Data from test scores and percentages is numerical."
+       },
+       "blankFillTest": {
+        "sentence": "The study used ____ data, such as test scores and percentages, to compare the schools.",
+        "correctSpelling": "quantitative"
+       },
+       "additionalDistractors": [
+        "personal",
+        "artistic"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: relating to amounts and numbers. Poetry sense is technical.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b21"
+  },
+  {
+   "headwordId": "c618f1e71da0e2132314106c2ca2c0360c583b006ce458453429d037c9476ed7",
+   "spelling": "fist",
+   "totalSensesInSource": 16,
+   "coreSenses": [
+    {
+     "senseId": "wn::c618f1e71da0e2132314106c2ca2c0360c583b006ce458453429d037c9476ed7::oewn-fist__1.08.00..",
+     "pos": "noun",
+     "sourceDefinition": "a hand with the fingers clenched in the palm (as for hitting)",
+     "coreGlossShort": "a hand with the fingers closed tightly",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral; often angry.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "make a fist; shake your fist; bang your fist on the table; with an iron fist.",
+     "naturalCollocations": [
+      {
+       "phrase": "tight fist",
+       "source": "corpus"
+      },
+      {
+       "phrase": "shook her fist",
+       "source": "corpus"
+      },
+      {
+       "phrase": "iron fist",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Make a tight fist.",
+       "note": "Shows this sense in use: make one.",
+       "source": "corpus"
+      },
+      {
+       "text": "I banged my fist on the table so hard it hurt.",
+       "note": "Shows this sense in use: banged on the table.",
+       "source": "corpus"
+      },
+      {
+       "text": "She shook her fist at him.",
+       "note": "Shows this sense in use: shook it at him.",
+       "source": "corpus"
+      },
+      {
+       "text": "Yanni runs this house with an iron fist.",
+       "note": "Shows this sense in use: rules strictly.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "palm",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both relate to the hand.",
+       "distinction": "A fist is a hand with the fingers closed; the palm is the flat inside of an open hand.",
+       "exampleContrast": {
+        "target": "He banged his fist on the desk.",
+        "other": "She read his palm."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Closing your fingers tightly when angry makes a fist."
+       },
+       "blankFillTest": {
+        "sentence": "He was so angry that he banged his ____ on the table.",
+        "correctSpelling": "fist"
+       },
+       "additionalDistractors": [
+        "thumb",
+        "finger"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense. Idiom: rule with an iron fist.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b21"
+  },
+  {
+   "headwordId": "f55261b0cc6283de19d8401212e4aa85b07e8f4d5071b7dec163f54d30ec4b69",
+   "spelling": "diabetes",
+   "totalSensesInSource": 4,
+   "coreSenses": [
+    {
+     "senseId": "wn::f55261b0cc6283de19d8401212e4aa85b07e8f4d5071b7dec163f54d30ec4b69::oewn-diabetes__1.26.00..",
+     "pos": "noun",
+     "sourceDefinition": "a polygenic disease characterized by abnormally high glucose levels in the blood; any of several metabolic disorders marked by excessive urination and persistent thirst",
+     "coreGlossShort": "a disease in which the body cannot control the amount of sugar in the blood",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in medical contexts.",
+     "nuance": "have / develop diabetes; diagnosed with diabetes; type 1 / type 2 diabetes.",
+     "naturalCollocations": [
+      {
+       "phrase": "diagnosed with diabetes",
+       "source": "corpus"
+      },
+      {
+       "phrase": "prevent diabetes",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "We got our diabetes from our ancestors.",
+       "note": "Shows this sense in use: from ancestors.",
+       "source": "corpus"
+      },
+      {
+       "text": "Figs help to prevent diabetes.",
+       "note": "Shows this sense in use: figs help.",
+       "source": "corpus"
+      },
+      {
+       "text": "Mennad was diagnosed with diabetes.",
+       "note": "Shows this sense in use: his diagnosis.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "asthma",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are long-term illnesses.",
+       "distinction": "Diabetes affects blood sugar; asthma affects breathing.",
+       "exampleContrast": {
+        "target": "People with diabetes check their blood sugar.",
+        "other": "People with asthma use an inhaler."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Checking blood sugar and taking insulin are needed for diabetes."
+       },
+       "blankFillTest": {
+        "sentence": "People with ____ need to check their blood sugar and sometimes take insulin.",
+        "correctSpelling": "diabetes"
+       },
+       "additionalDistractors": [
+        "flu",
+        "acne"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b21"
+  },
+  {
+   "headwordId": "4367c8bf231ea292682665aef06deeb790b3aefa4d85c11eb75f0ab471d55fc9",
+   "spelling": "thrive",
+   "totalSensesInSource": 4,
+   "coreSenses": [
+    {
+     "senseId": "wn::4367c8bf231ea292682665aef06deeb790b3aefa4d85c11eb75f0ab471d55fc9::oewn-thrive__2.30.00..",
+     "pos": "verb",
+     "sourceDefinition": "grow vigorously",
+     "coreGlossShort": "to grow strongly and be healthy, or to be very successful",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Positive: suggests something good or admired.",
+     "tone": "Nature, business and formal.",
+     "nuance": "plants / businesses thrive; thrive on (pressure); a thriving economy.",
+     "naturalCollocations": [
+      {
+       "phrase": "plants thrive",
+       "source": "corpus"
+      },
+      {
+       "phrase": "survive and thrive",
+       "source": "corpus"
+      },
+      {
+       "phrase": "life can thrive",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "On Earth, phosphine is only made industrially or by microbes that thrive in oxygen-free environments.",
+       "note": "microbes without oxygen",
+       "source": "corpus"
+      },
+      {
+       "text": "Hothouse conditions helped the exotic plants thrive.",
+       "note": "Shows this sense in use: warm conditions.",
+       "source": "corpus"
+      },
+      {
+       "text": "The adaptability of the human brain has enabled humans to survive and thrive in changing climates.",
+       "note": "Shows this sense in use: human adaptability.",
+       "source": "corpus"
+      },
+      {
+       "text": "A joyful soul is like healthy soil in which life can thrive and produce good fruit.",
+       "note": "Shows this sense in use: a joyful soul.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "struggle",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how well something is doing.",
+       "distinction": "To thrive is to do very well; to struggle is to have great difficulty.",
+       "exampleContrast": {
+        "target": "Cactuses thrive in dry soil.",
+        "other": "Roses struggle in dry soil."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Tomatoes growing very well in warm, sunny weather thrive."
+       },
+       "blankFillTest": {
+        "sentence": "Tomato plants ____ in warm, sunny weather and grow very quickly.",
+        "correctSpelling": "thrive"
+       },
+       "additionalDistractors": [
+        "die",
+        "freeze"
+       ]
+      },
+      {
+       "otherSpelling": "do well",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean be healthy or successful.",
+       "distinction": "Thrive is formal and stronger; do well is everyday.",
+       "exampleContrast": {
+        "target": "Small businesses thrive here.",
+        "other": "My son is doing well at school."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "An official economic report uses the formal word."
+       },
+       "registerChoice": {
+        "scenarioDescription": "An official economic report says that small local businesses are growing strongly and are very successful.",
+        "correctSpelling": "thrive",
+        "whyCorrect": "'Thrive' is formal and strong; 'do well' is everyday."
+       },
+       "additionalDistractors": [
+        "struggle"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: grow well and be healthy or successful. The two WordNet senses share this idea.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b21"
+  },
+  {
+   "headwordId": "515c81d598c33e38b5644b7469a80c0c167e766d8fcd897623cdf164525024c2",
+   "spelling": "differential",
+   "totalSensesInSource": 19,
+   "coreSenses": [
+    {
+     "senseId": "wn::515c81d598c33e38b5644b7469a80c0c167e766d8fcd897623cdf164525024c2::oewn-differential__1.07.00..",
+     "pos": "noun",
+     "sourceDefinition": "a quality that differentiates between similar things",
+     "coreGlossShort": "a difference in amount, especially between pay or prices",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in economics contexts.",
+     "nuance": "a wage / price differential.",
+     "naturalCollocations": [
+      {
+       "phrase": "wage differential",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "A widening wage differential between regions has encouraged younger workers to move inland.",
+       "note": "Shows this sense in use: between regions.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "average",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are ways of comparing amounts.",
+       "distinction": "A differential is the difference between two amounts; an average is the middle value.",
+       "exampleContrast": {
+        "target": "There's a large pay differential between men and women.",
+        "other": "The average salary is $40,000."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "The gap between what city and village workers earn is a difference in pay."
+       },
+       "blankFillTest": {
+        "sentence": "There is a large pay ____ between workers in the capital and workers in the villages.",
+        "correctSpelling": "differential"
+       },
+       "additionalDistractors": [
+        "increase",
+        "bonus"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a difference between amounts (a wage differential), and 'differential equation' (maths). The car gear is technical.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b21"
+  },
+  {
+   "headwordId": "15108cbe2da0fdd4574cb03946bfe9f4f27f26f3b9f670e24ce3f41e2c8c2d1e",
+   "spelling": "contributor",
+   "totalSensesInSource": 6,
+   "coreSenses": [
+    {
+     "senseId": "wn::15108cbe2da0fdd4574cb03946bfe9f4f27f26f3b9f670e24ce3f41e2c8c2d1e::oewn-contributor__1.18.00..",
+     "pos": "noun",
+     "sourceDefinition": "someone who contributes (or promises to contribute) a sum of money",
+     "coreGlossShort": "a person or thing that gives something or helps to cause something",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in news and formal contexts.",
+     "nuance": "a major contributor to (pollution / bills); a contributor to a magazine.",
+     "naturalCollocations": [
+      {
+       "phrase": "major contributor",
+       "source": "corpus"
+      },
+      {
+       "phrase": "huge contributor",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Poor insulation remains a major contributor to rising energy bills in older buildings.",
+       "note": "insulation and bills",
+       "source": "corpus"
+      },
+      {
+       "text": "He said roads will be doused with water to settle dust that is a huge contributor to the city’s toxic air.",
+       "note": "Shows this sense in use: dust and air.",
+       "source": "corpus"
+      },
+      {
+       "text": "Looks like I qualify to apply to be an advanced contributor now.",
+       "note": "an advanced contributor",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "solution",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both relate to a problem.",
+       "distinction": "A contributor to a problem helps cause it; a solution solves it.",
+       "exampleContrast": {
+        "target": "Cars are a major contributor to air pollution.",
+        "other": "Electric buses are part of the solution."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Traffic helping cause air pollution is a cause."
+       },
+       "blankFillTest": {
+        "sentence": "Car traffic is the biggest ____ to air pollution in the city.",
+        "correctSpelling": "contributor"
+       },
+       "additionalDistractors": [
+        "victim",
+        "cure"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: something or someone that helps cause or give something (a major contributor to). The writer and donor senses are close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b21"
+  },
+  {
+   "headwordId": "91bc8c8d11767cd1cf57b564cea0245624a656d55b215205fa4d7a5d82f28804",
+   "spelling": "facet",
+   "totalSensesInSource": 13,
+   "coreSenses": [
+    {
+     "senseId": "wn::91bc8c8d11767cd1cf57b564cea0245624a656d55b215205fa4d7a5d82f28804::oewn-facet__1.09.00..",
+     "pos": "noun",
+     "sourceDefinition": "a distinct feature or element in a problem",
+     "coreGlossShort": "one part or side of a situation, problem or subject",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Formal and academic.",
+     "nuance": "a facet of (life / culture / the problem); every facet.",
+     "naturalCollocations": [
+      {
+       "phrase": "one facet",
+       "source": "corpus"
+      },
+      {
+       "phrase": "neglected facet",
+       "source": "corpus"
+      },
+      {
+       "phrase": "hidden facet",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Lion dances are a facet of traditional Chinese culture.",
+       "note": "Shows this sense in use: lion dances.",
+       "source": "corpus"
+      },
+      {
+       "text": "The film depicted a hidden facet of Berber life in the beginning of 1900s.",
+       "note": "Shows this sense in use: Berber life.",
+       "source": "corpus"
+      },
+      {
+       "text": "That's only one facet of the issue.",
+       "note": "Shows this sense in use: of the issue.",
+       "source": "corpus"
+      },
+      {
+       "text": "The documentary explores a neglected facet of migration through the experiences of elderly parents.",
+       "note": "Shows this sense in use: migration.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "conclusion",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both relate to discussing a topic.",
+       "distinction": "A facet is one part of a topic; a conclusion is the final decision or end.",
+       "exampleContrast": {
+        "target": "We looked at every facet of the problem.",
+        "other": "We reached a conclusion."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Music, food and festivals are each one part of a culture."
+       },
+       "blankFillTest": {
+        "sentence": "Music is just one ____ of the country's rich culture; food and festivals are others.",
+        "correctSpelling": "facet"
+       },
+       "additionalDistractors": [
+        "price",
+        "enemy"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: one part or aspect of something. The gemstone sense is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b21"
+  },
+  {
+   "headwordId": "5a03ed7d7987d37d627f2d7fd145a0ff6e14abf6e78eceb8252d327ff1754036",
+   "spelling": "confound",
+   "totalSensesInSource": 12,
+   "coreSenses": [
+    {
+     "senseId": "wn::5a03ed7d7987d37d627f2d7fd145a0ff6e14abf6e78eceb8252d327ff1754036::oewn-confound__2.31.02..",
+     "pos": "verb",
+     "sourceDefinition": "be confusing or perplexing to; cause to be unable to think clearly",
+     "coreGlossShort": "to confuse and surprise someone; to prove what people expected to be wrong",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in formal and news contexts.",
+     "nuance": "confound expectations / critics / your enemies.",
+     "naturalCollocations": [
+      {
+       "phrase": "confound expectations",
+       "source": "corpus"
+      },
+      {
+       "phrase": "confound your enemies",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "These findings confound expectations that younger voters would overwhelmingly favor the opposition candidate.",
+       "note": "Shows this sense in use: younger voters.",
+       "source": "corpus"
+      },
+      {
+       "text": "When in doubt tell the truth. It will confound your enemies and astound your friends.",
+       "note": "Shows this sense in use: telling the truth.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "confirm",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how results relate to expectations.",
+       "distinction": "To confound expectations is to prove them wrong; to confirm them is to show they were right.",
+       "exampleContrast": {
+        "target": "The result confounded the experts.",
+        "other": "The result confirmed what experts said."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A small team beating the champions proves the critics wrong."
+       },
+       "blankFillTest": {
+        "sentence": "The small team continued to ____ the critics by beating the champions again.",
+        "correctSpelling": "confound"
+       },
+       "additionalDistractors": [
+        "please",
+        "follow"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: confuse and surprise people; prove expectations wrong. 'Mistake one thing for another' is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b21"
+  },
+  {
+   "headwordId": "11e652d3a5b0efb737320a2b366c485dae2c53c82a8e36ce2066ad4f844c5f4f",
+   "spelling": "optimum",
+   "totalSensesInSource": 5,
+   "coreSenses": [
+    {
+     "senseId": "wn::11e652d3a5b0efb737320a2b366c485dae2c53c82a8e36ce2066ad4f844c5f4f::oewn-optimum__5.00.00.best.00",
+     "pos": "adjective",
+     "sourceDefinition": "most desirable possible under a restriction expressed or implied",
+     "coreGlossShort": "best or most effective possible",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Positive: suggests something good or admired.",
+     "tone": "Technical and business.",
+     "nuance": "optimum performance / balance / length / conditions.",
+     "naturalCollocations": [
+      {
+       "phrase": "optimum performance",
+       "source": "corpus"
+      },
+      {
+       "phrase": "optimum balance",
+       "source": "corpus"
+      },
+      {
+       "phrase": "optimum length",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The data suggest that the optimum length of a lecture may be 30 instead of 60 minutes.",
+       "note": "Shows this sense in use: of a lecture.",
+       "source": "corpus"
+      },
+      {
+       "text": "The robots go back to Kiwi headquarters each night where they are tweaked for optimum performance.",
+       "note": "Shows this sense in use: robots tweaked.",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom writes in Esperanto for optimum expressiveness.",
+       "note": "Shows this sense in use: expressiveness.",
+       "source": "corpus"
+      },
+      {
+       "text": "Finding the optimum balance between accuracy and speed took several months of experimentation.",
+       "note": "Shows this sense in use: accuracy and speed.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "maximum",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe a level or amount.",
+       "distinction": "Optimum is the best amount; maximum is the largest amount.",
+       "exampleContrast": {
+        "target": "the optimum temperature for growth",
+        "other": "the maximum speed is 120 km/h"
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "The best temperature for a fridge, not the coldest, is optimum."
+       },
+       "blankFillTest": {
+        "sentence": "The ____ temperature for a fridge is about 4 degrees: cold, but not freezing.",
+        "correctSpelling": "optimum"
+       },
+       "additionalDistractors": [
+        "lowest",
+        "average"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the best possible (adjective and noun). Close to 'optimal'.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b21"
+  },
+  {
+   "headwordId": "f71823541c37747e8dc0c5742ac98f551c5ce31f2f0844c79367bfa4154543d3",
+   "spelling": "dumb",
+   "totalSensesInSource": 20,
+   "coreSenses": [
+    {
+     "senseId": "wn::f71823541c37747e8dc0c5742ac98f551c5ce31f2f0844c79367bfa4154543d3::oewn-dumb__5.00.00.stupid.00",
+     "pos": "adjective",
+     "sourceDefinition": "slow to learn or understand; lacking intellectual acuity",
+     "coreGlossShort": "(informal) stupid; not intelligent or sensible",
+     "register": [
+      "informal"
+     ],
+     "connotation": "Negative; can be rude about people.",
+     "tone": "Used mainly in everyday speech contexts.",
+     "nuance": "a dumb idea / question; that's dumb; play dumb (pretend not to know).",
+     "naturalCollocations": [
+      {
+       "phrase": "plain dumb",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Copying other people's habit of smoking is just plain dumb.",
+       "note": "Shows this sense in use: copying smoking.",
+       "source": "corpus"
+      },
+      {
+       "text": "Some politicians aren't as dumb as you believe.",
+       "note": "Shows this sense in use: politicians.",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom isn't that dumb.",
+       "note": "Shows this sense in use: not that stupid.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "clever",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how intelligent an idea or person is.",
+       "distinction": "Dumb (informal) means stupid; clever means intelligent.",
+       "exampleContrast": {
+        "target": "That was a dumb mistake.",
+        "other": "That was a clever idea."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Leaving the keys inside the locked car was a stupid mistake."
+       },
+       "blankFillTest": {
+        "sentence": "Locking my keys inside the car was a really ____ mistake.",
+        "correctSpelling": "dumb"
+       },
+       "additionalDistractors": [
+        "brave",
+        "lucky"
+       ]
+      },
+      {
+       "otherSpelling": "stupid",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean not intelligent.",
+       "distinction": "Dumb is informal and mostly American; stupid is the general word.",
+       "exampleContrast": {
+        "target": "That's so dumb!",
+        "other": "It was a stupid decision."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "A teenager chatting casually with friends uses the informal American word."
+       },
+       "registerChoice": {
+        "scenarioDescription": "An American teenager tells a friend casually that a TV show was silly and pointless.",
+        "correctSpelling": "dumb",
+        "whyCorrect": "'Dumb' is the informal (mostly American) word; 'stupid' is general."
+       },
+       "additionalDistractors": [
+        "clever"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: (informal) stupid. Old senses 'unable to speak' are dated and can offend; avoid them.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b21"
+  }
+ ]
+}

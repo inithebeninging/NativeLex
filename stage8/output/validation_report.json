@@ -1,0 +1,69 @@
+{
+  "1_prior_stages_unchanged": {
+    "stage5b_headwords": 101715,
+    "stage5c_core_v1": 54989,
+    "stage7_candidates": 391364,
+    "stage7b_assignments": 101715,
+    "pass": true,
+    "method": "모든 연결이 ATTACH mode=ro -- 쓰기 불가능. 행 수가 이전 단계 보고값과 동일한지 확인"
+  },
+  "2_headword_sense_id_consistency": {
+    "sampled": 200,
+    "mismatches": 0,
+    "pass": true,
+    "method": "semantic_relations의 source_sense_id가 실제로 source_headword_id 소유인지 확인"
+  },
+  "3_spelling_accuracy": {
+    "checked_pairs": 9,
+    "mismatches": [],
+    "pass": true,
+    "method": "대표 9쌍의 저장된 levenshtein 값이 독립 재계산과 일치하는지 확인"
+  },
+  "4_pronunciation_accuracy": {
+    "complement_compliment": [
+      1,
+      "similar"
+    ],
+    "pass": true,
+    "method": "complement/compliment이 'identical'이 아니라 'similar'로 올바르게 구분되는지 확인 (모음 음소 1개 차이)"
+  },
+  "5_inflection_duplication": {
+    "pure_inflection_marked_as_distractor_candidate": 0,
+    "pass": true,
+    "method": "순수 활용형 쌍이 distractor_candidate로 격상되지 않았는지 확인 (confusion_candidate로만 남아야 함)"
+  },
+  "6_synonym_vs_related_confusion": {
+    "embedding_estimated_rows_labeled_synonym": 0,
+    "pass": true,
+    "method": "임베딩 추정 관계가 'synonym'으로 직접 라벨링된 사례가 없는지 확인 (near_synonym/contextually_similar만 가능해야 함)"
+  },
+  "7_multiple_answer_detection": {
+    "ambiguous_answer_count": 1300,
+    "inconsistent_risk_flag": 0,
+    "pass": true,
+    "method": "status='ambiguous_answer'인 모든 행이 multiple_answer_risk='high'로 일관되게 표시됐는지 확인"
+  },
+  "8_grammar_collocation_soundness": {
+    "primary_pos_marked_unobserved": 0,
+    "pass": true,
+    "method": "primary_pos처럼 항상 존재해야 하는 값이 코퍼스_미관측으로 잘못 표시된 경우가 없는지 참고용 확인 (정보성 체크)"
+  },
+  "9_license_and_provenance": {
+    "invalid_provenance_rows": 0,
+    "pass": true,
+    "method": "모든 semantic_relations 행이 유효한 provenance 값을 가지는지 확인 (출처 추적성)"
+  },
+  "10_idempotency": {
+    "before": 53148,
+    "after_rerun": 53148,
+    "growth": 0,
+    "pass": true,
+    "method": "spelling_confusion.run()을 동일 입력으로 재실행 후 행 수 증가가 0인지 확인"
+  },
+  "11_time_and_disk": {
+    "stage8_sqlite_bytes": 234889216,
+    "pass": true,
+    "method": "stage8.sqlite 실측 용량 (venv/모델 재사용, 신규 다운로드 없음)"
+  },
+  "_overall_pass": true
+}

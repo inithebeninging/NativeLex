@@ -1,0 +1,4130 @@
+{
+  "headwordId": "fcce49047e714afffc4f1581b5ce472263ed7631521c9c8d5bcded98d3988d6d",
+  "spelling": "branch",
+  "posList": [
+    "noun",
+    "verb"
+  ],
+  "usPronunciationArpabet": [
+    "B",
+    "R",
+    "AE1",
+    "N",
+    "CH"
+  ],
+  "totalSensesInSource": 27,
+  "senseDraftsWithDefinition": 27,
+  "aiTier": {
+    "core": false,
+    "polysemous": true,
+    "confusable": false,
+    "aiPriority": true
+  },
+  "synonymClusterId": 159,
+  "senseDrafts": [
+    {
+      "senseId": "wn::fcce49047e714afffc4f1581b5ce472263ed7631521c9c8d5bcded98d3988d6d::oewn-branch__1.14.00..",
+      "pos": "noun",
+      "sourceDefinition": "a division of some larger or more complex organization",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "branch",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 10.66,
+          "confidence": "high"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "4377680017e303be30970665",
+          "text": "Next month, we'll be opening a new branch in Chicago.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "31a19f4668f02dd85bc71417",
+          "text": "Let each one practice the branch which he knows.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "57dcd8519382af59b5acefc5",
+          "text": "From this stop onwards, the various tram lines branch off.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "ad4a7bbaafa16bfb95036724",
+          "text": "Ziri lifted the heavy branch with ease.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "5f6121a0c65cb40baae894d4",
+          "text": "he had trouble deciding which branch of engineering to study",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "12b885c2488ac6896079b239",
+          "text": "It's the equivalent of sawing off the branch you're sitting on.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 11,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "24e7ce1718326ac0282a15f7ae33abb04a8cd789ce294d3e9140b3e6876a2ccc",
+          "otherSpelling": "arm",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "221823ee306a44add687e486451b07016ddf3c05f996241185184fb88d4b74fe",
+          "otherSpelling": "subdivision",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6406ce1f5643a827a037ea6d9b6f4987d01c08d239598874c04b3e68ef11d612",
+          "otherSpelling": "leg",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "715a712c4086ac913b07d0768dd0ad89c62d9f9da3ae817f39bdb7b388c2552b",
+          "otherSpelling": "ramification",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7e193cf56f2607e94599bf2e3a74af514d4d5acbf957555053ffc262dd3693eb",
+          "otherSpelling": "offset",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7b8114e36a16de6ead47b6547b886b9c8bcd289c118c60464cf01c6270662f48",
+          "otherSpelling": "offshoot",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 159,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::fcce49047e714afffc4f1581b5ce472263ed7631521c9c8d5bcded98d3988d6d::oewn-branch__1.20.00..",
+      "pos": "noun",
+      "sourceDefinition": "a division of a stem, or secondary stem arising from the main stem of a plant",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "branch",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 10.66,
+          "confidence": "high"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "4377680017e303be30970665",
+          "text": "Next month, we'll be opening a new branch in Chicago.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "31a19f4668f02dd85bc71417",
+          "text": "Let each one practice the branch which he knows.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "57dcd8519382af59b5acefc5",
+          "text": "From this stop onwards, the various tram lines branch off.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "ad4a7bbaafa16bfb95036724",
+          "text": "Ziri lifted the heavy branch with ease.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "5f6121a0c65cb40baae894d4",
+          "text": "he had trouble deciding which branch of engineering to study",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "12b885c2488ac6896079b239",
+          "text": "It's the equivalent of sawing off the branch you're sitting on.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 11,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "24e7ce1718326ac0282a15f7ae33abb04a8cd789ce294d3e9140b3e6876a2ccc",
+          "otherSpelling": "arm",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "221823ee306a44add687e486451b07016ddf3c05f996241185184fb88d4b74fe",
+          "otherSpelling": "subdivision",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6406ce1f5643a827a037ea6d9b6f4987d01c08d239598874c04b3e68ef11d612",
+          "otherSpelling": "leg",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "715a712c4086ac913b07d0768dd0ad89c62d9f9da3ae817f39bdb7b388c2552b",
+          "otherSpelling": "ramification",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7e193cf56f2607e94599bf2e3a74af514d4d5acbf957555053ffc262dd3693eb",
+          "otherSpelling": "offset",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7b8114e36a16de6ead47b6547b886b9c8bcd289c118c60464cf01c6270662f48",
+          "otherSpelling": "offshoot",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 159,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::fcce49047e714afffc4f1581b5ce472263ed7631521c9c8d5bcded98d3988d6d::oewn-branch__1.25.00..",
+      "pos": "noun",
+      "sourceDefinition": "a part of a forked or branching shape",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "branch",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 10.66,
+          "confidence": "high"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "4377680017e303be30970665",
+          "text": "Next month, we'll be opening a new branch in Chicago.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "31a19f4668f02dd85bc71417",
+          "text": "Let each one practice the branch which he knows.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "57dcd8519382af59b5acefc5",
+          "text": "From this stop onwards, the various tram lines branch off.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "ad4a7bbaafa16bfb95036724",
+          "text": "Ziri lifted the heavy branch with ease.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "5f6121a0c65cb40baae894d4",
+          "text": "he had trouble deciding which branch of engineering to study",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "12b885c2488ac6896079b239",
+          "text": "It's the equivalent of sawing off the branch you're sitting on.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 11,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "24e7ce1718326ac0282a15f7ae33abb04a8cd789ce294d3e9140b3e6876a2ccc",
+          "otherSpelling": "arm",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "221823ee306a44add687e486451b07016ddf3c05f996241185184fb88d4b74fe",
+          "otherSpelling": "subdivision",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6406ce1f5643a827a037ea6d9b6f4987d01c08d239598874c04b3e68ef11d612",
+          "otherSpelling": "leg",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "715a712c4086ac913b07d0768dd0ad89c62d9f9da3ae817f39bdb7b388c2552b",
+          "otherSpelling": "ramification",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7e193cf56f2607e94599bf2e3a74af514d4d5acbf957555053ffc262dd3693eb",
+          "otherSpelling": "offset",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7b8114e36a16de6ead47b6547b886b9c8bcd289c118c60464cf01c6270662f48",
+          "otherSpelling": "offshoot",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 159,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::fcce49047e714afffc4f1581b5ce472263ed7631521c9c8d5bcded98d3988d6d::oewn-branch__1.19.00..",
+      "pos": "noun",
+      "sourceDefinition": "a natural consequence of development",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "branch",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 10.66,
+          "confidence": "high"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "4377680017e303be30970665",
+          "text": "Next month, we'll be opening a new branch in Chicago.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "31a19f4668f02dd85bc71417",
+          "text": "Let each one practice the branch which he knows.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "57dcd8519382af59b5acefc5",
+          "text": "From this stop onwards, the various tram lines branch off.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "ad4a7bbaafa16bfb95036724",
+          "text": "Ziri lifted the heavy branch with ease.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "5f6121a0c65cb40baae894d4",
+          "text": "he had trouble deciding which branch of engineering to study",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "12b885c2488ac6896079b239",
+          "text": "It's the equivalent of sawing off the branch you're sitting on.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 11,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "24e7ce1718326ac0282a15f7ae33abb04a8cd789ce294d3e9140b3e6876a2ccc",
+          "otherSpelling": "arm",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "221823ee306a44add687e486451b07016ddf3c05f996241185184fb88d4b74fe",
+          "otherSpelling": "subdivision",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6406ce1f5643a827a037ea6d9b6f4987d01c08d239598874c04b3e68ef11d612",
+          "otherSpelling": "leg",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "715a712c4086ac913b07d0768dd0ad89c62d9f9da3ae817f39bdb7b388c2552b",
+          "otherSpelling": "ramification",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7e193cf56f2607e94599bf2e3a74af514d4d5acbf957555053ffc262dd3693eb",
+          "otherSpelling": "offset",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7b8114e36a16de6ead47b6547b886b9c8bcd289c118c60464cf01c6270662f48",
+          "otherSpelling": "offshoot",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 159,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::fcce49047e714afffc4f1581b5ce472263ed7631521c9c8d5bcded98d3988d6d::oewn-branch__1.17.01..",
+      "pos": "noun",
+      "sourceDefinition": "a stream or river connected to a larger one",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "branch",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 10.66,
+          "confidence": "high"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "4377680017e303be30970665",
+          "text": "Next month, we'll be opening a new branch in Chicago.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "31a19f4668f02dd85bc71417",
+          "text": "Let each one practice the branch which he knows.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "57dcd8519382af59b5acefc5",
+          "text": "From this stop onwards, the various tram lines branch off.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "ad4a7bbaafa16bfb95036724",
+          "text": "Ziri lifted the heavy branch with ease.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "5f6121a0c65cb40baae894d4",
+          "text": "he had trouble deciding which branch of engineering to study",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "12b885c2488ac6896079b239",
+          "text": "It's the equivalent of sawing off the branch you're sitting on.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 11,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "24e7ce1718326ac0282a15f7ae33abb04a8cd789ce294d3e9140b3e6876a2ccc",
+          "otherSpelling": "arm",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "221823ee306a44add687e486451b07016ddf3c05f996241185184fb88d4b74fe",
+          "otherSpelling": "subdivision",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6406ce1f5643a827a037ea6d9b6f4987d01c08d239598874c04b3e68ef11d612",
+          "otherSpelling": "leg",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "715a712c4086ac913b07d0768dd0ad89c62d9f9da3ae817f39bdb7b388c2552b",
+          "otherSpelling": "ramification",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7e193cf56f2607e94599bf2e3a74af514d4d5acbf957555053ffc262dd3693eb",
+          "otherSpelling": "offset",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7b8114e36a16de6ead47b6547b886b9c8bcd289c118c60464cf01c6270662f48",
+          "otherSpelling": "offshoot",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 159,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::fcce49047e714afffc4f1581b5ce472263ed7631521c9c8d5bcded98d3988d6d::oewn-branch__1.06.00..",
+      "pos": "noun",
+      "sourceDefinition": "any projection that is thought to resemble a human arm",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "branch",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 10.66,
+          "confidence": "high"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "4377680017e303be30970665",
+          "text": "Next month, we'll be opening a new branch in Chicago.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "31a19f4668f02dd85bc71417",
+          "text": "Let each one practice the branch which he knows.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "57dcd8519382af59b5acefc5",
+          "text": "From this stop onwards, the various tram lines branch off.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "ad4a7bbaafa16bfb95036724",
+          "text": "Ziri lifted the heavy branch with ease.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "5f6121a0c65cb40baae894d4",
+          "text": "he had trouble deciding which branch of engineering to study",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "12b885c2488ac6896079b239",
+          "text": "It's the equivalent of sawing off the branch you're sitting on.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 11,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "24e7ce1718326ac0282a15f7ae33abb04a8cd789ce294d3e9140b3e6876a2ccc",
+          "otherSpelling": "arm",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "221823ee306a44add687e486451b07016ddf3c05f996241185184fb88d4b74fe",
+          "otherSpelling": "subdivision",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6406ce1f5643a827a037ea6d9b6f4987d01c08d239598874c04b3e68ef11d612",
+          "otherSpelling": "leg",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "715a712c4086ac913b07d0768dd0ad89c62d9f9da3ae817f39bdb7b388c2552b",
+          "otherSpelling": "ramification",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7e193cf56f2607e94599bf2e3a74af514d4d5acbf957555053ffc262dd3693eb",
+          "otherSpelling": "offset",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7b8114e36a16de6ead47b6547b886b9c8bcd289c118c60464cf01c6270662f48",
+          "otherSpelling": "offshoot",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 159,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::fcce49047e714afffc4f1581b5ce472263ed7631521c9c8d5bcded98d3988d6d::oewn-branch__2.30.01..",
+      "pos": "verb",
+      "sourceDefinition": "grow and send out branches or branch-like structures",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "branch",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 10.66,
+          "confidence": "high"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "4377680017e303be30970665",
+          "text": "Next month, we'll be opening a new branch in Chicago.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "31a19f4668f02dd85bc71417",
+          "text": "Let each one practice the branch which he knows.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "57dcd8519382af59b5acefc5",
+          "text": "From this stop onwards, the various tram lines branch off.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "ad4a7bbaafa16bfb95036724",
+          "text": "Ziri lifted the heavy branch with ease.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "5f6121a0c65cb40baae894d4",
+          "text": "he had trouble deciding which branch of engineering to study",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "12b885c2488ac6896079b239",
+          "text": "It's the equivalent of sawing off the branch you're sitting on.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 11,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "24e7ce1718326ac0282a15f7ae33abb04a8cd789ce294d3e9140b3e6876a2ccc",
+          "otherSpelling": "arm",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "221823ee306a44add687e486451b07016ddf3c05f996241185184fb88d4b74fe",
+          "otherSpelling": "subdivision",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6406ce1f5643a827a037ea6d9b6f4987d01c08d239598874c04b3e68ef11d612",
+          "otherSpelling": "leg",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "715a712c4086ac913b07d0768dd0ad89c62d9f9da3ae817f39bdb7b388c2552b",
+          "otherSpelling": "ramification",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7e193cf56f2607e94599bf2e3a74af514d4d5acbf957555053ffc262dd3693eb",
+          "otherSpelling": "offset",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7b8114e36a16de6ead47b6547b886b9c8bcd289c118c60464cf01c6270662f48",
+          "otherSpelling": "offshoot",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 159,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::fcce49047e714afffc4f1581b5ce472263ed7631521c9c8d5bcded98d3988d6d::oewn-branch__2.30.00..",
+      "pos": "verb",
+      "sourceDefinition": "divide into two or more branches so as to form a fork",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "branch",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 10.66,
+          "confidence": "high"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "4377680017e303be30970665",
+          "text": "Next month, we'll be opening a new branch in Chicago.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "31a19f4668f02dd85bc71417",
+          "text": "Let each one practice the branch which he knows.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "57dcd8519382af59b5acefc5",
+          "text": "From this stop onwards, the various tram lines branch off.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "ad4a7bbaafa16bfb95036724",
+          "text": "Ziri lifted the heavy branch with ease.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "5f6121a0c65cb40baae894d4",
+          "text": "he had trouble deciding which branch of engineering to study",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "12b885c2488ac6896079b239",
+          "text": "It's the equivalent of sawing off the branch you're sitting on.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 11,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "24e7ce1718326ac0282a15f7ae33abb04a8cd789ce294d3e9140b3e6876a2ccc",
+          "otherSpelling": "arm",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "221823ee306a44add687e486451b07016ddf3c05f996241185184fb88d4b74fe",
+          "otherSpelling": "subdivision",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6406ce1f5643a827a037ea6d9b6f4987d01c08d239598874c04b3e68ef11d612",
+          "otherSpelling": "leg",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "715a712c4086ac913b07d0768dd0ad89c62d9f9da3ae817f39bdb7b388c2552b",
+          "otherSpelling": "ramification",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7e193cf56f2607e94599bf2e3a74af514d4d5acbf957555053ffc262dd3693eb",
+          "otherSpelling": "offset",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7b8114e36a16de6ead47b6547b886b9c8bcd289c118c60464cf01c6270662f48",
+          "otherSpelling": "offshoot",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 159,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::f165e9ed56c9c26837d148c6::0",
+      "pos": null,
+      "sourceDefinition": "The woody part of a tree arising from the trunk and usually dividing.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "branch",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 10.66,
+          "confidence": "high"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "4377680017e303be30970665",
+          "text": "Next month, we'll be opening a new branch in Chicago.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "31a19f4668f02dd85bc71417",
+          "text": "Let each one practice the branch which he knows.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "57dcd8519382af59b5acefc5",
+          "text": "From this stop onwards, the various tram lines branch off.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "ad4a7bbaafa16bfb95036724",
+          "text": "Ziri lifted the heavy branch with ease.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "5f6121a0c65cb40baae894d4",
+          "text": "he had trouble deciding which branch of engineering to study",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "12b885c2488ac6896079b239",
+          "text": "It's the equivalent of sawing off the branch you're sitting on.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 11,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "24e7ce1718326ac0282a15f7ae33abb04a8cd789ce294d3e9140b3e6876a2ccc",
+          "otherSpelling": "arm",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "221823ee306a44add687e486451b07016ddf3c05f996241185184fb88d4b74fe",
+          "otherSpelling": "subdivision",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6406ce1f5643a827a037ea6d9b6f4987d01c08d239598874c04b3e68ef11d612",
+          "otherSpelling": "leg",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "715a712c4086ac913b07d0768dd0ad89c62d9f9da3ae817f39bdb7b388c2552b",
+          "otherSpelling": "ramification",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7e193cf56f2607e94599bf2e3a74af514d4d5acbf957555053ffc262dd3693eb",
+          "otherSpelling": "offset",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7b8114e36a16de6ead47b6547b886b9c8bcd289c118c60464cf01c6270662f48",
+          "otherSpelling": "offshoot",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 159,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::f165e9ed56c9c26837d148c6::1",
+      "pos": null,
+      "sourceDefinition": "Any of the parts of something that divides like the branch of a tree.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "branch",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 10.66,
+          "confidence": "high"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "4377680017e303be30970665",
+          "text": "Next month, we'll be opening a new branch in Chicago.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "31a19f4668f02dd85bc71417",
+          "text": "Let each one practice the branch which he knows.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "57dcd8519382af59b5acefc5",
+          "text": "From this stop onwards, the various tram lines branch off.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "ad4a7bbaafa16bfb95036724",
+          "text": "Ziri lifted the heavy branch with ease.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "5f6121a0c65cb40baae894d4",
+          "text": "he had trouble deciding which branch of engineering to study",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "12b885c2488ac6896079b239",
+          "text": "It's the equivalent of sawing off the branch you're sitting on.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 11,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "24e7ce1718326ac0282a15f7ae33abb04a8cd789ce294d3e9140b3e6876a2ccc",
+          "otherSpelling": "arm",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "221823ee306a44add687e486451b07016ddf3c05f996241185184fb88d4b74fe",
+          "otherSpelling": "subdivision",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6406ce1f5643a827a037ea6d9b6f4987d01c08d239598874c04b3e68ef11d612",
+          "otherSpelling": "leg",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "715a712c4086ac913b07d0768dd0ad89c62d9f9da3ae817f39bdb7b388c2552b",
+          "otherSpelling": "ramification",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7e193cf56f2607e94599bf2e3a74af514d4d5acbf957555053ffc262dd3693eb",
+          "otherSpelling": "offset",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7b8114e36a16de6ead47b6547b886b9c8bcd289c118c60464cf01c6270662f48",
+          "otherSpelling": "offshoot",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 159,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::f165e9ed56c9c26837d148c6::2",
+      "pos": null,
+      "sourceDefinition": "A creek or stream which flows into a larger river.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "branch",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 10.66,
+          "confidence": "high"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "4377680017e303be30970665",
+          "text": "Next month, we'll be opening a new branch in Chicago.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "31a19f4668f02dd85bc71417",
+          "text": "Let each one practice the branch which he knows.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "57dcd8519382af59b5acefc5",
+          "text": "From this stop onwards, the various tram lines branch off.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "ad4a7bbaafa16bfb95036724",
+          "text": "Ziri lifted the heavy branch with ease.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "5f6121a0c65cb40baae894d4",
+          "text": "he had trouble deciding which branch of engineering to study",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "12b885c2488ac6896079b239",
+          "text": "It's the equivalent of sawing off the branch you're sitting on.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 11,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "24e7ce1718326ac0282a15f7ae33abb04a8cd789ce294d3e9140b3e6876a2ccc",
+          "otherSpelling": "arm",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "221823ee306a44add687e486451b07016ddf3c05f996241185184fb88d4b74fe",
+          "otherSpelling": "subdivision",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6406ce1f5643a827a037ea6d9b6f4987d01c08d239598874c04b3e68ef11d612",
+          "otherSpelling": "leg",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "715a712c4086ac913b07d0768dd0ad89c62d9f9da3ae817f39bdb7b388c2552b",
+          "otherSpelling": "ramification",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7e193cf56f2607e94599bf2e3a74af514d4d5acbf957555053ffc262dd3693eb",
+          "otherSpelling": "offset",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7b8114e36a16de6ead47b6547b886b9c8bcd289c118c60464cf01c6270662f48",
+          "otherSpelling": "offshoot",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 159,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::f165e9ed56c9c26837d148c6::3",
+      "pos": null,
+      "sourceDefinition": "One of the portions of a curve that extends outwards to an indefinitely great distance.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "branch",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 10.66,
+          "confidence": "high"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "4377680017e303be30970665",
+          "text": "Next month, we'll be opening a new branch in Chicago.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "31a19f4668f02dd85bc71417",
+          "text": "Let each one practice the branch which he knows.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "57dcd8519382af59b5acefc5",
+          "text": "From this stop onwards, the various tram lines branch off.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "ad4a7bbaafa16bfb95036724",
+          "text": "Ziri lifted the heavy branch with ease.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "5f6121a0c65cb40baae894d4",
+          "text": "he had trouble deciding which branch of engineering to study",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "12b885c2488ac6896079b239",
+          "text": "It's the equivalent of sawing off the branch you're sitting on.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 11,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "24e7ce1718326ac0282a15f7ae33abb04a8cd789ce294d3e9140b3e6876a2ccc",
+          "otherSpelling": "arm",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "221823ee306a44add687e486451b07016ddf3c05f996241185184fb88d4b74fe",
+          "otherSpelling": "subdivision",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6406ce1f5643a827a037ea6d9b6f4987d01c08d239598874c04b3e68ef11d612",
+          "otherSpelling": "leg",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "715a712c4086ac913b07d0768dd0ad89c62d9f9da3ae817f39bdb7b388c2552b",
+          "otherSpelling": "ramification",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7e193cf56f2607e94599bf2e3a74af514d4d5acbf957555053ffc262dd3693eb",
+          "otherSpelling": "offset",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7b8114e36a16de6ead47b6547b886b9c8bcd289c118c60464cf01c6270662f48",
+          "otherSpelling": "offshoot",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 159,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::f165e9ed56c9c26837d148c6::4",
+      "pos": null,
+      "sourceDefinition": "A location of an organization with several locations.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "branch",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 10.66,
+          "confidence": "high"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "4377680017e303be30970665",
+          "text": "Next month, we'll be opening a new branch in Chicago.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "31a19f4668f02dd85bc71417",
+          "text": "Let each one practice the branch which he knows.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "57dcd8519382af59b5acefc5",
+          "text": "From this stop onwards, the various tram lines branch off.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "ad4a7bbaafa16bfb95036724",
+          "text": "Ziri lifted the heavy branch with ease.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "5f6121a0c65cb40baae894d4",
+          "text": "he had trouble deciding which branch of engineering to study",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "12b885c2488ac6896079b239",
+          "text": "It's the equivalent of sawing off the branch you're sitting on.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 11,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "24e7ce1718326ac0282a15f7ae33abb04a8cd789ce294d3e9140b3e6876a2ccc",
+          "otherSpelling": "arm",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "221823ee306a44add687e486451b07016ddf3c05f996241185184fb88d4b74fe",
+          "otherSpelling": "subdivision",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6406ce1f5643a827a037ea6d9b6f4987d01c08d239598874c04b3e68ef11d612",
+          "otherSpelling": "leg",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "715a712c4086ac913b07d0768dd0ad89c62d9f9da3ae817f39bdb7b388c2552b",
+          "otherSpelling": "ramification",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7e193cf56f2607e94599bf2e3a74af514d4d5acbf957555053ffc262dd3693eb",
+          "otherSpelling": "offset",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7b8114e36a16de6ead47b6547b886b9c8bcd289c118c60464cf01c6270662f48",
+          "otherSpelling": "offshoot",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 159,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::f165e9ed56c9c26837d148c6::5",
+      "pos": null,
+      "sourceDefinition": "A line of family descent, in distinction from some other line or lines from the same stock; any descendant in such a line.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "branch",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 10.66,
+          "confidence": "high"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "4377680017e303be30970665",
+          "text": "Next month, we'll be opening a new branch in Chicago.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "31a19f4668f02dd85bc71417",
+          "text": "Let each one practice the branch which he knows.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "57dcd8519382af59b5acefc5",
+          "text": "From this stop onwards, the various tram lines branch off.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "ad4a7bbaafa16bfb95036724",
+          "text": "Ziri lifted the heavy branch with ease.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "5f6121a0c65cb40baae894d4",
+          "text": "he had trouble deciding which branch of engineering to study",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "12b885c2488ac6896079b239",
+          "text": "It's the equivalent of sawing off the branch you're sitting on.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 11,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "24e7ce1718326ac0282a15f7ae33abb04a8cd789ce294d3e9140b3e6876a2ccc",
+          "otherSpelling": "arm",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "221823ee306a44add687e486451b07016ddf3c05f996241185184fb88d4b74fe",
+          "otherSpelling": "subdivision",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6406ce1f5643a827a037ea6d9b6f4987d01c08d239598874c04b3e68ef11d612",
+          "otherSpelling": "leg",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "715a712c4086ac913b07d0768dd0ad89c62d9f9da3ae817f39bdb7b388c2552b",
+          "otherSpelling": "ramification",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7e193cf56f2607e94599bf2e3a74af514d4d5acbf957555053ffc262dd3693eb",
+          "otherSpelling": "offset",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7b8114e36a16de6ead47b6547b886b9c8bcd289c118c60464cf01c6270662f48",
+          "otherSpelling": "offshoot",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 159,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::f165e9ed56c9c26837d148c6::6",
+      "pos": null,
+      "sourceDefinition": "A local congregation of the LDS Church that is not large enough to form a ward; see Wikipedia article on ward in LDS church.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "branch",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 10.66,
+          "confidence": "high"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "4377680017e303be30970665",
+          "text": "Next month, we'll be opening a new branch in Chicago.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "31a19f4668f02dd85bc71417",
+          "text": "Let each one practice the branch which he knows.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "57dcd8519382af59b5acefc5",
+          "text": "From this stop onwards, the various tram lines branch off.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "ad4a7bbaafa16bfb95036724",
+          "text": "Ziri lifted the heavy branch with ease.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "5f6121a0c65cb40baae894d4",
+          "text": "he had trouble deciding which branch of engineering to study",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "12b885c2488ac6896079b239",
+          "text": "It's the equivalent of sawing off the branch you're sitting on.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 11,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "24e7ce1718326ac0282a15f7ae33abb04a8cd789ce294d3e9140b3e6876a2ccc",
+          "otherSpelling": "arm",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "221823ee306a44add687e486451b07016ddf3c05f996241185184fb88d4b74fe",
+          "otherSpelling": "subdivision",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6406ce1f5643a827a037ea6d9b6f4987d01c08d239598874c04b3e68ef11d612",
+          "otherSpelling": "leg",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "715a712c4086ac913b07d0768dd0ad89c62d9f9da3ae817f39bdb7b388c2552b",
+          "otherSpelling": "ramification",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7e193cf56f2607e94599bf2e3a74af514d4d5acbf957555053ffc262dd3693eb",
+          "otherSpelling": "offset",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7b8114e36a16de6ead47b6547b886b9c8bcd289c118c60464cf01c6270662f48",
+          "otherSpelling": "offshoot",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 159,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::f165e9ed56c9c26837d148c6::7",
+      "pos": null,
+      "sourceDefinition": "An area in business or of knowledge, research.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "branch",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 10.66,
+          "confidence": "high"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "4377680017e303be30970665",
+          "text": "Next month, we'll be opening a new branch in Chicago.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "31a19f4668f02dd85bc71417",
+          "text": "Let each one practice the branch which he knows.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "57dcd8519382af59b5acefc5",
+          "text": "From this stop onwards, the various tram lines branch off.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "ad4a7bbaafa16bfb95036724",
+          "text": "Ziri lifted the heavy branch with ease.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "5f6121a0c65cb40baae894d4",
+          "text": "he had trouble deciding which branch of engineering to study",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "12b885c2488ac6896079b239",
+          "text": "It's the equivalent of sawing off the branch you're sitting on.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 11,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "24e7ce1718326ac0282a15f7ae33abb04a8cd789ce294d3e9140b3e6876a2ccc",
+          "otherSpelling": "arm",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "221823ee306a44add687e486451b07016ddf3c05f996241185184fb88d4b74fe",
+          "otherSpelling": "subdivision",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6406ce1f5643a827a037ea6d9b6f4987d01c08d239598874c04b3e68ef11d612",
+          "otherSpelling": "leg",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "715a712c4086ac913b07d0768dd0ad89c62d9f9da3ae817f39bdb7b388c2552b",
+          "otherSpelling": "ramification",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7e193cf56f2607e94599bf2e3a74af514d4d5acbf957555053ffc262dd3693eb",
+          "otherSpelling": "offset",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7b8114e36a16de6ead47b6547b886b9c8bcd289c118c60464cf01c6270662f48",
+          "otherSpelling": "offshoot",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 159,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::f165e9ed56c9c26837d148c6::8",
+      "pos": null,
+      "sourceDefinition": "A certificate given by Trinity House to a pilot qualified to take navigational control of a ship in British waters.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "branch",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 10.66,
+          "confidence": "high"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "4377680017e303be30970665",
+          "text": "Next month, we'll be opening a new branch in Chicago.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "31a19f4668f02dd85bc71417",
+          "text": "Let each one practice the branch which he knows.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "57dcd8519382af59b5acefc5",
+          "text": "From this stop onwards, the various tram lines branch off.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "ad4a7bbaafa16bfb95036724",
+          "text": "Ziri lifted the heavy branch with ease.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "5f6121a0c65cb40baae894d4",
+          "text": "he had trouble deciding which branch of engineering to study",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "12b885c2488ac6896079b239",
+          "text": "It's the equivalent of sawing off the branch you're sitting on.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 11,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "24e7ce1718326ac0282a15f7ae33abb04a8cd789ce294d3e9140b3e6876a2ccc",
+          "otherSpelling": "arm",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "221823ee306a44add687e486451b07016ddf3c05f996241185184fb88d4b74fe",
+          "otherSpelling": "subdivision",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6406ce1f5643a827a037ea6d9b6f4987d01c08d239598874c04b3e68ef11d612",
+          "otherSpelling": "leg",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "715a712c4086ac913b07d0768dd0ad89c62d9f9da3ae817f39bdb7b388c2552b",
+          "otherSpelling": "ramification",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7e193cf56f2607e94599bf2e3a74af514d4d5acbf957555053ffc262dd3693eb",
+          "otherSpelling": "offset",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7b8114e36a16de6ead47b6547b886b9c8bcd289c118c60464cf01c6270662f48",
+          "otherSpelling": "offshoot",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 159,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::f165e9ed56c9c26837d148c6::9",
+      "pos": null,
+      "sourceDefinition": "A sequence of code that is conditionally executed.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "branch",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 10.66,
+          "confidence": "high"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "4377680017e303be30970665",
+          "text": "Next month, we'll be opening a new branch in Chicago.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "31a19f4668f02dd85bc71417",
+          "text": "Let each one practice the branch which he knows.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "57dcd8519382af59b5acefc5",
+          "text": "From this stop onwards, the various tram lines branch off.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "ad4a7bbaafa16bfb95036724",
+          "text": "Ziri lifted the heavy branch with ease.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "5f6121a0c65cb40baae894d4",
+          "text": "he had trouble deciding which branch of engineering to study",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "12b885c2488ac6896079b239",
+          "text": "It's the equivalent of sawing off the branch you're sitting on.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 11,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "24e7ce1718326ac0282a15f7ae33abb04a8cd789ce294d3e9140b3e6876a2ccc",
+          "otherSpelling": "arm",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "221823ee306a44add687e486451b07016ddf3c05f996241185184fb88d4b74fe",
+          "otherSpelling": "subdivision",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6406ce1f5643a827a037ea6d9b6f4987d01c08d239598874c04b3e68ef11d612",
+          "otherSpelling": "leg",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "715a712c4086ac913b07d0768dd0ad89c62d9f9da3ae817f39bdb7b388c2552b",
+          "otherSpelling": "ramification",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7e193cf56f2607e94599bf2e3a74af514d4d5acbf957555053ffc262dd3693eb",
+          "otherSpelling": "offset",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7b8114e36a16de6ead47b6547b886b9c8bcd289c118c60464cf01c6270662f48",
+          "otherSpelling": "offshoot",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 159,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::f165e9ed56c9c26837d148c6::10",
+      "pos": null,
+      "sourceDefinition": "A group of related files in a source control system, including for example source code, build scripts, and media such as images.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "branch",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 10.66,
+          "confidence": "high"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "4377680017e303be30970665",
+          "text": "Next month, we'll be opening a new branch in Chicago.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "31a19f4668f02dd85bc71417",
+          "text": "Let each one practice the branch which he knows.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "57dcd8519382af59b5acefc5",
+          "text": "From this stop onwards, the various tram lines branch off.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "ad4a7bbaafa16bfb95036724",
+          "text": "Ziri lifted the heavy branch with ease.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "5f6121a0c65cb40baae894d4",
+          "text": "he had trouble deciding which branch of engineering to study",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "12b885c2488ac6896079b239",
+          "text": "It's the equivalent of sawing off the branch you're sitting on.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 11,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "24e7ce1718326ac0282a15f7ae33abb04a8cd789ce294d3e9140b3e6876a2ccc",
+          "otherSpelling": "arm",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "221823ee306a44add687e486451b07016ddf3c05f996241185184fb88d4b74fe",
+          "otherSpelling": "subdivision",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6406ce1f5643a827a037ea6d9b6f4987d01c08d239598874c04b3e68ef11d612",
+          "otherSpelling": "leg",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "715a712c4086ac913b07d0768dd0ad89c62d9f9da3ae817f39bdb7b388c2552b",
+          "otherSpelling": "ramification",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7e193cf56f2607e94599bf2e3a74af514d4d5acbf957555053ffc262dd3693eb",
+          "otherSpelling": "offset",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7b8114e36a16de6ead47b6547b886b9c8bcd289c118c60464cf01c6270662f48",
+          "otherSpelling": "offshoot",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 159,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::f165e9ed56c9c26837d148c6::11",
+      "pos": null,
+      "sourceDefinition": "A branch line.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "branch",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 10.66,
+          "confidence": "high"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "4377680017e303be30970665",
+          "text": "Next month, we'll be opening a new branch in Chicago.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "31a19f4668f02dd85bc71417",
+          "text": "Let each one practice the branch which he knows.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "57dcd8519382af59b5acefc5",
+          "text": "From this stop onwards, the various tram lines branch off.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "ad4a7bbaafa16bfb95036724",
+          "text": "Ziri lifted the heavy branch with ease.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "5f6121a0c65cb40baae894d4",
+          "text": "he had trouble deciding which branch of engineering to study",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "12b885c2488ac6896079b239",
+          "text": "It's the equivalent of sawing off the branch you're sitting on.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 11,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "24e7ce1718326ac0282a15f7ae33abb04a8cd789ce294d3e9140b3e6876a2ccc",
+          "otherSpelling": "arm",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "221823ee306a44add687e486451b07016ddf3c05f996241185184fb88d4b74fe",
+          "otherSpelling": "subdivision",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6406ce1f5643a827a037ea6d9b6f4987d01c08d239598874c04b3e68ef11d612",
+          "otherSpelling": "leg",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "715a712c4086ac913b07d0768dd0ad89c62d9f9da3ae817f39bdb7b388c2552b",
+          "otherSpelling": "ramification",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7e193cf56f2607e94599bf2e3a74af514d4d5acbf957555053ffc262dd3693eb",
+          "otherSpelling": "offset",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7b8114e36a16de6ead47b6547b886b9c8bcd289c118c60464cf01c6270662f48",
+          "otherSpelling": "offshoot",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 159,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::f165e9ed56c9c26837d148c6::12",
+      "pos": null,
+      "sourceDefinition": "A path of vertices of degree 2, ending at vertices whose degree is not 2.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "branch",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 10.66,
+          "confidence": "high"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "4377680017e303be30970665",
+          "text": "Next month, we'll be opening a new branch in Chicago.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "31a19f4668f02dd85bc71417",
+          "text": "Let each one practice the branch which he knows.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "57dcd8519382af59b5acefc5",
+          "text": "From this stop onwards, the various tram lines branch off.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "ad4a7bbaafa16bfb95036724",
+          "text": "Ziri lifted the heavy branch with ease.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "5f6121a0c65cb40baae894d4",
+          "text": "he had trouble deciding which branch of engineering to study",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "12b885c2488ac6896079b239",
+          "text": "It's the equivalent of sawing off the branch you're sitting on.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 11,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "24e7ce1718326ac0282a15f7ae33abb04a8cd789ce294d3e9140b3e6876a2ccc",
+          "otherSpelling": "arm",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "221823ee306a44add687e486451b07016ddf3c05f996241185184fb88d4b74fe",
+          "otherSpelling": "subdivision",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6406ce1f5643a827a037ea6d9b6f4987d01c08d239598874c04b3e68ef11d612",
+          "otherSpelling": "leg",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "715a712c4086ac913b07d0768dd0ad89c62d9f9da3ae817f39bdb7b388c2552b",
+          "otherSpelling": "ramification",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7e193cf56f2607e94599bf2e3a74af514d4d5acbf957555053ffc262dd3693eb",
+          "otherSpelling": "offset",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7b8114e36a16de6ead47b6547b886b9c8bcd289c118c60464cf01c6270662f48",
+          "otherSpelling": "offshoot",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 159,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::21bd8c865d88e7afb30ee552::0",
+      "pos": null,
+      "sourceDefinition": "To arise from the trunk or a larger branch of a tree.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "branch",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 10.66,
+          "confidence": "high"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "4377680017e303be30970665",
+          "text": "Next month, we'll be opening a new branch in Chicago.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "31a19f4668f02dd85bc71417",
+          "text": "Let each one practice the branch which he knows.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "57dcd8519382af59b5acefc5",
+          "text": "From this stop onwards, the various tram lines branch off.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "ad4a7bbaafa16bfb95036724",
+          "text": "Ziri lifted the heavy branch with ease.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "5f6121a0c65cb40baae894d4",
+          "text": "he had trouble deciding which branch of engineering to study",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "12b885c2488ac6896079b239",
+          "text": "It's the equivalent of sawing off the branch you're sitting on.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 11,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "24e7ce1718326ac0282a15f7ae33abb04a8cd789ce294d3e9140b3e6876a2ccc",
+          "otherSpelling": "arm",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "221823ee306a44add687e486451b07016ddf3c05f996241185184fb88d4b74fe",
+          "otherSpelling": "subdivision",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6406ce1f5643a827a037ea6d9b6f4987d01c08d239598874c04b3e68ef11d612",
+          "otherSpelling": "leg",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "715a712c4086ac913b07d0768dd0ad89c62d9f9da3ae817f39bdb7b388c2552b",
+          "otherSpelling": "ramification",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7e193cf56f2607e94599bf2e3a74af514d4d5acbf957555053ffc262dd3693eb",
+          "otherSpelling": "offset",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7b8114e36a16de6ead47b6547b886b9c8bcd289c118c60464cf01c6270662f48",
+          "otherSpelling": "offshoot",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 159,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::21bd8c865d88e7afb30ee552::1",
+      "pos": null,
+      "sourceDefinition": "To produce branches.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "branch",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 10.66,
+          "confidence": "high"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "4377680017e303be30970665",
+          "text": "Next month, we'll be opening a new branch in Chicago.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "31a19f4668f02dd85bc71417",
+          "text": "Let each one practice the branch which he knows.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "57dcd8519382af59b5acefc5",
+          "text": "From this stop onwards, the various tram lines branch off.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "ad4a7bbaafa16bfb95036724",
+          "text": "Ziri lifted the heavy branch with ease.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "5f6121a0c65cb40baae894d4",
+          "text": "he had trouble deciding which branch of engineering to study",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "12b885c2488ac6896079b239",
+          "text": "It's the equivalent of sawing off the branch you're sitting on.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 11,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "24e7ce1718326ac0282a15f7ae33abb04a8cd789ce294d3e9140b3e6876a2ccc",
+          "otherSpelling": "arm",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "221823ee306a44add687e486451b07016ddf3c05f996241185184fb88d4b74fe",
+          "otherSpelling": "subdivision",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6406ce1f5643a827a037ea6d9b6f4987d01c08d239598874c04b3e68ef11d612",
+          "otherSpelling": "leg",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "715a712c4086ac913b07d0768dd0ad89c62d9f9da3ae817f39bdb7b388c2552b",
+          "otherSpelling": "ramification",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7e193cf56f2607e94599bf2e3a74af514d4d5acbf957555053ffc262dd3693eb",
+          "otherSpelling": "offset",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7b8114e36a16de6ead47b6547b886b9c8bcd289c118c60464cf01c6270662f48",
+          "otherSpelling": "offshoot",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 159,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::21bd8c865d88e7afb30ee552::2",
+      "pos": null,
+      "sourceDefinition": "To (cause to) divide into separate parts or subdivisions.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "branch",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 10.66,
+          "confidence": "high"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "4377680017e303be30970665",
+          "text": "Next month, we'll be opening a new branch in Chicago.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "31a19f4668f02dd85bc71417",
+          "text": "Let each one practice the branch which he knows.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "57dcd8519382af59b5acefc5",
+          "text": "From this stop onwards, the various tram lines branch off.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "ad4a7bbaafa16bfb95036724",
+          "text": "Ziri lifted the heavy branch with ease.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "5f6121a0c65cb40baae894d4",
+          "text": "he had trouble deciding which branch of engineering to study",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "12b885c2488ac6896079b239",
+          "text": "It's the equivalent of sawing off the branch you're sitting on.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 11,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "24e7ce1718326ac0282a15f7ae33abb04a8cd789ce294d3e9140b3e6876a2ccc",
+          "otherSpelling": "arm",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "221823ee306a44add687e486451b07016ddf3c05f996241185184fb88d4b74fe",
+          "otherSpelling": "subdivision",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6406ce1f5643a827a037ea6d9b6f4987d01c08d239598874c04b3e68ef11d612",
+          "otherSpelling": "leg",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "715a712c4086ac913b07d0768dd0ad89c62d9f9da3ae817f39bdb7b388c2552b",
+          "otherSpelling": "ramification",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7e193cf56f2607e94599bf2e3a74af514d4d5acbf957555053ffc262dd3693eb",
+          "otherSpelling": "offset",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7b8114e36a16de6ead47b6547b886b9c8bcd289c118c60464cf01c6270662f48",
+          "otherSpelling": "offshoot",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 159,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::21bd8c865d88e7afb30ee552::3",
+      "pos": null,
+      "sourceDefinition": "To jump to a different location in a program, especially as the result of a conditional statement.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "branch",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 10.66,
+          "confidence": "high"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "4377680017e303be30970665",
+          "text": "Next month, we'll be opening a new branch in Chicago.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "31a19f4668f02dd85bc71417",
+          "text": "Let each one practice the branch which he knows.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "57dcd8519382af59b5acefc5",
+          "text": "From this stop onwards, the various tram lines branch off.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "ad4a7bbaafa16bfb95036724",
+          "text": "Ziri lifted the heavy branch with ease.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "5f6121a0c65cb40baae894d4",
+          "text": "he had trouble deciding which branch of engineering to study",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "12b885c2488ac6896079b239",
+          "text": "It's the equivalent of sawing off the branch you're sitting on.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 11,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "24e7ce1718326ac0282a15f7ae33abb04a8cd789ce294d3e9140b3e6876a2ccc",
+          "otherSpelling": "arm",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "221823ee306a44add687e486451b07016ddf3c05f996241185184fb88d4b74fe",
+          "otherSpelling": "subdivision",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6406ce1f5643a827a037ea6d9b6f4987d01c08d239598874c04b3e68ef11d612",
+          "otherSpelling": "leg",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "715a712c4086ac913b07d0768dd0ad89c62d9f9da3ae817f39bdb7b388c2552b",
+          "otherSpelling": "ramification",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7e193cf56f2607e94599bf2e3a74af514d4d5acbf957555053ffc262dd3693eb",
+          "otherSpelling": "offset",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7b8114e36a16de6ead47b6547b886b9c8bcd289c118c60464cf01c6270662f48",
+          "otherSpelling": "offshoot",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 159,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::21bd8c865d88e7afb30ee552::4",
+      "pos": null,
+      "sourceDefinition": "To strip of branches.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "branch",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 10.66,
+          "confidence": "high"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "4377680017e303be30970665",
+          "text": "Next month, we'll be opening a new branch in Chicago.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "31a19f4668f02dd85bc71417",
+          "text": "Let each one practice the branch which he knows.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "57dcd8519382af59b5acefc5",
+          "text": "From this stop onwards, the various tram lines branch off.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "ad4a7bbaafa16bfb95036724",
+          "text": "Ziri lifted the heavy branch with ease.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "5f6121a0c65cb40baae894d4",
+          "text": "he had trouble deciding which branch of engineering to study",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "12b885c2488ac6896079b239",
+          "text": "It's the equivalent of sawing off the branch you're sitting on.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 11,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "24e7ce1718326ac0282a15f7ae33abb04a8cd789ce294d3e9140b3e6876a2ccc",
+          "otherSpelling": "arm",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "221823ee306a44add687e486451b07016ddf3c05f996241185184fb88d4b74fe",
+          "otherSpelling": "subdivision",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6406ce1f5643a827a037ea6d9b6f4987d01c08d239598874c04b3e68ef11d612",
+          "otherSpelling": "leg",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "715a712c4086ac913b07d0768dd0ad89c62d9f9da3ae817f39bdb7b388c2552b",
+          "otherSpelling": "ramification",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7e193cf56f2607e94599bf2e3a74af514d4d5acbf957555053ffc262dd3693eb",
+          "otherSpelling": "offset",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7b8114e36a16de6ead47b6547b886b9c8bcd289c118c60464cf01c6270662f48",
+          "otherSpelling": "offshoot",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 159,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::21bd8c865d88e7afb30ee552::5",
+      "pos": null,
+      "sourceDefinition": "To discipline (a union member) at a branch meeting.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "branch",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 10.66,
+          "confidence": "high"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "4377680017e303be30970665",
+          "text": "Next month, we'll be opening a new branch in Chicago.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "31a19f4668f02dd85bc71417",
+          "text": "Let each one practice the branch which he knows.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "57dcd8519382af59b5acefc5",
+          "text": "From this stop onwards, the various tram lines branch off.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "ad4a7bbaafa16bfb95036724",
+          "text": "Ziri lifted the heavy branch with ease.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "5f6121a0c65cb40baae894d4",
+          "text": "he had trouble deciding which branch of engineering to study",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "12b885c2488ac6896079b239",
+          "text": "It's the equivalent of sawing off the branch you're sitting on.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 11,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "24e7ce1718326ac0282a15f7ae33abb04a8cd789ce294d3e9140b3e6876a2ccc",
+          "otherSpelling": "arm",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "221823ee306a44add687e486451b07016ddf3c05f996241185184fb88d4b74fe",
+          "otherSpelling": "subdivision",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6406ce1f5643a827a037ea6d9b6f4987d01c08d239598874c04b3e68ef11d612",
+          "otherSpelling": "leg",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "715a712c4086ac913b07d0768dd0ad89c62d9f9da3ae817f39bdb7b388c2552b",
+          "otherSpelling": "ramification",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7e193cf56f2607e94599bf2e3a74af514d4d5acbf957555053ffc262dd3693eb",
+          "otherSpelling": "offset",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7b8114e36a16de6ead47b6547b886b9c8bcd289c118c60464cf01c6270662f48",
+          "otherSpelling": "offshoot",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 159,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    }
+  ]
+}

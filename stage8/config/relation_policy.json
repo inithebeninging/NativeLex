@@ -1,0 +1,64 @@
+{
+  "_note": "Stage8 의미 관계/임베딩 정책. 모든 임계값은 여기서만 관리.",
+
+  "embedding_model": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "reused_from": "stage7 (동일 모델, Apache-2.0, 87MB, CPU전용) - 신규 다운로드 없음",
+    "embedding_dim": 384,
+    "cache_table": "embedding_cache_v2",
+    "full_corpus_embedding_forbidden": true
+  },
+
+  "embedding_types": {
+    "sense_embedding": "WordNet/Kaikki 정의문 + 동의어/예문(사전 자체 예문) 텍스트 기반, sense_id 단위로 별도 벡터",
+    "context_embedding": "Stage7에서 실제 코퍼스 문장에 등장한 target word 주변 문맥 기반, (headword_id, sentence_id, token_index) 단위",
+    "aggregate_embedding": "표제어+품사 수준 - 해당 표제어의 모든 sense_embedding의 가중평균(가중치=빈도 아님, 단순 평균). 다의어 전체를 대표하는 것이 아니라 'POS 단위 평균적 위치'만 나타냄 - 개별 sense 벡터를 대체하지 않음"
+  },
+
+  "relation_types": ["synonym", "near_synonym", "antonym", "hypernym", "hyponym",
+                       "semantically_related", "derivationally_related", "contextually_similar",
+                       "grammatical_contrast", "collocation_contrast"],
+
+  "wordnet_relation_type_mapping": {
+    "similar": "near_synonym",
+    "hypernym": "hypernym",
+    "hyponym": "hyponym",
+    "also": "derivationally_related",
+    "is_entailed_by": "semantically_related",
+    "entails": "semantically_related",
+    "is_caused_by": "semantically_related",
+    "causes": "semantically_related",
+    "mero_part": "semantically_related",
+    "holo_part": "semantically_related",
+    "mero_member": "semantically_related",
+    "holo_member": "semantically_related",
+    "mero_substance": "semantically_related",
+    "holo_substance": "semantically_related",
+    "attribute": "semantically_related"
+  },
+
+  "embedding_estimated_relation": {
+    "cosine_threshold_contextually_similar": 0.55,
+    "cosine_threshold_near_synonym_candidate": 0.75,
+    "never_auto_promote_to_synonym": true,
+    "note": "임베딩 유사도는 confidence='embedding_estimated'로만 저장 -- WordNet 직접관계와 같은 confidence로 취급하지 않는다. 유사도가 높다고 자동으로 synonym/동일의미로 판정하지 않는다."
+  },
+
+  "wordnet_kaikki_merge_policy": {
+    "auto_merge_forbidden": true,
+    "note": "Stage5B의 merge_candidate_pairs(정의 텍스트 근접 일치 시에만 '가능성'으로 플래그, confirmed=0 고정)와 동일 원칙 유지 - Stage8에서도 WordNet/Kaikki 의미를 자동 병합하지 않는다"
+  },
+
+  "search_scope_expansion": {
+    "beyond_beta600": true,
+    "method": "Pilot50/Beta600 각 sense의 WordNet 직접관계(hypernym/hyponym/similar/antonym) target_synset을 추적해 Core Pool 전체 중 해당 synset을 가진 표제어까지 후보로 포함",
+    "max_hops": 1,
+    "note": "Beta600 내부로만 유의어 검색을 제한하지 않는다는 요구사항 반영. 다만 비용 통제를 위해 1-hop만 확장"
+  },
+
+  "pilot_beta_scope": {
+    "phase_a": "pilot_50 (기존 50단어 고정)",
+    "phase_b": "stage7b beta600_v2 diversity_aware 600단어 (보정판, 미확정)",
+    "phase_c": "core pool 확장 가능 스크립트만 준비, 실행은 안함"
+  }
+}

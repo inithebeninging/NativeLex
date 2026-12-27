@@ -1,0 +1,157 @@
+{
+  "poolSize": 994,
+  "poolByLevelAndCategory": {
+    "B2": {
+      "vocabulary": 30,
+      "nuance": 333,
+      "collocation": 47
+    },
+    "C1": {
+      "vocabulary": 18,
+      "nuance": 367,
+      "collocation": 25
+    },
+    "C2": {
+      "vocabulary": 8,
+      "nuance": 160,
+      "collocation": 6
+    }
+  },
+  "scenarios": [
+    {
+      "scenario": "B2 early",
+      "part1": [
+        "B2/B2_1 vocabulary bare [word_to_definition]",
+        "B2/B2_3 nuance spark [synonym_meaning_discrimination]",
+        "B2/B2_2 collocation reluctant [collocation_discrimination]",
+        "B2/B2_2 vocabulary intimate [word_to_definition]",
+        "C1/C1_3 vocabulary incidence [word_to_definition]",
+        "C1/C1_2 nuance conspiracy [synonym_meaning_discrimination]",
+        "C1/C1_1 collocation yield [collocation_discrimination]",
+        "C1/C1_1 vocabulary mess [word_to_definition]",
+        "C2/C2_3 vocabulary equity [word_to_definition]",
+        "C2/C2_2 nuance skeptical [synonym_meaning_discrimination]",
+        "C2/C2_1 collocation drift [collocation_discrimination]",
+        "C2/C2_2 vocabulary loath [word_to_definition]"
+      ],
+      "part1CorrectByLevel": {
+        "B2": 2,
+        "C1": 1,
+        "C2": 0
+      },
+      "part1Level": "B2",
+      "part2": [
+        "B2/B2_2 vocabulary neat [word_to_definition]",
+        "B2/B2_1 nuance cease [synonym_meaning_discrimination]",
+        "B2/B2_3 collocation species [collocation_discrimination]",
+        "B2/B2_3 vocabulary crystal [word_to_definition]",
+        "B2/B2_1 nuance found [synonym_meaning_discrimination]",
+        "B2/B2_2 collocation site [collocation_choice]"
+      ],
+      "part2Correct": 1,
+      "band": "early",
+      "startTier": "B2_1",
+      "skippedSenses": 0,
+      "keptSenses": 864,
+      "part2RepeatsPart1Word": false,
+      "firstChapterIndex": 0,
+      "firstWords": [
+        "found (B2_1)",
+        "building (B2_1)",
+        "rider (B2_1)",
+        "strike (B2_1)"
+      ],
+      "senseLevelSkipExample": null
+    },
+    {
+      "scenario": "C1 middle",
+      "part1": [
+        "B2/B2_3 vocabulary evolution [word_to_definition]",
+        "B2/B2_2 nuance grain [synonym_meaning_discrimination]",
+        "B2/B2_1 collocation mercy [collocation_choice]",
+        "B2/B2_1 vocabulary refuse [word_to_definition]",
+        "C1/C1_1 vocabulary inappropriate [word_to_definition]",
+        "C1/C1_2 nuance counterpart [synonym_meaning_discrimination]",
+        "C1/C1_3 collocation calcium [collocation_discrimination]",
+        "C1/C1_1 vocabulary trunk [word_to_definition]",
+        "C2/C2_1 vocabulary horizontal [word_to_definition]",
+        "C2/C2_2 nuance cue [synonym_meaning_discrimination]",
+        "C2/C2_2 collocation dilute [collocation_discrimination]",
+        "C2/C2_3 vocabulary equity [word_to_definition]"
+      ],
+      "part1CorrectByLevel": {
+        "B2": 4,
+        "C1": 3,
+        "C2": 1
+      },
+      "part1Level": "C1",
+      "part2": [
+        "C1/C1_1 vocabulary mess [word_to_definition]",
+        "C1/C1_2 nuance configuration [synonym_meaning_discrimination]",
+        "C1/C1_3 collocation resistant [collocation_discrimination]",
+        "C1/C1_2 vocabulary participation [word_to_definition]",
+        "C1/C1_3 nuance nitrogen [synonym_meaning_discrimination]",
+        "C1/C1_1 collocation lump [collocation_discrimination]"
+      ],
+      "part2Correct": 4,
+      "band": "middle",
+      "startTier": "C1_2",
+      "skippedSenses": 457,
+      "keptSenses": 407,
+      "part2RepeatsPart1Word": false,
+      "firstChapterIndex": 20,
+      "firstWords": [
+        "plausible (C1_2)",
+        "trust (C1_2)",
+        "ensure (C1_2)",
+        "tender (C1_2)"
+      ],
+      "senseLevelSkipExample": "bat: C1_3 kept, B2_3 skipped"
+    },
+    {
+      "scenario": "C2 late",
+      "part1": [
+        "B2/B2_3 vocabulary evolution [word_to_definition]",
+        "B2/B2_1 nuance dumb [synonym_meaning_discrimination]",
+        "B2/B2_2 collocation cough [collocation_discrimination]",
+        "B2/B2_1 vocabulary spite [word_to_definition]",
+        "C1/C1_2 vocabulary temporal [word_to_definition]",
+        "C1/C1_3 nuance tap [synonym_meaning_discrimination]",
+        "C1/C1_1 collocation yield [collocation_discrimination]",
+        "C1/C1_2 vocabulary pound [word_to_definition]",
+        "C2/C2_1 vocabulary bias [word_to_definition]",
+        "C2/C2_3 nuance nostalgia [synonym_meaning_discrimination]",
+        "C2/C2_2 collocation averse [collocation_discrimination]",
+        "C2/C2_2 vocabulary loath [word_to_definition]"
+      ],
+      "part1CorrectByLevel": {
+        "B2": 4,
+        "C1": 4,
+        "C2": 4
+      },
+      "part1Level": "C2",
+      "part2": [
+        "C2/C2_2 vocabulary ambiguous [word_to_definition]",
+        "C2/C2_1 nuance allege [synonym_meaning_discrimination]",
+        "C2/C2_2 collocation skeptical [collocation_discrimination]",
+        "C2/C2_3 vocabulary equity [word_to_definition]",
+        "C2/C2_3 nuance versatile [synonym_meaning_discrimination]",
+        "C2/C2_1 collocation echo [collocation_discrimination]"
+      ],
+      "part2Correct": 6,
+      "band": "late",
+      "startTier": "C2_3",
+      "skippedSenses": 811,
+      "keptSenses": 53,
+      "part2RepeatsPart1Word": false,
+      "firstChapterIndex": 36,
+      "firstWords": [
+        "connotation (C2_3)",
+        "artwork (C2_3)",
+        "unidentified (C2_3)",
+        "marrow (C2_3)"
+      ],
+      "senseLevelSkipExample": "stance: C1_3 skipped, C2_3 kept"
+    }
+  ]
+}

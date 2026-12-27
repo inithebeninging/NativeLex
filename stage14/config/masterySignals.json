@@ -1,0 +1,31 @@
+{
+  "_note": "Stage14 mastery-graduation signal classification. Keyed entirely by questionType strings, not by any specific word or pool -- valid for Pilot50, Beta600, or any future word pool without modification (no Pilot-only hardcoding). Stage11's own exposures_max_hint (17) remains the soft exposure-count ceiling (see stage11/config/learningPolicy.json); this file defines the STRICTER evidence bar a word-SENSE must clear to graduate (be confirmed) at all, early or otherwise. delayed_recall_checkpoint_days lists D+3 and D+7 as the two accepted recall checkpoints (the smaller already implies 'or later'; both are listed explicitly so a future tuning pass can split them into independent bars without a schema change). simple_types are excluded from every signal (word_to_definition/word_to_korean_gloss/listening_word_choice -- basic recognition only, never evidence of real mastery). Graduation needs exactly three signals: one direct-retrieval success, required_deepening_type_count distinct deepening types, and a delayed recall at D+3 or later (the consecutive-correct streak was removed as a condition on 2026-12-22; it is still tracked as a statistic).",
+  "deepening_types": [
+    "context_blank",
+    "context_meaning_choice",
+    "synonym_meaning_discrimination",
+    "register_choice_discrimination",
+    "impression_choice_discrimination",
+    "preposition_blank",
+    "error_fix_choice"
+  ],
+  "direct_retrieval_types": [
+    "definition_to_word",
+    "inflection_blank",
+    "chunk_blank",
+    "collocation_choice",
+    "collocation_recall",
+    "sentence_reassembly",
+    "conditional_production"
+  ],
+  "simple_types": [
+    "word_to_definition",
+    "word_to_korean_gloss",
+    "listening_word_choice"
+  ],
+  "delayed_recall_checkpoint_days": [
+    3,
+    7
+  ],
+  "required_deepening_type_count": 2
+}

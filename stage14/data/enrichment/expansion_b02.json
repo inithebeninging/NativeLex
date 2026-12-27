@@ -1,0 +1,2669 @@
+{
+  "schemaVersion": "stage14-enrichment-v1",
+  "batchLabel": "expansion_b02",
+  "words": [
+    {
+      "headwordId": "e5734b400caf68c238296215998401fee227f56d29f0a5403c921434bd2c1a09",
+      "spelling": "induce",
+      "totalSensesInSource": 12,
+      "coreSenses": [
+        {
+          "senseId": "wn::e5734b400caf68c238296215998401fee227f56d29f0a5403c921434bd2c1a09::oewn-induce__2.36.00..",
+          "pos": "verb",
+          "sourceDefinition": "cause to arise",
+          "coreGlossShort": "to cause a physical state or reaction",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Medical and scientific.",
+          "nuance": "induce sleep/vomiting/labour: a substance or treatment makes it happen.",
+          "naturalCollocations": [
+            {
+              "phrase": "induce vomiting",
+              "source": "corpus"
+            },
+            {
+              "phrase": "induce sleep",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "You need to induce vomiting.",
+              "note": "Shows this sense in use: make someone vomit.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom is involved in a top-secret project which weaponizes high-frequency sounds to induce amnesia.",
+              "note": "Shows this sense in use: cause memory loss.",
+              "source": "corpus"
+            },
+            {
+              "text": "Indica strains are more likely to induce sleep and relieve pain, while sativa primarily affects your thinking.",
+              "note": "Shows this sense in use: cause sleep.",
+              "source": "corpus"
+            },
+            {
+              "text": "They induce uncertainty in muscle power, confusion in mind power, and imbecility in soul power.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "the besiegers used starvation to induce surrender",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "No coaxing could induce them to advance, and the application of the whip only seemed to exasperate their obstinacy.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "prevent",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe what a treatment does to a process.",
+              "distinction": "To induce something is to make it start; to prevent it is to stop it happening.",
+              "exampleContrast": {
+                "target": "The drug can induce sleep.",
+                "other": "The drug can prevent infection."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A baby that is late needs labour to start, so only 'induce' fits."
+              },
+              "blankFillTest": {
+                "sentence": "The doctor gave her a drug to ____ labour because the baby was two weeks late.",
+                "correctSpelling": "induce"
+              },
+              "additionalDistractors": [
+                "delay",
+                "reduce"
+              ]
+            },
+            {
+              "otherSpelling": "cause",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean make something happen.",
+              "distinction": "Induce is formal and used in medicine and science; cause is the general word.",
+              "exampleContrast": {
+                "target": "This medicine may induce drowsiness.",
+                "other": "The storm caused a power cut."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "A medical leaflet uses the formal medical verb."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A medical leaflet explains that a medicine can bring on sleep.",
+                "correctSpelling": "induce",
+                "whyCorrect": "'Induce' is the formal medical word; 'cause' is general."
+              },
+              "additionalDistractors": [
+                "avoid"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 12.95,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::e5734b400caf68c238296215998401fee227f56d29f0a5403c921434bd2c1a09::oewn-induce__2.36.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 6.475
+          },
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::e5734b400caf68c238296215998401fee227f56d29f0a5403c921434bd2c1a09::oewn-induce__2.32.00..",
+          "pos": "verb",
+          "sourceDefinition": "cause to do; cause to act in a specified manner",
+          "coreGlossShort": "to persuade or influence someone to do something",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Formal and literary.",
+          "nuance": "induce someone to do something (with 'to' + verb).",
+          "naturalCollocations": [
+            {
+              "phrase": "induce them to",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "No coaxing could induce them to advance, and the application of the whip only seemed to exasperate their obstinacy.",
+              "note": "nothing could persuade them",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "make",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean get someone to do something.",
+              "distinction": "Induce takes 'to' + verb (induce him to leave); make takes the bare verb (make him leave).",
+              "exampleContrast": {
+                "target": "Nothing could induce her to sell.",
+                "other": "They made her sell."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "Before 'to change' only a verb that takes 'to' fits; 'make him to change' is ungrammatical."
+              },
+              "blankFillTest": {
+                "sentence": "Nothing could ____ him to change his mind about the trip.",
+                "correctSpelling": "induce"
+              },
+              "additionalDistractors": [
+                "let",
+                "have"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 12.95,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::e5734b400caf68c238296215998401fee227f56d29f0a5403c921434bd2c1a09::oewn-induce__2.36.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 6.475
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: 'cause something (a state, a reaction) to happen' and 'persuade someone to do something'. The logic (induction) and electrical senses are technical.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b02"
+    },
+    {
+      "headwordId": "f7feb3358fc0c32ea4a9028a6f7c929313211202ee333b25aca4a3510683b93d",
+      "spelling": "privilege",
+      "totalSensesInSource": 15,
+      "coreSenses": [
+        {
+          "senseId": "wn::f7feb3358fc0c32ea4a9028a6f7c929313211202ee333b25aca4a3510683b93d::oewn-privilege__1.07.02..",
+          "pos": "noun",
+          "sourceDefinition": "a special advantage or immunity or benefit not enjoyed by all",
+          "coreGlossShort": "a special right or advantage that only some people have; an honour",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Positive for the holder; can be critical (unfair advantage).",
+          "tone": "Formal; also polite speech (It's a privilege to...).",
+          "nuance": "the privilege of + -ing/noun; It's a (great) privilege to... A right belongs to everyone; a privilege to some.",
+          "naturalCollocations": [
+            {
+              "phrase": "privilege of",
+              "source": "corpus"
+            },
+            {
+              "phrase": "great privilege",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "We give foreign tourists the privilege of tax exemption.",
+              "note": "a special advantage for tourists",
+              "source": "corpus"
+            },
+            {
+              "text": "Reading books ceased to be the privilege of a minority.",
+              "note": "something only a minority had",
+              "source": "corpus"
+            },
+            {
+              "text": "It's a great privilege being with you tonight.",
+              "note": "Shows this sense in use: an honour.",
+              "source": "corpus"
+            },
+            {
+              "text": "In many of the places he visited there were Y. M. C. A. gymnasiums, and there Joe paid a small fee for the privilege of using the trapeze or the bars.",
+              "note": "paid for a special advantage",
+              "source": "corpus"
+            },
+            {
+              "text": "Before steroids! I will never understand why men are not satisfied with a natural body. A body like his is marvelous; it looks so soft yet firm. I love seeing a man who doesn't fear fat. I would love to enjoy the privilege of spending a divine night in his loving embrace.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "right",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are things a person is allowed to have or do.",
+              "distinction": "A right belongs to everyone; a privilege is enjoyed only by some.",
+              "exampleContrast": {
+                "target": "Education is a right.",
+                "other": "University was once a privilege of the rich."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Something enjoyed only by rich families is a privilege, not a right."
+              },
+              "blankFillTest": {
+                "sentence": "In the past, going to university was a ____ enjoyed only by the children of the rich.",
+                "correctSpelling": "privilege"
+              },
+              "additionalDistractors": [
+                "duty",
+                "burden"
+              ]
+            },
+            {
+              "otherSpelling": "perk",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are advantages.",
+              "distinction": "'It's a privilege' is formal and polite (an honour); a perk is an informal word for an extra benefit from a job.",
+              "exampleContrast": {
+                "target": "It is a privilege to be here tonight.",
+                "other": "Free lunch is one of the perks of the job."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "A formal speech of thanks calls for the formal word."
+              },
+              "registerChoice": {
+                "scenarioDescription": "At a formal dinner, a speaker says how special and honoured she feels to have been invited.",
+                "correctSpelling": "privilege",
+                "whyCorrect": "'It is a privilege' is the formal, polite expression; 'perk' is informal."
+              },
+              "additionalDistractors": [
+                "burden"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 41.07,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::f7feb3358fc0c32ea4a9028a6f7c929313211202ee333b25aca4a3510683b93d::oewn-privilege__1.07.02..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 41.068
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a special advantage or honour. The legal sense (privilege against disclosure) and the verb are specialised.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b02"
+    },
+    {
+      "headwordId": "13267b4b0f932d2491eb9e51b845ff8aa0d04730ae434b0176417b9deea0f776",
+      "spelling": "dismiss",
+      "totalSensesInSource": 14,
+      "coreSenses": [
+        {
+          "senseId": "wn::13267b4b0f932d2491eb9e51b845ff8aa0d04730ae434b0176417b9deea0f776::oewn-dismiss__2.32.00..",
+          "pos": "verb",
+          "sourceDefinition": "bar from attention or consideration",
+          "coreGlossShort": "to decide that an idea or claim is not worth considering",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Negative: rejection.",
+          "tone": "Used mainly in news and argument contexts.",
+          "nuance": "dismiss something as (false, nonsense...).",
+          "naturalCollocations": [
+            {
+              "phrase": "dismiss the allegations as",
+              "source": "corpus"
+            },
+            {
+              "phrase": "dismiss the efforts",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Government supporters dismiss the allegations as false and contemptible.",
+              "note": "Shows this sense in use: reject accusations.",
+              "source": "corpus"
+            },
+            {
+              "text": "Some native speakers dismiss the efforts of foreign learners and ridicule their progress.",
+              "note": "reject learners' efforts",
+              "source": "corpus"
+            },
+            {
+              "text": "Dismissing non-Western opinions as simplistic due to cultural differences is unjust.",
+              "note": "Shows this sense in use: reject opinions.",
+              "source": "corpus"
+            },
+            {
+              "text": "I don't know whether she believed me or not but in any case it seems she doesn't automatically dismiss talk of the supernatural.",
+              "note": "Shows this sense in use: reject a topic.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "ignore",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean not giving attention to something.",
+              "distinction": "Dismiss X as Y = reject it, saying it is Y; ignore takes no 'as' phrase.",
+              "exampleContrast": {
+                "target": "They dismissed the report as fake.",
+                "other": "They ignored the report."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "Only 'dismiss' can be followed by 'as fake news'."
+              },
+              "blankFillTest": {
+                "sentence": "The minister tried to ____ the reports as fake news.",
+                "correctSpelling": "dismiss"
+              },
+              "additionalDistractors": [
+                "neglect",
+                "overlook"
+              ]
+            }
+          ],
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "dismiss the allegations as",
+              "wrongPhrase": "dismiss the allegations like",
+              "whyWrong": "The pattern is 'dismiss something as + description'."
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 16.65,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::13267b4b0f932d2491eb9e51b845ff8aa0d04730ae434b0176417b9deea0f776::oewn-dismiss__2.32.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 8.325
+          },
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::13267b4b0f932d2491eb9e51b845ff8aa0d04730ae434b0176417b9deea0f776::oewn-dismiss__2.41.00..",
+          "pos": "verb",
+          "sourceDefinition": "terminate the employment of; discharge from an office or position",
+          "coreGlossShort": "to officially remove someone from their job",
+          "register": [
+            "formal",
+            "official"
+          ],
+          "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+          "tone": "Used mainly in formal, workplace contexts.",
+          "nuance": "be dismissed (from a job) = be fired, in formal language.",
+          "naturalCollocations": [
+            {
+              "phrase": "had to dismiss",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "We really had to dismiss Tom.",
+              "note": "Shows this sense in use: remove an employee.",
+              "source": "corpus"
+            },
+            {
+              "text": "Prior to the coup, the president preemptively tried to dismiss some government officials.",
+              "note": "Shows this sense in use: remove officials.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "hire",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are decisions about employing someone.",
+              "distinction": "To dismiss someone ends their job; to hire them gives them one.",
+              "exampleContrast": {
+                "target": "The company dismissed the manager.",
+                "other": "The company hired a new manager."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "After money goes missing, the responsible manager loses the job."
+              },
+              "blankFillTest": {
+                "sentence": "After the money went missing, the bank decided to ____ the manager who was responsible.",
+                "correctSpelling": "dismiss"
+              },
+              "additionalDistractors": [
+                "promote",
+                "reward"
+              ]
+            },
+            {
+              "otherSpelling": "fire",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean remove someone from a job.",
+              "distinction": "Dismiss is formal (letters, reports); fire is informal.",
+              "exampleContrast": {
+                "target": "He was dismissed for misconduct.",
+                "other": "He got fired."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "An official company letter uses the formal word."
+              },
+              "registerChoice": {
+                "scenarioDescription": "An official company letter tells an employee that their contract is ending because of misconduct.",
+                "correctSpelling": "dismiss",
+                "whyCorrect": "'Dismiss' is the formal word; 'fire' is informal."
+              },
+              "additionalDistractors": [
+                "hire"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 16.65,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::13267b4b0f932d2491eb9e51b845ff8aa0d04730ae434b0176417b9deea0f776::oewn-dismiss__2.32.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 8.325
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: reject an idea as not worth considering, and remove someone from a job. 'Let someone leave' (dismiss a class) and the legal sense are close and left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b02"
+    },
+    {
+      "headwordId": "3bbd39a0e6571761896a5c9973688baec387c3912743320f7365e41e50e314b9",
+      "spelling": "inflation",
+      "totalSensesInSource": 8,
+      "coreSenses": [
+        {
+          "senseId": "wn::3bbd39a0e6571761896a5c9973688baec387c3912743320f7365e41e50e314b9::oewn-inflation__1.22.00..",
+          "pos": "noun",
+          "sourceDefinition": "a general and progressive increase in prices",
+          "coreGlossShort": "a general rise in prices over time",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Negative (for buyers).",
+          "tone": "Used mainly in economics and news contexts.",
+          "nuance": "inflation rate; rising/high inflation; keep up with inflation (salaries).",
+          "naturalCollocations": [
+            {
+              "phrase": "inflation rate",
+              "source": "corpus"
+            },
+            {
+              "phrase": "keeping up with inflation",
+              "source": "corpus"
+            },
+            {
+              "phrase": "slow down inflation",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Algeria needs to slow down inflation.",
+              "note": "a country needs lower price rises",
+              "source": "corpus"
+            },
+            {
+              "text": "Is your salary keeping up with inflation?",
+              "note": "pay compared with prices",
+              "source": "corpus"
+            },
+            {
+              "text": "Inflation has spiraled out of control.",
+              "note": "Shows this sense in use: prices rising fast.",
+              "source": "corpus"
+            },
+            {
+              "text": "Next year, the wages do increase, but most of the increase will disappear due to inflation.",
+              "note": "pay rise eaten by prices",
+              "source": "corpus"
+            },
+            {
+              "text": "What was the average inflation of Algeria in the first four months of 2004?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "This economic measure doesn't even begin to deal with the problem of inflation",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "How is Algeria containing inflation?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The newspaper called for the government to stop inflation.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I love the inflation.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Let's check Algeria's inflation rate.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "deflation",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe a change in general price levels.",
+              "distinction": "Inflation is prices going up; deflation is prices going down.",
+              "exampleContrast": {
+                "target": "Inflation made food more expensive.",
+                "other": "Deflation made prices fall."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Bread doubling in price is rising prices, i.e. inflation."
+              },
+              "blankFillTest": {
+                "sentence": "Because of rising ____, a loaf of bread that cost one dollar last year now costs two.",
+                "correctSpelling": "inflation"
+              },
+              "additionalDistractors": [
+                "savings",
+                "recession"
+              ]
+            }
+          ],
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "keeping up with inflation",
+              "wrongPhrase": "keeping up to inflation",
+              "whyWrong": "The phrase is 'keep up with inflation'."
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 3.7,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::3bbd39a0e6571761896a5c9973688baec387c3912743320f7365e41e50e314b9::oewn-inflation__1.22.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 3.7
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: rising prices. The cosmology, 'filling with air' and 'pompousness' senses are left out.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b02"
+    },
+    {
+      "headwordId": "84e2d5a0a8772bd48e3156c954dfb994690791a20ceba6790c1695bb510a7390",
+      "spelling": "species",
+      "totalSensesInSource": 13,
+      "coreSenses": [
+        {
+          "senseId": "wn::84e2d5a0a8772bd48e3156c954dfb994690791a20ceba6790c1695bb510a7390::oewn-species__1.14.00..",
+          "pos": "noun",
+          "sourceDefinition": "(biology) taxonomic group whose members can interbreed",
+          "coreGlossShort": "a group of animals or plants of the same kind that can breed together",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Science and nature writing.",
+          "nuance": "Same form for singular and plural: one species, thirty species. invasive/endangered species.",
+          "naturalCollocations": [
+            {
+              "phrase": "species of",
+              "source": "corpus"
+            },
+            {
+              "phrase": "invasive species",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Dolphins, not elephants, may have the best memories of any non-human species.",
+              "note": "animals with good memories",
+              "source": "corpus"
+            },
+            {
+              "text": "There are around thirty species of fish in this river.",
+              "note": "Shows this sense in use: kinds of fish.",
+              "source": "corpus"
+            },
+            {
+              "text": "We humans are the best example of an invasive species.",
+              "note": "humans spreading everywhere",
+              "source": "corpus"
+            },
+            {
+              "text": "They wiped out an entire species.",
+              "note": "a whole kind of animal destroyed",
+              "source": "corpus"
+            },
+            {
+              "text": "Ziri identified the different species of birds nearby.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The yellow-eyed penguin is the sole extant species in the genus Megadyptes.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Many species of fish use an organ called the swim bladder, which is filled with gas, to adjust their buoyancy.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "This is an invasive species.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "the islands have a number of interesting endemic species",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "kind",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both name a type of animal or plant.",
+              "distinction": "Species has the same form in the plural (thirty species); kind needs -s (thirty kinds).",
+              "exampleContrast": {
+                "target": "There are thirty species of fish.",
+                "other": "There are thirty kinds of fish."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "After 'thirty' the unchanged plural form is needed; 'thirty kind' is ungrammatical."
+              },
+              "blankFillTest": {
+                "sentence": "There are around thirty ____ of fish in this river.",
+                "correctSpelling": "species"
+              },
+              "additionalDistractors": [
+                "sort",
+                "type"
+              ]
+            }
+          ],
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "species of",
+              "wrongPhrase": "species from",
+              "whyWrong": "The pattern is 'species of + animal/plant'."
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 8.88,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::84e2d5a0a8772bd48e3156c954dfb994690791a20ceba6790c1695bb510a7390::oewn-species__1.14.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 8.88
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: the biology sense. 'A kind of something' (a rare species of humour) is figurative and left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b02"
+    },
+    {
+      "headwordId": "60f284b016c23741132b4a0e1ef4ce7d8c58e584f2ab5f79d6d069879d4dd08e",
+      "spelling": "translation",
+      "totalSensesInSource": 20,
+      "coreSenses": [
+        {
+          "senseId": "wn::60f284b016c23741132b4a0e1ef4ce7d8c58e584f2ab5f79d6d069879d4dd08e::oewn-translation__1.10.00..",
+          "pos": "noun",
+          "sourceDefinition": "a written communication in a second language having the same meaning as the written communication in a first language",
+          "coreGlossShort": "a text or speech changed into another language",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Everyday and academic.",
+          "nuance": "a translation of a book; an English translation; a good translation.",
+          "naturalCollocations": [
+            {
+              "phrase": "translation of",
+              "source": "corpus"
+            },
+            {
+              "phrase": "good translation",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Sami was reading the Arabic translation.",
+              "note": "Shows this sense in use: a version in Arabic.",
+              "source": "corpus"
+            },
+            {
+              "text": "To the best of my knowledge, this is the only translation available.",
+              "note": "the only version available",
+              "source": "corpus"
+            },
+            {
+              "text": "Write the translation of the text, please.",
+              "note": "write a version in another language",
+              "source": "corpus"
+            },
+            {
+              "text": "Sami read a translation of the Quran.",
+              "note": "a version of a holy book",
+              "source": "corpus"
+            },
+            {
+              "text": "his intent was to provide a new translation",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "My local library set up a display for Women in Translation Month.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "original",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are versions of a text.",
+              "distinction": "The original is the text as first written; a translation is that text in another language.",
+              "exampleContrast": {
+                "target": "I read an English translation.",
+                "other": "I read the original in Russian."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Someone who cannot read Russian needs the text in English, i.e. a translation."
+              },
+              "blankFillTest": {
+                "sentence": "I can't read Russian, so I bought an English ____ of the novel.",
+                "correctSpelling": "translation"
+              },
+              "additionalDistractors": [
+                "author",
+                "alphabet"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 15.54,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::60f284b016c23741132b4a0e1ef4ce7d8c58e584f2ab5f79d6d069879d4dd08e::oewn-translation__1.10.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 15.539
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a text in another language. The mathematics, genetics and physics senses are technical.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b02"
+    },
+    {
+      "headwordId": "ebd7de7795d3a69a276fac085ddc01310222f8fdda397a581ec47e435a165ce7",
+      "spelling": "counter",
+      "totalSensesInSource": 41,
+      "coreSenses": [
+        {
+          "senseId": "wn::ebd7de7795d3a69a276fac085ddc01310222f8fdda397a581ec47e435a165ce7::oewn-counter__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "table consisting of a horizontal surface over which business is transacted",
+          "coreGlossShort": "a long flat surface in a shop, bank or kitchen",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "on the counter; kitchen counter; at the counter (in a shop).",
+          "naturalCollocations": [
+            {
+              "phrase": "on the counter",
+              "source": "corpus"
+            },
+            {
+              "phrase": "salad counter",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "A clutter-free counter makes the kitchen look more spacious.",
+              "note": "a tidy kitchen surface",
+              "source": "corpus"
+            },
+            {
+              "text": "Don't leave perishable items out on the counter; return them to the fridge promptly.",
+              "note": "Shows this sense in use: food left out.",
+              "source": "corpus"
+            },
+            {
+              "text": "Certainly, sir. The salad counter is this way.",
+              "note": "a food section in a shop",
+              "source": "corpus"
+            },
+            {
+              "text": "Wipe the counter.",
+              "note": "Shows this sense in use: clean the surface.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "ceiling",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are flat surfaces in a room.",
+              "distinction": "A counter is a surface you put things on; a ceiling is the top of the room.",
+              "exampleContrast": {
+                "target": "Put the bags on the counter.",
+                "other": "The lamp hangs from the ceiling."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Milk can be left on a kitchen surface, not on the ceiling."
+              },
+              "blankFillTest": {
+                "sentence": "Don't leave the milk out on the kitchen ____; put it back in the fridge.",
+                "correctSpelling": "counter"
+              },
+              "additionalDistractors": [
+                "roof",
+                "chimney"
+              ]
+            }
+          ],
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "on the counter",
+              "wrongPhrase": "in the counter",
+              "whyWrong": "Things lie 'on' a counter (a surface), not 'in' it."
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 26.27,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::ebd7de7795d3a69a276fac085ddc01310222f8fdda397a581ec47e435a165ce7::oewn-counter__1.06.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 26.269
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: the flat surface in a kitchen or shop. The game-piece, calculating device, shoe and boxing senses are left out; the verb 'counter' (act against) is not among the WordNet senses.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b02"
+    },
+    {
+      "headwordId": "0e40d84bb0bae116bc0aea9e78256e6096fd05bb16586565464db63e0d98c240",
+      "spelling": "stain",
+      "totalSensesInSource": 20,
+      "coreSenses": [
+        {
+          "senseId": "wn::0e40d84bb0bae116bc0aea9e78256e6096fd05bb16586565464db63e0d98c240::oewn-stain__1.07.00..",
+          "pos": "noun",
+          "sourceDefinition": "a soiled or discolored appearance",
+          "coreGlossShort": "a dirty mark that is difficult to remove",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "an ink/wine/coffee stain; a stain on your shirt; stain remover.",
+          "naturalCollocations": [
+            {
+              "phrase": "ink stain",
+              "source": "corpus"
+            },
+            {
+              "phrase": "stain remover",
+              "source": "corpus"
+            },
+            {
+              "phrase": "permanent stain",
+              "source": "corpus"
+            },
+            {
+              "phrase": "stain on",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The wine left a permanent stain on the carpet.",
+              "note": "Shows this sense in use: wine on a carpet.",
+              "source": "corpus"
+            },
+            {
+              "text": "He had a lipstick stain on his shirt collar.",
+              "note": "lipstick on a collar",
+              "source": "corpus"
+            },
+            {
+              "text": "Your collar has a stain on it.",
+              "note": "Shows this sense in use: a mark on a collar.",
+              "source": "corpus"
+            },
+            {
+              "text": "What's that stain on your trousers?",
+              "note": "Shows this sense in use: a mark on trousers.",
+              "source": "corpus"
+            },
+            {
+              "text": "A big wet stain was on the round carpet.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I found a stain on your bed.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "shine",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how a surface looks.",
+              "distinction": "A stain is a dirty mark; a shine is a bright, polished look.",
+              "exampleContrast": {
+                "target": "There's a stain on the carpet.",
+                "other": "The floor has a lovely shine."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Red wine leaves a dirty mark that won't wash out."
+              },
+              "blankFillTest": {
+                "sentence": "Red wine left a dark ____ on the white tablecloth that wouldn't wash out.",
+                "correctSpelling": "stain"
+              },
+              "additionalDistractors": [
+                "shadow",
+                "polish"
+              ]
+            }
+          ],
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "stain on",
+              "wrongPhrase": "stain at",
+              "whyWrong": "A mark is 'on' something: a stain on your shirt."
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 34.41,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::0e40d84bb0bae116bc0aea9e78256e6096fd05bb16586565464db63e0d98c240::oewn-stain__1.07.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 34.408
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a dirty mark that is hard to remove. The figurative 'disgrace' senses, microscopy dye and verbs are left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b02"
+    },
+    {
+      "headwordId": "59250c273ec37080bb584f0a7bb5529ec9a9a2afc0d46e3190f05c0702b54e8c",
+      "spelling": "penalty",
+      "totalSensesInSource": 10,
+      "coreSenses": [
+        {
+          "senseId": "wn::59250c273ec37080bb584f0a7bb5529ec9a9a2afc0d46e3190f05c0702b54e8c::oewn-penalty__1.04.00..",
+          "pos": "noun",
+          "sourceDefinition": "the act of punishing, or the infliction of a penalty",
+          "coreGlossShort": "a punishment for breaking a law or rule",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+          "tone": "Used mainly in law and news contexts.",
+          "nuance": "the death penalty; a penalty for (an offence).",
+          "naturalCollocations": [
+            {
+              "phrase": "death penalty",
+              "source": "corpus"
+            },
+            {
+              "phrase": "abolished the death penalty",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Almost every European country has abolished the death penalty.",
+              "note": "countries ending execution",
+              "source": "corpus"
+            },
+            {
+              "text": "I thought that the death penalty should be abolished.",
+              "note": "an opinion about execution",
+              "source": "corpus"
+            },
+            {
+              "text": "A law without a penalty is like a bell without a knocker.",
+              "note": "a law needs a punishment",
+              "source": "corpus"
+            },
+            {
+              "text": "Is there death penalty in Algeria?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "This crime carries a penalty of five years in prison",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "There is to be no penalty without previous law.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "It would have to show that the irrevocability of execution is a sufficient reason to prohibit the penalty even in the absence of acceptable penalties that achieve similar deterrent and retributive effects.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "What is your view on the death penalty?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The referee has blown for a penalty.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Should we reinstate the death penalty?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "reward",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are given in response to what someone does.",
+              "distinction": "A penalty punishes; a reward is given for good behaviour.",
+              "exampleContrast": {
+                "target": "The penalty for theft is prison.",
+                "other": "There is a reward for information."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Executions are a punishment, so only 'penalty' fits."
+              },
+              "blankFillTest": {
+                "sentence": "Many countries have abolished the death ____ because they believe executions are wrong.",
+                "correctSpelling": "penalty"
+              },
+              "additionalDistractors": [
+                "prize",
+                "bonus"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 7.4,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::59250c273ec37080bb584f0a7bb5529ec9a9a2afc0d46e3190f05c0702b54e8c::oewn-penalty__1.04.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 3.7
+          },
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::59250c273ec37080bb584f0a7bb5529ec9a9a2afc0d46e3190f05c0702b54e8c::oewn-penalty__1.07.01..",
+          "pos": "noun",
+          "sourceDefinition": "(games) a handicap or disadvantage that is imposed on a competitor (or a team) for an infraction of the rules of the game",
+          "coreGlossShort": "(in sport) a free shot at goal given because the other team broke a rule",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in sport contexts.",
+          "nuance": "give/award a penalty; score/miss a penalty; penalty shootout.",
+          "naturalCollocations": [
+            {
+              "phrase": "penalty shootout",
+              "source": "corpus"
+            },
+            {
+              "phrase": "missed a penalty",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "He missed a penalty in the first half.",
+              "note": "failed to score from a free shot",
+              "source": "corpus"
+            },
+            {
+              "text": "The referee has blown for a penalty.",
+              "note": "the referee gives one",
+              "source": "corpus"
+            },
+            {
+              "text": "The fans went silent as they nervously watched the penalty shootout between the two teams.",
+              "note": "a deciding contest of shots",
+              "source": "corpus"
+            },
+            {
+              "text": "However, the Croatian team did not win as easily in their matches against Denmark and Russia. Both of those games ended with penalty shootouts.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "medal",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are things given out in sport.",
+              "distinction": "A referee gives a penalty after a foul; a medal is a prize for winning.",
+              "exampleContrast": {
+                "target": "The referee gave a penalty.",
+                "other": "She won a gold medal."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A referee responds to a foul with a penalty, not a prize."
+              },
+              "blankFillTest": {
+                "sentence": "The referee gave a ____ after the defender pushed the striker inside the box.",
+                "correctSpelling": "penalty"
+              },
+              "additionalDistractors": [
+                "trophy",
+                "ticket"
+              ]
+            }
+          ],
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "missed a penalty",
+              "wrongPhrase": "lost a penalty",
+              "whyWrong": "You 'miss' or 'score' a penalty."
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 7.4,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::59250c273ec37080bb584f0a7bb5529ec9a9a2afc0d46e3190f05c0702b54e8c::oewn-penalty__1.04.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 3.7
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: punishment (the death penalty) and the football penalty. 'Payment for breaking a contract' and 'disadvantage' are close to the first sense.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b02"
+    },
+    {
+      "headwordId": "6f122cdf02386086cac804c723e9aa3a2e259ad515ce239a196a2dba20c90066",
+      "spelling": "embrace",
+      "totalSensesInSource": 18,
+      "coreSenses": [
+        {
+          "senseId": "wn::6f122cdf02386086cac804c723e9aa3a2e259ad515ce239a196a2dba20c90066::oewn-embrace__2.31.00..",
+          "pos": "verb",
+          "sourceDefinition": "take up the cause, ideology, practice, method, of someone and use it as one's own",
+          "coreGlossShort": "to accept an idea, change or way of life eagerly",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Positive: openness: the feeling this sense usually carries.",
+          "tone": "Formal, motivational.",
+          "nuance": "embrace change / new challenges / technology.",
+          "naturalCollocations": [
+            {
+              "phrase": "embrace change",
+              "source": "corpus"
+            },
+            {
+              "phrase": "embrace new challenges",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Embrace new challenges as opportunities for growth.",
+              "note": "Shows this sense in use: welcome challenges.",
+              "source": "corpus"
+            },
+            {
+              "text": "They embrace change with optimism.",
+              "note": "Shows this sense in use: welcome change.",
+              "source": "corpus"
+            },
+            {
+              "text": "Yanni needs to embrace his married life.",
+              "note": "Shows this sense in use: accept a new life.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "reject",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe a reaction to something new.",
+              "distinction": "To embrace something is to accept it eagerly; to reject it is to refuse it.",
+              "exampleContrast": {
+                "target": "They embraced the new system.",
+                "other": "They rejected the new system."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Not fighting against new technology means accepting it."
+              },
+              "blankFillTest": {
+                "sentence": "Successful companies ____ new technology instead of fighting against it.",
+                "correctSpelling": "embrace"
+              },
+              "additionalDistractors": [
+                "avoid",
+                "resist"
+              ]
+            },
+            {
+              "otherSpelling": "accept",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean agree to take something.",
+              "distinction": "Embrace suggests eager, wholehearted acceptance; accept can be neutral or reluctant.",
+              "exampleContrast": {
+                "target": "She embraced the challenge.",
+                "other": "He accepted the decision without complaint."
+              },
+              "answerSafety": {
+                "basis": "speaker_intent_or_impression",
+                "isSingleAnswerSafe": false,
+                "rationale": "Welcoming change 'with open arms' is the eager meaning of embrace."
+              },
+              "impressionChoice": {
+                "impressionDescription": "A motivational speaker urges listeners to welcome change eagerly, with open arms.",
+                "correctSpelling": "embrace",
+                "whyCorrect": "'Embrace' suggests enthusiastic acceptance; 'accept' can be reluctant."
+              },
+              "additionalDistractors": [
+                "reject"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 16.28,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::6f122cdf02386086cac804c723e9aa3a2e259ad515ce239a196a2dba20c90066::oewn-embrace__2.31.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 8.14
+          },
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::6f122cdf02386086cac804c723e9aa3a2e259ad515ce239a196a2dba20c90066::oewn-embrace__1.04.00..",
+          "pos": "noun",
+          "sourceDefinition": "the act of clasping another person in the arms (as in greeting or affection)",
+          "coreGlossShort": "the act of holding someone closely in your arms",
+          "register": [
+            "literature"
+          ],
+          "connotation": "Positive: affection.",
+          "tone": "Used mainly in literary contexts.",
+          "nuance": "a warm/loving/strong embrace; hold someone in an embrace.",
+          "naturalCollocations": [
+            {
+              "phrase": "strong embrace",
+              "source": "corpus"
+            },
+            {
+              "phrase": "loving embrace",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I rushed into his arms, and he enveloped me in a strong embrace.",
+              "note": "Shows this sense in use: held tightly.",
+              "source": "corpus"
+            },
+            {
+              "text": "The rugged surface may as well have been a loving embrace.",
+              "note": "Shows this sense in use: like a hug.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "handshake",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are ways of greeting with the hands or arms.",
+              "distinction": "An embrace is holding someone in your arms; a handshake is holding their hand.",
+              "exampleContrast": {
+                "target": "He held her in a warm embrace.",
+                "other": "They greeted each other with a handshake."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Being held in someone's arms is an embrace."
+              },
+              "blankFillTest": {
+                "sentence": "She ran into her father's arms and he held her in a long, warm ____.",
+                "correctSpelling": "embrace"
+              },
+              "additionalDistractors": [
+                "glance",
+                "wave"
+              ]
+            },
+            {
+              "otherSpelling": "hug",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean holding someone in your arms.",
+              "distinction": "Embrace is literary; hug is everyday.",
+              "exampleContrast": {
+                "target": "The lovers parted with a final embrace.",
+                "other": "Give me a hug!"
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "A romantic novel uses the literary word."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A romantic novel describes two lovers holding each other on a station platform before the train leaves.",
+                "correctSpelling": "embrace",
+                "whyCorrect": "'Embrace' is the literary word; 'hug' is everyday."
+              },
+              "additionalDistractors": [
+                "wave"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 16.28,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::6f122cdf02386086cac804c723e9aa3a2e259ad515ce239a196a2dba20c90066::oewn-embrace__2.31.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 8.14
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: accept an idea or change eagerly, and a hug (noun). 'Include' (the study embraces three areas) is formal and left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b02"
+    },
+    {
+      "headwordId": "0ede58df06bdc0d84f156e40ebf82d3143520812ee2799922fc825fb18b0363a",
+      "spelling": "practitioner",
+      "totalSensesInSource": 4,
+      "coreSenses": [
+        {
+          "senseId": "wn::0ede58df06bdc0d84f156e40ebf82d3143520812ee2799922fc825fb18b0363a::oewn-practitioner__1.18.00..",
+          "pos": "noun",
+          "sourceDefinition": "someone who practices a learned profession",
+          "coreGlossShort": "someone who works in a profession, especially medicine, or regularly practises a skill",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Formal and professional.",
+          "nuance": "general practitioner (GP, a family doctor), medical practitioner, yoga practitioner.",
+          "naturalCollocations": [
+            {
+              "phrase": "general practitioner",
+              "source": "corpus"
+            },
+            {
+              "phrase": "medical practitioner",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Ziri became a general practitioner.",
+              "note": "became a family doctor",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom is a yoga practitioner.",
+              "note": "Shows this sense in use: does yoga regularly.",
+              "source": "corpus"
+            },
+            {
+              "text": "She was arrested for being an unlicensed medical practitioner.",
+              "note": "working as a doctor without a licence",
+              "source": "corpus"
+            },
+            {
+              "text": "Becoming a family practitioner was far less stressful for the doctor and offered similar pay.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Primary healthcare in Canada is usually the responsibility of a doctor in general practice, although in northern and remote locations a nurse-practitioner often fills this role.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom wants to be a karate practitioner.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "As a practitioner of craniosacral therapy, Tom is often denounced as a charlatan.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "In this turbulent riptide of intellectual currents, Robert Boyle, without formal medical education, performed many medical functions, as a sometime practitioner, consultant, and researcher.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Iaido is a form of swordsmanship in which one strikes down an attacking opponent with one blow of the sword quickly drawn out of its sheath, whether the practitioner is sitting or walking.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "During a recent television debate, he was forced to deny meeting with an unlicensed religious medical practitioner who specializes in anal acupuncture.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "patient",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are people involved in medical care.",
+              "distinction": "A practitioner gives care; a patient receives it.",
+              "exampleContrast": {
+                "target": "She is a medical practitioner.",
+                "other": "He is a patient at the clinic."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Someone who has cared for the sick for thirty years gives care."
+              },
+              "blankFillTest": {
+                "sentence": "She is a medical ____ who has cared for the sick in the village for thirty years.",
+                "correctSpelling": "practitioner"
+              },
+              "additionalDistractors": [
+                "customer",
+                "visitor"
+              ]
+            },
+            {
+              "otherSpelling": "doctor",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both can mean someone who treats illness.",
+              "distinction": "Practitioner is the formal umbrella term (doctors, nurses, therapists); doctor is specific and everyday.",
+              "exampleContrast": {
+                "target": "All practitioners must be registered.",
+                "other": "I need to see a doctor."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "An official document covering doctors and nurses uses the umbrella term."
+              },
+              "registerChoice": {
+                "scenarioDescription": "An official health-service document lists everyone licensed to treat illness, including doctors and nurses.",
+                "correctSpelling": "practitioner",
+                "whyCorrect": "'Practitioner' is the formal umbrella term; 'doctor' is specific and everyday."
+              },
+              "additionalDistractors": [
+                "patient"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.59,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::0ede58df06bdc0d84f156e40ebf82d3143520812ee2799922fc825fb18b0363a::oewn-practitioner__1.18.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.59
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Single WordNet sense: someone who practises a profession or skill.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b02"
+    },
+    {
+      "headwordId": "06bde3949cdacedef68b5cf89d6bc10679d77835830b231c626e4b3f4128ea78",
+      "spelling": "calcium",
+      "totalSensesInSource": 3,
+      "coreSenses": [
+        {
+          "senseId": "wn::06bde3949cdacedef68b5cf89d6bc10679d77835830b231c626e4b3f4128ea78::oewn-calcium__1.27.00..",
+          "pos": "noun",
+          "sourceDefinition": "a white metallic element that burns with a brilliant light; the fifth most abundant element in the earth's crust; an important component of most plants and animals",
+          "coreGlossShort": "a chemical element found in bones, teeth, milk and chalk",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in science and health contexts.",
+          "nuance": "rich in calcium; calcium is needed for strong bones.",
+          "naturalCollocations": [
+            {
+              "phrase": "rich in calcium",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Milk is also rich in calcium.",
+              "note": "Shows this sense in use: in milk.",
+              "source": "corpus"
+            },
+            {
+              "text": "With osteoporosis, there isn't much calcium in the bones.",
+              "note": "Shows this sense in use: in bones.",
+              "source": "corpus"
+            },
+            {
+              "text": "Spinach is a rich source of iron and calcium.",
+              "note": "Shows this sense in use: in spinach.",
+              "source": "corpus"
+            },
+            {
+              "text": "When choosing mineral water, we should prefer water that is rich in calcium and magnesium, but low in sodium.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Calcium is a chemical element with the symbol Ca.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "the costs of reducing hardness depend on the relative amounts of calcium and magnesium compounds that are present",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Dry fruits and vegetables are rich in calcium.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Calcium, heated with a Bunsen burner, turns the flame orange-red.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The solute is a calcium salt.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Calcium is not an alkali metal.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "sugar",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are things found in food.",
+              "distinction": "Calcium builds bones and teeth; sugar gives energy and sweetness.",
+              "exampleContrast": {
+                "target": "Milk is rich in calcium.",
+                "other": "Sweets contain a lot of sugar."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "What builds strong bones is calcium."
+              },
+              "blankFillTest": {
+                "sentence": "Milk and cheese help build strong bones because they contain a lot of ____.",
+                "correctSpelling": "calcium"
+              },
+              "additionalDistractors": [
+                "salt",
+                "fat"
+              ]
+            }
+          ],
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "rich in calcium",
+              "wrongPhrase": "rich of calcium",
+              "whyWrong": "The pattern is 'rich in' something."
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.74,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::06bde3949cdacedef68b5cf89d6bc10679d77835830b231c626e4b3f4128ea78::oewn-calcium__1.27.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.74
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Single WordNet sense: the chemical element.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b02"
+    },
+    {
+      "headwordId": "6c2fbb8ccb0861f4750a6551e95415e9922123b984a6326288620c94db200cc1",
+      "spelling": "bacteria",
+      "totalSensesInSource": 4,
+      "coreSenses": [
+        {
+          "senseId": "wn::6c2fbb8ccb0861f4750a6551e95415e9922123b984a6326288620c94db200cc1::oewn-bacteria__1.05.00..",
+          "pos": "noun",
+          "sourceDefinition": "(microbiology) single-celled or noncellular spherical or spiral or rod-shaped organisms lacking chlorophyll that reproduce by fission; important as pathogens and for biochemical properties; taxonomy is difficult; often considered to be plants",
+          "coreGlossShort": "very small living things, some of which cause disease",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; often negative (germs).",
+          "tone": "Used mainly in science and health contexts.",
+          "nuance": "Bacteria is plural (one bacterium). good/harmful bacteria; kill bacteria.",
+          "naturalCollocations": [
+            {
+              "phrase": "kill the bacteria",
+              "source": "corpus"
+            },
+            {
+              "phrase": "good bacteria",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "This will kill the bacteria.",
+              "note": "Shows this sense in use: destroy germs.",
+              "source": "corpus"
+            },
+            {
+              "text": "Sweat doesn't have a smell on its own; BO comes from the interaction of sweat with bacteria on the skin.",
+              "note": "Shows this sense in use: germs on the skin.",
+              "source": "corpus"
+            },
+            {
+              "text": "Some good bacteria are destroyed when using antibiotics to treat infections, resulting in infections.",
+              "note": "Shows this sense in use: helpful microbes.",
+              "source": "corpus"
+            },
+            {
+              "text": "Antibiotic-resistant bacteria are a serious public health problem.",
+              "note": "germs resistant to drugs",
+              "source": "corpus"
+            },
+            {
+              "text": "By using a common bacteria, scientists have figured out a way to potentially sterilize disease-carrying mosquitoes. That could make it possible to control the mosquito that spreads Zika and Dengue.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "biotechnology produced genetically altered bacteria that solved the problem",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Everything is covered with bacteria.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "phage uses the bacterium's machinery and energy to produce more phage until the bacterium is destroyed and phage is released to invade surrounding bacteria",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Seen here is a scanning electron micrograph of yogurt, revealing bacteria that can be used to promote health.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Shipworms digest wood with the help of symbiotic bacteria.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "bacterium",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both name the same tiny organisms.",
+              "distinction": "Bacteria is plural; bacterium is the singular.",
+              "exampleContrast": {
+                "target": "Bacteria are everywhere.",
+                "other": "A single bacterium can divide in minutes."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Most of the harmful ...' needs a plural noun, so only 'bacteria' fits."
+              },
+              "blankFillTest": {
+                "sentence": "Washing your hands with soap removes most of the harmful ____ on your skin.",
+                "correctSpelling": "bacteria"
+              },
+              "additionalDistractors": [
+                "virus",
+                "germ"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 1.85,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::6c2fbb8ccb0861f4750a6551e95415e9922123b984a6326288620c94db200cc1::oewn-bacteria__1.05.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.85
+          },
+          "tier": "C2_2"
+        }
+      ],
+      "excludedSenseRationale": "Single WordNet sense (the plural of bacterium).",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b02"
+    },
+    {
+      "headwordId": "51119b5cee916b99fde6a5614ef2fd574fdeabdc5b9e444cf67b4d02bf3930e4",
+      "spelling": "patent",
+      "totalSensesInSource": 28,
+      "coreSenses": [
+        {
+          "senseId": "wn::51119b5cee916b99fde6a5614ef2fd574fdeabdc5b9e444cf67b4d02bf3930e4::oewn-patent__1.10.01..",
+          "pos": "noun",
+          "sourceDefinition": "a document granting an inventor sole rights to an invention",
+          "coreGlossShort": "an official right to be the only person allowed to make and sell an invention",
+          "register": [
+            "official"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in business and law contexts.",
+          "nuance": "apply for / file / hold a patent; patent application.",
+          "naturalCollocations": [
+            {
+              "phrase": "applied for a patent",
+              "source": "corpus"
+            },
+            {
+              "phrase": "patent application",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Hans sold the patent to a company.",
+              "note": "Shows this sense in use: sold the rights.",
+              "source": "corpus"
+            },
+            {
+              "text": "I've applied for a patent on my invention.",
+              "note": "asked for the rights",
+              "source": "corpus"
+            },
+            {
+              "text": "It was November, 1904, when Mr. Fleming filed his patent application for a device he called an \"oscillation valve.\"",
+              "note": "a formal request for the rights",
+              "source": "corpus"
+            },
+            {
+              "text": "The 1787 Austro-Hungarian \"Patent über die Judennamen\" mandated that Jews take on German surnames.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "receipt",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are official documents.",
+              "distinction": "A patent protects an invention from being copied; a receipt proves you paid.",
+              "exampleContrast": {
+                "target": "She holds a patent on the device.",
+                "other": "Keep the receipt."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Stopping others from copying an invention is what a patent does."
+              },
+              "blankFillTest": {
+                "sentence": "The inventor applied for a ____ so that nobody else could copy and sell her new machine.",
+                "correctSpelling": "patent"
+              },
+              "additionalDistractors": [
+                "loan",
+                "refund"
+              ]
+            }
+          ],
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "applied for a patent",
+              "wrongPhrase": "applied to a patent",
+              "whyWrong": "You apply 'for' a patent."
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 12.95,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::51119b5cee916b99fde6a5614ef2fd574fdeabdc5b9e444cf67b4d02bf3930e4::oewn-patent__1.10.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 12.949
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: the legal right to an invention. The adjective senses (patent = obvious; patent leather) and verbs are left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b02"
+    },
+    {
+      "headwordId": "f8a7d6c38337b565eb8959bb5c8b96492de74c7dcbe993143bb5b876be15978b",
+      "spelling": "accelerate",
+      "totalSensesInSource": 10,
+      "coreSenses": [
+        {
+          "senseId": "wn::f8a7d6c38337b565eb8959bb5c8b96492de74c7dcbe993143bb5b876be15978b::oewn-accelerate__2.30.00..",
+          "pos": "verb",
+          "sourceDefinition": "move faster",
+          "coreGlossShort": "to move or happen faster, or make something do so",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Formal, technical; driving.",
+          "nuance": "accelerate a process / growth / erosion; a car accelerates.",
+          "naturalCollocations": [
+            {
+              "phrase": "accelerate the rehabilitation process",
+              "source": "corpus"
+            },
+            {
+              "phrase": "accelerate erosion",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Accelerate a bit, otherwise the car will stop on this hill.",
+              "note": "Shows this sense in use: a car going faster.",
+              "source": "corpus"
+            },
+            {
+              "text": "Lauren Bularzik, Lindsey’s physical therapist, says the exo robots help to accelerate the rehabilitation process.",
+              "note": "make recovery faster",
+              "source": "corpus"
+            },
+            {
+              "text": "Armoring also causes deflection of wave energy, which can accelerate erosion of nearby sites, expanding the need for shoreline armoring structures.",
+              "note": "Shows this sense in use: make erosion faster.",
+              "source": "corpus"
+            },
+            {
+              "text": "For Serbia and Hungary, Russia's coronavirus vaccine has been a godsend, allowing both countries to accelerate their inoculation drives.",
+              "note": "make vaccination faster",
+              "source": "corpus"
+            },
+            {
+              "text": "The progress is slow for such things as space exploration, space travel, teleportation, cure for the common cold, cure for cancer, and other wishful things, because we currently rely on human knowledge and human intelligence. Wait until smarter-than-human machine intelligence arises, then the progress may accelerate. The future at this moment may be unimaginable.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "the government tried to accelerate the commercialization of this development",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Gambit is an opening maneuver in which a pawn is usually offered to gain positional advantage, to break the opponent's central structure or to accelerate the development of pieces.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "There is the possibility that superintelligence or artificial intelligence that surpasses natural human intelligence would someday help humankind to accelerate progress in many fields, for example, space travel and food production.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "In a rocket engine, fuel and a source of oxygen, called an oxidizer, are mixed and exploded in a combustion chamber. The combustion produces hot exhaust which is passed through a nozzle to accelerate the flow and produce thrust.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "During a Congressional address on May 25, 1961, President John F. Kennedy proposed that the United States accelerate its space program and set as a national goal a manned lunar landing and safe return by the end of the decade.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "slow",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe a change in speed.",
+              "distinction": "To accelerate is to make faster; to slow is to make slower.",
+              "exampleContrast": {
+                "target": "The new funding will accelerate research.",
+                "other": "The bad weather slowed the work."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "New funding is hoped to make development faster."
+              },
+              "blankFillTest": {
+                "sentence": "The government hopes the new funding will ____ the development of electric cars.",
+                "correctSpelling": "accelerate"
+              },
+              "additionalDistractors": [
+                "delay",
+                "halt"
+              ]
+            },
+            {
+              "otherSpelling": "speed up",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean make faster.",
+              "distinction": "Accelerate is formal or technical; speed up is everyday.",
+              "exampleContrast": {
+                "target": "Heat accelerates the reaction.",
+                "other": "Can you speed up a bit?"
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "A scientific paper uses the formal verb."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A scientific paper reports that heat makes a chemical reaction happen faster.",
+                "correctSpelling": "accelerate",
+                "whyCorrect": "'Accelerate' is formal and technical; 'speed up' is everyday."
+              },
+              "additionalDistractors": [
+                "slow"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.85,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::f8a7d6c38337b565eb8959bb5c8b96492de74c7dcbe993143bb5b876be15978b::oewn-accelerate__2.30.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.85
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: move or happen faster, and make something faster. The two WordNet verbs share one learner meaning.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b02"
+    },
+    {
+      "headwordId": "2cd09cdc4630645c68538c8c5052b502b0cb2249ac5b27f25d6ed2bc43272034",
+      "spelling": "riot",
+      "totalSensesInSource": 15,
+      "coreSenses": [
+        {
+          "senseId": "wn::2cd09cdc4630645c68538c8c5052b502b0cb2249ac5b27f25d6ed2bc43272034::oewn-riot__1.04.00..",
+          "pos": "noun",
+          "sourceDefinition": "a public act of violence by an unruly mob",
+          "coreGlossShort": "a violent protest or fight by a large crowd in a public place",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+          "tone": "Used mainly in news contexts.",
+          "nuance": "riot police; put down / quell a riot; a riot breaks out.",
+          "naturalCollocations": [
+            {
+              "phrase": "riot police",
+              "source": "corpus"
+            },
+            {
+              "phrase": "quell the riot",
+              "source": "corpus"
+            },
+            {
+              "phrase": "put down the riot",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Troops were swiftly called in to put down the riot.",
+              "note": "soldiers stopped the violence",
+              "source": "corpus"
+            },
+            {
+              "text": "The authorities sent in troops to quell the riot.",
+              "note": "the authorities stopped the violence",
+              "source": "corpus"
+            },
+            {
+              "text": "The police brutality incidents nearly set off a riot.",
+              "note": "almost started violence",
+              "source": "corpus"
+            },
+            {
+              "text": "He instigated the riot.",
+              "note": "started the violence",
+              "source": "corpus"
+            },
+            {
+              "text": "Hanging on the wall was a picture of Mary, forefinger raised in threat, appearing as though she were reading the onlooker the riot act. The epigraph mounted beneath read: \"I'm in charge here!\"",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "celebration",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are large public gatherings.",
+              "distinction": "A riot is violent and angry; a celebration is happy.",
+              "exampleContrast": {
+                "target": "Police broke up the riot.",
+                "other": "The city held a celebration."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Something violent that police break up with tear gas is a riot."
+              },
+              "blankFillTest": {
+                "sentence": "Police used tear gas to break up the violent ____ outside the parliament.",
+                "correctSpelling": "riot"
+              },
+              "additionalDistractors": [
+                "concert",
+                "parade"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 9.99,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::2cd09cdc4630645c68538c8c5052b502b0cb2249ac5b27f25d6ed2bc43272034::oewn-riot__1.04.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 9.99
+          },
+          "tier": "C2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: violent public disorder. 'A very funny person or thing' (She's a riot) and 'a riot of colour' are informal/figurative and left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b02"
+    },
+    {
+      "headwordId": "d98fede39a3ccadb322eb94a445912ceb6174397e0d98e901d712457519f0953",
+      "spelling": "incline",
+      "totalSensesInSource": 13,
+      "coreSenses": [
+        {
+          "senseId": "wn::d98fede39a3ccadb322eb94a445912ceb6174397e0d98e901d712457519f0953::oewn-incline__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "an inclined surface connecting two levels",
+          "coreGlossShort": "a slope, especially on a road or path",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Descriptive; fitness equipment.",
+          "nuance": "a gentle/steep incline; an incline treadmill.",
+          "naturalCollocations": [
+            {
+              "phrase": "gentle incline",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Drivers hardly notice a gentle incline, but cyclists do.",
+              "note": "a slight slope on a road",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "puddle",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are features of a road or path.",
+              "distinction": "An incline is a slope you go up or down; a puddle is a small pool of water.",
+              "exampleContrast": {
+                "target": "We climbed a steep incline.",
+                "other": "He stepped in a puddle."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Cyclists climb a slope, not a pool of water."
+              },
+              "blankFillTest": {
+                "sentence": "The cyclists slowed down as they climbed the steep ____ to the village.",
+                "correctSpelling": "incline"
+              },
+              "additionalDistractors": [
+                "lake",
+                "shadow"
+              ]
+            },
+            {
+              "otherSpelling": "slope",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean a surface at an angle.",
+              "distinction": "Incline is formal or technical (incline setting, steep incline); slope is everyday.",
+              "exampleContrast": {
+                "target": "Set the treadmill to a 5% incline.",
+                "other": "The children ran down the grassy slope."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "A treadmill manual uses the technical word."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A treadmill manual tells users how to raise the running surface to an angle.",
+                "correctSpelling": "incline",
+                "whyCorrect": "'Incline' is the technical word for the setting; 'slope' is everyday."
+              },
+              "additionalDistractors": [
+                "valley"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 33.67,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::d98fede39a3ccadb322eb94a445912ceb6174397e0d98e901d712457519f0953::oewn-incline__1.06.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 33.668
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a slope. The verb senses (be inclined to; incline one's head) have no clear modern corpus example and are left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b02"
+    },
+    {
+      "headwordId": "b064f0e262741883cabf6d217fb3d1e55c6f6a1e1f2128e53edc619becc39244",
+      "spelling": "fin",
+      "totalSensesInSource": 29,
+      "coreSenses": [
+        {
+          "senseId": "wn::b064f0e262741883cabf6d217fb3d1e55c6f6a1e1f2128e53edc619becc39244::oewn-fin__1.05.00..",
+          "pos": "noun",
+          "sourceDefinition": "organ of locomotion and balance in fishes and some other aquatic animals",
+          "coreGlossShort": "a thin flat part on the body of a fish or sea animal, used for swimming and balance",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in nature contexts.",
+          "nuance": "dorsal fin (on the back), tail fin; a shark's fin.",
+          "naturalCollocations": [
+            {
+              "phrase": "tail fin",
+              "source": "corpus"
+            },
+            {
+              "phrase": "dorsal fin",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The shark's fin was visible as it swam dorsally along the surface of the water.",
+              "note": "a shark's fin above water",
+              "source": "corpus"
+            },
+            {
+              "text": "The killer whale's dorsal fin looks good.",
+              "note": "a killer whale's back fin",
+              "source": "corpus"
+            },
+            {
+              "text": "The whale is an immense marine mammal, with a hydrodynamic, hairless body, a horizontal fin on its tail and a hole on the top of its head for breathing.",
+              "note": "Shows this sense in use: a whale's tail.",
+              "source": "corpus"
+            },
+            {
+              "text": "The fossil proved to be the first one of its kind that revealed the tail fin contour in its entirety.",
+              "note": "Shows this sense in use: a fossil's tail.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "feather",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are body parts that help animals move.",
+              "distinction": "Fish and sea animals have fins; birds have feathers.",
+              "exampleContrast": {
+                "target": "The shark's fin broke the surface.",
+                "other": "The bird has bright feathers."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A shark has a fin, not a feather."
+              },
+              "blankFillTest": {
+                "sentence": "The shark's ____ cut through the surface of the water as it swam towards the boat.",
+                "correctSpelling": "fin"
+              },
+              "additionalDistractors": [
+                "wing",
+                "claw"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 0.37,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::b064f0e262741883cabf6d217fb3d1e55c6f6a1e1f2128e53edc619becc39244::oewn-fin__1.05.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.37
+          },
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: the fin of a fish or sea animal. The car, ship, door-slat and swimming-shoe senses are technical; 'five' is slang.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b02"
+    },
+    {
+      "headwordId": "08b627f371897660b7778f1d521d459aa6baf6b088cded3257c69d4158f42689",
+      "spelling": "antibiotic",
+      "totalSensesInSource": 5,
+      "coreSenses": [
+        {
+          "senseId": "wn::08b627f371897660b7778f1d521d459aa6baf6b088cded3257c69d4158f42689::oewn-antibiotic__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "a chemical substance derivable from a mold or bacterium that can kill microorganisms and cure bacterial infections",
+          "coreGlossShort": "a medicine that kills bacteria or stops them from growing",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Medical and everyday.",
+          "nuance": "take antibiotics; a course of antibiotics; antibiotics do not work against viruses.",
+          "naturalCollocations": [
+            {
+              "phrase": "taking this antibiotic",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Keep taking this antibiotic until it is gone.",
+              "note": "Shows this sense in use: finish the medicine.",
+              "source": "corpus"
+            },
+            {
+              "text": "Antibiotics can't destroy viruses.",
+              "note": "no effect on viruses",
+              "source": "corpus"
+            },
+            {
+              "text": "Antibiotics are overused.",
+              "note": "Shows this sense in use: used too often.",
+              "source": "corpus"
+            },
+            {
+              "text": "This bacteria is resistant to every available antibiotic.",
+              "note": "resistant to all of them",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "antiviral",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are medicines against infections.",
+              "distinction": "An antibiotic fights bacteria; an antiviral fights viruses.",
+              "exampleContrast": {
+                "target": "Antibiotics treat bacterial infections.",
+                "other": "Antivirals are used against flu."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "An infection caused by bacteria is treated with an antibiotic."
+              },
+              "blankFillTest": {
+                "sentence": "This infection is caused by bacteria, so you need to take an ____ for seven days.",
+                "correctSpelling": "antibiotic"
+              },
+              "additionalDistractors": [
+                "antacid",
+                "inhaler"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.74,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::08b627f371897660b7778f1d521d459aa6baf6b088cded3257c69d4158f42689::oewn-antibiotic__1.06.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.74
+          },
+          "tier": "C2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: the noun (a medicine that kills bacteria). The adjective (antibiotic resistance) uses the same meaning.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b02"
+    },
+    {
+      "headwordId": "0c8c9d7abd8b39a85277191481733c6926b2ecb32a91163f7fd684ddc1b3fcb1",
+      "spelling": "reside",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::0c8c9d7abd8b39a85277191481733c6926b2ecb32a91163f7fd684ddc1b3fcb1::oewn-reside__2.42.01..",
+          "pos": "verb",
+          "sourceDefinition": "live (in a certain place)",
+          "coreGlossShort": "to live in a particular place",
+          "register": [
+            "formal",
+            "official"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Formal and official.",
+          "nuance": "reside in (a country/city); used on forms and in official writing.",
+          "naturalCollocations": [
+            {
+              "phrase": "reside in",
+              "source": "corpus"
+            },
+            {
+              "phrase": "currently reside",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I currently reside in the village.",
+              "note": "Shows this sense in use: live in a village.",
+              "source": "corpus"
+            },
+            {
+              "text": "About 5,400 of these refugees received permits to reside in Gabon.",
+              "note": "permission to live in a country",
+              "source": "corpus"
+            },
+            {
+              "text": "A lot of junkies reside around the suburbs.",
+              "note": "Shows this sense in use: live in an area.",
+              "source": "corpus"
+            },
+            {
+              "text": "In memory of his Naiad, he had previously ornamented the fountain in which she appeared to reside, and secured its waters from profanation or pollution by the small vaulted building of which the fragments still remained scattered around it.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "inhabit",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean live in a place.",
+              "distinction": "Reside takes 'in' (reside in Paris); inhabit takes a direct object (inhabit the island).",
+              "exampleContrast": {
+                "target": "They reside in the capital.",
+                "other": "Few people inhabit the island."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "Before 'in the capital' only an intransitive verb fits; 'inhabit in' is ungrammatical."
+              },
+              "blankFillTest": {
+                "sentence": "About five thousand refugees now ____ in the capital.",
+                "correctSpelling": "reside"
+              },
+              "additionalDistractors": [
+                "populate",
+                "occupy"
+              ]
+            },
+            {
+              "otherSpelling": "live",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean have your home somewhere.",
+              "distinction": "Reside is formal and official; live is everyday.",
+              "exampleContrast": {
+                "target": "Applicants must reside in the EU.",
+                "other": "I live in London."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "An official application form uses the formal word."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A visa application form asks for the address where the applicant has their home.",
+                "correctSpelling": "reside",
+                "whyCorrect": "'Reside' is the formal, official word; 'live' is everyday."
+              },
+              "additionalDistractors": [
+                "visit"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 4.81,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::0c8c9d7abd8b39a85277191481733c6926b2ecb32a91163f7fd684ddc1b3fcb1::oewn-reside__2.42.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 4.81
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: live somewhere (formal). 'Be present in' (power resides in the people) is close and left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b02"
+    }
+  ]
+}

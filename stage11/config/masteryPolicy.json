@@ -1,0 +1,14 @@
+{
+  "_note": "숙련도 추정 신뢰도 규칙 - 평가 횟수가 적으면 추정치를 단정적으로 보고하지 않는다.",
+  "min_evaluations_for_confident_estimate": 5,
+  "confidence_levels": {
+    "unavailable": "해당 능력을 평가할 콘텐츠 자체가 없음 (예: collocation_chunk 데이터 없는 단어)",
+    "insufficient_data": "콘텐츠는 있으나 평가 횟수 < min_evaluations_for_confident_estimate",
+    "low_confidence": "평가 횟수 충족, 최근 결과 변동성 높음",
+    "confident": "평가 횟수 충족 + 안정적 패턴"
+  },
+  "estimate_formula": "exponential_moving_average",
+  "ema_alpha": 0.3,
+  "never_report_zero_percent_without_attempts": true,
+  "free_production_disclaimer": "정답 여부는 인식/재인/기본 인출 능력의 대리 지표일 뿐, 자유 영작이나 회화 능력을 직접 측정하지 않는다"
+}

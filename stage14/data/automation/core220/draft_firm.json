@@ -1,0 +1,4955 @@
+{
+  "headwordId": "e18fa3dda67ab439f7a81b855e2d2427c3cf7f48fb0f28c743b142192a41beff",
+  "spelling": "firm",
+  "posList": [
+    "adjective",
+    "adverb",
+    "noun",
+    "verb"
+  ],
+  "usPronunciationArpabet": [
+    "F",
+    "ER1",
+    "M"
+  ],
+  "totalSensesInSource": 31,
+  "senseDraftsWithDefinition": 31,
+  "aiTier": {
+    "core": true,
+    "polysemous": true,
+    "confusable": true,
+    "aiPriority": true
+  },
+  "synonymClusterId": 142,
+  "senseDrafts": [
+    {
+      "senseId": "wn::e18fa3dda67ab439f7a81b855e2d2427c3cf7f48fb0f28c743b142192a41beff::oewn-firm__5.00.00.resolute.00",
+      "pos": "adjective",
+      "sourceDefinition": "marked by firm determination or resolution; not shakable",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::e18fa3dda67ab439f7a81b855e2d2427c3cf7f48fb0f28c743b142192a41beff::oewn-firm__5.00.00.hard.01",
+      "pos": "adjective",
+      "sourceDefinition": "not soft or yielding to pressure",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::e18fa3dda67ab439f7a81b855e2d2427c3cf7f48fb0f28c743b142192a41beff::oewn-firm__5.00.00.forceful.00",
+      "pos": "adjective",
+      "sourceDefinition": "strong and sure",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::e18fa3dda67ab439f7a81b855e2d2427c3cf7f48fb0f28c743b142192a41beff::oewn-firm__5.00.00.settled.02",
+      "pos": "adjective",
+      "sourceDefinition": "not subject to revision or change",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::e18fa3dda67ab439f7a81b855e2d2427c3cf7f48fb0f28c743b142192a41beff::oewn-firm__5.00.00.steady.00",
+      "pos": "adjective",
+      "sourceDefinition": "(of especially a person's physical features) not shaking or trembling",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::e18fa3dda67ab439f7a81b855e2d2427c3cf7f48fb0f28c743b142192a41beff::oewn-firm__5.00.02.stable.00",
+      "pos": "adjective",
+      "sourceDefinition": "not liable to fluctuate or especially to fall",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::e18fa3dda67ab439f7a81b855e2d2427c3cf7f48fb0f28c743b142192a41beff::oewn-firm__5.00.00.secure.02",
+      "pos": "adjective",
+      "sourceDefinition": "securely established",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::e18fa3dda67ab439f7a81b855e2d2427c3cf7f48fb0f28c743b142192a41beff::oewn-firm__5.00.00.healthy.00",
+      "pos": "adjective",
+      "sourceDefinition": "possessing the tone and resiliency of healthy tissue",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::e18fa3dda67ab439f7a81b855e2d2427c3cf7f48fb0f28c743b142192a41beff::oewn-firm__5.00.00.fixed.00",
+      "pos": "adjective",
+      "sourceDefinition": "securely fixed in place",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::e18fa3dda67ab439f7a81b855e2d2427c3cf7f48fb0f28c743b142192a41beff::oewn-firm__5.00.00.faithful.00",
+      "pos": "adjective",
+      "sourceDefinition": "unwavering in devotion to friend or vow or cause",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::e18fa3dda67ab439f7a81b855e2d2427c3cf7f48fb0f28c743b142192a41beff::oewn-firm__1.14.00..",
+      "pos": "noun",
+      "sourceDefinition": "the members of a business organization that owns or operates one or more establishments",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::e18fa3dda67ab439f7a81b855e2d2427c3cf7f48fb0f28c743b142192a41beff::oewn-firm__4.02.00..",
+      "pos": "adverb",
+      "sourceDefinition": "with resolute determination",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::e18fa3dda67ab439f7a81b855e2d2427c3cf7f48fb0f28c743b142192a41beff::oewn-firm__2.30.00..",
+      "pos": "verb",
+      "sourceDefinition": "become taut or tauter",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::e18fa3dda67ab439f7a81b855e2d2427c3cf7f48fb0f28c743b142192a41beff::oewn-firm__2.30.01..",
+      "pos": "verb",
+      "sourceDefinition": "make taut or tauter",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::3c5713ba1d74ec3f6d7fae99::0",
+      "pos": null,
+      "sourceDefinition": "A business partnership; the name under which it trades.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::3c5713ba1d74ec3f6d7fae99::1",
+      "pos": null,
+      "sourceDefinition": "A business enterprise, however organized.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::3c5713ba1d74ec3f6d7fae99::2",
+      "pos": null,
+      "sourceDefinition": "A criminal gang, especially based around football hooliganism.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::48dbcd9a2c13885da236014d::0",
+      "pos": null,
+      "sourceDefinition": "Steadfast, secure, solid (in position)",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::48dbcd9a2c13885da236014d::1",
+      "pos": null,
+      "sourceDefinition": "Fixed (in opinion).",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::48dbcd9a2c13885da236014d::2",
+      "pos": null,
+      "sourceDefinition": "Insistent upon something, not accepting dissent.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::48dbcd9a2c13885da236014d::3",
+      "pos": null,
+      "sourceDefinition": "Durable, rigid (material state).",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::48dbcd9a2c13885da236014d::4",
+      "pos": null,
+      "sourceDefinition": "Mentally resistant to hurt or stress.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::48dbcd9a2c13885da236014d::5",
+      "pos": null,
+      "sourceDefinition": "Not frivolous or fallacious; trustworthy; solid; dependable.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::9a6f930cd80a35521f5928c5::0",
+      "pos": null,
+      "sourceDefinition": "firmly, steadily",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::58bd8dbd378ccf9334d14839::0",
+      "pos": null,
+      "sourceDefinition": "To make firm or strong; fix securely.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::58bd8dbd378ccf9334d14839::1",
+      "pos": null,
+      "sourceDefinition": "To make compact or resistant to pressure; solidify.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::58bd8dbd378ccf9334d14839::2",
+      "pos": null,
+      "sourceDefinition": "To become firm; stabilise.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::58bd8dbd378ccf9334d14839::3",
+      "pos": null,
+      "sourceDefinition": "To improve after decline.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::58bd8dbd378ccf9334d14839::4",
+      "pos": null,
+      "sourceDefinition": "To shorten (of betting odds).",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::58bd8dbd378ccf9334d14839::5",
+      "pos": null,
+      "sourceDefinition": "To grit one's teeth and bear; to push through something unpleasant.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::58bd8dbd378ccf9334d14839::6",
+      "pos": null,
+      "sourceDefinition": "To select (a higher education institution) as one's preferred choice, so as to enrol automatically if one's grades match the conditional offer.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "firm",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 10.3,
+          "confidence": "medium"
+        },
+        {
+          "head": "firm",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.23,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "d711960c5a652bb7c0472e52",
+          "text": "She works for a big advertising firm in New York.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "b28e9299ae772ff4c45eaa62",
+          "text": "Lukas said no in a firm voice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "88407d41877119f85f30f1d0",
+          "text": "Mary and I remained firm friends for years.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "cabbd0db0c34c94b8dc3f284",
+          "text": "Our peace shall stand as firm as rocky mountains.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 9,
+          "source_shard": "s6b",
+          "sentence_id": "2e098f3c62f431ef080e76b4",
+          "text": "Make sure the stepladder is firm.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 10,
+          "source_shard": "s6b",
+          "sentence_id": "8d64332cf1f174c570cec49b",
+          "text": "You can be both kind and firm. One does not preclude the other.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 8,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "3c5d7b566296d0980a5e453ac9e0faaaf2f8cd9e1e23f74a1f34adda86ff31e3",
+          "otherSpelling": "steadfast",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "f264421307571b0fa2d35fcc69e901524394d013f8d573bcd1489a447d18274d",
+          "otherSpelling": "steady",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "10f077c49e56ba7500317ad8a933fac73738082c2b712fe9807d8903c4ae9fb1",
+          "otherSpelling": "stiff",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "46cc1f2d82715b7d3a654a12bedb13fc848573bd6950805cea1df63e4759e8fc",
+          "otherSpelling": "unfaltering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "cad862916ccbc5cfc76bbb818f35d7fcdcb5064d2d022d152351b937fdc0d623",
+          "otherSpelling": "unshakable",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "fdf981e97a4dc0ddde27510747195ba876986308179b47f71bbdaff35a02c67c",
+          "otherSpelling": "unwavering",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": true,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 142,
+      "groundingNotesDraft": "DRAFT: grounded in 18 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "universe": 5088,
+  "afterCoreAndFilters": 4528,
+  "targets": {
+    "words": 2171,
+    "byLevel": {
+      "C1": 594,
+      "B2": 1217,
+      "C2": 360
+    },
+    "examples>=20": 1761,
+    "examples8-19": 337,
+    "examples<8": 73,
+    "collocPartners>=3": 1043,
+    "distractors>=3": 2005,
+    "allThreeReady": 1000,
+    "readyByLevel": {
+      "C1": 304,
+      "B2": 611,
+      "C2": 85
+    },
+    "senses_total": 11213,
+    "polysemous(>=3 senses)": 1635
+  },
+  "bySource": {
+    "COCA5000": {
+      "words": 1649,
+      "byLevel": {
+        "C1": 436,
+        "B2": 1007,
+        "C2": 206
+      },
+      "examples>=20": 1499,
+      "examples8-19": 135,
+      "examples<8": 15,
+      "collocPartners>=3": 962,
+      "distractors>=3": 1554,
+      "allThreeReady": 927,
+      "readyByLevel": {
+        "C1": 287,
+        "B2": 567,
+        "C2": 73
+      },
+      "senses_total": 9298,
+      "polysemous(>=3 senses)": 1310
+    },
+    "NGSL": {
+      "words": 940,
+      "byLevel": {
+        "C1": 272,
+        "B2": 585,
+        "C2": 83
+      },
+      "examples>=20": 900,
+      "examples8-19": 35,
+      "examples<8": 5,
+      "collocPartners>=3": 662,
+      "distractors>=3": 903,
+      "allThreeReady": 642,
+      "readyByLevel": {
+        "C1": 204,
+        "B2": 400,
+        "C2": 38
+      },
+      "senses_total": 6323,
+      "polysemous(>=3 senses)": 851
+    },
+    "AWL": {
+      "words": 365,
+      "byLevel": {
+        "C1": 91,
+        "C2": 71,
+        "B2": 203
+      },
+      "examples>=20": 313,
+      "examples8-19": 44,
+      "examples<8": 8,
+      "collocPartners>=3": 163,
+      "distractors>=3": 354,
+      "allThreeReady": 161,
+      "readyByLevel": {
+        "C1": 56,
+        "C2": 24,
+        "B2": 81
+      },
+      "senses_total": 1925,
+      "polysemous(>=3 senses)": 301
+    },
+    "NAWL": {
+      "words": 657,
+      "byLevel": {
+        "C2": 164,
+        "C1": 202,
+        "B2": 291
+      },
+      "examples>=20": 398,
+      "examples8-19": 207,
+      "examples<8": 52,
+      "collocPartners>=3": 149,
+      "distractors>=3": 570,
+      "allThreeReady": 137,
+      "readyByLevel": {
+        "C2": 21,
+        "C1": 42,
+        "B2": 74
+      },
+      "senses_total": 2555,
+      "polysemous(>=3 senses)": 419
+    }
+  },
+  "core220Baseline": {
+    "words": 220,
+    "byLevel": {
+      "B2": 220
+    },
+    "examples>=20": 166,
+    "examples8-19": 47,
+    "examples<8": 7,
+    "collocPartners>=3": 114,
+    "distractors>=3": 204,
+    "allThreeReady": 114,
+    "readyByLevel": {
+      "B2": 114
+    },
+    "senses_total": 1667,
+    "polysemous(>=3 senses)": 148
+  },
+  "byKind": {
+    "advanced": {
+      "words": 1453,
+      "byLevel": {
+        "C1": 224,
+        "B2": 1018,
+        "C2": 211
+      },
+      "examples>=20": 1067,
+      "examples8-19": 314,
+      "examples<8": 72,
+      "collocPartners>=3": 512,
+      "distractors>=3": 1294,
+      "allThreeReady": 475,
+      "readyByLevel": {
+        "B2": 414,
+        "C1": 33,
+        "C2": 28
+      },
+      "senses_total": 6052,
+      "polysemous(>=3 senses)": 917
+    },
+    "polysemous_b1": {
+      "words": 718,
+      "byLevel": {
+        "C1": 370,
+        "B2": 199,
+        "C2": 149
+      },
+      "examples>=20": 694,
+      "examples8-19": 23,
+      "examples<8": 1,
+      "collocPartners>=3": 531,
+      "distractors>=3": 711,
+      "allThreeReady": 525,
+      "readyByLevel": {
+        "C1": 271,
+        "B2": 197,
+        "C2": 57
+      },
+      "senses_total": 5161,
+      "polysemous(>=3 senses)": 718
+    }
+  },
+  "firstWave500": {
+    "words": 500,
+    "byLevel": {
+      "B2": 437,
+      "C1": 34,
+      "C2": 29
+    },
+    "examples>=20": 500,
+    "examples8-19": 0,
+    "examples<8": 0,
+    "collocPartners>=3": 484,
+    "distractors>=3": 490,
+    "allThreeReady": 475,
+    "readyByLevel": {
+      "B2": 414,
+      "C1": 33,
+      "C2": 28
+    },
+    "senses_total": 2892,
+    "polysemous(>=3 senses)": 409
+  },
+  "firstWave1000": {
+    "words": 1000,
+    "byLevel": {
+      "B2": 819,
+      "C1": 104,
+      "C2": 77
+    },
+    "examples>=20": 932,
+    "examples8-19": 66,
+    "examples<8": 2,
+    "collocPartners>=3": 503,
+    "distractors>=3": 909,
+    "allThreeReady": 475,
+    "readyByLevel": {
+      "B2": 414,
+      "C1": 33,
+      "C2": 28
+    },
+    "senses_total": 4790,
+    "polysemous(>=3 senses)": 703
+  },
+  "samples": {
+    "ready": [
+      "found",
+      "god",
+      "buck",
+      "fellow",
+      "sort",
+      "master",
+      "desire",
+      "trail",
+      "beat",
+      "rider",
+      "faith",
+      "western",
+      "struggle",
+      "particular",
+      "object"
+    ],
+    "rank480-500": [
+      "midst",
+      "gently",
+      "ignorant",
+      "practically",
+      "stiff",
+      "literally",
+      "precisely",
+      "genius",
+      "meantime",
+      "conception",
+      "recognition",
+      "criticism",
+      "necessity",
+      "genuine",
+      "wilderness",
+      "frankly",
+      "modest",
+      "interfere",
+      "client",
+      "lobby"
+    ],
+    "fewExamples": [
+      "acquisition",
+      "evaluation",
+      "flexibility",
+      "institutional",
+      "instructional",
+      "kinda",
+      "nomination",
+      "portfolio",
+      "quarterback",
+      "reliability",
+      "rep",
+      "shareholder",
+      "sidebar",
+      "tab",
+      "teaspoon"
+    ],
+    "fewDistractors": [
+      "actively",
+      "affordable",
+      "alongside",
+      "biological",
+      "capitalism",
+      "civic",
+      "civil",
+      "clinical",
+      "cognitive",
+      "deer",
+      "deliberately",
+      "desperately",
+      "diabetes",
+      "dining",
+      "dramatically"
+    ]
+  },
+  "corpusTokens": 2702830
+}

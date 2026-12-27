@@ -1,0 +1,32 @@
+{
+  "schema_version": "stage9-v1",
+  "excluded_from_shipped_content": [
+    "전체_사전_원자료",
+    "전체_코퍼스",
+    "임베딩_벡터",
+    "전체_관계후보",
+    "분석용_토큰정보",
+    "불필요한_내부통계"
+  ],
+  "pilot_50": {
+    "word_count": 50,
+    "file": "pilot_50_cards.json.gz"
+  },
+  "beta_600_preview": {
+    "word_count": 600,
+    "note": "검증용 - 최종 확정 아님, 웹앱 배포 대상 아님"
+  },
+  "content_included": [
+    "headword_id",
+    "spelling",
+    "pronunciation",
+    "pos",
+    "definitions(ID-linked)",
+    "public_examples(sentence_id 참조)",
+    "collocations(실증 근거 있는 것만)",
+    "chunks(confirmed=1만)",
+    "synonym/antonym(ID)",
+    "confusion_pairs(ID)"
+  ],
+  "content_excluded_reason": "full dictionaries/corpus/embeddings/raw relation candidates are Stage5B/6/6B/7/8 internal analysis assets, not learner-facing content"
+}

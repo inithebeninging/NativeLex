@@ -1,0 +1,2589 @@
+{
+  "schemaVersion": "stage14-enrichment-v1",
+  "batchLabel": "expansion_b24",
+  "words": [
+    {
+      "headwordId": "4360b088094d4ae21cbf49ef1851a16e14529440ff7cebe0f92bcfb342c7335a",
+      "spelling": "spokesman",
+      "totalSensesInSource": 2,
+      "coreSenses": [
+        {
+          "senseId": "wn::4360b088094d4ae21cbf49ef1851a16e14529440ff7cebe0f92bcfb342c7335a::oewn-spokesman__1.18.00..",
+          "pos": "noun",
+          "sourceDefinition": "a male spokesperson",
+          "coreGlossShort": "a person, especially a man, chosen to speak officially for a group or organisation",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in news and politics contexts.",
+          "nuance": "a government / police spokesman; spokesperson (neutral), spokeswoman.",
+          "naturalCollocations": [
+            {
+              "phrase": "police spokesman",
+              "source": "corpus"
+            },
+            {
+              "phrase": "official spokesman",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The police spokesman said no suspects were in custody.",
+              "note": "Shows this sense in use: no suspects.",
+              "source": "corpus"
+            },
+            {
+              "text": "A spokesman has confirmed that the secretary's recommendation was sent to the president early Friday.",
+              "note": "Shows this sense in use: confirmed it.",
+              "source": "corpus"
+            },
+            {
+              "text": "The spokesman explained the contents of the treaty to the press.",
+              "note": "explained the treaty",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom is the official spokesman.",
+              "note": "Shows this sense in use: Tom's role.",
+              "source": "corpus"
+            },
+            {
+              "text": "Who will act as spokesman?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Do you want to be the spokesman of our group?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The spokesman explained the blueprint of the scheme to the press.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom wasn't sure why he was considered the spokesman for the group.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The super-modern Asian nation hopes to secure a hassle-free, land-and-sea transit route as far as Africa, Abe's spokesman Norio Murayama said.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The spokesman for the World Health Organization, Iain Simpson, says there is no conclusive evidence linking the animal, the civet cat, to the SARS outbreak.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "journalist",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are people at a press conference.",
+              "distinction": "A spokesman speaks for an organisation; a journalist asks questions and reports the news.",
+              "exampleContrast": {
+                "target": "The spokesman answered questions.",
+                "other": "The journalist asked a question."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "The person speaking officially for the hospital is its spokesman."
+              },
+              "blankFillTest": {
+                "sentence": "A hospital ____ told reporters that the injured singer was now in a stable condition.",
+                "correctSpelling": "spokesman"
+              },
+              "additionalDistractors": [
+                "patient",
+                "visitor"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.74,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::4360b088094d4ae21cbf49ef1851a16e14529440ff7cebe0f92bcfb342c7335a::oewn-spokesman__1.18.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.74
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Single WordNet sense. Gender-neutral: spokesperson.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b24"
+    },
+    {
+      "headwordId": "51a3bf9925b81f6f42dcfa02ab8a93712d7552cfed9c2c264075b746d199cbba",
+      "spelling": "regulate",
+      "totalSensesInSource": 8,
+      "coreSenses": [
+        {
+          "senseId": "wn::51a3bf9925b81f6f42dcfa02ab8a93712d7552cfed9c2c264075b746d199cbba::oewn-regulate__2.41.01..",
+          "pos": "verb",
+          "sourceDefinition": "bring into conformity with rules or principles or usage; impose regulations",
+          "coreGlossShort": "to control an activity or industry with official rules",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in law and economics contexts.",
+          "nuance": "regulate banks / lending / land use; regulated by law; regulation.",
+          "naturalCollocations": [
+            {
+              "phrase": "regulate lending practices",
+              "source": "corpus"
+            },
+            {
+              "phrase": "regulate land use",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The central bank lacks the authority to regulate lending practices outside the banking sector.",
+              "note": "Shows this sense in use: a central bank.",
+              "source": "corpus"
+            },
+            {
+              "text": "The Algerian government should regulate land use to prevent uncontrolled development and protect natural resources.",
+              "note": "Shows this sense in use: protect resources.",
+              "source": "corpus"
+            },
+            {
+              "text": "These standing orders shall regulate the service conditions and shall be applicable to the workmen of the company.",
+              "note": "Shows this sense in use: standing orders.",
+              "source": "corpus"
+            },
+            {
+              "text": "We cannot regulate the way people dress",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "There is a written and an unwritten law. The one by which we regulate our constitutions in our cities is the written law; that which arises from customs is the unwritten law.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "ban",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are things governments do to activities.",
+              "distinction": "To regulate an activity is to control it with rules; to ban it is to stop it completely.",
+              "exampleContrast": {
+                "target": "The state regulates gambling.",
+                "other": "The state banned gambling."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Rules about what apps can do with data control the industry."
+              },
+              "blankFillTest": {
+                "sentence": "The government plans new laws to ____ how social media companies use our data.",
+                "correctSpelling": "regulate"
+              },
+              "additionalDistractors": [
+                "advertise",
+                "invent"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 7.4,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::51a3bf9925b81f6f42dcfa02ab8a93712d7552cfed9c2c264075b746d199cbba::oewn-regulate__2.41.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 3.7
+          },
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::51a3bf9925b81f6f42dcfa02ab8a93712d7552cfed9c2c264075b746d199cbba::oewn-regulate__2.30.00..",
+          "pos": "verb",
+          "sourceDefinition": "fix or adjust the time, amount, degree, or rate of",
+          "coreGlossShort": "to control the amount, speed or level of something so that it works well",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in science and health contexts.",
+          "nuance": "regulate temperature / sleep / blood sugar.",
+          "naturalCollocations": [
+            {
+              "phrase": "regulate circadian rhythms",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Melatonin helps to regulate circadian rhythms.",
+              "note": "Shows this sense in use: melatonin.",
+              "source": "corpus"
+            },
+            {
+              "text": "The North Atlantic, where waters sink after being chilled by arctic temperatures, is the start of the “global ocean conveyor,” a circulation pattern that helps regulate Earth’s climate.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Amphibians, which include frogs, toads, and salamanders, are cold-blooded, or poikilothermic, meaning they regulate their body temperature through external sources rather than by internal metabolism.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "measure",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are things you can do to temperature.",
+              "distinction": "To regulate temperature is to control it; to measure it is to find out what it is.",
+              "exampleContrast": {
+                "target": "A thermostat regulates the heating.",
+                "other": "A thermometer measures the temperature."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Sweating keeps body temperature at the right level."
+              },
+              "blankFillTest": {
+                "sentence": "Sweating helps the body to ____ its temperature in hot weather.",
+                "correctSpelling": "regulate"
+              },
+              "additionalDistractors": [
+                "raise",
+                "record"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 7.4,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::51a3bf9925b81f6f42dcfa02ab8a93712d7552cfed9c2c264075b746d199cbba::oewn-regulate__2.41.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 3.7
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: control by rules (regulate an industry), and control the amount or rate (regulate temperature / sleep). The WordNet senses share these ideas.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b24"
+    },
+    {
+      "headwordId": "52a74e45cbd18f9a7a135eb9ef46531daafc1217c123499df1628dcea60d9004",
+      "spelling": "immigrant",
+      "totalSensesInSource": 4,
+      "coreSenses": [
+        {
+          "senseId": "wn::52a74e45cbd18f9a7a135eb9ef46531daafc1217c123499df1628dcea60d9004::oewn-immigrant__1.18.00..",
+          "pos": "noun",
+          "sourceDefinition": "a person who comes to a country where they were not born in order to settle there",
+          "coreGlossShort": "a person who comes to live in a country from another country",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in society and news contexts.",
+          "nuance": "immigrant families / workers / traditions; undocumented / illegal immigrant.",
+          "naturalCollocations": [
+            {
+              "phrase": "immigrant traditions",
+              "source": "corpus"
+            },
+            {
+              "phrase": "young Algerian immigrant",
+              "source": "corpus"
+            },
+            {
+              "phrase": "undocumented immigrant",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "He's a young Algerian immigrant.",
+              "note": "Shows this sense in use: a young man.",
+              "source": "corpus"
+            },
+            {
+              "text": "U.S. cuisine is a hodgepodge of immigrant traditions.",
+              "note": "Shows this sense in use: U.S. food.",
+              "source": "corpus"
+            },
+            {
+              "text": "My uncle is an undocumented immigrant.",
+              "note": "Shows this sense in use: my uncle.",
+              "source": "corpus"
+            },
+            {
+              "text": "The illegal immigrant was challenged by the border guard",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The immigrant says things explicitly.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Immigrants are regularly subjected to negative labelling.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Carlos Gavidia epitomizes the American dream. A Peruvian-born immigrant, he rose from Washington hot dog vendor to become the CEO of a financial services company.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Immigrants who have to flee persecution are entitled to asylum in Germany, but they do not enjoy full social and economic equality.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "There are “collard greens, sugar cane, bananas, tomato trees (vines), cabbage,” said one gardener, a towering immigrant from the Virgin Islands who uses his Rastafarian name, Makado. He is here most days weeding and watering.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Years of living an immigrant's life in North America has corrupted her once genteel Filipina demeanour.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "tourist",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are people from other countries.",
+              "distinction": "An immigrant comes to live permanently; a tourist visits for a short holiday.",
+              "exampleContrast": {
+                "target": "Her parents were immigrants from Italy.",
+                "other": "Tourists visit the castle every summer."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Someone who moved to Canada and has lived there 30 years is an immigrant."
+              },
+              "blankFillTest": {
+                "sentence": "My grandfather was an ____ who moved to Canada from Poland and lived there for fifty years.",
+                "correctSpelling": "immigrant"
+              },
+              "additionalDistractors": [
+                "visitor",
+                "pilot"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 6.29,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::52a74e45cbd18f9a7a135eb9ef46531daafc1217c123499df1628dcea60d9004::oewn-immigrant__1.18.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 6.29
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "Single WordNet sense. Compare: emigrant (someone who leaves).",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b24"
+    },
+    {
+      "headwordId": "cf25298640ddadd59e954bca3eedc956213aed229b4a4642d480c594132b9442",
+      "spelling": "tackle",
+      "totalSensesInSource": 24,
+      "coreSenses": [
+        {
+          "senseId": "wn::cf25298640ddadd59e954bca3eedc956213aed229b4a4642d480c594132b9442::oewn-tackle__2.41.00..",
+          "pos": "verb",
+          "sourceDefinition": "accept as a challenge",
+          "coreGlossShort": "to make an effort to deal with a difficult problem",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in everyday and news contexts.",
+          "nuance": "tackle a problem / issue / crime / poverty.",
+          "naturalCollocations": [
+            {
+              "phrase": "tackle this problem",
+              "source": "corpus"
+            },
+            {
+              "phrase": "tackle alcohol-fuelled violence",
+              "source": "corpus"
+            },
+            {
+              "phrase": "tackle the second question",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Let's tackle this problem from another angle.",
+              "note": "Shows this sense in use: from another angle.",
+              "source": "corpus"
+            },
+            {
+              "text": "New laws are being introduced to tackle alcohol-fuelled violence on the streets.",
+              "note": "Shows this sense in use: new laws.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom appears to be too tired to tackle that problem right now.",
+              "note": "Shows this sense in use: too tired.",
+              "source": "corpus"
+            },
+            {
+              "text": "Let's tackle the second question first.",
+              "note": "Shows this sense in use: the second question.",
+              "source": "corpus"
+            },
+            {
+              "text": "Accelerating climate change has caused serious impacts. Higher temperatures and extreme weather events are damaging food production, rising sea levels and more damaging storms are putting our coastal cities increasingly at risk and the impacts of climate change are already harming economies around the world, including those of the United States and China. These developments urgently require enhanced actions to tackle the challenge.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "You should tackle life’s challenges in a calmer way.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Young people often underestimate the massive effort it takes to learn a foreign language and tackle several at a time, spreading themselves thin, which quickly leads to demotivation once they see their poor results.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Children will be the keynote speakers at a meeting in Australia starting Thursday aimed at reinvigorating outdoor play to help tackle “an epidemic of social isolation and loneliness.\"",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "What have the Algerian authorities done to tackle this problem?",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Algeria needs to tackle the causes of religious extremism.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "ignore",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe a reaction to a problem.",
+              "distinction": "To tackle a problem is to try to solve it; to ignore it is to do nothing.",
+              "exampleContrast": {
+                "target": "We must tackle climate change.",
+                "other": "We can't ignore climate change."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A new city plan to reduce traffic tries to deal with the problem."
+              },
+              "blankFillTest": {
+                "sentence": "The mayor has a new plan to ____ the city's traffic problems.",
+                "correctSpelling": "tackle"
+              },
+              "additionalDistractors": [
+                "enjoy",
+                "create"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 5.55,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::cf25298640ddadd59e954bca3eedc956213aed229b4a4642d480c594132b9442::oewn-tackle__2.41.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.775
+          },
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::cf25298640ddadd59e954bca3eedc956213aed229b4a4642d480c594132b9442::oewn-tackle__1.04.00..",
+          "pos": "noun",
+          "sourceDefinition": "(American football) grasping an opposing player with the intention of stopping by throwing to the ground",
+          "coreGlossShort": "(football, rugby) an attempt to take the ball from an opponent or stop them",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in sport contexts.",
+          "nuance": "a crunching / late / dangerous tackle; make a tackle.",
+          "naturalCollocations": [
+            {
+              "phrase": "crunching tackle",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "A melee ensued after a crunching tackle on the edge of the penalty area.",
+              "note": "near the penalty area",
+              "source": "corpus"
+            },
+            {
+              "text": "A footballer, who had two cervical vertebrae broken in a tackle last week, may never walk again.",
+              "note": "Shows this sense in use: a serious injury.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "pass",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are actions in football.",
+              "distinction": "A tackle is trying to take the ball from an opponent; a pass is kicking it to a teammate.",
+              "exampleContrast": {
+                "target": "He was injured in a hard tackle.",
+                "other": "She made a great pass to the striker."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Sliding in to win the ball from an opponent is a tackle."
+              },
+              "blankFillTest": {
+                "sentence": "The defender won the ball with a perfect sliding ____.",
+                "correctSpelling": "tackle"
+              },
+              "additionalDistractors": [
+                "goal",
+                "header"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 5.55,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::cf25298640ddadd59e954bca3eedc956213aed229b4a4642d480c594132b9442::oewn-tackle__2.41.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 2.775
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: deal with a problem (verb), and a challenge for the ball in football (noun). Fishing / rope senses are close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b24"
+    },
+    {
+      "headwordId": "a70f3e82cb32b3c2479c869734d608fb39560a52233f2988ad19daa2b51c2011",
+      "spelling": "extract",
+      "totalSensesInSource": 23,
+      "coreSenses": [
+        {
+          "senseId": "wn::a70f3e82cb32b3c2479c869734d608fb39560a52233f2988ad19daa2b51c2011::oewn-extract__2.35.04..",
+          "pos": "verb",
+          "sourceDefinition": "remove, usually with some force or effort; also used in an abstract sense",
+          "coreGlossShort": "to take something out, especially with effort or force",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Science, industry and formal.",
+          "nuance": "extract oil / water / a tooth / information / a confession (from).",
+          "naturalCollocations": [
+            {
+              "phrase": "extract their rich oil",
+              "source": "corpus"
+            },
+            {
+              "phrase": "extract water",
+              "source": "corpus"
+            },
+            {
+              "phrase": "extract a confession",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The marula nut kernels are pressed to extract their rich oil which is used in body lotion, soaps, and lip balm.",
+              "note": "pressing marula nuts",
+              "source": "corpus"
+            },
+            {
+              "text": "Can we extract water on Mars?",
+              "note": "Shows this sense in use: on Mars.",
+              "source": "corpus"
+            },
+            {
+              "text": "You will not extract a confession from me.",
+              "note": "Shows this sense in use: a confession.",
+              "source": "corpus"
+            },
+            {
+              "text": "Bruno has to extract that information from Rima with any means necessary.",
+              "note": "Shows this sense in use: information.",
+              "source": "corpus"
+            },
+            {
+              "text": "it required unnatural torturing to extract a confession",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "insert",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe moving something in or out.",
+              "distinction": "To extract is to take out; to insert is to put in.",
+              "exampleContrast": {
+                "target": "The dentist extracted the tooth.",
+                "other": "Insert the card into the slot."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A dentist pulling out a bad tooth takes it out."
+              },
+              "blankFillTest": {
+                "sentence": "The dentist had to ____ the broken tooth because it could not be saved.",
+                "correctSpelling": "extract"
+              },
+              "additionalDistractors": [
+                "clean",
+                "paint"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 13.32,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::a70f3e82cb32b3c2479c869734d608fb39560a52233f2988ad19daa2b51c2011::oewn-extract__2.35.04..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 6.66
+          },
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::a70f3e82cb32b3c2479c869734d608fb39560a52233f2988ad19daa2b51c2011::oewn-extract__1.27.00..",
+          "pos": "noun",
+          "sourceDefinition": "a solution obtained by steeping or soaking a substance (usually in water)",
+          "coreGlossShort": "a substance taken from a plant or food, used for flavour or in medicine",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Cooking and products.",
+          "nuance": "vanilla / yeast / plant extract.",
+          "naturalCollocations": [
+            {
+              "phrase": "yeast extract",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Vegemite is a yeast extract.",
+              "note": "Shows this sense in use: Vegemite.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "powder",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are forms of cooking ingredients.",
+              "distinction": "An extract is a strong liquid taken from a plant; a powder is a dry, ground substance.",
+              "exampleContrast": {
+                "target": "Add two drops of vanilla extract.",
+                "other": "Add a spoon of cocoa powder."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A few drops of a strong liquid from vanilla beans is an extract."
+              },
+              "blankFillTest": {
+                "sentence": "Add a few drops of vanilla ____ to give the cake a sweet smell.",
+                "correctSpelling": "extract"
+              },
+              "additionalDistractors": [
+                "juice",
+                "sauce"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 13.32,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::a70f3e82cb32b3c2479c869734d608fb39560a52233f2988ad19daa2b51c2011::oewn-extract__2.35.04..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 6.66
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: take something out, often with effort (extract oil / information), and a substance taken from a plant (vanilla extract). A passage from a book is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b24"
+    },
+    {
+      "headwordId": "9342422dc8ba5ca94f72ea98ca79d0f746edf9960af86f05e67bedd4679c25b8",
+      "spelling": "mixture",
+      "totalSensesInSource": 12,
+      "coreSenses": [
+        {
+          "senseId": "wn::9342422dc8ba5ca94f72ea98ca79d0f746edf9960af86f05e67bedd4679c25b8::oewn-mixture__1.14.00..",
+          "pos": "noun",
+          "sourceDefinition": "a collection containing a variety of sorts of things",
+          "coreGlossShort": "a combination of different things or feelings",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "a mixture of (joy and sadness / cultures).",
+          "naturalCollocations": [
+            {
+              "phrase": "mixture of joy",
+              "source": "corpus"
+            },
+            {
+              "phrase": "mixture of truth",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "It's an indescribable mixture of joy and sadness.",
+              "note": "Shows this sense in use: joy and sadness.",
+              "source": "corpus"
+            },
+            {
+              "text": "The world is indeed a mixture of truth and make-believe. Discard the make-believe and take the truth.",
+              "note": "truth and make-believe",
+              "source": "corpus"
+            },
+            {
+              "text": "We're a more beautiful and varied mixture in the world.",
+              "note": "Shows this sense in use: a varied world.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "absence",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe what is present in a situation.",
+              "distinction": "A mixture contains different things together; an absence means something is missing.",
+              "exampleContrast": {
+                "target": "a mixture of excitement and fear",
+                "other": "an absence of fear"
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Feeling both excited and nervous on the first day is a combination of feelings."
+              },
+              "blankFillTest": {
+                "sentence": "On her first day at the new school, she felt a ____ of excitement and nerves.",
+                "correctSpelling": "mixture"
+              },
+              "additionalDistractors": [
+                "lack",
+                "loss"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 12.58,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::9342422dc8ba5ca94f72ea98ca79d0f746edf9960af86f05e67bedd4679c25b8::oewn-mixture__1.14.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 6.29
+          },
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::9342422dc8ba5ca94f72ea98ca79d0f746edf9960af86f05e67bedd4679c25b8::oewn-mixture__1.13.00..",
+          "pos": "noun",
+          "sourceDefinition": "any foodstuff made by combining different ingredients",
+          "coreGlossShort": "a substance or food made by mixing different things together",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Cooking and science.",
+          "nuance": "Pour / stir / blend the mixture; air is a mixture of gases.",
+          "naturalCollocations": [
+            {
+              "phrase": "Blend the mixture",
+              "source": "corpus"
+            },
+            {
+              "phrase": "mixture of gases",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Blend the mixture together until it is smooth.",
+              "note": "Shows this sense in use: until smooth.",
+              "source": "corpus"
+            },
+            {
+              "text": "Air is a mixture of gases.",
+              "note": "Shows this sense in use: air.",
+              "source": "corpus"
+            },
+            {
+              "text": "Diluting the mixture, he screwed on the atomizer and sprayed it on his wrist.",
+              "note": "Shows this sense in use: diluted and sprayed.",
+              "source": "corpus"
+            },
+            {
+              "text": "he drank a mixture of beer and lemonade",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "ingredient",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are words used in recipes.",
+              "distinction": "A mixture is everything combined together; an ingredient is one single item that goes in.",
+              "exampleContrast": {
+                "target": "Pour the mixture into the tin.",
+                "other": "Flour is the main ingredient."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Pouring the combined eggs, sugar and flour into a tin pours the mixture."
+              },
+              "blankFillTest": {
+                "sentence": "Beat the eggs, sugar and flour together, then pour the ____ into a cake tin.",
+                "correctSpelling": "mixture"
+              },
+              "additionalDistractors": [
+                "oven",
+                "recipe"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 12.58,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::9342422dc8ba5ca94f72ea98ca79d0f746edf9960af86f05e67bedd4679c25b8::oewn-mixture__1.14.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 6.29
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a combination of different things (a mixture of joy and sadness), and food or substances mixed together.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b24"
+    },
+    {
+      "headwordId": "0f6ed6af1086d5fbda1d617af1421493b3c34369fa1f00c0f3dab460813ec895",
+      "spelling": "biological",
+      "totalSensesInSource": 7,
+      "coreSenses": [
+        {
+          "senseId": "wn::0f6ed6af1086d5fbda1d617af1421493b3c34369fa1f00c0f3dab460813ec895::oewn-biological__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "(of a parent or child) related by blood; genetically related",
+          "coreGlossShort": "(of a parent or child) related by birth rather than by adoption or marriage",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in family contexts.",
+          "nuance": "biological parents / mother / father / child.",
+          "naturalCollocations": [
+            {
+              "phrase": "biological parents",
+              "source": "corpus"
+            },
+            {
+              "phrase": "biological father",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Did you know my biological parents?",
+              "note": "Shows this sense in use: did you know them?.",
+              "source": "corpus"
+            },
+            {
+              "text": "Why did Ziri's biological father show up now?",
+              "note": "Shows this sense in use: why now?.",
+              "source": "corpus"
+            },
+            {
+              "text": "I want to know more about Tom's biological parents.",
+              "note": "know more about them",
+              "source": "corpus"
+            },
+            {
+              "text": "The couple that wanted to adopt the child lost her when the biological parents claimed her",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "His biological parents are siblings. Not to each other, though. He's not inbred.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "adoptive",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe kinds of parents.",
+              "distinction": "Biological parents are the ones you were born to; adoptive parents legally take you as their child.",
+              "exampleContrast": {
+                "target": "She met her biological mother at 30.",
+                "other": "Her adoptive parents raised her."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Searching for the parents you were born to means looking for biological parents."
+              },
+              "blankFillTest": {
+                "sentence": "After being adopted as a baby, he spent years searching for his ____ parents.",
+                "correctSpelling": "biological"
+              },
+              "additionalDistractors": [
+                "foster",
+                "elderly"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.96,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::0f6ed6af1086d5fbda1d617af1421493b3c34369fa1f00c0f3dab460813ec895::oewn-biological__3.00.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.48
+          },
+          "tier": "C1_2"
+        },
+        {
+          "senseId": "wn::0f6ed6af1086d5fbda1d617af1421493b3c34369fa1f00c0f3dab460813ec895::oewn-biological__3.01.00..",
+          "pos": "adjective",
+          "sourceDefinition": "pertaining to biology or to life and living things",
+          "coreGlossShort": "relating to living things and the science of biology",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in science contexts.",
+          "nuance": "biological processes / experiment; biological weapons / warfare.",
+          "naturalCollocations": [
+            {
+              "phrase": "biological warfare",
+              "source": "corpus"
+            },
+            {
+              "phrase": "biological experiment",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The two countries are engaged in biological warfare.",
+              "note": "Shows this sense in use: two countries.",
+              "source": "corpus"
+            },
+            {
+              "text": "Who wants to take part in a slightly dangerous biological experiment?",
+              "note": "a dangerous experiment",
+              "source": "corpus"
+            },
+            {
+              "text": "biological weapons are considered too inhumane to be used",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Melting ice forms ponds on top of the ice that develop into biological communities.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "He was engaged in biological research.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Miroslav is a biological female.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Biological Anthropology studies the history of human adaptation to the environment, such as disease, early death, medicine discovery and human evolving from other animals.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "If it's a biological reality, why does it need a police state to enforce it?",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Under normal circumstances, scientists say pain serves an important biological function; a sharp poke with a needle or knifepoint, or slight burn, causes most people to recoil, protecting them from further harm.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Some have accused the government of engineering a biological weapon in secret.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "chemical",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe types of science and weapons.",
+              "distinction": "Biological relates to living things (bacteria, viruses); chemical relates to chemicals.",
+              "exampleContrast": {
+                "target": "Biological weapons spread disease.",
+                "other": "Chemical weapons use poison gas."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Weapons that spread viruses and bacteria use living things."
+              },
+              "blankFillTest": {
+                "sentence": "Weapons that spread deadly viruses and bacteria are called ____ weapons.",
+                "correctSpelling": "biological"
+              },
+              "additionalDistractors": [
+                "nuclear",
+                "electric"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.96,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::0f6ed6af1086d5fbda1d617af1421493b3c34369fa1f00c0f3dab460813ec895::oewn-biological__3.00.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 1.48
+          },
+          "tier": "C2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: related by blood (biological parents), and relating to living things / biology. 'Biological weapons' is a fixed phrase.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b24"
+    },
+    {
+      "headwordId": "7d8483bf3383244f1a075708d6581787d4dd3f278edc96d85c6c4ce232e85717",
+      "spelling": "complexity",
+      "totalSensesInSource": 4,
+      "coreSenses": [
+        {
+          "senseId": "wn::7d8483bf3383244f1a075708d6581787d4dd3f278edc96d85c6c4ce232e85717::oewn-complexity__1.07.00..",
+          "pos": "noun",
+          "sourceDefinition": "the quality of being intricate and compounded",
+          "coreGlossShort": "the state of having many connected parts that make something difficult to understand",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Academic and formal.",
+          "nuance": "the complexity of (the brain / the problem); levels of complexity.",
+          "naturalCollocations": [
+            {
+              "phrase": "complexity of the human brain",
+              "source": "corpus"
+            },
+            {
+              "phrase": "level of complexity",
+              "source": "corpus"
+            },
+            {
+              "phrase": "dimension of complexity",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Science can help us understand the complexity of the human brain.",
+              "note": "science and the brain",
+              "source": "corpus"
+            },
+            {
+              "text": "This adds a new dimension of complexity to the problem.",
+              "note": "Shows this sense in use: a new dimension.",
+              "source": "corpus"
+            },
+            {
+              "text": "Few insects reach the level of complexity as ants and termites.",
+              "note": "Shows this sense in use: ants and termites.",
+              "source": "corpus"
+            },
+            {
+              "text": "Russian literature is world-renowned for its depth, complexity, and beauty.",
+              "note": "Shows this sense in use: Russian literature.",
+              "source": "corpus"
+            },
+            {
+              "text": "As science advances as some describe it, into itself, - by creating technology which is then subsequently of a higher complexity than the ideas it is to help explain - complications often can arise, such as a need for higher education for those who utilise it. This may not be a negative complication in itself, but gives rise to another problem: that this causes education about the subject's fundamentals to be sacrificed for the training in the utilisation of ever changing technology.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "he enjoyed the complexity of modern computers",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Complexity is often a device for claiming sophistication, or for evading simple truths.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Your 64th visit to the “Clam Temple” marks a quietly powerful milestone, made even more evocative by the symbolism of 64: the I Ching’s hexagrams, the Buddhist Wheel of Dharma’s turning, the Kabbalistic layers of understanding—multiples of 8, stability through complexity. The image of the Bamboo Grove with watermelon rinds in compost holes is a perfect seasonal symbol—summer’s sweetness now becoming nourishment for the earth. It’s a contemplative harmony: fleeting pleasure, renewal, and quiet decay. Your early-morning rituals—tea, wrap, and iced coffee—feel almost monastic in their regularity, yet deeply modern. Oat milk and Earl Grey: an elegant fusion of the contemplative and the current.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The digital information in DNA is only part of a complex information-processing system, an advanced form of nanotechnology that mirrors and excels our own in its complexity, storage density, and logic of design.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Physicists often argue that all of Biology can be reduced to physics; for their part, Biologists typically counter that such a position ignores the unfathomable complexity present in even the simplest of living systems.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "simplicity",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how difficult something is to understand.",
+              "distinction": "Complexity means many difficult connected parts; simplicity means easy and plain.",
+              "exampleContrast": {
+                "target": "the complexity of the tax system",
+                "other": "the simplicity of the design"
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Rules with hundreds of pages and exceptions are very complicated."
+              },
+              "blankFillTest": {
+                "sentence": "Because of the ____ of the tax rules, most people pay an accountant to do their tax returns.",
+                "correctSpelling": "complexity"
+              },
+              "additionalDistractors": [
+                "price",
+                "beauty"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.48,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::7d8483bf3383244f1a075708d6581787d4dd3f278edc96d85c6c4ce232e85717::oewn-complexity__1.07.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.48
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Single WordNet sense.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b24"
+    },
+    {
+      "headwordId": "084c7dc88c6a0117a49c29e004c7033a2e8566f1dc3933929a2a4f9bab98a0e2",
+      "spelling": "holder",
+      "totalSensesInSource": 8,
+      "coreSenses": [
+        {
+          "senseId": "wn::084c7dc88c6a0117a49c29e004c7033a2e8566f1dc3933929a2a4f9bab98a0e2::oewn-holder__1.18.01..",
+          "pos": "noun",
+          "sourceDefinition": "a person who holds something",
+          "coreGlossShort": "a person who has or owns something, such as a record, ticket or document",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in formal and sport contexts.",
+          "nuance": "record / title / ticket / passport / copyright holder.",
+          "naturalCollocations": [
+            {
+              "phrase": "record holder",
+              "source": "corpus"
+            },
+            {
+              "phrase": "copyright holder",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The current record holder withdrew from the competition just hours before the opening ceremony.",
+              "note": "withdrew from competition",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom isn't the copyright holder.",
+              "note": "Shows this sense in use: not Tom.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "challenger",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are people in a competition for a title.",
+              "distinction": "The holder has the title or record now; a challenger is trying to win it.",
+              "exampleContrast": {
+                "target": "The title holder defended her belt.",
+                "other": "The challenger lost in the final round."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "The athlete who owns the world record is its holder."
+              },
+              "blankFillTest": {
+                "sentence": "The world record ____ won the 100 metres again in under ten seconds.",
+                "correctSpelling": "holder"
+              },
+              "additionalDistractors": [
+                "fan",
+                "referee"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 10.73,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::084c7dc88c6a0117a49c29e004c7033a2e8566f1dc3933929a2a4f9bab98a0e2::oewn-holder__1.18.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 5.365
+          },
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::084c7dc88c6a0117a49c29e004c7033a2e8566f1dc3933929a2a4f9bab98a0e2::oewn-holder__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "a holding device",
+          "coreGlossShort": "an object that holds something",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "cup / candle / phone holder.",
+          "naturalCollocations": [
+            {
+              "phrase": "cup holder",
+              "source": "corpus"
+            },
+            {
+              "phrase": "candle holder",
+              "source": "corpus"
+            },
+            {
+              "phrase": "spatula holder",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "In the armrest is a cup holder.",
+              "note": "Shows this sense in use: in the armrest.",
+              "source": "corpus"
+            },
+            {
+              "text": "A menorah is a lamp or candle holder used in Jewish religious ceremonies.",
+              "note": "Shows this sense in use: a menorah.",
+              "source": "corpus"
+            },
+            {
+              "text": "This rice cooker also includes a rice spatula, a spatula holder, and a plastic measuring cup.",
+              "note": "Shows this sense in use: rice cooker parts.",
+              "source": "corpus"
+            },
+            {
+              "text": "During woodworking class in high school, I was making a book holder with a shape of a hand, whilst my Japanese classmate was making a book holder with a big hole through a square.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "In the candlestick holder was a lit candle.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "container",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are things for keeping objects.",
+              "distinction": "A holder grips or supports one item in place (cup holder); a container is a box or jar for keeping things inside.",
+              "exampleContrast": {
+                "target": "Put your drink in the cup holder.",
+                "other": "Keep the rice in a plastic container."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Something on the car dashboard that grips your phone is a holder."
+              },
+              "blankFillTest": {
+                "sentence": "I put my phone in the ____ on the car dashboard so I could see the map.",
+                "correctSpelling": "holder"
+              },
+              "additionalDistractors": [
+                "drawer",
+                "pocket"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 10.73,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::084c7dc88c6a0117a49c29e004c7033a2e8566f1dc3933929a2a4f9bab98a0e2::oewn-holder__1.18.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 5.365
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a person who has something (record / ticket / passport holder), and an object for holding something (cup holder).",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b24"
+    },
+    {
+      "headwordId": "fbe3f2459ee51849d189fa41ac3f66799603964f5df1b9a2592a5d6475389bc0",
+      "spelling": "potentially",
+      "totalSensesInSource": 3,
+      "coreSenses": [
+        {
+          "senseId": "wn::fbe3f2459ee51849d189fa41ac3f66799603964f5df1b9a2592a5d6475389bc0::oewn-potentially__4.02.00..",
+          "pos": "adverb",
+          "sourceDefinition": "with a possibility of becoming actual",
+          "coreGlossShort": "possibly; able to become something in the future",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral; often warning.",
+          "tone": "Formal, medical and news.",
+          "nuance": "potentially dangerous / fatal / harmful / useful.",
+          "naturalCollocations": [
+            {
+              "phrase": "potentially fatal",
+              "source": "corpus"
+            },
+            {
+              "phrase": "potentially dangerous",
+              "source": "corpus"
+            },
+            {
+              "phrase": "potentially misleading",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "No human poisonings from cocklebur are known but seeds and seedlings are toxic and potentially fatal to animals.",
+              "note": "Shows this sense in use: toxic seeds.",
+              "source": "corpus"
+            },
+            {
+              "text": "Encountering a baby cougar in the woods can potentially be dangerous.",
+              "note": "Shows this sense in use: a baby cougar.",
+              "source": "corpus"
+            },
+            {
+              "text": "The utterance is potentially misleading.",
+              "note": "Shows this sense in use: an utterance.",
+              "source": "corpus"
+            },
+            {
+              "text": "An ectopic pregnancy is dangerous and potentially fatal for the mother.",
+              "note": "Shows this sense in use: ectopic pregnancy.",
+              "source": "corpus"
+            },
+            {
+              "text": "Aid agencies find themselves dealing with a potentially huge humanitarian disaster and are struggling to cope with the unprecedented crisis.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The author finally tamed some of his potentially offensive statements",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "By using a common bacteria, scientists have figured out a way to potentially sterilize disease-carrying mosquitoes. That could make it possible to control the mosquito that spreads Zika and Dengue.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "One lab in Houston is developing refillable implants placed under the skin to potentially deliver life-saving medicine at a low cost for various diseases.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "\"All living cells undergo cell division and palbociclib's unique capacity to halt the cell division process (also known as the 'cell cycle') therefore has potentially broad applicability,\" said lead author Amy S. Clark, MD, MSCE, an assistant professor of Hematology/Oncology at Penn's Perelman School of Medicine and ACC.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "“People are really reassessing whether the workers are going to return to these office spaces. And potentially, there's a lot of office space, therefore, that could be available for conversion,” Forgan says.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "certainly",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how likely something is.",
+              "distinction": "Potentially means it could possibly happen; certainly means it definitely will.",
+              "exampleContrast": {
+                "target": "The disease is potentially fatal.",
+                "other": "He will certainly win."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A virus that could possibly kill if not treated is a possible danger."
+              },
+              "blankFillTest": {
+                "sentence": "This infection is ____ fatal, so you must see a doctor immediately.",
+                "correctSpelling": "potentially"
+              },
+              "additionalDistractors": [
+                "never",
+                "rarely"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.74,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::fbe3f2459ee51849d189fa41ac3f66799603964f5df1b9a2592a5d6475389bc0::oewn-potentially__4.02.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.74
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Single WordNet sense.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b24"
+    },
+    {
+      "headwordId": "261cbd27e4898423d47ba926369b58a69dbcd9312149b150d9d909f336754c7c",
+      "spelling": "mutation",
+      "totalSensesInSource": 9,
+      "coreSenses": [
+        {
+          "senseId": "wn::261cbd27e4898423d47ba926369b58a69dbcd9312149b150d9d909f336754c7c::oewn-mutation__1.11.00..",
+          "pos": "noun",
+          "sourceDefinition": "(genetics) any event that changes genetic structure; any alteration in the inherited nucleic acid sequence of the genotype of an organism",
+          "coreGlossShort": "a change in the genes of a living thing",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Biology and medicine.",
+          "nuance": "a genetic / gene mutation; mutations in DNA.",
+          "naturalCollocations": [
+            {
+              "phrase": "genetic mutation",
+              "source": "corpus"
+            },
+            {
+              "phrase": "gene mutation",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Manx cats are tailless because of a genetic mutation.",
+              "note": "Shows this sense in use: tailless cats.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom has a rare gene mutation.",
+              "note": "Shows this sense in use: a rare one.",
+              "source": "corpus"
+            },
+            {
+              "text": "Researchers traced the inherited disorder to a single genetic mutation affecting protein production.",
+              "note": "an inherited disorder",
+              "source": "corpus"
+            },
+            {
+              "text": "White strawberries were born of a mutation during selective breeding.",
+              "note": "Shows this sense in use: white strawberries.",
+              "source": "corpus"
+            },
+            {
+              "text": "I can't believe Tom has the genetic mutation too, I really didn't think he would have it even though the chances were fifty fifty.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "infection",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both can cause disease.",
+              "distinction": "A mutation is a change in genes; an infection is caused by bacteria or a virus entering the body.",
+              "exampleContrast": {
+                "target": "The disease is caused by a gene mutation.",
+                "other": "The wound got an infection."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A change in one gene causing eye colour differences is a mutation."
+              },
+              "blankFillTest": {
+                "sentence": "A ____ in a single gene can change the colour of an animal's fur.",
+                "correctSpelling": "mutation"
+              },
+              "additionalDistractors": [
+                "injury",
+                "diet"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.22,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::261cbd27e4898423d47ba926369b58a69dbcd9312149b150d9d909f336754c7c::oewn-mutation__1.11.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.22
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a change in genes (genetic mutation). 'A change in form' is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b24"
+    },
+    {
+      "headwordId": "5da67f7e0dd6a12c2474cff3a8605182bfb0a7671bf4d1a87395ad99d041dd91",
+      "spelling": "fluctuate",
+      "totalSensesInSource": 10,
+      "coreSenses": [
+        {
+          "senseId": "wn::5da67f7e0dd6a12c2474cff3a8605182bfb0a7671bf4d1a87395ad99d041dd91::oewn-fluctuate__2.30.00..",
+          "pos": "verb",
+          "sourceDefinition": "be unstable",
+          "coreGlossShort": "to change often between higher and lower levels",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Economics and science.",
+          "nuance": "prices / temperatures fluctuate; fluctuate wildly / between X and Y.",
+          "naturalCollocations": [
+            {
+              "phrase": "prices fluctuate",
+              "source": "corpus"
+            },
+            {
+              "phrase": "fluctuate wildly",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Vegetable prices fluctuate according to the season.",
+              "note": "Shows this sense in use: vegetable prices.",
+              "source": "corpus"
+            },
+            {
+              "text": "Wholesale prices fluctuate wildly whenever speculation about the coming harvest dominates financial headlines.",
+              "note": "Shows this sense in use: wholesale prices.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "stabilize",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how levels change over time.",
+              "distinction": "To fluctuate is to keep going up and down; to stabilize is to stop changing.",
+              "exampleContrast": {
+                "target": "Oil prices fluctuate daily.",
+                "other": "Prices stabilized after the crisis."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Desert temperatures going from 40 to 5 degrees keep changing."
+              },
+              "blankFillTest": {
+                "sentence": "In the desert, temperatures ____ between 40 degrees in the day and 5 degrees at night.",
+                "correctSpelling": "fluctuate"
+              },
+              "additionalDistractors": [
+                "remain",
+                "freeze"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.85,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::5da67f7e0dd6a12c2474cff3a8605182bfb0a7671bf4d1a87395ad99d041dd91::oewn-fluctuate__2.30.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.85
+          },
+          "tier": "C2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: change often between higher and lower levels. The WordNet senses share this idea.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b24"
+    },
+    {
+      "headwordId": "bcabd7d5ac218c2acfb7aef45087753d46ebde7e9bf9a65cd1a46d466ebb2148",
+      "spelling": "coefficient",
+      "totalSensesInSource": 5,
+      "coreSenses": [
+        {
+          "senseId": "wn::bcabd7d5ac218c2acfb7aef45087753d46ebde7e9bf9a65cd1a46d466ebb2148::oewn-coefficient__1.23.00..",
+          "pos": "noun",
+          "sourceDefinition": "a constant number that serves as a measure of some property or characteristic",
+          "coreGlossShort": "(maths, science) a number that measures a property or is placed before a variable (e.g. 3 in 3x)",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Mathematics and statistics.",
+          "nuance": "correlation coefficient; alpha coefficient; the coefficient of x.",
+          "naturalCollocations": [
+            {
+              "phrase": "correlation coefficient",
+              "source": "corpus"
+            },
+            {
+              "phrase": "alpha coefficient",
+              "source": "corpus"
+            },
+            {
+              "phrase": "quadratic coefficient",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "A negative correlation coefficient indicates that higher values of one variable accompany lower values of another.",
+              "note": "negative correlation",
+              "source": "corpus"
+            },
+            {
+              "text": "We assessed reliability using the Cronbach's alpha coefficient and validity using the correlation analysis.",
+              "note": "Shows this sense in use: reliability.",
+              "source": "corpus"
+            },
+            {
+              "text": "The quadratic coefficient in this term is questionable.",
+              "note": "Shows this sense in use: questionable term.",
+              "source": "corpus"
+            },
+            {
+              "text": "The distance a golf ball flies off the face of a club is determined in large part by two factors: what the ball is made of, and the so-called coefficient of restitution, or COR, which is a measure of the transfer of energy from the club to the ball.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "How do you solve for the coefficient of a fraction?",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "variable",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are parts of an algebra expression.",
+              "distinction": "In 5x, the coefficient is the number 5; the variable is the letter x.",
+              "exampleContrast": {
+                "target": "In 7y, the coefficient is 7.",
+                "other": "In 7y, the variable is y."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "In 4x, the number in front of x is the coefficient."
+              },
+              "blankFillTest": {
+                "sentence": "In the expression 4x + 2, the number 4 is the ____ of x.",
+                "correctSpelling": "coefficient"
+              },
+              "additionalDistractors": [
+                "answer",
+                "symbol"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::bcabd7d5ac218c2acfb7aef45087753d46ebde7e9bf9a65cd1a46d466ebb2148::oewn-coefficient__1.23.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Single WordNet sense.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b24"
+    },
+    {
+      "headwordId": "d4541bd02516cb1e1bb79ad2a3067850a3e15d29844a76b5fdbe7e920e0e689c",
+      "spelling": "horizontal",
+      "totalSensesInSource": 12,
+      "coreSenses": [
+        {
+          "senseId": "wn::d4541bd02516cb1e1bb79ad2a3067850a3e15d29844a76b5fdbe7e920e0e689c::oewn-horizontal__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "parallel to or in the plane of the horizon or a base line",
+          "coreGlossShort": "flat and level, parallel to the ground",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Everyday and technical.",
+          "nuance": "horizontal line / stripes / scrolling. Opposite: vertical.",
+          "naturalCollocations": [
+            {
+              "phrase": "perfectly horizontal",
+              "source": "corpus"
+            },
+            {
+              "phrase": "horizontal scrolling",
+              "source": "corpus"
+            },
+            {
+              "phrase": "horizontal asymptote",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I used a spirit level to make sure the shelf was perfectly horizontal.",
+              "note": "Shows this sense in use: a level shelf.",
+              "source": "corpus"
+            },
+            {
+              "text": "In my opinion, a well-designed website shouldn't require horizontal scrolling.",
+              "note": "Shows this sense in use: websites.",
+              "source": "corpus"
+            },
+            {
+              "text": "The exponential function has a horizontal asymptote.",
+              "note": "Shows this sense in use: maths.",
+              "source": "corpus"
+            },
+            {
+              "text": "the monument consists of two vertical pillars supporting a horizontal slab",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The white-throated needletail is the fastest bird in horizontal flight.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "There are some things about which I am pondering: Is the potential threat of Artificial Intelligence to humanity just \"geek anxiety\" or is it real? Is chat with AI like an oracle with psychic influence? There is some \"dice-rolling\" in the way the AI makes sentences in whatever language. Will AGI or Artificial General Intelligence have psychic attributes, as do some humans? Will a \"soul\" exist in intelligent machines? I have recollections as a boy: I stirred powdered chocolate in a cup, and the moving powder on the water I imagined to be plate tectonics. I swooped my hand or paper plane in a lush tropical garden and over misty horizontal freezers, as I imagined my hand or paper plane to be a flitting spaceship over an alien planet.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "vertical",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe the direction of a line.",
+              "distinction": "Horizontal means flat, side to side; vertical means straight up and down.",
+              "exampleContrast": {
+                "target": "Draw a horizontal line.",
+                "other": "The cliff is vertical."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Lines going from left to right across a flag are flat."
+              },
+              "blankFillTest": {
+                "sentence": "The flag has three ____ stripes going from left to right: red, white and blue.",
+                "correctSpelling": "horizontal"
+              },
+              "additionalDistractors": [
+                "thin",
+                "curved"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 3.33,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::d4541bd02516cb1e1bb79ad2a3067850a3e15d29844a76b5fdbe7e920e0e689c::oewn-horizontal__3.00.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 3.33
+          },
+          "tier": "C2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: flat, parallel to the ground. The noun is rare.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b24"
+    },
+    {
+      "headwordId": "19a7acc1fe5f0f50d4c2a1e242c170a1f5b8affd3c78943d55be88626e35035f",
+      "spelling": "diagnostic",
+      "totalSensesInSource": 10,
+      "coreSenses": [
+        {
+          "senseId": "wn::19a7acc1fe5f0f50d4c2a1e242c170a1f5b8affd3c78943d55be88626e35035f::oewn-diagnostic__3.01.00..",
+          "pos": "adjective",
+          "sourceDefinition": "concerned with diagnosis; used for furthering diagnosis",
+          "coreGlossShort": "used to find out what illness or problem someone or something has",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Medical and technical.",
+          "nuance": "a diagnostic test / tool / instrument; diagnostics (noun).",
+          "naturalCollocations": [
+            {
+              "phrase": "diagnostic tool",
+              "source": "corpus"
+            },
+            {
+              "phrase": "diagnostic instrument",
+              "source": "corpus"
+            },
+            {
+              "phrase": "diagnostic and treatment methods",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The team developed a diagnostic tool that distinguishes mechanical faults from software failures.",
+              "note": "Shows this sense in use: faults vs software.",
+              "source": "corpus"
+            },
+            {
+              "text": "The sphygmomanometer is an important diagnostic instrument.",
+              "note": "Shows this sense in use: blood pressure.",
+              "source": "corpus"
+            },
+            {
+              "text": "We use the latest diagnostic and treatment methods.",
+              "note": "Shows this sense in use: latest methods.",
+              "source": "corpus"
+            },
+            {
+              "text": "What's your diagnostic?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "While similar devices can “see” blood-flow, Golan says his team’s invention combines features which allow doctors to focus in on single cells, helping to provide additional information such as the shape and size of each cell, as well as other crucial diagnostic statistics.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Hindering doctors’ efforts to quickly treat these potentially life threatening infections, like MRSA and multidrug-resistant tuberculosis, is the amount of time it now takes for needed diagnostic tests to come back from the lab.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The best records of childhood cancers were from Western countries, including the United States, which kept records on almost 100 percent of sick children. Five percent or less of the data came from Africa and Asia, according to the report. In those low resource settings, Steliarova-Foucher says many cancers may go undiagnosed because of a lack of awareness and the unavailability of diagnostic equipment.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "surgical",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe types of medical work.",
+              "distinction": "Diagnostic means used to find out the illness; surgical means involving an operation.",
+              "exampleContrast": {
+                "target": "An X-ray is a diagnostic test.",
+                "other": "Surgical tools are used in operations."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Blood tests to find out what is wrong are for diagnosis."
+              },
+              "blankFillTest": {
+                "sentence": "The doctor ordered several ____ tests to find out why the patient was always tired.",
+                "correctSpelling": "diagnostic"
+              },
+              "additionalDistractors": [
+                "dental",
+                "cosmetic"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::19a7acc1fe5f0f50d4c2a1e242c170a1f5b8affd3c78943d55be88626e35035f::oewn-diagnostic__3.01.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: used to find out what illness or fault exists. 'Characteristic of a disease' is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b24"
+    },
+    {
+      "headwordId": "185b12c570361a4e191e6d0140e642f2f51e547d7bfc6b7ab0d45f611fd3a5ad",
+      "spelling": "integral",
+      "totalSensesInSource": 14,
+      "coreSenses": [
+        {
+          "senseId": "wn::185b12c570361a4e191e6d0140e642f2f51e547d7bfc6b7ab0d45f611fd3a5ad::oewn-integral__5.00.00.intrinsic.00",
+          "pos": "adjective",
+          "sourceDefinition": "existing as an essential constituent or characteristic",
+          "coreGlossShort": "necessary and important as a part of a whole",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in formal contexts.",
+          "nuance": "an integral part of (life / culture / the team).",
+          "naturalCollocations": [
+            {
+              "phrase": "integral part",
+              "source": "corpus"
+            },
+            {
+              "phrase": "integral attribute",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Death is an integral part of life.",
+              "note": "Shows this sense in use: death and life.",
+              "source": "corpus"
+            },
+            {
+              "text": "An integral attribute of Diwali is rangoli — vivid patterns of colored sand and rice water that confuse evil spirits.",
+              "note": "Shows this sense in use: Diwali.",
+              "source": "corpus"
+            },
+            {
+              "text": "My gender identity is an integral part of who I am, regardless of societal expectations.",
+              "note": "Shows this sense in use: identity.",
+              "source": "corpus"
+            },
+            {
+              "text": "Clinical laboratory diagnostics is a most important and integral part of medicine.",
+              "note": "Shows this sense in use: medicine.",
+              "source": "corpus"
+            },
+            {
+              "text": "A great many non-Jews speak and use Yiddish, and they play an important, integral role in modern Yiddish culture, but the language is intimately linked with the past, present, and future of the Ashkenazi Jewish people.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Traditional music, poetry, and dance are integral parts of Afghan heritage, with notable figures such as the poet Rumi having roots in the region.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "optional",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how necessary a part is.",
+              "distinction": "Integral means essential to the whole; optional means you can choose to have it or not.",
+              "exampleContrast": {
+                "target": "Music is an integral part of the festival.",
+                "other": "Dessert is optional."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Rice served at every meal is an essential part of the diet."
+              },
+              "blankFillTest": {
+                "sentence": "Rice is an ____ part of the diet in Korea; it is served at almost every meal.",
+                "correctSpelling": "integral"
+              },
+              "additionalDistractors": [
+                "extra",
+                "small"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.11,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::185b12c570361a4e191e6d0140e642f2f51e547d7bfc6b7ab0d45f611fd3a5ad::oewn-integral__5.00.00.intrinsic.00",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.11
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: an essential part (an integral part of). The maths integral is technical.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b24"
+    },
+    {
+      "headwordId": "91203b654862a2c4fa8bf41065c9746ca28c3d8cf9039f9624d11f9731e8fe9d",
+      "spelling": "temporal",
+      "totalSensesInSource": 15,
+      "coreSenses": [
+        {
+          "senseId": "wn::91203b654862a2c4fa8bf41065c9746ca28c3d8cf9039f9624d11f9731e8fe9d::oewn-temporal__3.01.01..",
+          "pos": "adjective",
+          "sourceDefinition": "of or relating to or limited by time",
+          "coreGlossShort": "relating to time and the order of events",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in academic contexts.",
+          "nuance": "temporal patterns / order; spatial and temporal (space and time).",
+          "naturalCollocations": [
+            {
+              "phrase": "temporal patterns",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The researchers found striking temporal patterns in the way rumors spread during elections.",
+              "note": "Shows this sense in use: how rumours spread.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "spatial",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe dimensions in research.",
+              "distinction": "Temporal relates to time; spatial relates to space and position.",
+              "exampleContrast": {
+                "target": "temporal order (first, then, after)",
+                "other": "spatial layout (left, right, above)"
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Words like 'before' and 'after' express relations in time."
+              },
+              "blankFillTest": {
+                "sentence": "Words like 'before', 'after' and 'while' show ____ relations between events.",
+                "correctSpelling": "temporal"
+              },
+              "additionalDistractors": [
+                "musical",
+                "physical"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.22,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::91203b654862a2c4fa8bf41065c9746ca28c3d8cf9039f9624d11f9731e8fe9d::oewn-temporal__3.01.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.22
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: relating to time (temporal patterns). The temple (head) and 'worldly' senses are technical or formal.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b24"
+    },
+    {
+      "headwordId": "f952a121238b57af98f86a864121e4820507e455511f27d1f4eb7be29b1cea6a",
+      "spelling": "phenomenal",
+      "totalSensesInSource": 5,
+      "coreSenses": [
+        {
+          "senseId": "wn::f952a121238b57af98f86a864121e4820507e455511f27d1f4eb7be29b1cea6a::oewn-phenomenal__5.00.00.extraordinary.00",
+          "pos": "adjective",
+          "sourceDefinition": "extraordinarily good or great; used especially as intensifiers",
+          "coreGlossShort": "extremely good, great or successful",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive; emphatic: the feeling this sense usually carries.",
+          "tone": "Used mainly in everyday and media contexts.",
+          "nuance": "a phenomenal success; phenomenal results / growth.",
+          "naturalCollocations": [
+            {
+              "phrase": "phenomenal success",
+              "source": "corpus"
+            },
+            {
+              "phrase": "nothing short of phenomenal",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The book was a phenomenal success.",
+              "note": "Shows this sense in use: a book.",
+              "source": "corpus"
+            },
+            {
+              "text": "The response was phenomenal.",
+              "note": "Shows this sense in use: the response.",
+              "source": "corpus"
+            },
+            {
+              "text": "Your level of fitness is phenomenal.",
+              "note": "Shows this sense in use: fitness.",
+              "source": "corpus"
+            },
+            {
+              "text": "The results were nothing short of phenomenal.",
+              "note": "Shows this sense in use: results.",
+              "source": "corpus"
+            },
+            {
+              "text": "He was inebriated by his phenomenal success",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "disappointing",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how well something went.",
+              "distinction": "Phenomenal means extremely good; disappointing means worse than expected.",
+              "exampleContrast": {
+                "target": "The film was a phenomenal success.",
+                "other": "The film was disappointing."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Selling ten million copies in a month is extremely successful."
+              },
+              "blankFillTest": {
+                "sentence": "The book was a ____ success, selling ten million copies in its first month.",
+                "correctSpelling": "phenomenal"
+              },
+              "additionalDistractors": [
+                "average",
+                "modest"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.48,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::f952a121238b57af98f86a864121e4820507e455511f27d1f4eb7be29b1cea6a::oewn-phenomenal__5.00.00.extraordinary.00",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.48
+          },
+          "tier": "C2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: extremely good or great (informal emphasis). The philosophy sense is technical.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b24"
+    },
+    {
+      "headwordId": "83cc8eb4c4049e0db27311da251b441abfb21b2e16d5403665b8e7a0ebf52ba7",
+      "spelling": "inversion",
+      "totalSensesInSource": 21,
+      "coreSenses": [
+        {
+          "senseId": "wn::83cc8eb4c4049e0db27311da251b441abfb21b2e16d5403665b8e7a0ebf52ba7::oewn-inversion__1.19.00..",
+          "pos": "noun",
+          "sourceDefinition": "the layer of air near the earth is cooler than an overlying layer",
+          "coreGlossShort": "a weather condition in which warm air above cooler air traps pollution near the ground",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Weather and environment.",
+          "nuance": "temperature inversion.",
+          "naturalCollocations": [
+            {
+              "phrase": "temperature inversion",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "A persistent temperature inversion trapped exhaust fumes over the valley for three consecutive days.",
+              "note": "trapped fumes over a valley",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "breeze",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are weather conditions affecting air.",
+              "distinction": "An inversion traps air and pollution near the ground; a breeze is a light wind that moves air.",
+              "exampleContrast": {
+                "target": "A temperature inversion trapped the smog.",
+                "other": "A cool breeze cleared the air."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Smog staying over a city for days because warm air sits above cold air is an inversion."
+              },
+              "blankFillTest": {
+                "sentence": "A temperature ____ trapped the smog over the city for a whole week.",
+                "correctSpelling": "inversion"
+              },
+              "additionalDistractors": [
+                "rainbow",
+                "tide"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::83cc8eb4c4049e0db27311da251b441abfb21b2e16d5403665b8e7a0ebf52ba7::oewn-inversion__1.19.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: temperature inversion (warm air above cold air, trapping pollution), and reversal of normal order (word order). Other senses are technical.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b24"
+    },
+    {
+      "headwordId": "9eec5a324e0297c1ef4b385dee95dee7a75d745509c12ce5b62072ade9b7a201",
+      "spelling": "predominant",
+      "totalSensesInSource": 5,
+      "coreSenses": [
+        {
+          "senseId": "wn::9eec5a324e0297c1ef4b385dee95dee7a75d745509c12ce5b62072ade9b7a201::oewn-predominant__5.00.00.frequent.00",
+          "pos": "adjective",
+          "sourceDefinition": "most frequent or common",
+          "coreGlossShort": "most common, most noticeable or strongest",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Academic and formal.",
+          "nuance": "the predominant view / belief / colour / language; predominantly.",
+          "naturalCollocations": [
+            {
+              "phrase": "predominant view",
+              "source": "corpus"
+            },
+            {
+              "phrase": "predominant belief",
+              "source": "corpus"
+            },
+            {
+              "phrase": "predominant cultural power",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The predominant view among historians has shifted since the diplomatic archives became accessible.",
+              "note": "Shows this sense in use: historians.",
+              "source": "corpus"
+            },
+            {
+              "text": "The predominant belief since the dissolution of the Soviet Union has been that another world is not possible.",
+              "note": "Shows this sense in use: since the USSR.",
+              "source": "corpus"
+            },
+            {
+              "text": "You could say that France is the predominant cultural power in Europe.",
+              "note": "Shows this sense in use: France.",
+              "source": "corpus"
+            },
+            {
+              "text": "In northern Portugal, mountains and plateaus are predominant.",
+              "note": "Shows this sense in use: mountains.",
+              "source": "corpus"
+            },
+            {
+              "text": "According to the World Health Organization, unprotected sexual intercourse between men and women is the predominant mode of HIV transmission.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Pathans are the predominant ethnic group in Afghanistan",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The official and predominant language of Bangladesh is Bangla, which is spoken by more than 98% of the population as their native language.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Wallace says iron is still the predominant metal due to its populist appeal and its function as material for tooling and intricate art pieces.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "minor",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how important something is compared to others.",
+              "distinction": "Predominant means the most common or strongest; minor means small and less important.",
+              "exampleContrast": {
+                "target": "Blue is the predominant colour.",
+                "other": "It's a minor problem."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A language spoken by 90% of people is the most common one."
+              },
+              "blankFillTest": {
+                "sentence": "Spanish is the ____ language in Mexico, spoken by over 90% of people.",
+                "correctSpelling": "predominant"
+              },
+              "additionalDistractors": [
+                "foreign",
+                "ancient"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.11,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::9eec5a324e0297c1ef4b385dee95dee7a75d745509c12ce5b62072ade9b7a201::oewn-predominant__5.00.00.frequent.00",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.11
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: most common or most powerful. The two WordNet senses share this idea. Common: predominantly.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b24"
+    }
+  ]
+}

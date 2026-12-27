@@ -1,0 +1,20 @@
+{
+  "pilot_50_measured": {
+    "json_bytes": 1852045,
+    "gz_bytes": 477510,
+    "per_word_avg_bytes": 37040.9
+  },
+  "beta_600_measured": {
+    "json_bytes": 21558457,
+    "gz_bytes": 6865185,
+    "per_word_avg_bytes": 35930.8,
+    "note": "Beta600은 Stage7 예시/콜로케이션 커버리지가 낮아(129/600 단어만 실제 예문 보유) Pilot50 대비 단어당 평균 용량이 더 작음 - 완성도 차이 반영"
+  },
+  "extrapolated_20000_words": {
+    "estimated_json_bytes": 740818000,
+    "estimated_gz_bytes": 191004000,
+    "estimated_gz_mb": 191.0,
+    "method": "Pilot50 완성형 단어당 평균 용량 x 20,000 (Beta600처럼 예문 커버리지가 낮은 단어가 섞이면 실제로는 더 작을 수 있음)"
+  },
+  "stage9_sqlite_bytes": 282697728
+}

@@ -1,0 +1,11 @@
+{
+ "note": "Words held back from the expansion: dictionary senses and examples don't match. To be supplemented later (e.g. with LLM-written examples). Decided 2026-12-27.",
+ "hold": [
+  {"word": "sub", "batch": "b21", "reason": "Examples are the 'sub-' prefix (sub-Saharan) or crude; the one usable sentence ('our regular sub') is the substitute-teacher noun, which WordNet lacks (it has sandwich / submarine / verb).", "need": "Complete sentences for sandwich / submarine nouns, or add a substitute(-teacher) sense."},
+  {"word": "wow", "batch": "b12", "reason": "Examples are the interjection / 'bow-wow' / 'wow factor'; WordNet only has noun 'a joke' and verb 'impress greatly'.", "need": "Verb-sense sentences ('The show wowed the audience'), or add an interjection sense."}
+ ],
+ "excluded": [
+  {"word": "thou", "batch": "b14", "reason": "Archaic pronoun examples vs WordNet 'thousand' sense; excluded by user decision."},
+  {"word": "rape", "batch": "b09", "reason": "Permanently removed by user decision (2026-12-26)."}
+ ]
+}

@@ -1,0 +1,30 @@
+{
+  "checks": {
+    "stage1_11_unmodified": 0,
+    "browser_incompatible_core_files": 0,
+    "wave_progress_completion_unlock": 0,
+    "daily_reset_absence_extra_lessons": 0,
+    "daily_review_path_separation": 0,
+    "lexicon_register_match_study_dedup": 0,
+    "question_type_repeat_improvement": 0,
+    "storage_save_restore": 0,
+    "stage11_improvements_consistency": 0,
+    "session_orchestrator_end_to_end": 0
+  },
+  "notes": {
+    "stage1_11_unmodified": "Stage12 코드 중 Stage1-11 디렉터리로 쓰기를 시도하는 코드 없음 (0건 기대) -- 읽기 전용 import/재사용만 수행",
+    "browser_incompatible_core_files": "contentBundleLoader.ts/stage11ConfigLoader.ts/validate.ts/simulation/*는 Node 전용 로더로 제외하고, 커리큘럼/렉시콘 핵심 엔진은 node:* 미사용 확인",
+    "wave_progress_completion_unlock": "웨이브 진행(in_progress)->완료(completed)->Time Attack 해금이 confirmed 단어 수 기준으로 정확히 동작하는지 확인",
+    "daily_reset_absence_extra_lessons": "일일 목표 도달 표시, 목표 이후 추가 레슨 허용, 공백 이후 깨끗한 초기화(이월 없음)를 확인",
+    "daily_review_path_separation": "Daily는 현재 웨이브 단어만 포함하고, Review는 웨이브 경계와 무관하게 과거 단어를 포함할 수 있는지 확인",
+    "lexicon_register_match_study_dedup": "등록/매칭(정확/다의어/불일치)/재등록 시 중복 방지가 모두 정상 동작하는지 확인",
+    "question_type_repeat_improvement": "isolated before=0.5382691345672836 after=0; 실제 커리큘럼 시뮬레이션 전 구간 최댓값=0.0675990675990676 (Stage11 0.426 대비 개선 확인)",
+    "storage_save_restore": "serializeCurriculumState의 JSON 직렬화/역직렬화 라운드트립 확인",
+    "stage11_improvements_consistency": "skip/incorrect 구분, MCQ전용 스트릭의 활용숙련 확정 차단, 현지 날짜 경계 계산이 모두 의도대로 동작하는지 확인",
+    "session_orchestrator_end_to_end": "SessionOrchestrator를 통한 Stage11 재사용 경로(중복 이벤트 거부 포함)가 정상 동작하는지 확인"
+  },
+  "totalIssues": 0,
+  "sampleIssues": [],
+  "pass": true,
+  "note": "자동 검증 통과는 실제 사용자 학습 효과 입증을 의미하지 않음 -- 커리큘럼/렉시콘 엔진 동작, Stage11 재사용 무결성, 유형 반복률 개선만 검증함."
+}

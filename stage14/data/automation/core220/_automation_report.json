@@ -1,0 +1,43 @@
+{
+  "wordsProcessed": 170,
+  "sensesProcessed": 3896,
+  "aiTierCounts": {
+    "core": 46,
+    "polysemous": 56,
+    "aiPriority": 60,
+    "confusable": 30
+  },
+  "prioritySenses": 3015,
+  "nonPrioritySenses": 881,
+  "synonymClusters": {
+    "totalClusters": 138,
+    "batchableClusters(size>=2)": 15,
+    "wordsInABatchableCluster": 47
+  },
+  "fieldAccounting": {
+    "auto": 31168,
+    "aiConfirm": 0,
+    "aiCompose": 18599
+  },
+  "autoPlusConfirmShareOfFields": 0.626,
+  "tokenProjection": {
+    "targetWordCount": 20000,
+    "scaleFactor": 117.6,
+    "projectedPriorityWords": 7059,
+    "projectedNonPriorityWords": 12941,
+    "projectedPriorityCoreSenses": 7906,
+    "projectedNonPriorityCoreSenses": 14494,
+    "clusteredShareOfPriorityWords": 0.783,
+    "outputTokens": 4277412,
+    "inputTokens": 3926664,
+    "totalTokens": 8204076,
+    "assumptions": {
+      "avgTokensPerSenseFull_measured": 371,
+      "coreSensesPerWord_measured": 1.12,
+      "outputInputRatio": 1.2,
+      "clusterInputDiscount": 0.3,
+      "nonPrioritySenseFraction": 0.25
+    }
+  },
+  "note": "autoPlusConfirmShareOfFields counts TOP-LEVEL fields auto-filled, auto-applied (high-confidence register), or reduced to a confirm-only pick; it does NOT count synonymDiscriminations' internal sub-fields (distinction/exampleContrast/blankFillTest/answerSafety etc, all still AI-composed for priority-tier senses), so it is a conservative floor on the real authoring-effort reduction, not a ceiling."
+}

@@ -1,0 +1,3680 @@
+{
+  "headwordId": "74aefd115ad9c04450008c794acfd7901d9307a10df73fc96a734989aed29c48",
+  "spelling": "conduct",
+  "posList": [
+    "noun",
+    "verb"
+  ],
+  "usPronunciationArpabet": [
+    "K",
+    "AA1",
+    "N",
+    "D",
+    "AH0",
+    "K",
+    "T"
+  ],
+  "totalSensesInSource": 22,
+  "senseDraftsWithDefinition": 22,
+  "aiTier": {
+    "core": false,
+    "polysemous": false,
+    "confusable": true,
+    "aiPriority": true
+  },
+  "synonymClusterId": 70,
+  "senseDrafts": [
+    {
+      "senseId": "wn::74aefd115ad9c04450008c794acfd7901d9307a10df73fc96a734989aed29c48::oewn-conduct__1.04.00..",
+      "pos": "noun",
+      "sourceDefinition": "manner of acting or controlling yourself",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "conduct",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.03,
+          "confidence": "high"
+        },
+        {
+          "head": "conduct",
+          "dependent": "experiment",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.05,
+          "confidence": "medium"
+        },
+        {
+          "head": "conduct",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 8.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "be73cce54f4a40e2f604316e",
+          "text": "You will soon regret your rash conduct.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44e45ae3fc9996c503ee1a64",
+          "text": "Polish scientists conduct studies in Africa.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "efc4a2018f73f3512efe6bd5",
+          "text": "Aluminium doesn't conduct electricity as well as copper.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "08408a0614ec0f5805794b19",
+          "text": "European countries should conduct a special operation to de-nazify non-existent Russia, which is a mere collection of former soviet colonies.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 20,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "f579332185d4dac0e7f2b5ad",
+          "text": "You cannot conduct business like this",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "b3278dd25194c415bc85812c",
+          "text": "I will never forgive her for her egocentric and shameful conduct towards Gilliatt",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "e3e7d3b58414410f3ab29fb1aea29166c439eb702757e2cfc85f3350aae41cee",
+          "otherSpelling": "behavior",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "64f4a3afe6131aa4fd346295a62ca3bf9adbd88499957091269f39b23377413d",
+          "otherSpelling": "behaviour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6b5caa38d109303d38729f5991c4afce8e354479842295bd27ca761ab7770dee",
+          "otherSpelling": "doings",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7feb5e336dda37df1c0b43c6a393429699b2d494f7f71903357ea63d711c3ef7",
+          "otherSpelling": "demeanor",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "e6d982658a30b01f9cf711554e48fe2aa06ad3d2361519494df78f3ead4869c2",
+          "otherSpelling": "demeanour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "9bc70edcc306c5b3097106e3a7047e3a7b4ce92e18126d573bd24643740e50bb",
+          "otherSpelling": "deportment",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 70,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::74aefd115ad9c04450008c794acfd7901d9307a10df73fc96a734989aed29c48::oewn-conduct__1.07.00..",
+      "pos": "noun",
+      "sourceDefinition": "(behavioral attributes) the way a person behaves toward other people",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "conduct",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.03,
+          "confidence": "high"
+        },
+        {
+          "head": "conduct",
+          "dependent": "experiment",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.05,
+          "confidence": "medium"
+        },
+        {
+          "head": "conduct",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 8.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "be73cce54f4a40e2f604316e",
+          "text": "You will soon regret your rash conduct.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44e45ae3fc9996c503ee1a64",
+          "text": "Polish scientists conduct studies in Africa.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "efc4a2018f73f3512efe6bd5",
+          "text": "Aluminium doesn't conduct electricity as well as copper.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "08408a0614ec0f5805794b19",
+          "text": "European countries should conduct a special operation to de-nazify non-existent Russia, which is a mere collection of former soviet colonies.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 20,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "f579332185d4dac0e7f2b5ad",
+          "text": "You cannot conduct business like this",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "b3278dd25194c415bc85812c",
+          "text": "I will never forgive her for her egocentric and shameful conduct towards Gilliatt",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "e3e7d3b58414410f3ab29fb1aea29166c439eb702757e2cfc85f3350aae41cee",
+          "otherSpelling": "behavior",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "64f4a3afe6131aa4fd346295a62ca3bf9adbd88499957091269f39b23377413d",
+          "otherSpelling": "behaviour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6b5caa38d109303d38729f5991c4afce8e354479842295bd27ca761ab7770dee",
+          "otherSpelling": "doings",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7feb5e336dda37df1c0b43c6a393429699b2d494f7f71903357ea63d711c3ef7",
+          "otherSpelling": "demeanor",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "e6d982658a30b01f9cf711554e48fe2aa06ad3d2361519494df78f3ead4869c2",
+          "otherSpelling": "demeanour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "9bc70edcc306c5b3097106e3a7047e3a7b4ce92e18126d573bd24643740e50bb",
+          "otherSpelling": "deportment",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 70,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::74aefd115ad9c04450008c794acfd7901d9307a10df73fc96a734989aed29c48::oewn-conduct__2.41.00..",
+      "pos": "verb",
+      "sourceDefinition": "direct the course of; manage or control",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "conduct",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.03,
+          "confidence": "high"
+        },
+        {
+          "head": "conduct",
+          "dependent": "experiment",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.05,
+          "confidence": "medium"
+        },
+        {
+          "head": "conduct",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 8.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "be73cce54f4a40e2f604316e",
+          "text": "You will soon regret your rash conduct.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44e45ae3fc9996c503ee1a64",
+          "text": "Polish scientists conduct studies in Africa.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "efc4a2018f73f3512efe6bd5",
+          "text": "Aluminium doesn't conduct electricity as well as copper.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "08408a0614ec0f5805794b19",
+          "text": "European countries should conduct a special operation to de-nazify non-existent Russia, which is a mere collection of former soviet colonies.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 20,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "f579332185d4dac0e7f2b5ad",
+          "text": "You cannot conduct business like this",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "b3278dd25194c415bc85812c",
+          "text": "I will never forgive her for her egocentric and shameful conduct towards Gilliatt",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "e3e7d3b58414410f3ab29fb1aea29166c439eb702757e2cfc85f3350aae41cee",
+          "otherSpelling": "behavior",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "64f4a3afe6131aa4fd346295a62ca3bf9adbd88499957091269f39b23377413d",
+          "otherSpelling": "behaviour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6b5caa38d109303d38729f5991c4afce8e354479842295bd27ca761ab7770dee",
+          "otherSpelling": "doings",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7feb5e336dda37df1c0b43c6a393429699b2d494f7f71903357ea63d711c3ef7",
+          "otherSpelling": "demeanor",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "e6d982658a30b01f9cf711554e48fe2aa06ad3d2361519494df78f3ead4869c2",
+          "otherSpelling": "demeanour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "9bc70edcc306c5b3097106e3a7047e3a7b4ce92e18126d573bd24643740e50bb",
+          "otherSpelling": "deportment",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 70,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::74aefd115ad9c04450008c794acfd7901d9307a10df73fc96a734989aed29c48::oewn-conduct__2.36.00..",
+      "pos": "verb",
+      "sourceDefinition": "lead, as in the performance of a composition",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "conduct",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.03,
+          "confidence": "high"
+        },
+        {
+          "head": "conduct",
+          "dependent": "experiment",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.05,
+          "confidence": "medium"
+        },
+        {
+          "head": "conduct",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 8.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "be73cce54f4a40e2f604316e",
+          "text": "You will soon regret your rash conduct.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44e45ae3fc9996c503ee1a64",
+          "text": "Polish scientists conduct studies in Africa.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "efc4a2018f73f3512efe6bd5",
+          "text": "Aluminium doesn't conduct electricity as well as copper.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "08408a0614ec0f5805794b19",
+          "text": "European countries should conduct a special operation to de-nazify non-existent Russia, which is a mere collection of former soviet colonies.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 20,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "f579332185d4dac0e7f2b5ad",
+          "text": "You cannot conduct business like this",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "b3278dd25194c415bc85812c",
+          "text": "I will never forgive her for her egocentric and shameful conduct towards Gilliatt",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "e3e7d3b58414410f3ab29fb1aea29166c439eb702757e2cfc85f3350aae41cee",
+          "otherSpelling": "behavior",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "64f4a3afe6131aa4fd346295a62ca3bf9adbd88499957091269f39b23377413d",
+          "otherSpelling": "behaviour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6b5caa38d109303d38729f5991c4afce8e354479842295bd27ca761ab7770dee",
+          "otherSpelling": "doings",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7feb5e336dda37df1c0b43c6a393429699b2d494f7f71903357ea63d711c3ef7",
+          "otherSpelling": "demeanor",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "e6d982658a30b01f9cf711554e48fe2aa06ad3d2361519494df78f3ead4869c2",
+          "otherSpelling": "demeanour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "9bc70edcc306c5b3097106e3a7047e3a7b4ce92e18126d573bd24643740e50bb",
+          "otherSpelling": "deportment",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 70,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::74aefd115ad9c04450008c794acfd7901d9307a10df73fc96a734989aed29c48::oewn-conduct__2.38.01..",
+      "pos": "verb",
+      "sourceDefinition": "take somebody somewhere",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "conduct",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.03,
+          "confidence": "high"
+        },
+        {
+          "head": "conduct",
+          "dependent": "experiment",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.05,
+          "confidence": "medium"
+        },
+        {
+          "head": "conduct",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 8.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "be73cce54f4a40e2f604316e",
+          "text": "You will soon regret your rash conduct.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44e45ae3fc9996c503ee1a64",
+          "text": "Polish scientists conduct studies in Africa.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "efc4a2018f73f3512efe6bd5",
+          "text": "Aluminium doesn't conduct electricity as well as copper.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "08408a0614ec0f5805794b19",
+          "text": "European countries should conduct a special operation to de-nazify non-existent Russia, which is a mere collection of former soviet colonies.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 20,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "f579332185d4dac0e7f2b5ad",
+          "text": "You cannot conduct business like this",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "b3278dd25194c415bc85812c",
+          "text": "I will never forgive her for her egocentric and shameful conduct towards Gilliatt",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "e3e7d3b58414410f3ab29fb1aea29166c439eb702757e2cfc85f3350aae41cee",
+          "otherSpelling": "behavior",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "64f4a3afe6131aa4fd346295a62ca3bf9adbd88499957091269f39b23377413d",
+          "otherSpelling": "behaviour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6b5caa38d109303d38729f5991c4afce8e354479842295bd27ca761ab7770dee",
+          "otherSpelling": "doings",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7feb5e336dda37df1c0b43c6a393429699b2d494f7f71903357ea63d711c3ef7",
+          "otherSpelling": "demeanor",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "e6d982658a30b01f9cf711554e48fe2aa06ad3d2361519494df78f3ead4869c2",
+          "otherSpelling": "demeanour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "9bc70edcc306c5b3097106e3a7047e3a7b4ce92e18126d573bd24643740e50bb",
+          "otherSpelling": "deportment",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 70,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::74aefd115ad9c04450008c794acfd7901d9307a10df73fc96a734989aed29c48::oewn-conduct__2.38.00..",
+      "pos": "verb",
+      "sourceDefinition": "transmit or serve as the medium for transmission",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "conduct",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.03,
+          "confidence": "high"
+        },
+        {
+          "head": "conduct",
+          "dependent": "experiment",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.05,
+          "confidence": "medium"
+        },
+        {
+          "head": "conduct",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 8.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "be73cce54f4a40e2f604316e",
+          "text": "You will soon regret your rash conduct.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44e45ae3fc9996c503ee1a64",
+          "text": "Polish scientists conduct studies in Africa.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "efc4a2018f73f3512efe6bd5",
+          "text": "Aluminium doesn't conduct electricity as well as copper.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "08408a0614ec0f5805794b19",
+          "text": "European countries should conduct a special operation to de-nazify non-existent Russia, which is a mere collection of former soviet colonies.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 20,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "f579332185d4dac0e7f2b5ad",
+          "text": "You cannot conduct business like this",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "b3278dd25194c415bc85812c",
+          "text": "I will never forgive her for her egocentric and shameful conduct towards Gilliatt",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "e3e7d3b58414410f3ab29fb1aea29166c439eb702757e2cfc85f3350aae41cee",
+          "otherSpelling": "behavior",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "64f4a3afe6131aa4fd346295a62ca3bf9adbd88499957091269f39b23377413d",
+          "otherSpelling": "behaviour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6b5caa38d109303d38729f5991c4afce8e354479842295bd27ca761ab7770dee",
+          "otherSpelling": "doings",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7feb5e336dda37df1c0b43c6a393429699b2d494f7f71903357ea63d711c3ef7",
+          "otherSpelling": "demeanor",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "e6d982658a30b01f9cf711554e48fe2aa06ad3d2361519494df78f3ead4869c2",
+          "otherSpelling": "demeanour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "9bc70edcc306c5b3097106e3a7047e3a7b4ce92e18126d573bd24643740e50bb",
+          "otherSpelling": "deportment",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 70,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::74aefd115ad9c04450008c794acfd7901d9307a10df73fc96a734989aed29c48::oewn-conduct__2.36.04..",
+      "pos": "verb",
+      "sourceDefinition": "lead musicians in the performance of",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "conduct",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.03,
+          "confidence": "high"
+        },
+        {
+          "head": "conduct",
+          "dependent": "experiment",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.05,
+          "confidence": "medium"
+        },
+        {
+          "head": "conduct",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 8.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "be73cce54f4a40e2f604316e",
+          "text": "You will soon regret your rash conduct.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44e45ae3fc9996c503ee1a64",
+          "text": "Polish scientists conduct studies in Africa.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "efc4a2018f73f3512efe6bd5",
+          "text": "Aluminium doesn't conduct electricity as well as copper.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "08408a0614ec0f5805794b19",
+          "text": "European countries should conduct a special operation to de-nazify non-existent Russia, which is a mere collection of former soviet colonies.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 20,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "f579332185d4dac0e7f2b5ad",
+          "text": "You cannot conduct business like this",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "b3278dd25194c415bc85812c",
+          "text": "I will never forgive her for her egocentric and shameful conduct towards Gilliatt",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "e3e7d3b58414410f3ab29fb1aea29166c439eb702757e2cfc85f3350aae41cee",
+          "otherSpelling": "behavior",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "64f4a3afe6131aa4fd346295a62ca3bf9adbd88499957091269f39b23377413d",
+          "otherSpelling": "behaviour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6b5caa38d109303d38729f5991c4afce8e354479842295bd27ca761ab7770dee",
+          "otherSpelling": "doings",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7feb5e336dda37df1c0b43c6a393429699b2d494f7f71903357ea63d711c3ef7",
+          "otherSpelling": "demeanor",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "e6d982658a30b01f9cf711554e48fe2aa06ad3d2361519494df78f3ead4869c2",
+          "otherSpelling": "demeanour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "9bc70edcc306c5b3097106e3a7047e3a7b4ce92e18126d573bd24643740e50bb",
+          "otherSpelling": "deportment",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 70,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::74aefd115ad9c04450008c794acfd7901d9307a10df73fc96a734989aed29c48::oewn-conduct__2.29.05..",
+      "pos": "verb",
+      "sourceDefinition": "behave in a certain manner; show a certain behavior; conduct or comport oneself",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "conduct",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.03,
+          "confidence": "high"
+        },
+        {
+          "head": "conduct",
+          "dependent": "experiment",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.05,
+          "confidence": "medium"
+        },
+        {
+          "head": "conduct",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 8.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "be73cce54f4a40e2f604316e",
+          "text": "You will soon regret your rash conduct.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44e45ae3fc9996c503ee1a64",
+          "text": "Polish scientists conduct studies in Africa.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "efc4a2018f73f3512efe6bd5",
+          "text": "Aluminium doesn't conduct electricity as well as copper.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "08408a0614ec0f5805794b19",
+          "text": "European countries should conduct a special operation to de-nazify non-existent Russia, which is a mere collection of former soviet colonies.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 20,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "f579332185d4dac0e7f2b5ad",
+          "text": "You cannot conduct business like this",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "b3278dd25194c415bc85812c",
+          "text": "I will never forgive her for her egocentric and shameful conduct towards Gilliatt",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "e3e7d3b58414410f3ab29fb1aea29166c439eb702757e2cfc85f3350aae41cee",
+          "otherSpelling": "behavior",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "64f4a3afe6131aa4fd346295a62ca3bf9adbd88499957091269f39b23377413d",
+          "otherSpelling": "behaviour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6b5caa38d109303d38729f5991c4afce8e354479842295bd27ca761ab7770dee",
+          "otherSpelling": "doings",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7feb5e336dda37df1c0b43c6a393429699b2d494f7f71903357ea63d711c3ef7",
+          "otherSpelling": "demeanor",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "e6d982658a30b01f9cf711554e48fe2aa06ad3d2361519494df78f3ead4869c2",
+          "otherSpelling": "demeanour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "9bc70edcc306c5b3097106e3a7047e3a7b4ce92e18126d573bd24643740e50bb",
+          "otherSpelling": "deportment",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 70,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::5e49ff3a9d035caa4e3690b8::0",
+      "pos": null,
+      "sourceDefinition": "The act or method of controlling or directing.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "conduct",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.03,
+          "confidence": "high"
+        },
+        {
+          "head": "conduct",
+          "dependent": "experiment",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.05,
+          "confidence": "medium"
+        },
+        {
+          "head": "conduct",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 8.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "be73cce54f4a40e2f604316e",
+          "text": "You will soon regret your rash conduct.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44e45ae3fc9996c503ee1a64",
+          "text": "Polish scientists conduct studies in Africa.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "efc4a2018f73f3512efe6bd5",
+          "text": "Aluminium doesn't conduct electricity as well as copper.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "08408a0614ec0f5805794b19",
+          "text": "European countries should conduct a special operation to de-nazify non-existent Russia, which is a mere collection of former soviet colonies.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 20,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "f579332185d4dac0e7f2b5ad",
+          "text": "You cannot conduct business like this",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "b3278dd25194c415bc85812c",
+          "text": "I will never forgive her for her egocentric and shameful conduct towards Gilliatt",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "e3e7d3b58414410f3ab29fb1aea29166c439eb702757e2cfc85f3350aae41cee",
+          "otherSpelling": "behavior",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "64f4a3afe6131aa4fd346295a62ca3bf9adbd88499957091269f39b23377413d",
+          "otherSpelling": "behaviour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6b5caa38d109303d38729f5991c4afce8e354479842295bd27ca761ab7770dee",
+          "otherSpelling": "doings",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7feb5e336dda37df1c0b43c6a393429699b2d494f7f71903357ea63d711c3ef7",
+          "otherSpelling": "demeanor",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "e6d982658a30b01f9cf711554e48fe2aa06ad3d2361519494df78f3ead4869c2",
+          "otherSpelling": "demeanour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "9bc70edcc306c5b3097106e3a7047e3a7b4ce92e18126d573bd24643740e50bb",
+          "otherSpelling": "deportment",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 70,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::5e49ff3a9d035caa4e3690b8::1",
+      "pos": null,
+      "sourceDefinition": "Skillful guidance or management.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "conduct",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.03,
+          "confidence": "high"
+        },
+        {
+          "head": "conduct",
+          "dependent": "experiment",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.05,
+          "confidence": "medium"
+        },
+        {
+          "head": "conduct",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 8.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "be73cce54f4a40e2f604316e",
+          "text": "You will soon regret your rash conduct.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44e45ae3fc9996c503ee1a64",
+          "text": "Polish scientists conduct studies in Africa.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "efc4a2018f73f3512efe6bd5",
+          "text": "Aluminium doesn't conduct electricity as well as copper.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "08408a0614ec0f5805794b19",
+          "text": "European countries should conduct a special operation to de-nazify non-existent Russia, which is a mere collection of former soviet colonies.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 20,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "f579332185d4dac0e7f2b5ad",
+          "text": "You cannot conduct business like this",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "b3278dd25194c415bc85812c",
+          "text": "I will never forgive her for her egocentric and shameful conduct towards Gilliatt",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "e3e7d3b58414410f3ab29fb1aea29166c439eb702757e2cfc85f3350aae41cee",
+          "otherSpelling": "behavior",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "64f4a3afe6131aa4fd346295a62ca3bf9adbd88499957091269f39b23377413d",
+          "otherSpelling": "behaviour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6b5caa38d109303d38729f5991c4afce8e354479842295bd27ca761ab7770dee",
+          "otherSpelling": "doings",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7feb5e336dda37df1c0b43c6a393429699b2d494f7f71903357ea63d711c3ef7",
+          "otherSpelling": "demeanor",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "e6d982658a30b01f9cf711554e48fe2aa06ad3d2361519494df78f3ead4869c2",
+          "otherSpelling": "demeanour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "9bc70edcc306c5b3097106e3a7047e3a7b4ce92e18126d573bd24643740e50bb",
+          "otherSpelling": "deportment",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 70,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::5e49ff3a9d035caa4e3690b8::2",
+      "pos": null,
+      "sourceDefinition": "Behaviour; the manner of behaving.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "conduct",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.03,
+          "confidence": "high"
+        },
+        {
+          "head": "conduct",
+          "dependent": "experiment",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.05,
+          "confidence": "medium"
+        },
+        {
+          "head": "conduct",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 8.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "be73cce54f4a40e2f604316e",
+          "text": "You will soon regret your rash conduct.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44e45ae3fc9996c503ee1a64",
+          "text": "Polish scientists conduct studies in Africa.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "efc4a2018f73f3512efe6bd5",
+          "text": "Aluminium doesn't conduct electricity as well as copper.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "08408a0614ec0f5805794b19",
+          "text": "European countries should conduct a special operation to de-nazify non-existent Russia, which is a mere collection of former soviet colonies.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 20,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "f579332185d4dac0e7f2b5ad",
+          "text": "You cannot conduct business like this",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "b3278dd25194c415bc85812c",
+          "text": "I will never forgive her for her egocentric and shameful conduct towards Gilliatt",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "e3e7d3b58414410f3ab29fb1aea29166c439eb702757e2cfc85f3350aae41cee",
+          "otherSpelling": "behavior",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "64f4a3afe6131aa4fd346295a62ca3bf9adbd88499957091269f39b23377413d",
+          "otherSpelling": "behaviour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6b5caa38d109303d38729f5991c4afce8e354479842295bd27ca761ab7770dee",
+          "otherSpelling": "doings",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7feb5e336dda37df1c0b43c6a393429699b2d494f7f71903357ea63d711c3ef7",
+          "otherSpelling": "demeanor",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "e6d982658a30b01f9cf711554e48fe2aa06ad3d2361519494df78f3ead4869c2",
+          "otherSpelling": "demeanour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "9bc70edcc306c5b3097106e3a7047e3a7b4ce92e18126d573bd24643740e50bb",
+          "otherSpelling": "deportment",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 70,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::5e49ff3a9d035caa4e3690b8::3",
+      "pos": null,
+      "sourceDefinition": "Plot.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "conduct",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.03,
+          "confidence": "high"
+        },
+        {
+          "head": "conduct",
+          "dependent": "experiment",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.05,
+          "confidence": "medium"
+        },
+        {
+          "head": "conduct",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 8.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "be73cce54f4a40e2f604316e",
+          "text": "You will soon regret your rash conduct.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44e45ae3fc9996c503ee1a64",
+          "text": "Polish scientists conduct studies in Africa.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "efc4a2018f73f3512efe6bd5",
+          "text": "Aluminium doesn't conduct electricity as well as copper.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "08408a0614ec0f5805794b19",
+          "text": "European countries should conduct a special operation to de-nazify non-existent Russia, which is a mere collection of former soviet colonies.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 20,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "f579332185d4dac0e7f2b5ad",
+          "text": "You cannot conduct business like this",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "b3278dd25194c415bc85812c",
+          "text": "I will never forgive her for her egocentric and shameful conduct towards Gilliatt",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "e3e7d3b58414410f3ab29fb1aea29166c439eb702757e2cfc85f3350aae41cee",
+          "otherSpelling": "behavior",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "64f4a3afe6131aa4fd346295a62ca3bf9adbd88499957091269f39b23377413d",
+          "otherSpelling": "behaviour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6b5caa38d109303d38729f5991c4afce8e354479842295bd27ca761ab7770dee",
+          "otherSpelling": "doings",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7feb5e336dda37df1c0b43c6a393429699b2d494f7f71903357ea63d711c3ef7",
+          "otherSpelling": "demeanor",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "e6d982658a30b01f9cf711554e48fe2aa06ad3d2361519494df78f3ead4869c2",
+          "otherSpelling": "demeanour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "9bc70edcc306c5b3097106e3a7047e3a7b4ce92e18126d573bd24643740e50bb",
+          "otherSpelling": "deportment",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 70,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::5e49ff3a9d035caa4e3690b8::4",
+      "pos": null,
+      "sourceDefinition": "Convoy; escort; person who accompanies another.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "conduct",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.03,
+          "confidence": "high"
+        },
+        {
+          "head": "conduct",
+          "dependent": "experiment",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.05,
+          "confidence": "medium"
+        },
+        {
+          "head": "conduct",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 8.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "be73cce54f4a40e2f604316e",
+          "text": "You will soon regret your rash conduct.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44e45ae3fc9996c503ee1a64",
+          "text": "Polish scientists conduct studies in Africa.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "efc4a2018f73f3512efe6bd5",
+          "text": "Aluminium doesn't conduct electricity as well as copper.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "08408a0614ec0f5805794b19",
+          "text": "European countries should conduct a special operation to de-nazify non-existent Russia, which is a mere collection of former soviet colonies.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 20,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "f579332185d4dac0e7f2b5ad",
+          "text": "You cannot conduct business like this",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "b3278dd25194c415bc85812c",
+          "text": "I will never forgive her for her egocentric and shameful conduct towards Gilliatt",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "e3e7d3b58414410f3ab29fb1aea29166c439eb702757e2cfc85f3350aae41cee",
+          "otherSpelling": "behavior",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "64f4a3afe6131aa4fd346295a62ca3bf9adbd88499957091269f39b23377413d",
+          "otherSpelling": "behaviour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6b5caa38d109303d38729f5991c4afce8e354479842295bd27ca761ab7770dee",
+          "otherSpelling": "doings",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7feb5e336dda37df1c0b43c6a393429699b2d494f7f71903357ea63d711c3ef7",
+          "otherSpelling": "demeanor",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "e6d982658a30b01f9cf711554e48fe2aa06ad3d2361519494df78f3ead4869c2",
+          "otherSpelling": "demeanour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "9bc70edcc306c5b3097106e3a7047e3a7b4ce92e18126d573bd24643740e50bb",
+          "otherSpelling": "deportment",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 70,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::5e49ff3a9d035caa4e3690b8::5",
+      "pos": null,
+      "sourceDefinition": "Something which carries or conveys anything; a channel; an instrument; a conduit.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "conduct",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.03,
+          "confidence": "high"
+        },
+        {
+          "head": "conduct",
+          "dependent": "experiment",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.05,
+          "confidence": "medium"
+        },
+        {
+          "head": "conduct",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 8.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "be73cce54f4a40e2f604316e",
+          "text": "You will soon regret your rash conduct.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44e45ae3fc9996c503ee1a64",
+          "text": "Polish scientists conduct studies in Africa.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "efc4a2018f73f3512efe6bd5",
+          "text": "Aluminium doesn't conduct electricity as well as copper.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "08408a0614ec0f5805794b19",
+          "text": "European countries should conduct a special operation to de-nazify non-existent Russia, which is a mere collection of former soviet colonies.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 20,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "f579332185d4dac0e7f2b5ad",
+          "text": "You cannot conduct business like this",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "b3278dd25194c415bc85812c",
+          "text": "I will never forgive her for her egocentric and shameful conduct towards Gilliatt",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "e3e7d3b58414410f3ab29fb1aea29166c439eb702757e2cfc85f3350aae41cee",
+          "otherSpelling": "behavior",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "64f4a3afe6131aa4fd346295a62ca3bf9adbd88499957091269f39b23377413d",
+          "otherSpelling": "behaviour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6b5caa38d109303d38729f5991c4afce8e354479842295bd27ca761ab7770dee",
+          "otherSpelling": "doings",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7feb5e336dda37df1c0b43c6a393429699b2d494f7f71903357ea63d711c3ef7",
+          "otherSpelling": "demeanor",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "e6d982658a30b01f9cf711554e48fe2aa06ad3d2361519494df78f3ead4869c2",
+          "otherSpelling": "demeanour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "9bc70edcc306c5b3097106e3a7047e3a7b4ce92e18126d573bd24643740e50bb",
+          "otherSpelling": "deportment",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 70,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::5e49ff3a9d035caa4e3690b8::6",
+      "pos": null,
+      "sourceDefinition": "A priest hired to hold services without secure title; now a chaplain.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "conduct",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.03,
+          "confidence": "high"
+        },
+        {
+          "head": "conduct",
+          "dependent": "experiment",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.05,
+          "confidence": "medium"
+        },
+        {
+          "head": "conduct",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 8.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "be73cce54f4a40e2f604316e",
+          "text": "You will soon regret your rash conduct.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44e45ae3fc9996c503ee1a64",
+          "text": "Polish scientists conduct studies in Africa.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "efc4a2018f73f3512efe6bd5",
+          "text": "Aluminium doesn't conduct electricity as well as copper.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "08408a0614ec0f5805794b19",
+          "text": "European countries should conduct a special operation to de-nazify non-existent Russia, which is a mere collection of former soviet colonies.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 20,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "f579332185d4dac0e7f2b5ad",
+          "text": "You cannot conduct business like this",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "b3278dd25194c415bc85812c",
+          "text": "I will never forgive her for her egocentric and shameful conduct towards Gilliatt",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "e3e7d3b58414410f3ab29fb1aea29166c439eb702757e2cfc85f3350aae41cee",
+          "otherSpelling": "behavior",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "64f4a3afe6131aa4fd346295a62ca3bf9adbd88499957091269f39b23377413d",
+          "otherSpelling": "behaviour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6b5caa38d109303d38729f5991c4afce8e354479842295bd27ca761ab7770dee",
+          "otherSpelling": "doings",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7feb5e336dda37df1c0b43c6a393429699b2d494f7f71903357ea63d711c3ef7",
+          "otherSpelling": "demeanor",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "e6d982658a30b01f9cf711554e48fe2aa06ad3d2361519494df78f3ead4869c2",
+          "otherSpelling": "demeanour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "9bc70edcc306c5b3097106e3a7047e3a7b4ce92e18126d573bd24643740e50bb",
+          "otherSpelling": "deportment",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 70,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::fa18716555bbe409027d9e31::0",
+      "pos": null,
+      "sourceDefinition": "To lead, or guide; to escort.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "conduct",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.03,
+          "confidence": "high"
+        },
+        {
+          "head": "conduct",
+          "dependent": "experiment",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.05,
+          "confidence": "medium"
+        },
+        {
+          "head": "conduct",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 8.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "be73cce54f4a40e2f604316e",
+          "text": "You will soon regret your rash conduct.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44e45ae3fc9996c503ee1a64",
+          "text": "Polish scientists conduct studies in Africa.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "efc4a2018f73f3512efe6bd5",
+          "text": "Aluminium doesn't conduct electricity as well as copper.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "08408a0614ec0f5805794b19",
+          "text": "European countries should conduct a special operation to de-nazify non-existent Russia, which is a mere collection of former soviet colonies.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 20,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "f579332185d4dac0e7f2b5ad",
+          "text": "You cannot conduct business like this",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "b3278dd25194c415bc85812c",
+          "text": "I will never forgive her for her egocentric and shameful conduct towards Gilliatt",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "e3e7d3b58414410f3ab29fb1aea29166c439eb702757e2cfc85f3350aae41cee",
+          "otherSpelling": "behavior",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "64f4a3afe6131aa4fd346295a62ca3bf9adbd88499957091269f39b23377413d",
+          "otherSpelling": "behaviour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6b5caa38d109303d38729f5991c4afce8e354479842295bd27ca761ab7770dee",
+          "otherSpelling": "doings",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7feb5e336dda37df1c0b43c6a393429699b2d494f7f71903357ea63d711c3ef7",
+          "otherSpelling": "demeanor",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "e6d982658a30b01f9cf711554e48fe2aa06ad3d2361519494df78f3ead4869c2",
+          "otherSpelling": "demeanour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "9bc70edcc306c5b3097106e3a7047e3a7b4ce92e18126d573bd24643740e50bb",
+          "otherSpelling": "deportment",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 70,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::fa18716555bbe409027d9e31::1",
+      "pos": null,
+      "sourceDefinition": "To lead; to direct; to be in charge of (people or tasks)",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "conduct",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.03,
+          "confidence": "high"
+        },
+        {
+          "head": "conduct",
+          "dependent": "experiment",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.05,
+          "confidence": "medium"
+        },
+        {
+          "head": "conduct",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 8.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "be73cce54f4a40e2f604316e",
+          "text": "You will soon regret your rash conduct.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44e45ae3fc9996c503ee1a64",
+          "text": "Polish scientists conduct studies in Africa.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "efc4a2018f73f3512efe6bd5",
+          "text": "Aluminium doesn't conduct electricity as well as copper.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "08408a0614ec0f5805794b19",
+          "text": "European countries should conduct a special operation to de-nazify non-existent Russia, which is a mere collection of former soviet colonies.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 20,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "f579332185d4dac0e7f2b5ad",
+          "text": "You cannot conduct business like this",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "b3278dd25194c415bc85812c",
+          "text": "I will never forgive her for her egocentric and shameful conduct towards Gilliatt",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "e3e7d3b58414410f3ab29fb1aea29166c439eb702757e2cfc85f3350aae41cee",
+          "otherSpelling": "behavior",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "64f4a3afe6131aa4fd346295a62ca3bf9adbd88499957091269f39b23377413d",
+          "otherSpelling": "behaviour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6b5caa38d109303d38729f5991c4afce8e354479842295bd27ca761ab7770dee",
+          "otherSpelling": "doings",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7feb5e336dda37df1c0b43c6a393429699b2d494f7f71903357ea63d711c3ef7",
+          "otherSpelling": "demeanor",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "e6d982658a30b01f9cf711554e48fe2aa06ad3d2361519494df78f3ead4869c2",
+          "otherSpelling": "demeanour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "9bc70edcc306c5b3097106e3a7047e3a7b4ce92e18126d573bd24643740e50bb",
+          "otherSpelling": "deportment",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 70,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::fa18716555bbe409027d9e31::2",
+      "pos": null,
+      "sourceDefinition": "To behave.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "conduct",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.03,
+          "confidence": "high"
+        },
+        {
+          "head": "conduct",
+          "dependent": "experiment",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.05,
+          "confidence": "medium"
+        },
+        {
+          "head": "conduct",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 8.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "be73cce54f4a40e2f604316e",
+          "text": "You will soon regret your rash conduct.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44e45ae3fc9996c503ee1a64",
+          "text": "Polish scientists conduct studies in Africa.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "efc4a2018f73f3512efe6bd5",
+          "text": "Aluminium doesn't conduct electricity as well as copper.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "08408a0614ec0f5805794b19",
+          "text": "European countries should conduct a special operation to de-nazify non-existent Russia, which is a mere collection of former soviet colonies.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 20,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "f579332185d4dac0e7f2b5ad",
+          "text": "You cannot conduct business like this",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "b3278dd25194c415bc85812c",
+          "text": "I will never forgive her for her egocentric and shameful conduct towards Gilliatt",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "e3e7d3b58414410f3ab29fb1aea29166c439eb702757e2cfc85f3350aae41cee",
+          "otherSpelling": "behavior",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "64f4a3afe6131aa4fd346295a62ca3bf9adbd88499957091269f39b23377413d",
+          "otherSpelling": "behaviour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6b5caa38d109303d38729f5991c4afce8e354479842295bd27ca761ab7770dee",
+          "otherSpelling": "doings",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7feb5e336dda37df1c0b43c6a393429699b2d494f7f71903357ea63d711c3ef7",
+          "otherSpelling": "demeanor",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "e6d982658a30b01f9cf711554e48fe2aa06ad3d2361519494df78f3ead4869c2",
+          "otherSpelling": "demeanour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "9bc70edcc306c5b3097106e3a7047e3a7b4ce92e18126d573bd24643740e50bb",
+          "otherSpelling": "deportment",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 70,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::fa18716555bbe409027d9e31::3",
+      "pos": null,
+      "sourceDefinition": "To serve as a medium for conveying; to transmit (heat, light, electricity, etc.)",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "conduct",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.03,
+          "confidence": "high"
+        },
+        {
+          "head": "conduct",
+          "dependent": "experiment",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.05,
+          "confidence": "medium"
+        },
+        {
+          "head": "conduct",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 8.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "be73cce54f4a40e2f604316e",
+          "text": "You will soon regret your rash conduct.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44e45ae3fc9996c503ee1a64",
+          "text": "Polish scientists conduct studies in Africa.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "efc4a2018f73f3512efe6bd5",
+          "text": "Aluminium doesn't conduct electricity as well as copper.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "08408a0614ec0f5805794b19",
+          "text": "European countries should conduct a special operation to de-nazify non-existent Russia, which is a mere collection of former soviet colonies.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 20,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "f579332185d4dac0e7f2b5ad",
+          "text": "You cannot conduct business like this",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "b3278dd25194c415bc85812c",
+          "text": "I will never forgive her for her egocentric and shameful conduct towards Gilliatt",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "e3e7d3b58414410f3ab29fb1aea29166c439eb702757e2cfc85f3350aae41cee",
+          "otherSpelling": "behavior",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "64f4a3afe6131aa4fd346295a62ca3bf9adbd88499957091269f39b23377413d",
+          "otherSpelling": "behaviour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6b5caa38d109303d38729f5991c4afce8e354479842295bd27ca761ab7770dee",
+          "otherSpelling": "doings",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7feb5e336dda37df1c0b43c6a393429699b2d494f7f71903357ea63d711c3ef7",
+          "otherSpelling": "demeanor",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "e6d982658a30b01f9cf711554e48fe2aa06ad3d2361519494df78f3ead4869c2",
+          "otherSpelling": "demeanour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "9bc70edcc306c5b3097106e3a7047e3a7b4ce92e18126d573bd24643740e50bb",
+          "otherSpelling": "deportment",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 70,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::fa18716555bbe409027d9e31::4",
+      "pos": null,
+      "sourceDefinition": "To direct, as the leader in the performance of a musical composition.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "conduct",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.03,
+          "confidence": "high"
+        },
+        {
+          "head": "conduct",
+          "dependent": "experiment",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.05,
+          "confidence": "medium"
+        },
+        {
+          "head": "conduct",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 8.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "be73cce54f4a40e2f604316e",
+          "text": "You will soon regret your rash conduct.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44e45ae3fc9996c503ee1a64",
+          "text": "Polish scientists conduct studies in Africa.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "efc4a2018f73f3512efe6bd5",
+          "text": "Aluminium doesn't conduct electricity as well as copper.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "08408a0614ec0f5805794b19",
+          "text": "European countries should conduct a special operation to de-nazify non-existent Russia, which is a mere collection of former soviet colonies.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 20,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "f579332185d4dac0e7f2b5ad",
+          "text": "You cannot conduct business like this",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "b3278dd25194c415bc85812c",
+          "text": "I will never forgive her for her egocentric and shameful conduct towards Gilliatt",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "e3e7d3b58414410f3ab29fb1aea29166c439eb702757e2cfc85f3350aae41cee",
+          "otherSpelling": "behavior",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "64f4a3afe6131aa4fd346295a62ca3bf9adbd88499957091269f39b23377413d",
+          "otherSpelling": "behaviour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6b5caa38d109303d38729f5991c4afce8e354479842295bd27ca761ab7770dee",
+          "otherSpelling": "doings",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7feb5e336dda37df1c0b43c6a393429699b2d494f7f71903357ea63d711c3ef7",
+          "otherSpelling": "demeanor",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "e6d982658a30b01f9cf711554e48fe2aa06ad3d2361519494df78f3ead4869c2",
+          "otherSpelling": "demeanour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "9bc70edcc306c5b3097106e3a7047e3a7b4ce92e18126d573bd24643740e50bb",
+          "otherSpelling": "deportment",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 70,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::fa18716555bbe409027d9e31::5",
+      "pos": null,
+      "sourceDefinition": "To act as a conductor (as of heat, electricity, etc.); to carry.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "conduct",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.03,
+          "confidence": "high"
+        },
+        {
+          "head": "conduct",
+          "dependent": "experiment",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.05,
+          "confidence": "medium"
+        },
+        {
+          "head": "conduct",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 8.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "be73cce54f4a40e2f604316e",
+          "text": "You will soon regret your rash conduct.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44e45ae3fc9996c503ee1a64",
+          "text": "Polish scientists conduct studies in Africa.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "efc4a2018f73f3512efe6bd5",
+          "text": "Aluminium doesn't conduct electricity as well as copper.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "08408a0614ec0f5805794b19",
+          "text": "European countries should conduct a special operation to de-nazify non-existent Russia, which is a mere collection of former soviet colonies.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 20,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "f579332185d4dac0e7f2b5ad",
+          "text": "You cannot conduct business like this",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "b3278dd25194c415bc85812c",
+          "text": "I will never forgive her for her egocentric and shameful conduct towards Gilliatt",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "e3e7d3b58414410f3ab29fb1aea29166c439eb702757e2cfc85f3350aae41cee",
+          "otherSpelling": "behavior",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "64f4a3afe6131aa4fd346295a62ca3bf9adbd88499957091269f39b23377413d",
+          "otherSpelling": "behaviour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6b5caa38d109303d38729f5991c4afce8e354479842295bd27ca761ab7770dee",
+          "otherSpelling": "doings",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7feb5e336dda37df1c0b43c6a393429699b2d494f7f71903357ea63d711c3ef7",
+          "otherSpelling": "demeanor",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "e6d982658a30b01f9cf711554e48fe2aa06ad3d2361519494df78f3ead4869c2",
+          "otherSpelling": "demeanour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "9bc70edcc306c5b3097106e3a7047e3a7b4ce92e18126d573bd24643740e50bb",
+          "otherSpelling": "deportment",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 70,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::fa18716555bbe409027d9e31::6",
+      "pos": null,
+      "sourceDefinition": "To carry out (something organized)",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "conduct",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.03,
+          "confidence": "high"
+        },
+        {
+          "head": "conduct",
+          "dependent": "experiment",
+          "pattern_type": "verb_dobj",
+          "logdice": 12.05,
+          "confidence": "medium"
+        },
+        {
+          "head": "conduct",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 8.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "be73cce54f4a40e2f604316e",
+          "text": "You will soon regret your rash conduct.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44e45ae3fc9996c503ee1a64",
+          "text": "Polish scientists conduct studies in Africa.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "efc4a2018f73f3512efe6bd5",
+          "text": "Aluminium doesn't conduct electricity as well as copper.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "08408a0614ec0f5805794b19",
+          "text": "European countries should conduct a special operation to de-nazify non-existent Russia, which is a mere collection of former soviet colonies.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 20,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "f579332185d4dac0e7f2b5ad",
+          "text": "You cannot conduct business like this",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "b3278dd25194c415bc85812c",
+          "text": "I will never forgive her for her egocentric and shameful conduct towards Gilliatt",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "e3e7d3b58414410f3ab29fb1aea29166c439eb702757e2cfc85f3350aae41cee",
+          "otherSpelling": "behavior",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "64f4a3afe6131aa4fd346295a62ca3bf9adbd88499957091269f39b23377413d",
+          "otherSpelling": "behaviour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6b5caa38d109303d38729f5991c4afce8e354479842295bd27ca761ab7770dee",
+          "otherSpelling": "doings",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "7feb5e336dda37df1c0b43c6a393429699b2d494f7f71903357ea63d711c3ef7",
+          "otherSpelling": "demeanor",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "e6d982658a30b01f9cf711554e48fe2aa06ad3d2361519494df78f3ead4869c2",
+          "otherSpelling": "demeanour",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "9bc70edcc306c5b3097106e3a7047e3a7b4ce92e18126d573bd24643740e50bb",
+          "otherSpelling": "deportment",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 70,
+      "groundingNotesDraft": "DRAFT: grounded in 11 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    }
+  ]
+}

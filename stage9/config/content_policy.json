@@ -1,0 +1,96 @@
+{
+  "_note": "Stage9 콘텐츠 조립/비용최소화 정책. '우선 적용 정책 변경' 섹션이 이 파일의 최상위 원칙이다.",
+
+  "cost_minimization_policy": {
+    "no_image_generation": true,
+    "core_concept_is_text_not_image": true,
+    "skip_core_concept_if_dictionary_definition_sufficient": true,
+    "detailed_distractor_explanation_not_required_for_every_question": true,
+    "default_wrong_answer_feedback_fields": ["correct_answer", "user_answer", "english_definition",
+                                               "pos", "one_correct_example_sentence"],
+    "rule_based_fields": ["pos_difference", "spelling_difference", "inflection_difference", "pronunciation_difference"],
+    "nuance_and_synonym_comparison_are_optional_fields": true,
+    "cards_and_questions_must_work_with_empty_optional_fields": true,
+    "ai_enrichment_backlog_is_not_mandatory_to_clear": true,
+    "future_priority_source": "실제 학습자 반복 혼동 데이터 (personal_confusion_graph) - 아직 미가동이므로 이번 단계는 정적 우선순위만 산출",
+    "repeated_confusion_support_structure_required": true,
+    "learning_works_without_detailed_explanation": true,
+    "retain_existing_criteria_for": ["의미판별_불확실성", "복수정답_위험", "라이선스_검증"],
+    "forbidden": ["paid_ai_api", "image_generation_api", "realtime_llm_call"],
+    "core_value": "방대한 설명 콘텐츠가 아니라 문맥기반 어휘학습/콜로케이션/능동적 인출/적응형 반복"
+  },
+
+  "editorial_classification": {
+    "categories": ["기존사전정보로_해결가능", "규칙기반_설명가능", "관계별_설명_재사용가능",
+                    "동일의미설명_중복", "동일혼동관계설명_중복", "복수정답_검수필요",
+                    "실제뉘앙스_편집필요", "추가근거_필요"],
+    "not_all_additional_editing_means_ai_request": true
+  },
+
+  "shared_explanation_types": {
+    "shared": ["pos_difference", "inflection_difference", "spelling_difference",
+                "pronunciation_difference", "stress_difference", "antonym_relation",
+                "dictionary_definition_difference", "verified_grammar_pattern_difference"],
+    "sense_level": ["core_meaning", "sense_range", "register", "connotation", "usage_context", "advanced_sense"],
+    "relation_level": ["synonym_nuance_difference", "confusion_word_comparison",
+                         "grammatical_combination_difference", "collocation_difference"],
+    "id_reference_required": true,
+    "directional_only_when_asymmetric": true,
+    "directional_asymmetric_relation_types": ["hypernym", "hyponym"],
+    "symmetric_relation_types": ["synonym", "near_synonym", "antonym", "contextually_similar"],
+    "no_evidence_no_explanation": true
+  },
+
+  "sense_status_enum": ["dictionary_grounded", "corpus_grounded", "machine_inferred",
+                          "editorial_verified", "review_required", "unavailable"],
+  "sense_status_rule": {
+    "automatic_disambiguation_is_not_human_review": true,
+    "uncertain_sense_sentence_usable_for": ["general_reading_example"],
+    "uncertain_sense_sentence_not_usable_for": ["sense_specific_answer_question"]
+  },
+
+  "card_schema_version": "stage9-v1",
+
+  "example_integration": {
+    "reuse": ["stage7", "stage7b"],
+    "prefer_public_distribution_profile": true,
+    "rerun_mmr_on_public_candidates_if_needed": true,
+    "max_examples_per_word": 20,
+    "no_low_quality_padding": true,
+    "shared_sentence_by_id": true,
+    "collocation_chunk_usage_evidence_separate_from_learning_value": true,
+    "article_noun_combo_not_auto_approved": true
+  },
+
+  "question_factory_prep": {
+    "types": ["word_to_definition", "definition_to_word", "word_to_korean_gloss", "context_blank",
+               "inflection_question", "collocation_choice", "chunk_blank", "sentence_reassembly",
+               "listening_dictation", "spelling_confusion", "synonym_distinction", "context_meaning_choice"],
+    "single_answer_mcq_requires_multi_answer_check": true,
+    "natural_synonym_substitution_excluded_as_wrong_answer": true,
+    "uniqueness_uncertain_status": ["held", "self_assessment_mode"],
+    "embedding_similarity_alone_not_sufficient_for_wrong_answer_confirmation": true,
+    "corpus_non_occurrence_alone_not_sufficient_for_wrong_answer_confirmation": true
+  },
+
+  "stage8_efficiency_fixes": {
+    "scope": "stage9의 새 재사용 모듈에서만 적용 - stage8 파일 자체는 변경하지 않음",
+    "fix_redundant_embedding_recompute": "phase 인자로 embedding_cache_v2 조회를 스코프 필터링하는 래퍼 함수 제공",
+    "ngram_comparison": "2-gram 단독 대비 3-gram 추가/혼합 효과를 Pilot50 대표쌍으로 측정",
+    "short_word_3gram_issue": "길이 4 이하 단어는 3-gram 적용 시 후보 자체가 사라질 위험 - 길이 기반 분기 필요",
+    "practical_ranking": "normalized_distance + ngram_jaccard 결합 점수로 재순위화 (원본 테이블은 유지, 새 랭킹 컬럼만 추가)",
+    "suspect_grammar_relations_review_queue": true,
+    "suspect_grammar_examples": [["rise", "verb_dobj", "spaCy 의존구문 오분석 의심 - 확정 설명에서 제외, 검수 큐 등록"]]
+  },
+
+  "lightweight_export_exclusions": ["전체_사전_원자료", "전체_코퍼스", "임베딩_벡터", "전체_관계후보",
+                                      "분석용_토큰정보", "불필요한_내부통계"],
+
+  "ai_editing_package": {
+    "fields": ["unique_id", "headword", "pos", "sense_id", "dictionary_definition", "related_examples",
+                "verified_collocations", "comparison_words", "exact_field_to_write", "evidence_source", "output_json_schema"],
+    "no_realtime_ai_call": true,
+    "import_validation_checks": ["invalid_id", "duplicate_response", "missing_field",
+                                    "unsupported_sense_merge", "source_overwrite_attempt"]
+  }
+}

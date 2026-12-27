@@ -1,0 +1,425 @@
+{
+  "measuredAtUtc": "2026-12-19T06:35:02.907Z",
+  "scope": "Pilot50 (50 words) -- Beta600 expansion explicitly deferred until this batch is approved",
+  "wordsEnrichedAndValidated": 50,
+  "totalWords": 50,
+  "wordFulfillmentRate": 1,
+  "totalCoreSensesEnriched": 56,
+  "totalSensesInSource": 1051,
+  "rawSenseCoverageRatio": 0.053,
+  "rawSenseCoverageRatioCaveat": "This ratio looks small by design -- most words have many rare/technical WordNet senses (e.g. arrest has 20, light has 110) that are intentionally excluded per-word with a documented rationale, not left unenriched by oversight. \"wordFulfillmentRate\" (at least one validated core sense per word) is the more meaningful progress signal for this task.",
+  "validationIssuesTotal": 0,
+  "discriminationQuestionFulfillment": {
+    "totalDiscriminations": 55,
+    "questionsGenerated": 55,
+    "fulfillmentRate": 1,
+    "byQuestionType": {
+      "synonym_meaning_discrimination": 29,
+      "impression_choice_discrimination": 6,
+      "register_choice_discrimination": 20
+    },
+    "note": "Every synonymDiscrimination should yield exactly one question, of the type its answerSafety.basis actually supports -- a rate below 1.0 means some discrimination is missing its required blankFillTest/registerChoice/impressionChoice scenario."
+  },
+  "perWord": [
+    {
+      "headwordId": "2faed1418d56b08b21a2d29fdac2030e7e87272342c23a144a4d52554c23a182",
+      "spelling": "accept",
+      "totalSensesInSource": 24,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "662ca000782ef64364425e8cbb5c8d5248cc44cc5c9c1ebfe3fae5fbbc522659",
+      "spelling": "address",
+      "totalSensesInSource": 47,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "eed614d6f788f2ac96fe89f3bbc9f955133de55655b190a19d95b8311c58869e",
+      "spelling": "affect",
+      "totalSensesInSource": 22,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "86c945a2f47e577635885dca7216eb065747198348301724b20118576e9fd36a",
+      "spelling": "albeit",
+      "totalSensesInSource": 1,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "951a61449ba2cf661f1efebaf5a71ef838059cb5fec57eaf862e4701a5a60955",
+      "spelling": "ambiguous",
+      "totalSensesInSource": 5,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "de9ba23db86a0168c4db9c5d74db3bb74217607f51b98ed40360255216a44839",
+      "spelling": "appreciate",
+      "totalSensesInSource": 9,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "2daaafafeb7f4499cb7062a11b1213ed9f9687723bcb81349e6fbff3fda792a1",
+      "spelling": "arrest",
+      "totalSensesInSource": 20,
+      "coreSensesEnriched": 3,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "4ef45e2ec1fe05e310087cb5165dfb3e2b17a9b95ceeb9b84f27e21bcab63bd1",
+      "spelling": "bear",
+      "totalSensesInSource": 64,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "aca3910ada7c4348512cbf9ee0d52e77eb83c8ab6f30dc655342371eda7abc16",
+      "spelling": "bolt",
+      "totalSensesInSource": 49,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "ff7055e74fca93c10668e94bba14beff3477e9838e1ce53c50830d8185fda3d0",
+      "spelling": "building",
+      "totalSensesInSource": 7,
+      "coreSensesEnriched": 2,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "98290b146886a4135026e88b8c19a6308e36645355c1d1468cad4c7033f1386d",
+      "spelling": "capital",
+      "totalSensesInSource": 26,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "41e2b3466cea8fd47da61f68d3108b34f270dcfb41b251e4be47912a41471f69",
+      "spelling": "caveat",
+      "totalSensesInSource": 12,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "e80d2d1cbabf92929fe1ea49c265c1889ec364f7b87b296075209c2065ff020b",
+      "spelling": "coin",
+      "totalSensesInSource": 14,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "e34cd515546ce1eb4569d3c71db1e2e345288abfab13153315c01d3348bb27ea",
+      "spelling": "complement",
+      "totalSensesInSource": 33,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "b9e63bbcde8aa153516092de509bdcfddcfdfe64258ec8e26726c54422842622",
+      "spelling": "compliment",
+      "totalSensesInSource": 6,
+      "coreSensesEnriched": 2,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "4bce4784720f82d9acd509e13dfd1182f3d7807db292193a4c1432201e9f136e",
+      "spelling": "desert",
+      "totalSensesInSource": 12,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "97a7210fdad04c3bba324bca844e2323a9d72e95e89efda9220bf317f2e6f334",
+      "spelling": "discrepancy",
+      "totalSensesInSource": 4,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "9a5e13f69efc348b5cb6292b127326a7726463d80b3e19e4395bfba72db2e4a1",
+      "spelling": "effect",
+      "totalSensesInSource": 21,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "467e33245c0c94d09ab7d1ea207590d0c4e310cc80b620c719fa4a8ffbe0e874",
+      "spelling": "elicit",
+      "totalSensesInSource": 7,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "ba17e1ac67cbb2607a9c71ffd02fefb88575086c10ce097c7d834bcaeeeaca45",
+      "spelling": "ephemeral",
+      "totalSensesInSource": 6,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "217dd41c572f0f3e0ab99ac7da68a2a94476ad471d489b217ee14cfdb1f03293",
+      "spelling": "equivocal",
+      "totalSensesInSource": 7,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "c06c8ad583c1b6b4cb461c6b65ad1b8ffdfbdf9d43cc427c1346b71b95104ba7",
+      "spelling": "except",
+      "totalSensesInSource": 8,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "5db424549e2f314c9e1381403a8a9dfbb1c3275c8764739fe385b4754788b865",
+      "spelling": "fine",
+      "totalSensesInSource": 52,
+      "coreSensesEnriched": 2,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "a01ccfe02fd7ec93b6f09d6008751e715befbefa1d8c99f6ff6bcf8eb238e0a3",
+      "spelling": "grant",
+      "totalSensesInSource": 22,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "cbf4236acc46ca1be88d9fbd9d8af66704be61708b6cec5496ec70413ab3e5b8",
+      "spelling": "harbor",
+      "totalSensesInSource": 15,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "2a1f1d6ea6caf13408d8d9f16d89c9154ed03ce58f7368e2db44dcffaec1f9b4",
+      "spelling": "hesitant",
+      "totalSensesInSource": 2,
+      "coreSensesEnriched": 2,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "6bdc3c5f070b416fb1191f937d3a8b6a40648da4c9f7aa9a217a9c59647da845",
+      "spelling": "illicit",
+      "totalSensesInSource": 6,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "8eb5ab83664ff11245dfd97e3e2a12f8d3cf30a09a6c212d72ed985c5c7e21f4",
+      "spelling": "lead",
+      "totalSensesInSource": 94,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "f5d816091d37cb3b591fd66de91a4a659ca8a61ef43a5fb16c2d5a97a14699d3",
+      "spelling": "light",
+      "totalSensesInSource": 110,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "bc20637a795ffcb1a87a4b0e6ad243a7a773d6e2fc2e3fff2a026ad349db4b7f",
+      "spelling": "mitigate",
+      "totalSensesInSource": 6,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "2ea05f4d4520388a5e45bef25a88dec4d045a1cadf7b5d36343cb186daa3569d",
+      "spelling": "notwithstanding",
+      "totalSensesInSource": 5,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "a55d92f0ea1f4e33fe947c3d4253b6bc22a4562a5a4f4bf65e48d5709bf2d812",
+      "spelling": "paradigm",
+      "totalSensesInSource": 7,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "432783a964809fde7df899c5dfd7576a02f62e5ce2e5e8e911afabe75e516c82",
+      "spelling": "pernicious",
+      "totalSensesInSource": 6,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "b75d3700d58383f8f2cd3042ecbca26af125cca78d143d56488309811ba722b1",
+      "spelling": "pound",
+      "totalSensesInSource": 49,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "590c90cb661e87bf4a2c0e53d0cf95123e9486106d42ff9267b42530b8558b50",
+      "spelling": "principal",
+      "totalSensesInSource": 25,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "789a52c22055bd4ea9a1beba71687dcb50ddf0192a58f7c2b7e0388bbc1417e5",
+      "spelling": "proceed",
+      "totalSensesInSource": 13,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "611398f63577c8f4f210ba4921dc34df60a0aad06f2b9687ee64b7385ca3ace6",
+      "spelling": "qualify",
+      "totalSensesInSource": 18,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "596f18dff22e57699b07aea49901ae74a1622fa276d4aa852a5fc760c6c39c88",
+      "spelling": "reluctant",
+      "totalSensesInSource": 6,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "d2f2ba226c280724f65123af50f737e5cc5e94527aa6230ca91d35d59ba1da60",
+      "spelling": "resistant",
+      "totalSensesInSource": 10,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "8b75d306fda93557ca87d2aff76c39b503231a8a77b632ceb98c58c44a55b9a7",
+      "spelling": "reticent",
+      "totalSensesInSource": 5,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "79d116a0c160c52732ff18be65ce4681d3bdf027cafd522cd1e076e816304379",
+      "spelling": "running",
+      "totalSensesInSource": 29,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "55181b5b37d19b9c7b1aa2f01d6daf581b3449dfdf4218c9cc38ba4a52631a1f",
+      "spelling": "scarce",
+      "totalSensesInSource": 6,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "7da6e567ec3ea4bf1958c1ebcfcb3afb9021fd9e283ef8b64a6eedfa618f379d",
+      "spelling": "sentence",
+      "totalSensesInSource": 17,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "efe5a08eebcbbbb9b28cb8ca1800c728c378e1285d87af3b43ea93334f97c08b",
+      "spelling": "spring",
+      "totalSensesInSource": 73,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "1eef684eb3da83b959fd2c6d832ac5b035301f26cb4ec61e8e1e0b00ff39682c",
+      "spelling": "stationary",
+      "totalSensesInSource": 7,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "fe62aae8240cc41f1ed463d0a596c0aa6aac865d60bcf7c26a7c34cb0ec9f3b1",
+      "spelling": "stationery",
+      "totalSensesInSource": 2,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "b4fb1a1c23a56b6d7505a0b44dc00c449060238f987a094d2f4d32c21e640754",
+      "spelling": "substantiate",
+      "totalSensesInSource": 6,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "3eb9810d90d9957321787ba381c23730abce62667d462bd8f2ce8917d6dbea63",
+      "spelling": "table",
+      "totalSensesInSource": 49,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "e9fa2ddd033fcbd981b2d8fa6e77f66ee897b91cc78b10fbaa75f18089573fd6",
+      "spelling": "ubiquitous",
+      "totalSensesInSource": 4,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    },
+    {
+      "headwordId": "280b8ac55d2dc99a2c786728c2715545dbab8a9e6d0651ec8358a2c60414bb6c",
+      "spelling": "unwilling",
+      "totalSensesInSource": 3,
+      "coreSensesEnriched": 1,
+      "enriched": true,
+      "validationIssues": 0
+    }
+  ]
+}

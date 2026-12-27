@@ -1,0 +1,62 @@
+{
+  "stage4_unchanged": true,
+  "id_preservation": {
+    "sample_mismatches": 0,
+    "mirror_count": 101715,
+    "stage4_count": 101715
+  },
+  "dictionary_matching": {
+    "any_match": 51386,
+    "exact_lemma": 42117,
+    "exact_form": 2088,
+    "stage4_lemma_bridge": 7755,
+    "casefold_candidate_only": 3949,
+    "total_headwords": 101715
+  },
+  "pos_and_definition": {
+    "headwords_with_wn_pos": 51386,
+    "headwords_with_definition": 51386
+  },
+  "sense_records": {
+    "total_sense_rows": 141585,
+    "multi_pos_headwords": 10622
+  },
+  "tag_counts": {
+    "판정불확실": 49693,
+    "일반 어휘": 43631,
+    "활용형": 8289,
+    "독립 의미가 있는 활용형": 2934,
+    "기초 어휘": 2833,
+    "심화 의미 학습 후보": 2534,
+    "고어": 62,
+    "오탈자 또는 문자열 노이즈": 37,
+    "약어": 12
+  },
+  "learning_status_counts": {
+    "review_required": 57981,
+    "include_candidate": 40864,
+    "advanced_sense_candidate": 2534,
+    "foundation_only": 299,
+    "exclude_candidate": 37
+  },
+  "duplicates": {
+    "vocabulary_tags": 0,
+    "vocabulary_learning_status": 0
+  },
+  "license_tracking": {
+    "dictionary_sense_rows_total": 141585,
+    "dictionary_sense_rows_eligible": 141585
+  },
+  "representative_words_not_in_pool": [
+    "Apple",
+    "Microsoft",
+    "US",
+    "FYI",
+    "bassie"
+  ],
+  "random_sample_100_status_distribution": {
+    "review_required": 56,
+    "include_candidate": 42,
+    "advanced_sense_candidate": 2
+  }
+}

@@ -1,0 +1,4349 @@
+{
+  "headwordId": "304aeb6aeb9281204cf0b2723b2d0d855d70719de14de5aa270752aa275e307b",
+  "spelling": "contract",
+  "posList": [
+    "noun",
+    "verb"
+  ],
+  "usPronunciationArpabet": [
+    "K",
+    "AA1",
+    "N",
+    "T",
+    "R",
+    "AE2",
+    "K",
+    "T"
+  ],
+  "totalSensesInSource": 30,
+  "senseDraftsWithDefinition": 30,
+  "aiTier": {
+    "core": false,
+    "polysemous": true,
+    "confusable": true,
+    "aiPriority": true
+  },
+  "synonymClusterId": 33,
+  "senseDrafts": [
+    {
+      "senseId": "wn::304aeb6aeb9281204cf0b2723b2d0d855d70719de14de5aa270752aa275e307b::oewn-contract__1.10.00..",
+      "pos": "noun",
+      "sourceDefinition": "a binding agreement between two or more persons that is enforceable by law",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::304aeb6aeb9281204cf0b2723b2d0d855d70719de14de5aa270752aa275e307b::oewn-contract__1.10.01..",
+      "pos": "noun",
+      "sourceDefinition": "(contract bridge) the highest bid becomes the contract setting the number of tricks that the bidder must make",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::304aeb6aeb9281204cf0b2723b2d0d855d70719de14de5aa270752aa275e307b::oewn-contract__1.04.01..",
+      "pos": "noun",
+      "sourceDefinition": "a variety of bridge in which the bidder receives points toward game only for the number of tricks they bid",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::304aeb6aeb9281204cf0b2723b2d0d855d70719de14de5aa270752aa275e307b::oewn-contract__2.32.00..",
+      "pos": "verb",
+      "sourceDefinition": "enter into a contractual arrangement",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::304aeb6aeb9281204cf0b2723b2d0d855d70719de14de5aa270752aa275e307b::oewn-contract__2.41.00..",
+      "pos": "verb",
+      "sourceDefinition": "engage by written agreement",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::304aeb6aeb9281204cf0b2723b2d0d855d70719de14de5aa270752aa275e307b::oewn-contract__2.35.04..",
+      "pos": "verb",
+      "sourceDefinition": "squeeze or press together",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::304aeb6aeb9281204cf0b2723b2d0d855d70719de14de5aa270752aa275e307b::oewn-contract__2.29.00..",
+      "pos": "verb",
+      "sourceDefinition": "be stricken by an illness, fall victim to an illness",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::304aeb6aeb9281204cf0b2723b2d0d855d70719de14de5aa270752aa275e307b::oewn-contract__2.30.04..",
+      "pos": "verb",
+      "sourceDefinition": "become smaller or draw together",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::304aeb6aeb9281204cf0b2723b2d0d855d70719de14de5aa270752aa275e307b::oewn-contract__2.35.00..",
+      "pos": "verb",
+      "sourceDefinition": "cause to be smaller",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::304aeb6aeb9281204cf0b2723b2d0d855d70719de14de5aa270752aa275e307b::oewn-contract__2.30.07..",
+      "pos": "verb",
+      "sourceDefinition": "compress or concentrate",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::304aeb6aeb9281204cf0b2723b2d0d855d70719de14de5aa270752aa275e307b::oewn-contract__2.30.00..",
+      "pos": "verb",
+      "sourceDefinition": "make or become more narrow or restricted",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::304aeb6aeb9281204cf0b2723b2d0d855d70719de14de5aa270752aa275e307b::oewn-contract__2.30.05..",
+      "pos": "verb",
+      "sourceDefinition": "reduce in scope while retaining essential elements",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::ed76f5fa92fd2668ccc8618d::0",
+      "pos": null,
+      "sourceDefinition": "An agreement between two or more parties, to perform a specific job or work order, often temporary or of fixed duration and usually governed by a written agreement.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::ed76f5fa92fd2668ccc8618d::1",
+      "pos": null,
+      "sourceDefinition": "An agreement between two or more parties, to perform a specific job or work order, often temporary or of fixed duration and usually governed by a written agreement.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::ed76f5fa92fd2668ccc8618d::2",
+      "pos": null,
+      "sourceDefinition": "An agreement which the law will enforce in some way. A legally binding contract must contain at least one promise, i.e., a commitment or offer, by an offeror to and accepted by an offeree to do something in the future. A contract is thus executory rather than executed.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::ed76f5fa92fd2668ccc8618d::3",
+      "pos": null,
+      "sourceDefinition": "The document containing such an agreement.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::ed76f5fa92fd2668ccc8618d::4",
+      "pos": null,
+      "sourceDefinition": "A part of legal studies dealing with laws and jurisdiction related to contracts.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::ed76f5fa92fd2668ccc8618d::5",
+      "pos": null,
+      "sourceDefinition": "An order, usually given to a hired assassin, to kill someone.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::ed76f5fa92fd2668ccc8618d::6",
+      "pos": null,
+      "sourceDefinition": "The declarer's undertaking to win the number of tricks bid with a stated suit as trump.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::b5f4a000e1afc33f73cb3691::0",
+      "pos": null,
+      "sourceDefinition": "Contracted; affianced; betrothed.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::b5f4a000e1afc33f73cb3691::1",
+      "pos": null,
+      "sourceDefinition": "Not abstract; concrete.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::101072918702dd1a7c11fd94::0",
+      "pos": null,
+      "sourceDefinition": "To draw together or nearer; to shorten, narrow, or lessen.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::101072918702dd1a7c11fd94::1",
+      "pos": null,
+      "sourceDefinition": "To shorten by omitting a letter or letters or by reducing two or more vowels or syllables to one.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::101072918702dd1a7c11fd94::2",
+      "pos": null,
+      "sourceDefinition": "To make an agreement or contract; to covenant.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::101072918702dd1a7c11fd94::3",
+      "pos": null,
+      "sourceDefinition": "To enter into a contract with (someone or something).",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::101072918702dd1a7c11fd94::4",
+      "pos": null,
+      "sourceDefinition": "To enter into (an agreement) with mutual obligations; to make (an arrangement).",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::101072918702dd1a7c11fd94::5",
+      "pos": null,
+      "sourceDefinition": "To bring on; to incur; to acquire.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::101072918702dd1a7c11fd94::6",
+      "pos": null,
+      "sourceDefinition": "To gain or acquire (an illness).",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::101072918702dd1a7c11fd94::7",
+      "pos": null,
+      "sourceDefinition": "To draw together so as to wrinkle; to knit.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::101072918702dd1a7c11fd94::8",
+      "pos": null,
+      "sourceDefinition": "To betroth; to affiance.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [],
+      "contextExampleCandidates": [
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "6d237d6731f8f2f0efcc5da7",
+          "text": "There was some monkey business going on when they were negotiating that last contract; money passed under the table.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 19,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6b",
+          "sentence_id": "f21d86491f28a676fe245eab",
+          "text": "Contracts must be observed!",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "22228e58fa46f5e2207be777",
+          "text": "You have to sign the contract here.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "53067e2bd1f187e1f281fa88",
+          "text": "Have you signed your contract yet?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6",
+          "sentence_id": "ea87bb5a2b2062a4bd108512",
+          "text": "Tom had his secretary make three copies of the contract.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6",
+          "sentence_id": "6ed6474de11d8f666a636ac3",
+          "text": "a prolonged dogfight over their rival bids for the contract",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "a98a0035a4b1c4b42aba9045bcbb07236fece60deb11037b85bd8fc9d11f2c4f",
+          "otherSpelling": "declaration",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "6c9fdb6a99d5e32b66070ce6c765fc207b2a2e343fdf64b37c52bbe155a31849",
+          "otherSpelling": "undertake",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "a153f85505cf2bc69f05aed857711be35def4e520eadca3f7217c873644f5eb3",
+          "otherSpelling": "sign",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "886faf3fbc9f853264de745e42584714338cc21178976b45aa9c67f19d42c2c1",
+          "otherSpelling": "compact",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "2a2f49f6a6eecac42ca2179e582c25c13f76f52c2c47d00f9cfbd9210f29dfd1",
+          "otherSpelling": "compress",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "51beba49f92eb3568d68d37272a459238daf9bdc95ef6c3957376746c244e47f",
+          "otherSpelling": "constrict",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": true,
+        "aiPriority": true
+      },
+      "synonymClusterId": 33,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    }
+  ]
+}

@@ -1,0 +1,1630 @@
+{
+ "schemaVersion": "stage14-enrichment-v1",
+ "batchLabel": "expansion_b07",
+ "words": [
+  {
+   "headwordId": "175c9587d8f5312fc393398af645c1213bd8d0379b1c9a47d877227264c2a5e9",
+   "spelling": "combat",
+   "totalSensesInSource": 7,
+   "coreSenses": [
+    {
+     "senseId": "wn::175c9587d8f5312fc393398af645c1213bd8d0379b1c9a47d877227264c2a5e9::oewn-combat__2.33.00..",
+     "pos": "verb",
+     "sourceDefinition": "battle or contend against in or as if in a battle",
+     "coreGlossShort": "to try to stop something bad from happening or getting worse",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Positive: active resistance.",
+     "tone": "Used mainly in news and official contexts.",
+     "nuance": "combat climate change / crime / disease.",
+     "naturalCollocations": [
+      {
+       "phrase": "combat climate change",
+       "source": "corpus"
+      },
+      {
+       "phrase": "combat desertification",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Algeria needs to combat the expansion of the Sahara desert.",
+       "note": "stop the desert spreading",
+       "source": "corpus"
+      },
+      {
+       "text": "To combat climate change, every town needs a dedicated arborist.",
+       "note": "fight climate change",
+       "source": "corpus"
+      },
+      {
+       "text": "Algerians could use licorice trees to help combat desertification. In fact, these trees help keep sand in place.",
+       "note": "fight desertification",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "encourage",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe an attitude toward something happening.",
+       "distinction": "To combat something is to fight against it; to encourage it is to help it happen.",
+       "exampleContrast": {
+        "target": "We must combat pollution.",
+        "other": "We must encourage recycling."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Planting trees is done to fight against pollution."
+       },
+       "blankFillTest": {
+        "sentence": "The city is planting thousands of trees to ____ air pollution.",
+        "correctSpelling": "combat"
+       },
+       "additionalDistractors": [
+        "cause",
+        "increase"
+       ]
+      },
+      {
+       "otherSpelling": "fight",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean act against something.",
+       "distinction": "Combat is formal (reports, news); fight is everyday.",
+       "exampleContrast": {
+        "target": "New measures to combat crime were announced.",
+        "other": "We need to fight this."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "A government report uses the formal verb."
+       },
+       "registerChoice": {
+        "scenarioDescription": "A government report describes new measures to reduce crime in big cities.",
+        "correctSpelling": "combat",
+        "whyCorrect": "'Combat' is formal; 'fight' is everyday."
+       },
+       "additionalDistractors": [
+        "encourage"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: try to stop something bad (verb). The noun (fighting in war) is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b07"
+  },
+  {
+   "headwordId": "dc5bf53c3f91dedab83749dfd31979e7cfcee71cf158275193854ebdb888858e",
+   "spelling": "testimony",
+   "totalSensesInSource": 7,
+   "coreSenses": [
+    {
+     "senseId": "wn::dc5bf53c3f91dedab83749dfd31979e7cfcee71cf158275193854ebdb888858e::oewn-testimony__1.10.00..",
+     "pos": "noun",
+     "sourceDefinition": "a solemn statement made under oath",
+     "coreGlossShort": "a formal statement that a witness makes in court",
+     "register": [
+      "formal",
+      "official"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in legal contexts.",
+     "nuance": "give testimony; false testimony; testimony against someone.",
+     "naturalCollocations": [
+      {
+       "phrase": "false testimony",
+       "source": "corpus"
+      },
+      {
+       "phrase": "give a testimony",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Remember that you are held liable for giving deliberately false testimony.",
+       "note": "Shows this sense in use: lying under oath.",
+       "source": "corpus"
+      },
+      {
+       "text": "I have to give a testimony in the courtroom tomorrow.",
+       "note": "Shows this sense in use: speak in court.",
+       "source": "corpus"
+      },
+      {
+       "text": "We now know that the testimony he gave was coerced.",
+       "note": "the statement was forced",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom has recanted his testimony.",
+       "note": "took back the statement",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "verdict",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are parts of a trial.",
+       "distinction": "Testimony is what a witness says; a verdict is the court's final decision.",
+       "exampleContrast": {
+        "target": "Her testimony was powerful.",
+        "other": "The jury reached a verdict."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "What a witness says about what she saw is testimony."
+       },
+       "blankFillTest": {
+        "sentence": "The witness gave ____ in court, describing exactly what she saw that night.",
+        "correctSpelling": "testimony"
+       },
+       "additionalDistractors": [
+        "sentence",
+        "bail"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a statement made in court. 'Evidence of something' is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b07"
+  },
+  {
+   "headwordId": "e0e36519c2fcac52434607c5968c008ffa653dbe96e41d3ee22620e731ab25b9",
+   "spelling": "inspector",
+   "totalSensesInSource": 5,
+   "coreSenses": [
+    {
+     "senseId": "wn::e0e36519c2fcac52434607c5968c008ffa653dbe96e41d3ee22620e731ab25b9::oewn-inspector__1.18.00..",
+     "pos": "noun",
+     "sourceDefinition": "an investigator who observes carefully",
+     "coreGlossShort": "an official whose job is to check that rules are obeyed",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Everyday and official.",
+     "nuance": "health / ticket / safety inspector.",
+     "naturalCollocations": [
+      {
+       "phrase": "health inspector",
+       "source": "corpus"
+      },
+      {
+       "phrase": "ticket inspector",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "We will be visited by a health inspector tomorrow afternoon.",
+       "note": "Shows this sense in use: a visit tomorrow.",
+       "source": "corpus"
+      },
+      {
+       "text": "Sami is a health inspector.",
+       "note": "Shows this sense in use: his job.",
+       "source": "corpus"
+      },
+      {
+       "text": "Anna showed her ticket to the ticket inspector.",
+       "note": "Shows this sense in use: checks tickets.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "customer",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are people who visit a restaurant.",
+       "distinction": "An inspector checks that rules are followed; a customer comes to buy or eat.",
+       "exampleContrast": {
+        "target": "The inspector checked the kitchen.",
+        "other": "The customer ordered pasta."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Checking that a kitchen is clean is an inspector's job."
+       },
+       "blankFillTest": {
+        "sentence": "A health ____ visited the restaurant to check that the kitchen was clean.",
+        "correctSpelling": "inspector"
+       },
+       "additionalDistractors": [
+        "waiter",
+        "tourist"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: an official who checks things (health/ticket inspector). The police rank is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b07"
+  },
+  {
+   "headwordId": "aae6cc2a23aeb0e12cfe161b22ae4a65fbc17b6d7f37c3915873cfd7185960b9",
+   "spelling": "ceiling",
+   "totalSensesInSource": 12,
+   "coreSenses": [
+    {
+     "senseId": "wn::aae6cc2a23aeb0e12cfe161b22ae4a65fbc17b6d7f37c3915873cfd7185960b9::oewn-ceiling__1.06.00..",
+     "pos": "noun",
+     "sourceDefinition": "the overhead upper surface of a covered space",
+     "coreGlossShort": "the inside surface at the top of a room",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "touch / paint the ceiling; hang from the ceiling.",
+     "naturalCollocations": [
+      {
+       "phrase": "touch the ceiling",
+       "source": "corpus"
+      },
+      {
+       "phrase": "from the ceiling",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Sami used to hear sounds coming from the ceiling of his room.",
+       "note": "Shows this sense in use: sounds from above.",
+       "source": "corpus"
+      },
+      {
+       "text": "I can't reach the ceiling with this duster, so I can't clean it.",
+       "note": "Shows this sense in use: too high to reach.",
+       "source": "corpus"
+      },
+      {
+       "text": "A large chandelier is hanging from the ceiling in the middle of the room.",
+       "note": "Shows this sense in use: a chandelier hangs.",
+       "source": "corpus"
+      },
+      {
+       "text": "Why don't we paint the ceiling first?",
+       "note": "Shows this sense in use: paint it first.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "floor",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are surfaces of a room.",
+       "distinction": "The ceiling is the top of a room; the floor is the bottom.",
+       "exampleContrast": {
+        "target": "A lamp hangs from the ceiling.",
+        "other": "The cat sleeps on the floor."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A lamp hangs from the top of the room."
+       },
+       "blankFillTest": {
+        "sentence": "A large lamp hung from the ____ above the dining table.",
+        "correctSpelling": "ceiling"
+       },
+       "additionalDistractors": [
+        "carpet",
+        "doormat"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the top surface of a room. 'Upper limit' (price ceiling) is close; aviation senses are technical.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b07"
+  },
+  {
+   "headwordId": "d61221a22b338e1624d2e50585d8109d7c3036d44b6833233071a6df8ca82fea",
+   "spelling": "relieve",
+   "totalSensesInSource": 24,
+   "coreSenses": [
+    {
+     "senseId": "wn::d61221a22b338e1624d2e50585d8109d7c3036d44b6833233071a6df8ca82fea::oewn-relieve__2.37.00..",
+     "pos": "verb",
+     "sourceDefinition": "lessen the intensity of or calm",
+     "coreGlossShort": "to make pain, stress or a bad feeling less severe",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Positive: suggests something good or admired.",
+     "tone": "Health and everyday.",
+     "nuance": "relieve pain / stress / tension / a headache.",
+     "naturalCollocations": [
+      {
+       "phrase": "relieve stress",
+       "source": "corpus"
+      },
+      {
+       "phrase": "relieve a headache",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Do you have anything to relieve a headache?",
+       "note": "Shows this sense in use: help a headache.",
+       "source": "corpus"
+      },
+      {
+       "text": "How to relieve stress?",
+       "note": "Shows this sense in use: reduce stress.",
+       "source": "corpus"
+      },
+      {
+       "text": "Benedito gave the Melissa a massage to relieve her sore muscles.",
+       "note": "Shows this sense in use: ease sore muscles.",
+       "source": "corpus"
+      },
+      {
+       "text": "It's an excellent method to relieve stress.",
+       "note": "Shows this sense in use: a good method.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "cause",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe a connection with pain.",
+       "distinction": "To relieve pain is to make it less; to cause it is to make it happen.",
+       "exampleContrast": {
+        "target": "This pill relieves pain.",
+        "other": "Bad posture causes pain."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A hot bath helps reduce muscle pain."
+       },
+       "blankFillTest": {
+        "sentence": "A hot bath can help ____ the pain in your sore muscles.",
+        "correctSpelling": "relieve"
+       },
+       "additionalDistractors": [
+        "worsen",
+        "increase"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: reduce pain, stress or tension. 'Free someone from a duty' (relieve a guard) is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b07"
+  },
+  {
+   "headwordId": "894eb02ffa6bc336299c26777921fc38bfa4d5b354a8eed2e7f97aa21e212a80",
+   "spelling": "scenario",
+   "totalSensesInSource": 6,
+   "coreSenses": [
+    {
+     "senseId": "wn::894eb02ffa6bc336299c26777921fc38bfa4d5b354a8eed2e7f97aa21e212a80::oewn-scenario__1.10.01..",
+     "pos": "noun",
+     "sourceDefinition": "a postulated sequence of possible events",
+     "coreGlossShort": "a situation that could possibly happen",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in planning, news contexts.",
+     "nuance": "worst-case / best-case scenario; imagine a scenario.",
+     "naturalCollocations": [
+      {
+       "phrase": "worst-case scenario",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Consider the following scenario.",
+       "note": "think about this situation",
+       "source": "corpus"
+      },
+      {
+       "text": "The worst-case scenario is that Tom will lose his job and won't be able to keep up his mortgage payments.",
+       "note": "the worst possibility",
+       "source": "corpus"
+      },
+      {
+       "text": "He came up with a new scenario.",
+       "note": "a new possible story",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "memory",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are situations you think about.",
+       "distinction": "A scenario is a possible future situation; a memory is something from the past.",
+       "exampleContrast": {
+        "target": "In the worst-case scenario we lose.",
+        "other": "I have a happy memory of that day."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Imagining the worst that could happen is a scenario."
+       },
+       "blankFillTest": {
+        "sentence": "In the worst-case ____, the company will close and everyone will lose their jobs.",
+        "correctSpelling": "scenario"
+       },
+       "additionalDistractors": [
+        "history",
+        "holiday"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a possible situation or series of events. The film-plot sense is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b07"
+  },
+  {
+   "headwordId": "773062afc69a737a30eca9ef6845ebfa0315e55d055ca582410cae41eaad3be9",
+   "spelling": "suspend",
+   "totalSensesInSource": 15,
+   "coreSenses": [
+    {
+     "senseId": "wn::773062afc69a737a30eca9ef6845ebfa0315e55d055ca582410cae41eaad3be9::oewn-suspend__2.30.00..",
+     "pos": "verb",
+     "sourceDefinition": "stop a process or a habit by imposing a freeze on it",
+     "coreGlossShort": "to stop something for a period of time",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in official and news contexts.",
+     "nuance": "suspend flights / services / an account; be suspended (from school).",
+     "naturalCollocations": [
+      {
+       "phrase": "suspend any account",
+       "source": "corpus"
+      },
+      {
+       "phrase": "suspend cruise voyages",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Suspend the game.",
+       "note": "Shows this sense in use: pause the game.",
+       "source": "corpus"
+      },
+      {
+       "text": "We reserve the right to suspend any account that violates our terms of use.",
+       "note": "Shows this sense in use: block an account.",
+       "source": "corpus"
+      },
+      {
+       "text": "Norwegian Cruise Line decided to voluntarily suspend cruise voyages.",
+       "note": "Shows this sense in use: stop cruises.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "resume",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe changes to an ongoing activity.",
+       "distinction": "To suspend is to stop for a time; to resume is to start again.",
+       "exampleContrast": {
+        "target": "Flights were suspended.",
+        "other": "Flights resumed the next day."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Because of a storm, flights are stopped until morning."
+       },
+       "blankFillTest": {
+        "sentence": "Because of the storm, the airline had to ____ all flights until the next morning.",
+        "correctSpelling": "suspend"
+       },
+       "additionalDistractors": [
+        "book",
+        "board"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: stop something temporarily. 'Bar from school/work' and 'hang' are close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b07"
+  },
+  {
+   "headwordId": "5fab4e0fde6f7e37d2ccd7187d20a42da153f9a9aa757e6c93a59156e982f0b9",
+   "spelling": "particle",
+   "totalSensesInSource": 9,
+   "coreSenses": [
+    {
+     "senseId": "wn::5fab4e0fde6f7e37d2ccd7187d20a42da153f9a9aa757e6c93a59156e982f0b9::oewn-particle__1.17.00..",
+     "pos": "noun",
+     "sourceDefinition": "a body having finite mass and internal structure but negligible dimensions",
+     "coreGlossShort": "an extremely small piece of matter, such as an electron",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in science contexts.",
+     "nuance": "subatomic particle; particle physics; dust particles.",
+     "naturalCollocations": [
+      {
+       "phrase": "subatomic particle",
+       "source": "corpus"
+      },
+      {
+       "phrase": "particle physics",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "An electron is a stable negatively charged subatomic particle.",
+       "note": "Shows this sense in use: an electron.",
+       "source": "corpus"
+      },
+      {
+       "text": "The Higgs boson has been called the God particle.",
+       "note": "Shows this sense in use: the Higgs boson.",
+       "source": "corpus"
+      },
+      {
+       "text": "A positron is a small particle similar to an electron, but with a positive electric charge.",
+       "note": "Shows this sense in use: a positron.",
+       "source": "corpus"
+      },
+      {
+       "text": "My specialty is particle physics.",
+       "note": "Shows this sense in use: a field of physics.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "planet",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are physical objects studied in science.",
+       "distinction": "A particle is extremely small; a planet is huge.",
+       "exampleContrast": {
+        "target": "An electron is a particle.",
+        "other": "Mars is a planet."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "An electron is a tiny particle."
+       },
+       "blankFillTest": {
+        "sentence": "An electron is a tiny ____ with a negative electric charge.",
+        "correctSpelling": "particle"
+       },
+       "additionalDistractors": [
+        "crystal",
+        "galaxy"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a tiny piece of matter (physics). The grammar particle (phrasal verbs) is technical.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b07"
+  },
+  {
+   "headwordId": "411a92327ec4ffe7ad4da4d0b8f6a445579e66f8407b88c745dd44ae6abe4b29",
+   "spelling": "mask",
+   "totalSensesInSource": 45,
+   "coreSenses": [
+    {
+     "senseId": "wn::411a92327ec4ffe7ad4da4d0b8f6a445579e66f8407b88c745dd44ae6abe4b29::oewn-mask__1.06.01..",
+     "pos": "noun",
+     "sourceDefinition": "a protective covering worn over the face",
+     "coreGlossShort": "a covering worn over the face for protection or to hide who you are",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "wear a mask; protective / face mask.",
+     "naturalCollocations": [
+      {
+       "phrase": "protective mask",
+       "source": "corpus"
+      },
+      {
+       "phrase": "wear a mask",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Secure your own mask before helping others.",
+       "note": "Shows this sense in use: put yours on first.",
+       "source": "corpus"
+      },
+      {
+       "text": "Antonio wore an evil clown mask.",
+       "note": "Shows this sense in use: a clown face.",
+       "source": "corpus"
+      },
+      {
+       "text": "Can I wear a mask at this party?",
+       "note": "Shows this sense in use: at a party.",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom is wearing a mask to conceal his identity.",
+       "note": "Shows this sense in use: hide his identity.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "glove",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are things you wear for protection.",
+       "distinction": "A mask covers your face; a glove covers your hand.",
+       "exampleContrast": {
+        "target": "Wear a mask on the train.",
+        "other": "Wear gloves in the snow."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Something worn over the nose and mouth is a mask."
+       },
+       "blankFillTest": {
+        "sentence": "During the flu season, many people wear a ____ over their nose and mouth.",
+        "correctSpelling": "mask"
+       },
+       "additionalDistractors": [
+        "belt",
+        "ring"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a face covering (for protection or disguise). The verb 'hide' (mask a feeling) is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b07"
+  },
+  {
+   "headwordId": "8ec5a1ca04cc8130046f15cc149dad0124157d2fec96aa1bc6cc4d2613b1ea82",
+   "spelling": "cure",
+   "totalSensesInSource": 26,
+   "coreSenses": [
+    {
+     "senseId": "wn::8ec5a1ca04cc8130046f15cc149dad0124157d2fec96aa1bc6cc4d2613b1ea82::oewn-cure__2.29.00..",
+     "pos": "verb",
+     "sourceDefinition": "provide a cure for, make healthy again",
+     "coreGlossShort": "to make a sick person healthy again; to end a disease",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Positive: suggests something good or admired.",
+     "tone": "Medical and everyday.",
+     "nuance": "cure a disease / someone (of something).",
+     "naturalCollocations": [
+      {
+       "phrase": "cure cancer",
+       "source": "corpus"
+      },
+      {
+       "phrase": "cure your headache",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "You think you can cure yourself, don't you?",
+       "note": "Shows this sense in use: heal yourself.",
+       "source": "corpus"
+      },
+      {
+       "text": "She's the only one who can cure you.",
+       "note": "Shows this sense in use: the only healer.",
+       "source": "corpus"
+      },
+      {
+       "text": "After years of research, Tom made a serum that could cure cancer.",
+       "note": "Shows this sense in use: a serum for cancer.",
+       "source": "corpus"
+      },
+      {
+       "text": "This medicine will cure your headache immediately.",
+       "note": "Shows this sense in use: stop a headache.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "spread",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe what happens to a disease.",
+       "distinction": "To cure a disease is to end it; to spread it is to pass it to more people.",
+       "exampleContrast": {
+        "target": "The drug cured her.",
+        "other": "Flies spread disease."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Scientists hope a drug will end the disease."
+       },
+       "blankFillTest": {
+        "sentence": "Scientists hope the new drug will ____ the disease completely.",
+        "correctSpelling": "cure"
+       },
+       "additionalDistractors": [
+        "carry",
+        "cause"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::8ec5a1ca04cc8130046f15cc149dad0124157d2fec96aa1bc6cc4d2613b1ea82::oewn-cure__1.06.00..",
+     "pos": "noun",
+     "sourceDefinition": "a medicine or therapy that cures disease or relieve pain",
+     "coreGlossShort": "a medicine or treatment that ends an illness",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Positive: suggests something good or admired.",
+     "tone": "Used mainly in medical contexts.",
+     "nuance": "a cure for (a disease); no known cure.",
+     "naturalCollocations": [
+      {
+       "phrase": "only cure",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Time is the only cure.",
+       "note": "Shows this sense in use: time heals.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "symptom",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are words about illness.",
+       "distinction": "A cure ends an illness; a symptom is a sign of it.",
+       "exampleContrast": {
+        "target": "There is no cure for the cold.",
+        "other": "A cough is a symptom."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "For the common cold there is no treatment that ends it."
+       },
+       "blankFillTest": {
+        "sentence": "There is still no ____ for the common cold, but rest helps.",
+        "correctSpelling": "cure"
+       },
+       "additionalDistractors": [
+        "virus",
+        "fever"
+       ]
+      }
+     ],
+     "collocationDiscriminations": [
+      {
+       "correctPhrase": "only cure",
+       "wrongPhrase": "alone cure",
+       "whyWrong": "'The only cure' uses 'only' before the noun."
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: make someone healthy / end a disease (verb), and a medicine that does this (noun). Preserving food and hardening resin are technical.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b07"
+  },
+  {
+   "headwordId": "2d9f479de55b741ae718003d8af6e3fb7dfcf56f4570eb003c77820dcb666c8f",
+   "spelling": "nitrogen",
+   "totalSensesInSource": 4,
+   "coreSenses": [
+    {
+     "senseId": "wn::2d9f479de55b741ae718003d8af6e3fb7dfcf56f4570eb003c77820dcb666c8f::oewn-nitrogen__1.27.00..",
+     "pos": "noun",
+     "sourceDefinition": "a common nonmetallic element that is normally a colorless odorless tasteless inert diatomic gas; constitutes 78 percent of the atmosphere by volume; a constituent of all living tissues",
+     "coreGlossShort": "a gas with no colour or smell that forms most of the air",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in science contexts.",
+     "nuance": "oxygen and nitrogen; nitrogen fertilizer.",
+     "naturalCollocations": [
+      {
+       "phrase": "oxygen and nitrogen",
+       "source": "corpus"
+      },
+      {
+       "phrase": "nitrogen fertilizer",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The air mainly consists of oxygen and nitrogen.",
+       "note": "Shows this sense in use: air is mostly this.",
+       "source": "corpus"
+      },
+      {
+       "text": "Air is composed mainly of nitrogen and oxygen.",
+       "note": "Shows this sense in use: air composition.",
+       "source": "corpus"
+      },
+      {
+       "text": "Potassic fertilizer is a lot more expensive than nitrogen fertilizer.",
+       "note": "Shows this sense in use: a fertilizer.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "hydrogen",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are gases and chemical elements.",
+       "distinction": "Nitrogen makes up most of the air; hydrogen is the lightest element.",
+       "exampleContrast": {
+        "target": "Air is 78% nitrogen.",
+        "other": "Water contains hydrogen."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Most of the air we breathe is nitrogen."
+       },
+       "blankFillTest": {
+        "sentence": "About 78 percent of the air we breathe is ____.",
+        "correctSpelling": "nitrogen"
+       },
+       "additionalDistractors": [
+        "carbon",
+        "helium"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b07"
+  },
+  {
+   "headwordId": "47042a2bd331d2ef0dae3c132935378995decda4f92d11441affd90aac694e1e",
+   "spelling": "contradict",
+   "totalSensesInSource": 11,
+   "coreSenses": [
+    {
+     "senseId": "wn::47042a2bd331d2ef0dae3c132935378995decda4f92d11441affd90aac694e1e::oewn-contradict__2.32.00..",
+     "pos": "verb",
+     "sourceDefinition": "deny the truth of",
+     "coreGlossShort": "to say that what someone has said is wrong; to be the opposite of another statement",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Negative: disagreement.",
+     "tone": "Everyday and formal.",
+     "nuance": "contradict someone; contradict yourself; facts contradict a claim.",
+     "naturalCollocations": [
+      {
+       "phrase": "contradict themselves",
+       "source": "corpus"
+      },
+      {
+       "phrase": "contradict me",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Why does the newscaster always contradict everyone?",
+       "note": "Shows this sense in use: always disagrees.",
+       "source": "corpus"
+      },
+      {
+       "text": "Don't contradict me.",
+       "note": "Shows this sense in use: don't argue with me.",
+       "source": "corpus"
+      },
+      {
+       "text": "No matter how rational your words may sound, someone will always contradict you.",
+       "note": "someone will disagree",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "support",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how one statement relates to another.",
+       "distinction": "To contradict a statement is to say the opposite; to support it is to agree and give reasons.",
+       "exampleContrast": {
+        "target": "The evidence contradicts his story.",
+        "other": "The evidence supports his story."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Evidence that forces the police to start again goes against what they said."
+       },
+       "blankFillTest": {
+        "sentence": "Her evidence seemed to ____ everything the police had said, so they had to start again.",
+        "correctSpelling": "contradict"
+       },
+       "additionalDistractors": [
+        "confirm",
+        "repeat"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: say the opposite of what someone said, or be opposite to (facts, statements).",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b07"
+  },
+  {
+   "headwordId": "b6d7480407c6f553d6a3e1465bb4bd64eb197513ce59e3a1859ad183f38ccbad",
+   "spelling": "cone",
+   "totalSensesInSource": 24,
+   "coreSenses": [
+    {
+     "senseId": "wn::b6d7480407c6f553d6a3e1465bb4bd64eb197513ce59e3a1859ad183f38ccbad::oewn-cone__1.06.00..",
+     "pos": "noun",
+     "sourceDefinition": "any cone-shaped artifact",
+     "coreGlossShort": "a shape with a round base that narrows to a point; something with this shape",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "ice cream cone; traffic cone.",
+     "naturalCollocations": [
+      {
+       "phrase": "ice cream cone",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I think I'll have one more ice cream cone.",
+       "note": "Shows this sense in use: one more ice cream.",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom dropped his ice cream cone in the sand.",
+       "note": "Shows this sense in use: dropped in the sand.",
+       "source": "corpus"
+      },
+      {
+       "text": "Mary is licking an ice cream cone.",
+       "note": "Shows this sense in use: licking ice cream.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "bowl",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both can hold ice cream.",
+       "distinction": "A cone is pointed and crunchy, and you eat it; a bowl is a round dish.",
+       "exampleContrast": {
+        "target": "She licked her ice cream cone.",
+        "other": "He ate ice cream from a bowl."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Ice cream in something crunchy is in a cone."
+       },
+       "blankFillTest": {
+        "sentence": "She bought a chocolate ice cream in a crunchy ____ and ate it on the beach.",
+        "correctSpelling": "cone"
+       },
+       "additionalDistractors": [
+        "box",
+        "plate"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the cone shape, especially an ice cream cone. Pine cones and eye cells are left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b07"
+  },
+  {
+   "headwordId": "2d6f61dc0dbe3286c5ded6bbd14a06adf3cf5b2eb13c5a199d8d46ac9eecf6c7",
+   "spelling": "porch",
+   "totalSensesInSource": 4,
+   "coreSenses": [
+    {
+     "senseId": "wn::2d6f61dc0dbe3286c5ded6bbd14a06adf3cf5b2eb13c5a199d8d46ac9eecf6c7::oewn-porch__1.06.00..",
+     "pos": "noun",
+     "sourceDefinition": "a structure attached to the exterior of a building often forming a covered entrance",
+     "coreGlossShort": "a covered area outside the entrance of a house",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral; relaxed: the feeling this sense usually carries.",
+     "tone": "Everyday (especially American).",
+     "nuance": "front / back porch; on the porch.",
+     "naturalCollocations": [
+      {
+       "phrase": "front porch",
+       "source": "corpus"
+      },
+      {
+       "phrase": "back porch",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Tom has a very nice porch.",
+       "note": "a nice entrance area",
+       "source": "corpus"
+      },
+      {
+       "text": "Sami was standing on the front porch.",
+       "note": "standing outside the door",
+       "source": "corpus"
+      },
+      {
+       "text": "Edmundo was waiting on the porch for Melissa.",
+       "note": "Shows this sense in use: waiting outside.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "basement",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are parts of a house.",
+       "distinction": "A porch is a covered area outside the front or back door; a basement is a room below the ground.",
+       "exampleContrast": {
+        "target": "They sat on the porch.",
+        "other": "The washing machine is in the basement."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Watching the street on summer evenings happens outside on the porch."
+       },
+       "blankFillTest": {
+        "sentence": "On summer evenings, they sat on the front ____ and watched the street.",
+        "correctSpelling": "porch"
+       },
+       "additionalDistractors": [
+        "attic",
+        "garage"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b07"
+  },
+  {
+   "headwordId": "c1bf0ead17552db9e6bf3a977073271909e64b8df082c7e9b46f16bc575b9972",
+   "spelling": "throne",
+   "totalSensesInSource": 14,
+   "coreSenses": [
+    {
+     "senseId": "wn::c1bf0ead17552db9e6bf3a977073271909e64b8df082c7e9b46f16bc575b9972::oewn-throne__1.04.00..",
+     "pos": "noun",
+     "sourceDefinition": "the position and power of an exalted person (a sovereign or bishop) who is entitled to sit in a chair of state on ceremonial occasions",
+     "coreGlossShort": "the position of being king or queen; the special chair of a ruler",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "History and royalty.",
+     "nuance": "heir to the throne; succeed / come to the throne.",
+     "naturalCollocations": [
+      {
+       "phrase": "heir to the throne",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Both sons pretended to the throne.",
+       "note": "both sons claimed it",
+       "source": "corpus"
+      },
+      {
+       "text": "One king after another succeeded to the throne during those few years.",
+       "note": "kings followed each other",
+       "source": "corpus"
+      },
+      {
+       "text": "The prince acceded to the throne.",
+       "note": "Shows this sense in use: became king.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "army",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are connected with a king's power.",
+       "distinction": "The throne is the position of king or queen; an army is a force of soldiers.",
+       "exampleContrast": {
+        "target": "He succeeded to the throne.",
+        "other": "The king led his army."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A son who becomes king succeeds to the throne."
+       },
+       "blankFillTest": {
+        "sentence": "When the old king died, his eldest son succeeded to the ____ and became king.",
+        "correctSpelling": "throne"
+       },
+       "additionalDistractors": [
+        "church",
+        "bank"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the position of king or queen (heir to the throne) and the royal chair. 'Toilet' is slang.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b07"
+  },
+  {
+   "headwordId": "b9b66f16d58e00f7a8ce33002dc5b7d25c12b65d2f7775c1fbd64ca5eb0253a2",
+   "spelling": "cowboy",
+   "totalSensesInSource": 10,
+   "coreSenses": [
+    {
+     "senseId": "wn::b9b66f16d58e00f7a8ce33002dc5b7d25c12b65d2f7775c1fbd64ca5eb0253a2::oewn-cowboy__1.18.04..",
+     "pos": "noun",
+     "sourceDefinition": "a male hired hand who tends cattle and performs other duties on horseback",
+     "coreGlossShort": "a man who rides a horse and looks after cattle, especially in the western US",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral; romantic image.",
+     "tone": "Used mainly in everyday and film contexts.",
+     "nuance": "cowboy hat / boots / film.",
+     "naturalCollocations": [
+      {
+       "phrase": "real cowboy",
+       "source": "corpus"
+      },
+      {
+       "phrase": "cowboy film",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "A cowboy is driving cattle to the pasture.",
+       "note": "Shows this sense in use: drives cattle.",
+       "source": "corpus"
+      },
+      {
+       "text": "Who will be herding the cattle when the cowboy dies?",
+       "note": "Shows this sense in use: herds cattle.",
+       "source": "corpus"
+      },
+      {
+       "text": "Did you see the cowboy film on TV last night?",
+       "note": "Shows this sense in use: a western film.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "sailor",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are people with traditional outdoor jobs.",
+       "distinction": "A cowboy rides a horse and looks after cattle; a sailor works on a ship.",
+       "exampleContrast": {
+        "target": "The cowboy rode across the plains.",
+        "other": "The sailor climbed the mast."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Riding a horse and driving cattle is a cowboy's work."
+       },
+       "blankFillTest": {
+        "sentence": "The ____ rode his horse across the ranch, driving the cattle to fresh grass.",
+        "correctSpelling": "cowboy"
+       },
+       "additionalDistractors": [
+        "pilot",
+        "miner"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a man who looks after cattle on horseback. 'A reckless person' is informal.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b07"
+  },
+  {
+   "headwordId": "b60fa35c3a4f81398763a62231ae368bc570384c873f9557002388b70963c584",
+   "spelling": "dragon",
+   "totalSensesInSource": 20,
+   "coreSenses": [
+    {
+     "senseId": "wn::b60fa35c3a4f81398763a62231ae368bc570384c873f9557002388b70963c584::oewn-dragon__1.18.02..",
+     "pos": "noun",
+     "sourceDefinition": "a creature of Teutonic mythology; usually represented as breathing fire and having a reptilian body and sometimes wings",
+     "coreGlossShort": "an imaginary large animal with wings and a long tail that breathes fire",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral; frightening in stories.",
+     "tone": "Stories and fantasy.",
+     "nuance": "fire-breathing dragon; kill / slay a dragon.",
+     "naturalCollocations": [
+      {
+       "phrase": "kill the dragon",
+       "source": "corpus"
+      },
+      {
+       "phrase": "dragon's cave",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Tom is riding a dragon to the Boston area.",
+       "note": "Shows this sense in use: riding one.",
+       "source": "corpus"
+      },
+      {
+       "text": "Is there a way to kill the dragon?",
+       "note": "Shows this sense in use: how to kill it.",
+       "source": "corpus"
+      },
+      {
+       "text": "I have always wanted to see a dragon, but dragons are not real creatures.",
+       "note": "Shows this sense in use: not real creatures.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "unicorn",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are imaginary animals in stories.",
+       "distinction": "A dragon has wings and breathes fire; a unicorn is a horse with one horn.",
+       "exampleContrast": {
+        "target": "The knight fought a dragon.",
+        "other": "The princess rode a unicorn."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A fire-breathing creature in a story is a dragon."
+       },
+       "blankFillTest": {
+        "sentence": "In the story, the knight fought a fire-breathing ____ to save the princess.",
+        "correctSpelling": "dragon"
+       },
+       "additionalDistractors": [
+        "fairy",
+        "mermaid"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the mythical creature. The Komodo dragon (a lizard) is related; 'a fierce woman' is dated.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b07"
+  },
+  {
+   "headwordId": "cb97cd56171a3bb43d8d5a9ad91cf804aa7f1d02a3e9611cdf30fb13b78f855e",
+   "spelling": "enormously",
+   "totalSensesInSource": 3,
+   "coreSenses": [
+    {
+     "senseId": "wn::cb97cd56171a3bb43d8d5a9ad91cf804aa7f1d02a3e9611cdf30fb13b78f855e::oewn-enormously__4.02.00..",
+     "pos": "adverb",
+     "sourceDefinition": "vastly",
+     "coreGlossShort": "very much; to a very great degree",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral; emphatic: the feeling this sense usually carries.",
+     "tone": "Everyday and formal.",
+     "nuance": "enormously helpful / gifted; grow / rise enormously.",
+     "naturalCollocations": [
+      {
+       "phrase": "enormously gifted",
+       "source": "corpus"
+      },
+      {
+       "phrase": "risen enormously",
+       "source": "corpus"
+      },
+      {
+       "phrase": "helped me enormously",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I enjoyed myself enormously, believe me.",
+       "note": "Shows this sense in use: enjoyed a lot.",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom is an enormously gifted musician.",
+       "note": "Shows this sense in use: very talented.",
+       "source": "corpus"
+      },
+      {
+       "text": "The cost of living has risen enormously.",
+       "note": "Shows this sense in use: prices rose a lot.",
+       "source": "corpus"
+      },
+      {
+       "text": "Our influence has diminished enormously.",
+       "note": "Shows this sense in use: fell a lot.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "slightly",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both say how much something happens.",
+       "distinction": "Enormously means very much; slightly means a little.",
+       "exampleContrast": {
+        "target": "Prices rose enormously.",
+        "other": "Prices rose slightly."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Feeling completely well within a week means it helped a lot."
+       },
+       "blankFillTest": {
+        "sentence": "The new medicine helped her ____: within a week she felt completely well.",
+        "correctSpelling": "enormously"
+       },
+       "additionalDistractors": [
+        "barely",
+        "rarely"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b07"
+  },
+  {
+   "headwordId": "4078b9cab2ebbb1e700a081a98ae7a2a6476b2fb4ecb70f4b3a2de115d7547c4",
+   "spelling": "onwards",
+   "totalSensesInSource": 2,
+   "coreSenses": [
+    {
+     "senseId": "wn::4078b9cab2ebbb1e700a081a98ae7a2a6476b2fb4ecb70f4b3a2de115d7547c4::oewn-onwards__4.02.00..",
+     "pos": "adverb",
+     "sourceDefinition": "in a forward direction",
+     "coreGlossShort": "from a particular time or place and continuing after it; forward",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Everyday and official notices.",
+     "nuance": "from (time/place) onwards.",
+     "naturalCollocations": [
+      {
+       "phrase": "from today onwards",
+       "source": "corpus"
+      },
+      {
+       "phrase": "from here onwards",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "From this stop onwards, the various tram lines branch off.",
+       "note": "Shows this sense in use: from this stop.",
+       "source": "corpus"
+      },
+      {
+       "text": "From 7 o'clock onwards, the traffic in the town picks up.",
+       "note": "Shows this sense in use: from 7 o'clock.",
+       "source": "corpus"
+      },
+      {
+       "text": "From today onwards, the nights will become shorter.",
+       "note": "Shows this sense in use: from today.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "backwards",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe a direction in time or space.",
+       "distinction": "Onwards means forward from a point; backwards means toward the back or the past.",
+       "exampleContrast": {
+        "target": "From Monday onwards, the shop opens at 8.",
+        "other": "He walked backwards."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Open any time after 9 a.m. means from that time forward."
+       },
+       "blankFillTest": {
+        "sentence": "The museum is open from 9 a.m. ____, so you can visit any time after that.",
+        "correctSpelling": "onwards"
+       },
+       "additionalDistractors": [
+        "ago",
+        "before"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense. American English often 'onward'.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b07"
+  },
+  {
+   "headwordId": "dc9d8a4a73d41d667b862600cd59bb673998c8a06a1d93a828a3f6c60d6d81ad",
+   "spelling": "algebra",
+   "totalSensesInSource": 8,
+   "coreSenses": [
+    {
+     "senseId": "wn::dc9d8a4a73d41d667b862600cd59bb673998c8a06a1d93a828a3f6c60d6d81ad::oewn-algebra__1.09.00..",
+     "pos": "noun",
+     "sourceDefinition": "the mathematics of generalized arithmetical operations",
+     "coreGlossShort": "a type of mathematics that uses letters and symbols to represent numbers",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "School and academic.",
+     "nuance": "linear algebra; study / fail algebra.",
+     "naturalCollocations": [
+      {
+       "phrase": "linear algebra",
+       "source": "corpus"
+      },
+      {
+       "phrase": "failing algebra",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "He's failing algebra.",
+       "note": "doing badly in maths",
+       "source": "corpus"
+      },
+      {
+       "text": "Kathleen is studying linear algebra.",
+       "note": "Shows this sense in use: studying it.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "geometry",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are branches of mathematics.",
+       "distinction": "Algebra uses letters for unknown numbers in equations; geometry studies shapes and angles.",
+       "exampleContrast": {
+        "target": "Solve for x in algebra.",
+        "other": "Measure the angle in geometry."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Using x and y for unknown numbers is algebra."
+       },
+       "blankFillTest": {
+        "sentence": "In ____, we use letters like x and y to stand for unknown numbers.",
+        "correctSpelling": "algebra"
+       },
+       "additionalDistractors": [
+        "biology",
+        "grammar"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b07"
+  }
+ ]
+}

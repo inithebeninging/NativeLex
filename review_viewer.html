@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NativeLex 콘텐츠 검수</title>
+<style>
+:root{--bg:#f4f5f7;--card:#fff;--line:#d9dde3;--text:#1d232b;--sub:#5b6673;--accent:#1f5fbf;--bad:#b3261e;--badbg:#fdeceb;--ok:#1b6e3c;--okbg:#e6f4ea}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);padding:10px 20px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bar+.bar{margin-top:8px}
+.grow{flex:1}
+button,.upload{font:inherit;font-size:14px;padding:6px 12px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--text);cursor:pointer}
+button:disabled{opacity:.5;cursor:default}
+button:hover,.upload:hover{border-color:var(--accent)}
+button:focus-visible,.upload:focus-within,textarea:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.upload{background:var(--accent);border-color:var(--accent);color:#fff}
+.upload input{position:absolute;width:1px;height:1px;opacity:0}
+.filter[aria-pressed=true]{background:var(--text);border-color:var(--text);color:#fff}
+#status{color:var(--sub);font-size:13px;overflow-wrap:anywhere}
+#msg{color:var(--bad);font-size:14px;white-space:pre-line}
+main{max-width:1500px;margin:0 auto;padding:16px 20px 60px}
+.empty{border:2px dashed var(--line);border-radius:10px;padding:70px 20px;text-align:center;color:var(--sub)}
+.row{display:grid;grid-template-columns:minmax(280px,2fr) 3fr;gap:16px;align-items:start;padding:16px 0;border-bottom:1px solid var(--line)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;min-width:0;overflow-wrap:anywhere}
+.qs{display:grid;gap:12px;min-width:0}
+h2{margin:0;font-size:21px}
+.sid{font:12px/1.4 ui-monospace,Menlo,monospace;color:var(--sub);margin:2px 0 8px}
+dl{margin:0}
+dt{font-size:13px;font-weight:600;color:var(--sub);margin-top:10px}
+dd{margin:0}
+dd p{margin:0 0 3px;white-space:pre-line}
+.none,.note{color:var(--sub);font-size:13px}
+summary{cursor:pointer;color:var(--accent);font-size:13px}
+.qhead{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:8px}
+.tag{font-size:12px;border:1px solid var(--line);border-radius:4px;padding:1px 7px}
+.tag.cat{background:var(--text);border-color:var(--text);color:#fff}
+.tag.warn{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.prompt{white-space:pre-line;margin:0 0 6px;font-size:16px}
+ul.opts{margin:0 0 6px;padding:0;list-style:none}
+ul.opts li{padding:3px 8px;border-radius:4px}
+ul.opts li.ok{background:var(--okbg);color:var(--ok);font-weight:600}
+.kv{margin:4px 0;white-space:pre-line}
+.kv b{font-size:13px;color:var(--sub);margin-right:6px}
+mark{background:#ffd9d6;color:var(--bad);font-weight:600}
+.tools{display:flex;gap:10px;align-items:center;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+textarea{flex:1;min-width:0;font:inherit;font-size:14px;height:36px;min-height:36px;padding:6px 8px;border:1px solid var(--line);border-radius:6px;resize:vertical}
+.tools button,.tools label{white-space:nowrap;font-size:14px}
+.tools label{cursor:pointer}
+.discarded{border-color:var(--bad);background:var(--badbg)}
+.discarded .prompt{text-decoration:line-through}
+body.drag::after{content:"JSON 파일을 여기에 놓으세요";position:fixed;inset:0;z-index:9;display:grid;place-items:center;background:rgba(31,95,191,.88);color:#fff;font-size:26px}
+.whead{display:flex;gap:8px;align-items:flex-start;justify-content:space-between}
+.qhead .edit{margin-left:auto}
+.edit{white-space:nowrap;font-size:14px}
+.editor{margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
+.editor textarea{display:block;width:100%;height:340px;margin:4px 0 8px;font:13px/1.5 ui-monospace,Menlo,monospace}
+.editor .err{color:var(--bad);font-size:14px;margin-bottom:8px;white-space:pre-line}
+.editor .err:empty{display:none}
+.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+#files{margin-top:10px;padding-top:8px;border-top:1px solid var(--line);max-height:50vh;overflow:auto;font-size:14px}
+#files .bar{margin-top:6px}
+@media(max-width:850px){header{position:static}.row{grid-template-columns:1fr}.tools{flex-wrap:wrap}textarea{flex-basis:100%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <label class="upload">JSON 파일 열기<input id="file" type="file" accept=".json,application/json" multiple></label>
+    <button id="reset" hidden>불러온 파일 비우기</button>
+    <span id="status">여러 파일을 함께 열면 같은 sense_id끼리 합쳐집니다.</span>
+    <span class="grow"></span>
+    <button id="exportBtn" aria-expanded="false" aria-controls="files">수정본 JSON 다운로드 (<span id="nedit">0</span>)</button>
+    <button id="download">폐기/메모 목록 JSON 다운로드 (<span id="nrev">0</span>)</button>
+  </div>
+  <div class="bar" role="group" aria-label="필터">
+    <button class="filter" data-f="all" aria-pressed="true">전체 보기 <span></span></button>
+    <button class="filter" data-f="production" aria-pressed="false">산출 문제만 <span></span></button>
+    <button class="filter" data-f="exposed" aria-pressed="false" title="타겟 단어나 그 활용형이 빈칸 외 문장에 나온 문제">오류 의심 <span></span></button>
+  </div>
+  <div id="files" hidden></div>
+  <div id="msg" role="alert"></div>
+</header>
+<main id="main"></main>
+
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const STORE = 'nativelex-review-v1';
+const files = new Map();            // 파일명 -> { data, text(원문), edited(수정한 객체), unsaved }
+const drafts = new Map();           // 편집 중인 객체 -> { base, text }
+let senses = [], questions = [], filter = 'all', observer = null;
+let reviews = {}, canSave = true;
+try { reviews = JSON.parse(localStorage.getItem(STORE)) || {}; } catch { reviews = {}; }
+
+/* ---------- 공통 ---------- */
+const isObj = v => v !== null && typeof v === 'object' && !Array.isArray(v);
+const filled = v => v !== undefined && v !== null && v !== '' && !(Array.isArray(v) && !v.length);
+const first = (o, keys) => { for (const k of keys) if (filled(o[k])) return o[k]; };
+const firstStr = (o, keys) => { for (const k of keys) if (typeof o[k] === 'string' && o[k].trim()) return o[k]; };
+const list = v => !filled(v) ? [] : Array.isArray(v) ? v : [v];
+const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+function el(tag, cls, text) {
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (text !== undefined) n.textContent = text;
+  return n;
+}
+function show(v) {                  // 어떤 값이든 읽을 수 있는 문자열로
+  if (!isObj(v)) return Array.isArray(v) ? v.map(show).join(', ') : String(v);
+  const main = firstStr(v, ['phrase', 'text', 'sentence', 'collocation', 'example', 'en', 'label', 'value']);
+  if (main) {
+    const extra = [v.source, v.note, v.ko || v.translation].filter(x => typeof x === 'string' && x);
+    return main + (extra.length ? '  (' + extra.join(' · ') + ')' : '');
+  }
+  if (v.head && v.dependent) return v.head + ' + ' + v.dependent + (v.pattern_type ? '  (' + v.pattern_type + ')' : '');
+  return JSON.stringify(v);
+}
+function hash(s) {
+  let a = 5381, b = 52711;
+  for (let i = 0; i < s.length; i++) { const c = s.charCodeAt(i); a = (a * 33) ^ c; b = (b * 31) ^ c; }
+  return (a >>> 0).toString(36) + (b >>> 0).toString(36);
+}
+
+/* ---------- JSON 해석 ---------- */
+const K = {
+  sense: ['sense_id', 'senseId'],
+  prompt: ['prompt', 'question', 'question_text', 'questionText', 'stem', 'instruction'],
+  sentence: ['sentence', 'sentence_with_blank', 'blanked_sentence', 'blankedSentence', 'context', 'passage', 'incorrect_sentence', 'wrong_sentence', 'text'],
+  type: ['questionType', 'question_type', 'type', 'category'],
+  answer: ['correctAnswer', 'correct_answer', 'answer', 'answers', 'acceptedAnswers', 'accepted_answers', 'sample_answer', 'model_answer', 'corrected_sentence', 'correct_sentence'],
+  options: ['options', 'choices'],
+  explain: ['explanation', 'rationale', 'feedback'],
+  gloss: ['coreGlossShort', 'gloss', 'core_meaning'],
+  def: ['sourceDefinition', 'english_definition', 'definition', 'definition_en', 'meaning'],
+  ko: ['korean_gloss', 'definition_ko', 'meaning_ko', 'korean'],
+  coll: ['naturalCollocations', 'collocations'],
+  ex: ['contextExamples', 'source_examples', 'original_examples', 'examples', 'example_sentences', 'contextExampleCandidates', 'source_sentence', 'original_sentence', 'example']
+};
+const CATS = [
+  ['산출', /produc|collocation_recall|free_?writ|writing|compos|translat|산출|작문|영작/i],
+  ['전치사', /prepos|전치사/i],
+  ['오류 교정', /error|correction|(^|_)fix|오류|교정/i],
+  ['연어 완성', /colloc|chunk|연어/i],
+  ['변별', /discrimin|contrast|synonym|nuance|변별/i]
+];
+const catOf = s => (CATS.find(c => c[1].test(s)) || [])[0];
+function wordOf(o) {
+  if (isObj(o.word)) return firstStr(o.word, ['spelling', 'word', 'text']);
+  return firstStr(o, ['word', 'spelling', 'headword', 'lemma', 'target_word', 'targetWord', 'target']);
+}
+function isQuestion(o, ctx) {
+  if (firstStr(o, K.prompt)) return true;
+  const answerable = K.answer.concat(K.options).some(k => filled(o[k]));
+  return answerable && !!(o.questionType || o.question_type || ctx.inQuestions);
+}
+const defOf = o => firstStr(o, K.def) || firstStr(o, K.gloss);
+
+function parse(root, file, addSense, addQuestion) {
+  (function walk(node, ctx, key) {
+    if (Array.isArray(node)) { node.forEach(n => walk(n, ctx, '')); return; }
+    if (!isObj(node)) return;
+    const c = { ...ctx };
+    const w = wordOf(node);
+    if (w && w !== c.word) { c.word = w; c.card = {}; }
+    const inflections = isObj(node.word) && node.word.inflections_and_derivatives;
+    if (inflections || isObj(node.usage)) {
+      c.card = {
+        forms: list(inflections).map(x => isObj(x) ? x.spelling : x).filter(x => typeof x === 'string'),
+        coll: node.usage ? list(node.usage.collocations) : [],
+        ex: node.usage ? list(node.usage.examples) : []
+      };
+    }
+    const question = isQuestion(node, c);
+    const ownId = first(node, K.sense), def = defOf(node);
+    if (filled(ownId)) c.senseId = String(ownId);
+    else if (def && !question) {
+      c.senseId = /::|[._-]\d|\d$/.test(key) ? key : filled(node.id) ? String(node.id) : (c.word || '?') + '::' + def;
+    }
+    if (def && c.senseId) addSense(c, node);
+    if (question) {
+      const type = firstStr(node, K.type) || c.typeHint || '';
+      addQuestion({ raw: node, type, word: c.word || '', senseId: c.senseId,
+        gloss: firstStr(node, ['senseGloss', 'sense_gloss', 'gloss']), file, card: c.card || {} });
+      return;
+    }
+    for (const [k, v] of Object.entries(node)) {
+      if (v === null || typeof v !== 'object') continue;
+      const next = { ...c };
+      if (/question|quiz|item|문제/i.test(k)) next.inQuestions = true;
+      if (next.inQuestions || /문제/.test(k) || catOf(k)) next.typeHint = catOf(k) ? k : c.typeHint;
+      if (c.inQuestions || catOf(k)) next.inQuestions = true;
+      walk(v, next, k);
+    }
+  })(root, { word: '', card: {} }, '');
+}
+
+/* ---------- 타겟 단어 노출 검사 ---------- */
+const BLANK = /_{2,}|\[\s*(?:_*|blank|빈칸)\s*\]|\{\{[^}]*\}\}|\(\s*_*\s*\)|<blank\s*\/?>/i;
+const BLANKS = new RegExp(BLANK.source, 'gi');
+const IRREG = {
+  be:'am is are was were been being', bear:'bore borne born', lead:'led', run:'ran', running:'ran', go:'went gone', take:'took taken',
+  make:'made', get:'got gotten', give:'gave given', come:'came', see:'saw seen', know:'knew known', think:'thought', find:'found',
+  tell:'told', leave:'left', feel:'felt', bring:'brought', begin:'began begun', keep:'kept', hold:'held', write:'wrote written',
+  stand:'stood', hear:'heard', mean:'meant', meet:'met', pay:'paid', sit:'sat', speak:'spoke spoken', lie:'lay lain lying', lay:'laid',
+  rise:'rose risen', raise:'raised', grow:'grew grown', lose:'lost', fall:'fell fallen', send:'sent', build:'built', draw:'drew drawn',
+  break:'broke broken', spend:'spent', drive:'drove driven', buy:'bought', wear:'wore worn', choose:'chose chosen', seek:'sought',
+  throw:'threw thrown', catch:'caught', deal:'dealt', win:'won', forget:'forgot forgotten', strike:'struck stricken', light:'lit',
+  bind:'bound', do:'did done does', have:'has had having', say:'said', sell:'sold', teach:'taught', fight:'fought', hide:'hid hidden',
+  shake:'shook shaken', bite:'bit bitten', tear:'tore torn', sink:'sank sunk', fly:'flew flown', eat:'ate eaten', steal:'stole stolen'
+};
+function formsRe(word, extra) {
+  const w = word.trim().toLowerCase(), out = new Set([w, ...(extra || []).map(x => x.toLowerCase())]);
+  if (/^[a-z]+$/.test(w)) {
+    ['s', 'es', 'ed', 'ing'].forEach(s => out.add(w + s));
+    if (/e$/.test(w)) { out.add(w + 'd'); out.add(w.slice(0, -1) + 'ing'); }
+    if (/[^aeiou]y$/.test(w)) { out.add(w.slice(0, -1) + 'ies'); out.add(w.slice(0, -1) + 'ied'); }
+    if (/[^aeiou][aeiou][^aeiouwxy]$/.test(w)) { const d = w + w.slice(-1); out.add(d + 'ed'); out.add(d + 'ing'); }
+    (IRREG[w] || '').split(' ').filter(Boolean).forEach(x => out.add(x));
+  }
+  const alt = [...out].filter(Boolean).sort((a, b) => b.length - a.length).map(x => esc(x).replace(/\s+/g, '\\s+')).join('|');
+  return new RegExp('(?<![\\p{L}\\p{N}])(?:' + alt + ')(?![\\p{L}\\p{N}])', 'giu');
+}
+function blankSentence(text) {      // 지시문("Choose the word...: ")을 떼고 [시작, 끝] 반환
+  const hits = [...text.matchAll(BLANKS)];
+  if (!hits.length) return null;
+  const s = hits[0].index, e = hits[hits.length - 1].index + hits[hits.length - 1][0].length;
+  const before = text.slice(0, s), lead = [...before.matchAll(/[:：\n]\s*["“]/g)].pop();
+  if (lead) {
+    const end = Math.max(text.lastIndexOf('"'), text.lastIndexOf('”'));
+    return [lead.index + lead[0].length, end >= e ? end : text.length];
+  }
+  const open = Math.max(before.lastIndexOf('"'), before.lastIndexOf('“'));
+  const close = text.slice(e).search(/["”]/);
+  if (open >= 0 && close >= 0 && (before.match(/["“”]/g).length % 2)) return [open + 1, e + close];
+  const from = before.lastIndexOf('\n') + 1, nl = text.indexOf('\n', e);
+  const colon = Math.max(before.lastIndexOf(':'), before.lastIndexOf('：'));
+  const isLead = colon >= from && /choose|complete|fill|select|pick|write|빈칸|고르|완성|입력|쓰세요/i.test(before.slice(from, colon));
+  return [isLead ? colon + 1 : from, nl < 0 ? text.length : nl];
+}
+function exposures(text, q) {       // 노출 위치 [[시작, 끝], ...]
+  if (!q.word || !text) return [];
+  const range = blankSentence(text);
+  if (!range) return [];
+  // 전치사·연어 문제에서 빈칸이 타겟 단어가 아니면, 문장 속 타겟 단어는 정상이다.
+  const answers = list(first(q.raw, K.answer)).map(show);
+  if ((q.cat === '전치사' || q.cat === '연어 완성' || q.cat === '산출') && answers.length &&
+      !answers.some(a => a.search(q.re) >= 0)) return [];
+  const blanks = [...text.matchAll(BLANKS)].map(m => [m.index, m.index + m[0].length]);
+  return [...text.matchAll(q.re)].map(m => [m.index, m.index + m[0].length])
+    .filter(([s, e]) => s >= range[0] && e <= range[1] && !blanks.some(b => s < b[1] && e > b[0]));
+}
+
+/* ---------- 데이터 합치기 ---------- */
+function rebuild() {
+  const map = new Map(), qs = [], perFile = new Map();
+  const getSense = (id, word) => {
+    if (!map.has(id)) map.set(id, { id, word, info: [], src: [], card: {}, qs: [] });
+    const s = map.get(id);
+    if (!s.word) s.word = word;
+    return s;
+  };
+  for (const [name, { data }] of files) {
+    parse(data, name, (c, node) => {
+      const s = getSense(c.senseId, c.word);
+      s.info.push(node); s.src.push(name);
+      for (const k of ['forms', 'coll', 'ex']) if (!filled(s.card[k]) && c.card) s.card[k] = c.card[k];
+    }, q => qs.push(q));
+  }
+  const byGloss = new Map();
+  for (const s of map.values()) for (const n of s.info) for (const k of [...K.gloss, ...K.def]) {
+    if (typeof n[k] === 'string') byGloss.set(s.word + '\n' + n[k], s.id);
+  }
+  const seen = new Map();
+  questions = [];
+  for (const q of qs) {
+    let id = q.senseId;
+    if (!id && q.gloss) id = byGloss.get(q.word + '\n' + q.gloss);
+    const linked = !!id;
+    if (!id) id = '(sense_id 없음) ' + (q.word || '단어 미상') + (q.gloss ? ' :: ' + q.gloss : '');
+    const s = getSense(id, q.word);
+    if (!q.word) q.word = s.word;
+    const r = q.raw;
+    q.senseId = linked ? id : null;
+    q.id = first(r, ['questionId', 'question_id', 'id']);
+    const typed = /^typed/.test(r.answerMode || r.answer_mode || '');
+    q.cat = typed ? '산출' : catOf(q.type) || '기타';
+    q.prompt = firstStr(r, K.prompt) || '';
+    q.re = q.word ? formsRe(q.word, q.card.forms || s.card.forms) : null;
+    q.extra = K.sentence.filter(k => typeof r[k] === 'string' && r[k] && r[k] !== q.prompt).map(k => [k, r[k]]);
+    q.exposed = [q.prompt, ...q.extra.map(x => x[1])].some(t => exposures(t, q).length > 0);
+    // questionId가 겹쳐도 검수 기록이 섞이지 않도록 내용 해시를 함께 쓴다.
+    const base = (q.id ?? '') + '#' + hash(JSON.stringify([id, q.type, q.prompt, q.extra, first(r, K.answer), first(r, K.options)]));
+    const n = (perFile.get(q.file + '\n' + base) || 0) + 1;
+    perFile.set(q.file + '\n' + base, n);
+    q.key = n > 1 ? base + '~' + n : base;
+    q.copies = [q];
+    if (seen.has(q.key)) { seen.get(q.key).copies.push(q); continue; } // 다른 파일에 있는 완전히 같은 문제
+    seen.set(q.key, q);
+    s.qs.push(q); questions.push(q);
+  }
+  senses = [...map.values()];
+}
+
+/* ---------- 수정 ---------- */
+const pretty = o => JSON.stringify(o, null, 2);
+const isEdited = (name, node) => files.get(name).edited.has(node);
+const contains = (o, target) => o !== null && typeof o === 'object' &&
+  Object.values(o).some(v => v === target || contains(v, target));
+function overwrite(node, value) {   // 객체 자체는 유지해야 원본 파일 트리에 그대로 반영된다
+  for (const k of Object.keys(node)) delete node[k];
+  Object.assign(node, value);
+}
+function persist() {
+  try { localStorage.setItem(STORE, JSON.stringify(reviews)); }
+  catch {
+    if (canSave) $('msg').textContent = '이 브라우저에는 검수 기록이 저장되지 않습니다. 창을 닫기 전에 다운로드해 주세요.';
+    canSave = false;
+  }
+}
+// targets: [{ node, file }] 같은 내용의 사본들. 성공하면 null, 실패하면 오류 문구를 돌려준다.
+function applyEdit(targets, text, sense) {
+  const node = targets[0].node;
+  let value;
+  try { value = JSON.parse(text); } catch (e) { return 'JSON 문법 오류: ' + e.message; }
+  if (!isObj(value)) return 'JSON 객체({ ... }) 형태여야 합니다.';
+  if ([...drafts.keys()].some(d => d !== node && contains(node, d))) {
+    return '이 단어에 속한 문제가 편집 중입니다. 그 문제를 먼저 적용하거나 취소해 주세요.';
+  }
+  if (pretty(node) !== drafts.get(node).base &&
+      !confirm('편집을 연 뒤 이 데이터가 다른 곳에서 수정되었습니다. 지금 내용으로 덮어쓸까요?')) return '적용하지 않았습니다.';
+
+  const oldByRaw = new Map(), oldByBody = new Map();
+  for (const q of questions) for (const c of q.copies) {
+    oldByRaw.set(c.raw, { key: q.key, rev: reviews[q.key] });
+    oldByBody.set(JSON.stringify(c.raw), reviews[q.key]);
+  }
+  const undo = [], touched = [];
+  const change = (n, v, file) => { undo.push([n, { ...n }]); overwrite(n, v); touched.push([n, file]); };
+  if (sense) {                      // sense_id 없이 뜻풀이로 연결된 문제는 뜻풀이도 함께 바꿔 연결을 유지
+    for (const k of [...K.gloss, ...K.def]) {
+      if (typeof node[k] !== 'string' || typeof value[k] !== 'string' || node[k] === value[k]) continue;
+      for (const q of sense.qs) for (const c of q.copies) {
+        if (filled(first(c.raw, K.sense)) || c.gloss !== node[k] || contains(node, c.raw)) continue;
+        const g = ['senseGloss', 'sense_gloss', 'gloss'].find(x => c.raw[x] === node[k]);
+        if (g) change(c.raw, { ...c.raw, [g]: value[k] }, c.file);
+      }
+    }
+  }
+  for (const t of targets) change(t.node, structuredClone(value), t.file);
+  rebuild();
+  const visible = sense ? senses.some(s => s.info.includes(node)) : questions.some(q => q.copies.some(c => c.raw === node));
+  if (!visible) {
+    undo.reverse().forEach(([n, v]) => overwrite(n, v));
+    rebuild();
+    return sense ? '정의 항목이 없거나 문제 형식이라 단어 카드로 표시할 수 없습니다. 적용하지 않았습니다.'
+      : '문제 문장(prompt 등)이 없어 문제 카드로 표시할 수 없습니다. 적용하지 않았습니다.';
+  }
+  for (const [n, file] of touched) { const f = files.get(file); f.edited.add(n); f.unsaved = true; }
+  // 내용이 바뀌면 검수 키도 바뀌므로 메모와 폐기 표시를 옮긴다.
+  for (const q of questions) {
+    const old = oldByRaw.get(q.raw);
+    if (old) {
+      if (old.key === q.key) continue;
+      if (old.rev) reviews[q.key] = old.rev; else delete reviews[q.key];
+    } else if (!reviews[q.key]) {
+      const rev = oldByBody.get(JSON.stringify(q.raw));
+      if (rev) reviews[q.key] = rev;
+    }
+  }
+  persist();
+  drafts.delete(node);
+  return null;
+}
+function editor(box, targets, label, sense) {
+  const node = targets[0].node, d = drafts.get(node);
+  if (!d) return;
+  const wrap = el('div', 'editor'), ta = el('textarea'), err = el('div', 'err'), row = el('div', 'bar');
+  const ok = el('button', 'primary', '적용'), no = el('button', '', '취소');
+  ta.value = d.text; ta.spellcheck = false; ta.setAttribute('aria-label', label + ' JSON 편집');
+  err.setAttribute('role', 'alert');
+  ta.oninput = () => { d.text = ta.value; };
+  ok.onclick = () => {
+    const problem = applyEdit(targets, ta.value, sense);
+    if (problem) err.textContent = problem; else rerender();
+  };
+  no.onclick = () => { drafts.delete(node); wrap.remove(); };
+  row.append(ok, no);
+  wrap.append(el('div', 'note', label), ta, err, row);
+  box.append(wrap);
+}
+function editButton(box, groups, sense) { // groups: [{ targets, label }]
+  const btn = el('button', 'edit', '수정'), area = el('div');
+  const draw = () => { area.replaceChildren(); groups.forEach(g => editor(area, g.targets, g.label, sense)); };
+  btn.onclick = () => {
+    for (const { targets: [{ node }] } of groups) {
+      if (!drafts.has(node)) drafts.set(node, { base: pretty(node), text: pretty(node) });
+    }
+    draw();
+    area.querySelector('textarea').focus();
+  };
+  draw();
+  box.append(area);
+  return btn;
+}
+
+/* ---------- 화면 ---------- */
+const matches = q => filter === 'all' || (filter === 'production' ? q.cat === '산출' : q.exposed);
+
+function field(dl, name, values) {
+  dl.append(el('dt', '', name));
+  const dd = el('dd'), items = [...new Set(values.filter(filled).map(show))];
+  if (!items.length) dd.append(el('span', 'none', '없음'));
+  items.slice(0, 6).forEach(t => dd.append(el('p', '', t)));
+  if (items.length > 6) {
+    const d = el('details');
+    d.append(el('summary', '', (items.length - 6) + '개 더 보기'));
+    items.slice(6).forEach(t => d.append(el('p', '', t)));
+    dd.append(d);
+  }
+  dl.append(dd);
+}
+function wordCard(s) {
+  const c = el('section', 'card'), dl = el('dl');
+  const pick = keys => s.info.flatMap(n => keys.flatMap(k => list(n[k])));
+  const pos = [...new Set(pick(['pos', 'part_of_speech']))].map(show).join(', ');
+  const head = el('div', 'whead');
+  head.append(el('h2', '', (s.word || '단어 미상') + (pos ? ' · ' + pos : '')));
+  c.append(head, el('div', 'sid', s.id));
+  if (s.info.some((n, i) => isEdited(s.src[i], n))) c.append(el('span', 'tag', '수정됨'));
+  if (!s.info.length) {
+    c.append(el('p', 'note', '이 문제에 해당하는 단어 정보가 불러온 파일에 없습니다. 단어 데이터 JSON도 함께 열어 주세요.'));
+    return c;
+  }
+  field(dl, '정의', pick([...K.gloss, ...K.def, ...K.ko]));
+  field(dl, '뉘앙스', pick(['nuance', 'connotation', 'tone']));
+  field(dl, '레지스터', pick(['register', 'registers']));
+  const coll = pick(K.coll), ex = pick(K.ex);
+  field(dl, coll.length || !filled(s.card.coll) ? '연어' : '연어 (단어 전체 기준)', coll.length ? coll : list(s.card.coll));
+  field(dl, ex.length || !filled(s.card.ex) ? '원문 예문' : '원문 예문 (단어 전체 기준)', ex.length ? ex : list(s.card.ex));
+  c.append(dl);
+  head.append(editButton(c, s.info.map((node, i) => ({ targets: [{ node, file: s.src[i] }], label: s.src[i] })), s));
+  return c;
+}
+function marked(node, text, q) {
+  let pos = 0;
+  for (const [s, e] of exposures(text, q)) {
+    node.append(text.slice(pos, s), el('mark', '', text.slice(s, e)));
+    pos = e;
+  }
+  node.append(text.slice(pos));
+  return node;
+}
+function kv(label, text) {
+  const p = el('div', 'kv');
+  p.append(el('b', '', label), text);
+  return p;
+}
+async function copy(text, btn) {
+  let ok = false;
+  try { await navigator.clipboard.writeText(text); ok = true; }
+  catch {
+    const t = el('textarea'); t.value = text; document.body.append(t); t.select();
+    try { ok = document.execCommand('copy'); } catch { /* 아래에서 실패 표시 */ }
+    t.remove();
+  }
+  btn.textContent = ok ? '복사됨' : '복사 실패';
+  setTimeout(() => { btn.textContent = 'JSON 복사'; }, 1200);
+}
+function questionCard(q) {
+  const r = q.raw, c = el('article', 'card'), head = el('div', 'qhead');
+  head.append(el('span', 'tag cat', q.cat));
+  if (q.type) head.append(el('span', 'tag', q.type));
+  if (q.exposed) head.append(el('span', 'tag warn', '타겟 단어 노출 의심'));
+  if (isEdited(q.file, r)) head.append(el('span', 'tag', '수정됨'));
+  c.append(head);
+  if (q.prompt) c.append(marked(el('p', 'prompt'), q.prompt, q));
+  for (const [, t] of q.extra) c.append(marked(el('p', 'prompt'), t, q));
+  const ans = list(first(r, K.answer)).map(show);
+  const rawOpts = first(r, K.options);
+  const opts = isObj(rawOpts) ? Object.entries(rawOpts).map(([k, v]) => ({ id: k, label: show(v) })) : list(rawOpts);
+  if (opts.length) {
+    const ul = el('ul', 'opts');
+    opts.forEach((o, i) => {
+      const label = isObj(o) ? show(o.label ?? o.text ?? o.value ?? o) : show(o);
+      const ok = isObj(o) && (o.isCorrect ?? o.is_correct) !== undefined ? !!(o.isCorrect ?? o.is_correct)
+        : ans.includes(label) || (isObj(o) && filled(o.id) && ans.includes(String(o.id)));
+      ul.append(el('li', ok ? 'ok' : '', (ok ? '✓ ' : (i + 1) + '. ') + label));
+    });
+    c.append(ul);
+  }
+  if (ans.length) c.append(kv('정답', ans.join(' / ')));
+  const why = first(r, K.explain);
+  if (filled(why)) c.append(kv('해설', show(why)));
+  if (filled(q.id)) c.append(el('div', 'sid', String(q.id)));
+
+  const rev = reviews[q.key] || {}, tools = el('div', 'tools');
+  const btn = el('button', '', 'JSON 복사'), memo = el('textarea'), lab = el('label'), chk = el('input');
+  btn.type = 'button';
+  btn.onclick = () => copy(JSON.stringify(r, null, 2), btn);
+  memo.placeholder = '메모'; memo.setAttribute('aria-label', '메모'); memo.value = rev.memo || '';
+  chk.type = 'checkbox'; chk.checked = !!rev.discarded;
+  lab.append(chk, ' 폐기');
+  c.classList.toggle('discarded', chk.checked);
+  const save = () => {
+    if (chk.checked || memo.value.trim()) reviews[q.key] = { discarded: chk.checked, memo: memo.value };
+    else delete reviews[q.key];
+    c.classList.toggle('discarded', chk.checked);
+    persist();
+    countReviews();
+  };
+  memo.oninput = save; chk.onchange = save;
+  tools.append(btn, memo, lab);
+  c.append(tools);
+  head.append(editButton(c, [{ targets: q.copies.map(x => ({ node: x.raw, file: x.file })), label: q.copies.map(x => x.file).join(', ') }]));
+  return c;
+}
+const reviewed = () => questions.filter(q => reviews[q.key]);
+function countReviews() { $('nrev').textContent = reviewed().length; drawFiles(); }
+
+function rerender() {               // 적용 후에도 보던 위치를 유지
+  const y = scrollY, rows = document.querySelectorAll('.row').length;
+  render(rows); scrollTo(0, y);
+}
+function render(keep = 0) {
+  const main = $('main');
+  if (observer) observer.disconnect();
+  main.replaceChildren();
+  $('reset').hidden = !files.size;
+  $('status').textContent = files.size
+    ? '의미 ' + senses.length + '개 · 문제 ' + questions.length + '개 · ' + [...files.keys()].join(', ')
+    : '여러 파일을 함께 열면 같은 sense_id끼리 합쳐집니다.';
+  const n = { all: questions.length, production: 0, exposed: 0 };
+  for (const q of questions) { if (q.cat === '산출') n.production++; if (q.exposed) n.exposed++; }
+  document.querySelectorAll('.filter').forEach(b => {
+    b.setAttribute('aria-pressed', b.dataset.f === filter);
+    b.querySelector('span').textContent = '(' + n[b.dataset.f] + ')';
+  });
+  countReviews();
+  const rows = filter === 'all' ? senses : senses.filter(s => s.qs.some(matches));
+  if (!rows.length) {
+    main.append(el('div', 'empty', !files.size ? 'JSON 파일을 이 화면에 끌어다 놓거나 위의 버튼으로 여세요.'
+      : senses.length ? '이 필터에 해당하는 문제가 없습니다.' : '파일에서 단어나 문제를 찾지 못했습니다.'));
+    return;
+  }
+  const end = el('div'); main.append(end);
+  let i = 0;
+  const more = () => {              // 큰 파일도 버티도록 나눠서 그린다
+    for (const stop = Math.min(i + 25, rows.length); i < stop; i++) {
+      const s = rows[i], row = el('div', 'row'), right = el('div', 'qs');
+      s.qs.filter(matches).forEach(q => right.append(questionCard(q)));
+      if (!right.children.length) right.append(el('div', 'card none', '이 sense_id로 생성된 문제가 없습니다.'));
+      row.append(wordCard(s), right);
+      end.before(row);
+    }
+    if (i >= rows.length) { observer.disconnect(); end.remove(); }
+    else { observer.unobserve(end); observer.observe(end); }
+  };
+  observer = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) more(); }, { rootMargin: '1000px' });
+  do more(); while (i < Math.min(keep, rows.length));
+}
+
+/* ---------- 입력/출력 ---------- */
+const pending = names => drafts.size > 0 || names.some(n => files.has(n) && files.get(n).unsaved);
+async function load(fileList) {
+  const errors = [], picked = [...fileList];
+  const again = picked.map(f => f.name).filter(n => files.has(n));
+  if (again.length && pending(again) &&
+      !confirm('이미 열려 있는 파일을 다시 불러오면 아직 다운로드하지 않은 수정과 편집 중인 내용이 사라집니다. 계속할까요?')) return;
+  if (again.length) drafts.clear();
+  for (const f of picked) {
+    try {
+      const text = await f.text();
+      files.set(f.name, { data: JSON.parse(text.replace(/^\uFEFF/, '')), text, edited: new Set(), unsaved: false });
+    }
+    catch (e) { errors.push(f.name + ': JSON으로 읽을 수 없습니다. ' + e.message); }
+  }
+  $('msg').textContent = errors.join('\n');
+  rebuild(); render();
+}
+$('file').onchange = async e => { await load(e.target.files); e.target.value = ''; };
+$('reset').onclick = () => {
+  if (pending([...files.keys()]) && !confirm('아직 다운로드하지 않은 수정과 편집 중인 내용이 사라집니다. 비울까요?')) return;
+  files.clear(); drafts.clear(); $('msg').textContent = ''; rebuild(); render();
+};
+addEventListener('beforeunload', e => { if (pending([...files.keys()])) e.preventDefault(); });
+document.querySelectorAll('.filter').forEach(b => {
+  b.onclick = () => { filter = b.dataset.f; render(); scrollTo(0, 0); };
+});
+const hasFiles = e => e.dataTransfer && [...e.dataTransfer.types].includes('Files');
+addEventListener('dragover', e => { if (hasFiles(e)) { e.preventDefault(); document.body.classList.add('drag'); } });
+addEventListener('dragleave', e => { if (!e.relatedTarget) document.body.classList.remove('drag'); });
+addEventListener('drop', e => {
+  if (!hasFiles(e)) return;
+  e.preventDefault(); document.body.classList.remove('drag'); load(e.dataTransfer.files);
+});
+function save(name, text) {
+  const a = el('a');
+  a.href = URL.createObjectURL(new Blob([text], { type: 'application/json' }));
+  a.download = name;
+  document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+}
+function discardedIn(name) {        // 이 파일에서 폐기 체크된 문제 객체들
+  return new Set(questions.filter(q => reviews[q.key] && reviews[q.key].discarded)
+    .flatMap(q => q.copies).filter(c => c.file === name).map(c => c.raw));
+}
+function exportText(name) {         // 수정은 반영하고 폐기한 문제는 뺀 파일 전체. 변경이 없으면 원문 그대로.
+  const f = files.get(name), drop = discardedIn(name);
+  if (!f.edited.size && !drop.size) return f.text;
+  const strip = v => {
+    if (Array.isArray(v)) return v.filter(x => !drop.has(x)).map(strip);
+    if (!isObj(v)) return v;
+    return Object.fromEntries(Object.entries(v).filter(([, x]) => !drop.has(x)).map(([k, x]) => [k, strip(x)]));
+  };
+  const indent = (f.text.match(/^\uFEFF?\s*[\[{]\r?\n([ \t]+)/) || [])[1];
+  return JSON.stringify(drop.has(f.data) ? [] : strip(f.data), null, indent) + (/\n$/.test(f.text) ? '\n' : '');
+}
+function exportFile(name) { save(name, exportText(name)); files.get(name).unsaved = false; }
+function drawFiles() {
+  let edits = 0;
+  for (const f of files.values()) edits += f.edited.size;
+  $('nedit').textContent = edits;
+  const box = $('files');
+  if (box.hidden) return;
+  box.replaceChildren();
+  if (!files.size) { box.append(el('span', 'none', '불러온 파일이 없습니다.')); return; }
+  const changed = [];
+  const rows = [...files].map(([name, f]) => {
+    const drop = discardedIn(name).size, row = el('div', 'bar'), btn = el('button', '', '다운로드');
+    if (f.edited.size || drop) changed.push(name);
+    btn.setAttribute('aria-label', name + ' 다운로드');
+    btn.onclick = () => exportFile(name);
+    row.append(btn, el('b', '', name), el('span', 'note', f.edited.size || drop ? '수정 ' + f.edited.size + ' · 폐기 ' + drop : '변경 없음'));
+    return row;
+  });
+  const top = el('div', 'bar'), all = el('button', 'primary', '변경된 파일 모두 다운로드 (' + changed.length + ')');
+  all.disabled = !changed.length;
+  all.onclick = async () => {
+    for (const n of changed) { exportFile(n); await new Promise(ok => setTimeout(ok, 300)); }
+  };
+  top.append(all, el('span', 'note', '원본과 같은 파일명으로 저장됩니다. 폐기한 문제는 빠지고, 적용하지 않은 편집은 포함되지 않습니다.'));
+  box.append(top, ...rows);
+}
+$('exportBtn').onclick = () => {
+  const open = $('files').hidden;
+  $('files').hidden = !open;
+  $('exportBtn').setAttribute('aria-expanded', open);
+  drawFiles();
+};
+$('download').onclick = () => {
+  const items = reviewed().map(q => ({
+    sense_id: q.senseId, word: q.word, question_id: q.id ?? null, question_type: q.type || q.cat,
+    discarded: reviews[q.key].discarded, memo: reviews[q.key].memo.trim(),
+    exposure_suspected: q.exposed, source_file: q.file, question: q.raw
+  }));
+  if (!items.length) { $('msg').textContent = '폐기 체크나 메모가 있는 문제가 없습니다.'; return; }
+  $('msg').textContent = '';
+  const now = new Date(), p = x => String(x).padStart(2, '0');
+  save('review_' + now.getFullYear() + p(now.getMonth() + 1) + p(now.getDate()) + '_' + p(now.getHours()) + p(now.getMinutes()) + '.json',
+    pretty({ exported_at: now.toISOString(), count: items.length, items }));
+};
+render();
+</script>
+</body>
+</html>

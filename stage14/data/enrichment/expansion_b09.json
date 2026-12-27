@@ -1,0 +1,1927 @@
+{
+  "schemaVersion": "stage14-enrichment-v1",
+  "batchLabel": "expansion_b09",
+  "words": [
+    {
+      "headwordId": "df7b78efb41e25afe5c4e856f67b5ffae27dbcf2d9bbd2736c05452cf2d2d3aa",
+      "spelling": "carve",
+      "totalSensesInSource": 11,
+      "coreSenses": [
+        {
+          "senseId": "wn::df7b78efb41e25afe5c4e856f67b5ffae27dbcf2d9bbd2736c05452cf2d2d3aa::oewn-carve__2.35.01..",
+          "pos": "verb",
+          "sourceDefinition": "form by carving",
+          "coreGlossShort": "to make a shape or pattern by cutting wood, stone or another material",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; craft: the feeling this sense usually carries.",
+          "tone": "Everyday and crafts.",
+          "nuance": "carve wood / stone / a pumpkin; carve a statue out of wood.",
+          "naturalCollocations": [
+            {
+              "phrase": "carve a pumpkin",
+              "source": "corpus"
+            },
+            {
+              "phrase": "carve a totem pole",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Let's carve a totem pole.",
+              "note": "Shows this sense in use: make a totem pole.",
+              "source": "corpus"
+            },
+            {
+              "text": "Ivan was teaching Rima how to carve a pumpkin.",
+              "note": "cut a face in a pumpkin",
+              "source": "corpus"
+            },
+            {
+              "text": "It takes a skilled craftsman to carve a handle that ornate.",
+              "note": "make a detailed handle",
+              "source": "corpus"
+            },
+            {
+              "text": "An icebreaker can carve a channel in the ice fifteen meters wide.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "paint",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are ways of decorating something.",
+              "distinction": "To carve is to cut a shape into a material; to paint is to cover it with colour.",
+              "exampleContrast": {
+                "target": "He carved a face in the pumpkin.",
+                "other": "He painted a face on the pumpkin."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Using a knife to make faces in pumpkins is carving."
+              },
+              "blankFillTest": {
+                "sentence": "At Halloween, children ____ scary faces into pumpkins with a knife.",
+                "correctSpelling": "carve"
+              },
+              "additionalDistractors": [
+                "draw",
+                "glue"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 14.8,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::df7b78efb41e25afe5c4e856f67b5ffae27dbcf2d9bbd2736c05452cf2d2d3aa::oewn-carve__2.35.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 14.799
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: cut wood, stone or a pumpkin to make a shape or pattern. 'Cut meat' (carve the turkey) is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b09"
+    },
+    {
+      "headwordId": "93c690a9a04a5711face8b417afc30bbf1e45891abb84979d640423946c454d7",
+      "spelling": "drain",
+      "totalSensesInSource": 26,
+      "coreSenses": [
+        {
+          "senseId": "wn::93c690a9a04a5711face8b417afc30bbf1e45891abb84979d640423946c454d7::oewn-drain__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "a pipe through which liquid is carried away",
+          "coreGlossShort": "a pipe or hole that carries away dirty water",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "a blocked drain; down the drain (wasted).",
+          "naturalCollocations": [
+            {
+              "phrase": "unclogged the drain",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Ziri unclogged the drain.",
+              "note": "cleared a blocked pipe",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "tap",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are parts of a sink or bath.",
+              "distinction": "Water comes out of a tap; it flows away down a drain.",
+              "exampleContrast": {
+                "target": "Turn on the tap.",
+                "other": "The drain is blocked."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Water that won't go down means the drain is blocked."
+              },
+              "blankFillTest": {
+                "sentence": "Hair had blocked the bathroom ____, so the water wouldn't go down.",
+                "correctSpelling": "drain"
+              },
+              "additionalDistractors": [
+                "mirror",
+                "towel"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 16.65,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::93c690a9a04a5711face8b417afc30bbf1e45891abb84979d640423946c454d7::oewn-drain__1.06.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 8.325
+          },
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::93c690a9a04a5711face8b417afc30bbf1e45891abb84979d640423946c454d7::oewn-drain__2.34.00..",
+          "pos": "verb",
+          "sourceDefinition": "deplete of resources",
+          "coreGlossShort": "to use up someone's energy or resources so they feel tired or weak",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "drain someone's energy; feel drained (= exhausted).",
+          "naturalCollocations": [
+            {
+              "phrase": "drain my energy",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I can't stay too much around your kids because they drain my energy levels way too quickly.",
+              "note": "Shows this sense in use: kids tire me.",
+              "source": "corpus"
+            },
+            {
+              "text": "People inspire you, or they drain you. Pick them wisely.",
+              "note": "Shows this sense in use: people who tire you.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "boost",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe an effect on your energy.",
+              "distinction": "To drain energy is to use it up; to boost it is to increase it.",
+              "exampleContrast": {
+                "target": "Long meetings drain me.",
+                "other": "Coffee boosts my energy."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Feeling exhausted after meetings means they use up energy."
+              },
+              "blankFillTest": {
+                "sentence": "Long meetings with no breaks always ____ my energy, and I feel exhausted afterwards.",
+                "correctSpelling": "drain"
+              },
+              "additionalDistractors": [
+                "restore",
+                "charge"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 16.65,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::93c690a9a04a5711face8b417afc30bbf1e45891abb84979d640423946c454d7::oewn-drain__1.06.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 8.325
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a pipe that carries away water (noun), and use up someone's energy (verb). 'Drain pasta' and 'a drain on resources' are close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b09"
+    },
+    {
+      "headwordId": "d1c375c559888424bd7b57f5e1c9f3c1a566e2d00a706bfc7024ee9ce8b8b4f6",
+      "spelling": "resume",
+      "totalSensesInSource": 12,
+      "coreSenses": [
+        {
+          "senseId": "wn::d1c375c559888424bd7b57f5e1c9f3c1a566e2d00a706bfc7024ee9ce8b8b4f6::oewn-resume__2.30.00..",
+          "pos": "verb",
+          "sourceDefinition": "take up or begin anew",
+          "coreGlossShort": "to start again after a pause",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in formal and news contexts.",
+          "nuance": "resume work / talks / the meeting.",
+          "naturalCollocations": [
+            {
+              "phrase": "resume the meeting",
+              "source": "corpus"
+            },
+            {
+              "phrase": "talks resume",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "We'll resume the meeting after tea.",
+              "note": "Shows this sense in use: continue after tea.",
+              "source": "corpus"
+            },
+            {
+              "text": "Relations are tenuous as peace talks resume between warring factions.",
+              "note": "Shows this sense in use: talks start again.",
+              "source": "corpus"
+            },
+            {
+              "text": "The trial is set to resume on Monday.",
+              "note": "Shows this sense in use: the trial restarts.",
+              "source": "corpus"
+            },
+            {
+              "text": "The Council urged the parties concerned to resume negotiations to bring about an end to the conflict within the framework of the peace process proposed by the OSCE Minsk Group, and refraining from any action that would disrupt the process.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Ousted from the conservationist organization he founded, the Canadian-American eco-warrior says he is back in business with a new ship and crew and is ready to resume tormenting the world’s whalers and others he sees as despoilers of the world’s oceans.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "After this interruption, they didn't resume their conversation.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "To provide food for two out of what had been scrimping for one was a problem; but Miss Bennett ate very little, and she did not resume her tea so they managed to get along and not really suffer.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Instinctively they fly toward the friendly support of some tall weed where, as if feeling more secure on their feet than in the air, they resume their antics, hanging their heads downward, twirling their tails, jumping from one weed to another, and each bird apparently communicating its restlessness to its neighbor, until the whole colony is in a state of ferment.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "postpone",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe changes to the timing of an event.",
+              "distinction": "To resume is to start again after a break; to postpone is to move to a later time before it starts.",
+              "exampleContrast": {
+                "target": "The meeting will resume at 2.",
+                "other": "The meeting was postponed until Friday."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "After a lunch break, the trial starts again."
+              },
+              "blankFillTest": {
+                "sentence": "After a short break for lunch, the trial will ____ at two o'clock.",
+                "correctSpelling": "resume"
+              },
+              "additionalDistractors": [
+                "cancel",
+                "delay"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 27.75,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::d1c375c559888424bd7b57f5e1c9f3c1a566e2d00a706bfc7024ee9ce8b8b4f6::oewn-resume__2.30.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 13.874
+          },
+          "tier": "B2_2"
+        },
+        {
+          "senseId": "wn::d1c375c559888424bd7b57f5e1c9f3c1a566e2d00a706bfc7024ee9ce8b8b4f6::oewn-resume__1.10.01..",
+          "pos": "noun",
+          "sourceDefinition": "a summary of your academic and work history",
+          "coreGlossShort": "a written summary of your education and work experience, used when applying for jobs",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Work (American; British 'CV').",
+          "nuance": "send / update your resume. Also written résumé.",
+          "naturalCollocations": [
+            {
+              "phrase": "impressive resume",
+              "source": "corpus"
+            },
+            {
+              "phrase": "send my resume",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I'm going to send my resume to several companies.",
+              "note": "Shows this sense in use: send to companies.",
+              "source": "corpus"
+            },
+            {
+              "text": "Enclose your resume in this envelope and submit it to the personnel department.",
+              "note": "Shows this sense in use: submit it.",
+              "source": "corpus"
+            },
+            {
+              "text": "Sami sent his resume.",
+              "note": "Shows this sense in use: sent it.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "receipt",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are documents, so they are easy to confuse.",
+              "distinction": "A resume lists your education and work experience; a receipt proves that you paid.",
+              "exampleContrast": {
+                "target": "She sent her resume.",
+                "other": "Keep the receipt."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "What you update with work experience before an interview is a resume."
+              },
+              "blankFillTest": {
+                "sentence": "Before the job interview, he updated his ____ with his latest work experience.",
+                "correctSpelling": "resume"
+              },
+              "additionalDistractors": [
+                "passport",
+                "ticket"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 27.75,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::d1c375c559888424bd7b57f5e1c9f3c1a566e2d00a706bfc7024ee9ce8b8b4f6::oewn-resume__2.30.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 13.874
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: start again after stopping (verb), and a summary of your work history (noun, also résumé; British 'CV').",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b09"
+    },
+    {
+      "headwordId": "89284eed4148c22324bf9696a8e8eb5194a0728a030207112c37b6f176d8fc91",
+      "spelling": "squeeze",
+      "totalSensesInSource": 39,
+      "coreSenses": [
+        {
+          "senseId": "wn::89284eed4148c22324bf9696a8e8eb5194a0728a030207112c37b6f176d8fc91::oewn-squeeze__2.35.00..",
+          "pos": "verb",
+          "sourceDefinition": "press firmly",
+          "coreGlossShort": "to press something firmly, often to get liquid out of it",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Everyday and cooking.",
+          "nuance": "squeeze an orange / a lemon; squeeze the juice out of something.",
+          "naturalCollocations": [
+            {
+              "phrase": "squeeze the juice",
+              "source": "corpus"
+            },
+            {
+              "phrase": "squeeze this orange",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "She tried to squeeze the juice from the orange.",
+              "note": "get juice from an orange",
+              "source": "corpus"
+            },
+            {
+              "text": "I can't squeeze this orange. It's dry.",
+              "note": "Shows this sense in use: a dry orange.",
+              "source": "corpus"
+            },
+            {
+              "text": "Squeeze the trigger.",
+              "note": "Shows this sense in use: pull the trigger.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "stretch",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are things you do to something with your hands.",
+              "distinction": "To squeeze is to press firmly; to stretch is to pull to make longer.",
+              "exampleContrast": {
+                "target": "Squeeze the lemon.",
+                "other": "Stretch the rubber band."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Getting lemon juice over fish means pressing the lemon."
+              },
+              "blankFillTest": {
+                "sentence": "Before serving the fish, ____ half a lemon over it to add flavour.",
+                "correctSpelling": "squeeze"
+              },
+              "additionalDistractors": [
+                "fold",
+                "bend"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 12.58,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::89284eed4148c22324bf9696a8e8eb5194a0728a030207112c37b6f176d8fc91::oewn-squeeze__2.35.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 12.579
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: press something firmly, especially to get liquid out. The many noun senses (a squeeze of the hand; credit squeeze; slang 'partner') are left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b09"
+    },
+    {
+      "headwordId": "fadcb69fbac77215aaba759eab4a99301e36af356302db434cf0a88ebdee5f9c",
+      "spelling": "confine",
+      "totalSensesInSource": 9,
+      "coreSenses": [
+        {
+          "senseId": "wn::fadcb69fbac77215aaba759eab4a99301e36af356302db434cf0a88ebdee5f9c::oewn-confine__2.35.03..",
+          "pos": "verb",
+          "sourceDefinition": "prevent from leaving or from being removed",
+          "coreGlossShort": "to keep someone in a small place and not let them leave",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Negative: restriction.",
+          "tone": "Formal; health and law.",
+          "nuance": "confine someone to (a room / bed); be confined to a wheelchair.",
+          "naturalCollocations": [
+            {
+              "phrase": "confine themselves to",
+              "source": "corpus"
+            },
+            {
+              "phrase": "confine yourself to",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "You must confine yourself to your room, on pretence of a headache, when your stepfather comes back.",
+              "note": "Shows this sense in use: stay in your room.",
+              "source": "corpus"
+            },
+            {
+              "text": "People in quarantine or who are self-isolating will ideally confine themselves to a separate room.",
+              "note": "stay in a separate room",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "release",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe whether people can leave a place.",
+              "distinction": "To confine people is to keep them in; to release them is to let them go.",
+              "exampleContrast": {
+                "target": "They were confined to their rooms.",
+                "other": "They were released from prison."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Keeping sick passengers in cabins so disease won't spread is confining them."
+              },
+              "blankFillTest": {
+                "sentence": "Doctors had to ____ the sick passengers to their cabins so the disease would not spread.",
+                "correctSpelling": "confine"
+              },
+              "additionalDistractors": [
+                "invite",
+                "welcome"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 17.02,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::fadcb69fbac77215aaba759eab4a99301e36af356302db434cf0a88ebdee5f9c::oewn-confine__2.35.03..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 17.019
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: keep someone in a place, or limit something (confine yourself to). 'The confines of' is formal.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b09"
+    },
+    {
+      "headwordId": "ec5b239f9980712f52881473a0ae23b300ac8a6203cbcea3903a9dcf4ffcd495",
+      "spelling": "flame",
+      "totalSensesInSource": 16,
+      "coreSenses": [
+        {
+          "senseId": "wn::ec5b239f9980712f52881473a0ae23b300ac8a6203cbcea3903a9dcf4ffcd495::oewn-flame__1.22.00..",
+          "pos": "noun",
+          "sourceDefinition": "the process of combustion of inflammable materials producing heat and light and (often) smoke",
+          "coreGlossShort": "the hot bright burning gas of a fire",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Everyday and cooking.",
+          "nuance": "turn the flame up/down; burst into flames.",
+          "naturalCollocations": [
+            {
+              "phrase": "turn down the flame",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom turned down the flame.",
+              "note": "lowered the cooking fire",
+              "source": "corpus"
+            },
+            {
+              "text": "Potassium, heated with a Bunsen burner, turns the flame purple.",
+              "note": "potassium colours it",
+              "source": "corpus"
+            },
+            {
+              "text": "Turn the flame down low.",
+              "note": "Shows this sense in use: lower the gas.",
+              "source": "corpus"
+            },
+            {
+              "text": "A small spark often ignites a big flame.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I offered him a double-flame lighter that I bought in the United States.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Heat sesame oil in the pan on a medium flame, add the chicken meat, the garlic and fry, when the colour changes pour in the Chinese soup, add the Chinese cabbage and boil.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "You're Kabyle? Then extinguish your flame even if you're the one who ignited Algeria.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "smoke",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both come from fire.",
+              "distinction": "A flame is the bright burning part of a fire; smoke is the grey cloud it gives off.",
+              "exampleContrast": {
+                "target": "The candle flame flickered.",
+                "other": "Smoke filled the room."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "What dances yellow on a lit candle is a flame."
+              },
+              "blankFillTest": {
+                "sentence": "She lit the candle and watched the small yellow ____ dance in the dark.",
+                "correctSpelling": "flame"
+              },
+              "additionalDistractors": [
+                "shadow",
+                "ash"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 62.16,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::ec5b239f9980712f52881473a0ae23b300ac8a6203cbcea3903a9dcf4ffcd495::oewn-flame__1.22.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 62.157
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: the burning gas of a fire (noun). The verbs (flame = criticise online) are left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b09"
+    },
+    {
+      "headwordId": "306d4341737da79ea54041e19057baf7f5254a139860e9f4df6dc7c699e06d03",
+      "spelling": "pin",
+      "totalSensesInSource": 48,
+      "coreSenses": [
+        {
+          "senseId": "wn::306d4341737da79ea54041e19057baf7f5254a139860e9f4df6dc7c699e06d03::oewn-pin__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "a small slender (often pointed) piece of wood or metal used to support or fasten or attach things",
+          "coreGlossShort": "a small thin piece of metal with a point, used to fasten things together",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "safety pin; bobby pin (for hair); drawing pin.",
+          "naturalCollocations": [
+            {
+              "phrase": "need a pin",
+              "source": "corpus"
+            },
+            {
+              "phrase": "bobby pin",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I need a pin.",
+              "note": "Shows this sense in use: I need one.",
+              "source": "corpus"
+            },
+            {
+              "text": "Sami found a bobby pin under his bed.",
+              "note": "Shows this sense in use: found under the bed.",
+              "source": "corpus"
+            },
+            {
+              "text": "A splitter is used for thick wood; a pin chisel is used for concrete.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "button",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are small things used to fasten clothes.",
+              "distinction": "A pin is a thin pointed piece of metal; a button is a round thing sewn on clothes.",
+              "exampleContrast": {
+                "target": "Fix it with a safety pin.",
+                "other": "A button fell off my coat."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Holding a torn hem until you can sew it needs a safety pin."
+              },
+              "blankFillTest": {
+                "sentence": "She fixed the torn hem of her skirt with a small safety ____ until she could sew it.",
+                "correctSpelling": "pin"
+              },
+              "additionalDistractors": [
+                "ribbon",
+                "zip"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 28.86,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::306d4341737da79ea54041e19057baf7f5254a139860e9f4df6dc7c699e06d03::oewn-pin__1.06.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 28.859
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a small thin piece of metal used to fasten things (safety pin, hairpin). Bowling, golf, chess and the verbs are left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b09"
+    },
+    {
+      "headwordId": "bcffd5a8594eb60b4c881646fa6b30fdc3fb86284d1269c989f03ed61d4239a6",
+      "spelling": "backward",
+      "totalSensesInSource": 34,
+      "coreSenses": [
+        {
+          "senseId": "wn::bcffd5a8594eb60b4c881646fa6b30fdc3fb86284d1269c989f03ed61d4239a6::oewn-backward__4.02.03..",
+          "pos": "adverb",
+          "sourceDefinition": "at or to or toward the back or rear",
+          "coreGlossShort": "toward the back or toward the past",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Everyday (British more often 'backwards').",
+          "nuance": "step / move / fall backward; bend over backward (try very hard).",
+          "naturalCollocations": [
+            {
+              "phrase": "going backward",
+              "source": "corpus"
+            },
+            {
+              "phrase": "move humanity backward",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "If you are not going forward, you're going backward.",
+              "note": "Shows this sense in use: not moving forward.",
+              "source": "corpus"
+            },
+            {
+              "text": "I try to avoid looking forward or backward, and try to keep looking upward.",
+              "note": "Shows this sense in use: looking back.",
+              "source": "corpus"
+            },
+            {
+              "text": "That war would move humanity backward.",
+              "note": "Shows this sense in use: push humanity back.",
+              "source": "corpus"
+            },
+            {
+              "text": "He bent over backward to please his wife.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "she practiced sewing backward as well as frontward on her new sewing machine",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Trembling uncontrollably, Anna stumbled backward upon encountering the enormous spider on the ceiling.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "forward",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe a direction of movement.",
+              "distinction": "Backward means toward the back; forward means toward the front.",
+              "exampleContrast": {
+                "target": "He stepped backward.",
+                "other": "He stepped forward."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Moving away from a snake while watching it means stepping back."
+              },
+              "blankFillTest": {
+                "sentence": "He stepped ____ to get away from the snake, keeping his eyes on it.",
+                "correctSpelling": "backward"
+              },
+              "additionalDistractors": [
+                "inside",
+                "upstairs"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 31.82,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::bcffd5a8594eb60b4c881646fa6b30fdc3fb86284d1269c989f03ed61d4239a6::oewn-backward__4.02.03..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 31.819
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: toward the back (adverb). The adjectives ('a backward country', 'shy') can be offensive or dated and are left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b09"
+    },
+    {
+      "headwordId": "16d7966ab37f2a53ae742ed53bf1c83313593e621af43f9313596d88ebc1dbce",
+      "spelling": "cognitive",
+      "totalSensesInSource": 5,
+      "coreSenses": [
+        {
+          "senseId": "wn::16d7966ab37f2a53ae742ed53bf1c83313593e621af43f9313596d88ebc1dbce::oewn-cognitive__3.01.00..",
+          "pos": "adjective",
+          "sourceDefinition": "of or being or relating to or involving cognition",
+          "coreGlossShort": "connected with thinking, learning and remembering",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Psychology and education.",
+          "nuance": "cognitive development / ability / science; cognitive behavioral therapy (CBT).",
+          "naturalCollocations": [
+            {
+              "phrase": "cognitive development",
+              "source": "corpus"
+            },
+            {
+              "phrase": "cognitive ability",
+              "source": "corpus"
+            },
+            {
+              "phrase": "cognitive behavioral therapy",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I'm not a linguist. I'm a cognitive scientist.",
+              "note": "Shows this sense in use: a mind scientist.",
+              "source": "corpus"
+            },
+            {
+              "text": "Lead poisoning can cause a permanent loss of cognitive ability and infertility.",
+              "note": "loss of thinking ability",
+              "source": "corpus"
+            },
+            {
+              "text": "A rich and stimulating environment is important for a child's cognitive development.",
+              "note": "a child's mental growth",
+              "source": "corpus"
+            },
+            {
+              "text": "Cognitive scientists study the mind from an interdisciplinary perspective.",
+              "note": "Shows this sense in use: study the mind.",
+              "source": "corpus"
+            },
+            {
+              "text": "Software-defined radios like cognitive radio use artificial intelligence to employ underutilized portions of the electromagnetic spectrum without human intervention.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Intelligence is a term that generally refers to cognitive ability, that is, the brain process of perceiving, analyzing, recording, and recalling information captured through the five senses.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "words that introduce particulars of the speaker's and hearer's shared cognitive field into the message",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "As we talked, I realized that the source of my malaise was a kind of cognitive dissonance, where I could not reconcile the values and ways of life that I had come to embrace during my time away with the ones that seemed so opposed and unchanging at home.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Writing in the American Journal of Psychiatry, researchers from the University of Vermont found that the traditional method of treating SAD, light therapy, does not work as well as cognitive behavioral therapy (CBT), a form of psychotherapy.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Have you tried cognitive behavioral therapy?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "physical",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe kinds of development.",
+              "distinction": "Cognitive development is about thinking and memory; physical development is about the body.",
+              "exampleContrast": {
+                "target": "Reading helps cognitive development.",
+                "other": "Sport helps physical development."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Memory, attention and language are thinking skills."
+              },
+              "blankFillTest": {
+                "sentence": "Reading to young children helps their ____ development: memory, attention and language.",
+                "correctSpelling": "cognitive"
+              },
+              "additionalDistractors": [
+                "financial",
+                "musical"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.74,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::16d7966ab37f2a53ae742ed53bf1c83313593e621af43f9313596d88ebc1dbce::oewn-cognitive__3.01.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.74
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Single WordNet sense.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b09"
+    },
+    {
+      "headwordId": "51b03279c071bc2e55a377745fdd442c9eedc700152b19366572fa8f76d76017",
+      "spelling": "module",
+      "totalSensesInSource": 14,
+      "coreSenses": [
+        {
+          "senseId": "wn::51b03279c071bc2e55a377745fdd442c9eedc700152b19366572fa8f76d76017::oewn-module__1.06.02..",
+          "pos": "noun",
+          "sourceDefinition": "detachable compartment of a spacecraft",
+          "coreGlossShort": "a separate part of a spacecraft that can work on its own",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in technical contexts.",
+          "nuance": "command / lunar module. Also: a unit of a course or software.",
+          "naturalCollocations": [
+            {
+              "phrase": "command module",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Worden circled the moon in the command module while fellow astronauts Jim Irwin and David Scott explored the surface.",
+              "note": "circled the moon in it",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "rocket",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are connected with space travel.",
+              "distinction": "A module is one separate section of a spacecraft; a rocket is the engine-driven vehicle that launches it.",
+              "exampleContrast": {
+                "target": "He stayed in the command module.",
+                "other": "The rocket launched at dawn."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "The section an astronaut stays in while orbiting is the command module."
+              },
+              "blankFillTest": {
+                "sentence": "While two astronauts walked on the Moon, the third stayed in the command ____ orbiting above.",
+                "correctSpelling": "module"
+              },
+              "additionalDistractors": [
+                "helmet",
+                "engine"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.37,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::51b03279c071bc2e55a377745fdd442c9eedc700152b19366572fa8f76d76017::oewn-module__1.06.02..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.37
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a separate part of a spacecraft (command module), and by extension a separate unit of a system or course. Mathematical sense is technical.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b09"
+    },
+    {
+      "headwordId": "81fc54133896a3c9a0951f854924f9f9fa657a4e3aa9aafb8db5cb1bd4b269b7",
+      "spelling": "comprise",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::81fc54133896a3c9a0951f854924f9f9fa657a4e3aa9aafb8db5cb1bd4b269b7::oewn-comprise__2.42.00..",
+          "pos": "verb",
+          "sourceDefinition": "include or contain; have as a component",
+          "coreGlossShort": "to consist of or be made up of; (also) to form the parts of something",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in formal writing contexts.",
+          "nuance": "X comprises A and B (no 'of'). Compare: X consists of A and B.",
+          "naturalCollocations": [
+            {
+              "phrase": "comprise the majority",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Together, a bard, a wizard, a cleric, a barbarian and a monk comprise the party.",
+              "note": "five characters form the party",
+              "source": "corpus"
+            },
+            {
+              "text": "Though very outspoken, purists do not comprise the majority on Tatoeba.",
+              "note": "not most of the users",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "consist",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe what something is made of.",
+              "distinction": "Comprise takes a direct object (comprises ten members); consist needs 'of' (consists of ten members).",
+              "exampleContrast": {
+                "target": "The team comprises ten people.",
+                "other": "The team consists of ten people."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "Without 'of' before 'ten members', only 'comprise' fits."
+              },
+              "blankFillTest": {
+                "sentence": "The new committee will ____ ten members from different countries.",
+                "correctSpelling": "comprise"
+              },
+              "additionalDistractors": [
+                "belong",
+                "depend"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.22,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::81fc54133896a3c9a0951f854924f9f9fa657a4e3aa9aafb8db5cb1bd4b269b7::oewn-comprise__2.42.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.22
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: consist of / make up. The three WordNet senses share this idea.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b09"
+    },
+    {
+      "headwordId": "26c07037e76d5d26e8f325dc99e9f54d7da4b614ff24fec98d1779c086a3e2cc",
+      "spelling": "bias",
+      "totalSensesInSource": 18,
+      "coreSenses": [
+        {
+          "senseId": "wn::26c07037e76d5d26e8f325dc99e9f54d7da4b614ff24fec98d1779c086a3e2cc::oewn-bias__1.09.00..",
+          "pos": "noun",
+          "sourceDefinition": "a partiality that prevents objective consideration of an issue or situation",
+          "coreGlossShort": "an unfair preference for or against someone or something",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+          "tone": "Used mainly in news and academic contexts.",
+          "nuance": "bias against / towards; confirmation bias; political bias.",
+          "naturalCollocations": [
+            {
+              "phrase": "bias against",
+              "source": "corpus"
+            },
+            {
+              "phrase": "confirmation bias",
+              "source": "corpus"
+            },
+            {
+              "phrase": "right-wing bias",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Recognizing and challenging the bias against femininity is crucial for achieving true gender equality.",
+              "note": "prejudice against femininity",
+              "source": "corpus"
+            },
+            {
+              "text": "Twitter's algorithm already had a right-wing bias before its acquisition by arch-reactionary Elon Musk.",
+              "note": "Shows this sense in use: a political slant.",
+              "source": "corpus"
+            },
+            {
+              "text": "Are you more likely to believe a story if it confirms your pre-existing beliefs? That is called confirmation bias.",
+              "note": "believing what fits your views",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "fairness",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how someone judges others.",
+              "distinction": "Bias is unfair preference; fairness is treating everyone equally.",
+              "exampleContrast": {
+                "target": "The report showed bias.",
+                "other": "The judge was known for her fairness."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Always ruling for big companies is unfair preference."
+              },
+              "blankFillTest": {
+                "sentence": "The judge was accused of ____ because she always ruled in favour of big companies.",
+                "correctSpelling": "bias"
+              },
+              "additionalDistractors": [
+                "honesty",
+                "kindness"
+              ]
+            }
+          ],
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "bias against",
+              "wrongPhrase": "bias for against",
+              "whyWrong": "The pattern is 'bias against' (or 'bias towards')."
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 5.18,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::26c07037e76d5d26e8f325dc99e9f54d7da4b614ff24fec98d1779c086a3e2cc::oewn-bias__1.09.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 5.18
+          },
+          "tier": "C2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: an unfair preference for or against something. The fabric sense and the verb are left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b09"
+    },
+    {
+      "headwordId": "b96a09005db3e4de92679c1321890f523b52b2db40e26c8368a2a07f8221fef1",
+      "spelling": "gradient",
+      "totalSensesInSource": 12,
+      "coreSenses": [
+        {
+          "senseId": "wn::b96a09005db3e4de92679c1321890f523b52b2db40e26c8368a2a07f8221fef1::oewn-gradient__1.07.01..",
+          "pos": "noun",
+          "sourceDefinition": "the property possessed by a line or surface that departs from the horizontal",
+          "coreGlossShort": "how steep a slope is",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Technical; roads, maths.",
+          "nuance": "a steep gradient; adjust the gradient (treadmill).",
+          "naturalCollocations": [
+            {
+              "phrase": "height and gradient",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "You can adjust the height and gradient.",
+              "note": "Shows this sense in use: adjust the slope.",
+              "source": "corpus"
+            },
+            {
+              "text": "The gradient of this hill is steep.",
+              "note": "Shows this sense in use: a steep hill.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "width",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are measurements of a road.",
+              "distinction": "Gradient is how steep a road is; width is how wide it is.",
+              "exampleContrast": {
+                "target": "The hill has a steep gradient.",
+                "other": "The road's width is 6 metres."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Trucks need a low gear on a steep slope."
+              },
+              "blankFillTest": {
+                "sentence": "The road has a steep ____, so trucks must use a low gear going up.",
+                "correctSpelling": "gradient"
+              },
+              "additionalDistractors": [
+                "surface",
+                "length"
+              ]
+            },
+            {
+              "otherSpelling": "slope",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe a surface at an angle.",
+              "distinction": "Gradient is technical and measurable (an 8% gradient); slope is the everyday word.",
+              "exampleContrast": {
+                "target": "The road has an 8% gradient.",
+                "other": "We sledged down the slope."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "An engineer's report gives the measured steepness."
+              },
+              "registerChoice": {
+                "scenarioDescription": "An engineer's report gives the exact steepness of a new road as 8%.",
+                "correctSpelling": "gradient",
+                "whyCorrect": "'Gradient' is the technical, measurable word; 'slope' is everyday."
+              },
+              "additionalDistractors": [
+                "width"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.37,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::b96a09005db3e4de92679c1321890f523b52b2db40e26c8368a2a07f8221fef1::oewn-gradient__1.07.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.37
+          },
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: how steep a slope is. The physics sense (a gradient of temperature) is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b09"
+    },
+    {
+      "headwordId": "5d08631f8c8623d08905b17ceff2bd21f4d5642ef5896472613168c40c7f9267",
+      "spelling": "sponsorship",
+      "totalSensesInSource": 3,
+      "coreSenses": [
+        {
+          "senseId": "wn::5d08631f8c8623d08905b17ceff2bd21f4d5642ef5896472613168c40c7f9267::oewn-sponsorship__1.04.01..",
+          "pos": "noun",
+          "sourceDefinition": "the act of sponsoring (either officially or financially)",
+          "coreGlossShort": "money or support given by a company to an event, team or person, often for advertising",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in business and sport contexts.",
+          "nuance": "sponsorship deal / offer; withdraw sponsorship.",
+          "naturalCollocations": [
+            {
+              "phrase": "sponsorship offer",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "After researching the company's treatment of their workers, I declined their sponsorship offer.",
+              "note": "declined a company's offer",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom's sponsorship was withdrawn. He had to stop his research.",
+              "note": "support was withdrawn",
+              "source": "corpus"
+            },
+            {
+              "text": "In 1953 the International Auxiliary Language Association — under whose sponsorship all the research and all the laboratory work which culminated in the formulation of Interlingua had been carried out — turned over the task of promoting the practical utilization of the new language to Science Service, the Institution for the Popularization of Science.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "According to Rafael Leitão, it is very difficult for a professional chess player to get sponsorship in Brazil, because chess is not popular in our country.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "competition",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are words used in sport and business.",
+              "distinction": "Sponsorship is money given by a company for publicity; a competition is a contest.",
+              "exampleContrast": {
+                "target": "The team signed a sponsorship deal.",
+                "other": "She won the competition."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A deal where a drink company pays a club is sponsorship."
+              },
+              "blankFillTest": {
+                "sentence": "The football club signed a ____ deal with a sports drink company worth ten million dollars.",
+                "correctSpelling": "sponsorship"
+              },
+              "additionalDistractors": [
+                "ticket",
+                "training"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::5d08631f8c8623d08905b17ceff2bd21f4d5642ef5896472613168c40c7f9267::oewn-sponsorship__1.04.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "Single WordNet sense.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b09"
+    },
+    {
+      "headwordId": "59ffc4f289c1e7c824183b388c69d8b11e705cd82846c46f32ff6d311e94a6ea",
+      "spelling": "ton",
+      "totalSensesInSource": 16,
+      "coreSenses": [
+        {
+          "senseId": "wn::59ffc4f289c1e7c824183b388c69d8b11e705cd82846c46f32ff6d311e94a6ea::oewn-ton__1.23.02..",
+          "pos": "noun",
+          "sourceDefinition": "a United States unit of weight equivalent to 2000 pounds",
+          "coreGlossShort": "a unit for measuring weight (about 1,000 kilograms)",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Measurement and everyday.",
+          "nuance": "a metric ton; informal: a ton of work = a lot of work; weighs a ton = very heavy.",
+          "naturalCollocations": [
+            {
+              "phrase": "metric ton",
+              "source": "corpus"
+            },
+            {
+              "phrase": "ton of gravel",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Removing a single metric ton of debris from the remote island proved unexpectedly expensive.",
+              "note": "Shows this sense in use: removing debris.",
+              "source": "corpus"
+            },
+            {
+              "text": "How much does a ton of gravel cost?",
+              "note": "Shows this sense in use: price of gravel.",
+              "source": "corpus"
+            },
+            {
+              "text": "The car weighs a ton.",
+              "note": "Shows this sense in use: very heavy.",
+              "source": "corpus"
+            },
+            {
+              "text": "I have a ton of work that needs to be done.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom eats a ton of plants every day.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Jessica had a ton of makeup on her face.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Ziri didn't have a ton of money.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I have a ton of cool stories.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "He made a ton of money.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "This towel rack weighs a ton and I need strong screws and wall anchors to install it.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "litre",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are units of measurement.",
+              "distinction": "A ton measures weight; a litre measures liquid volume.",
+              "exampleContrast": {
+                "target": "The truck carries ten tons.",
+                "other": "Buy a litre of milk."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A truck's load of sand is measured by weight."
+              },
+              "blankFillTest": {
+                "sentence": "The truck can carry up to twenty ____s of sand.",
+                "correctSpelling": "ton"
+              },
+              "additionalDistractors": [
+                "metre",
+                "minute"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 22.2,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::59ffc4f289c1e7c824183b388c69d8b11e705cd82846c46f32ff6d311e94a6ea::oewn-ton__1.23.02..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 22.199
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a unit of weight (2,000 lb in the US; a metric ton / tonne = 1,000 kg). Informal: a ton of / tons of = a lot of.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b09"
+    },
+    {
+      "headwordId": "69da13aa73199675948891d15b5ca38703275038861f984490f08a490c0af2eb",
+      "spelling": "allege",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::69da13aa73199675948891d15b5ca38703275038861f984490f08a490c0af2eb::oewn-allege__2.32.00..",
+          "pos": "verb",
+          "sourceDefinition": "report or maintain",
+          "coreGlossShort": "to say that someone has done something wrong, without proving it",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral; legal: the feeling this sense usually carries.",
+          "tone": "Used mainly in legal and news contexts.",
+          "nuance": "allege that...; the alleged crime; allegedly.",
+          "naturalCollocations": [
+            {
+              "phrase": "allege that",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Several former employees allege that senior managers deliberately concealed evidence of widespread discrimination.",
+              "note": "Shows this sense in use: employees' claim.",
+              "source": "corpus"
+            },
+            {
+              "text": "And Juda said to him: What shall we answer my lord? or what shall we say, or be able justly to allege? God hath found out the iniquity of thy servants: behold, we are all bondmen to my lord, both we, and he with whom the cup was found.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "If, as Christians allege, Jesus was God incarnate, it was extra shitty of him to go postal on the money-changers for doing what he himself commanded of them.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "prove",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are about claims of wrongdoing.",
+              "distinction": "To allege is to claim without proof; to prove is to show it is definitely true.",
+              "exampleContrast": {
+                "target": "They allege that he stole money.",
+                "other": "The police proved that he stole money."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Saying the mayor took bribes before any trial is a claim, not proof."
+              },
+              "blankFillTest": {
+                "sentence": "Several newspapers ____ that the mayor took bribes, but nothing has been proved yet.",
+                "correctSpelling": "allege"
+              },
+              "additionalDistractors": [
+                "deny",
+                "forget"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.59,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::69da13aa73199675948891d15b5ca38703275038861f984490f08a490c0af2eb::oewn-allege__2.32.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.59
+          },
+          "tier": "C2_1"
+        }
+      ],
+      "excludedSenseRationale": "Single WordNet sense. Common: alleged (adj.), allegedly.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b09"
+    },
+    {
+      "headwordId": "7f3361763f8900edf2e7a6b4e510a014fb45d4e40d3ca1a10686a2f84bf6af94",
+      "spelling": "automate",
+      "totalSensesInSource": 2,
+      "coreSenses": [
+        {
+          "senseId": "wn::7f3361763f8900edf2e7a6b4e510a014fb45d4e40d3ca1a10686a2f84bf6af94::oewn-automate__2.30.00..",
+          "pos": "verb",
+          "sourceDefinition": "make automatic or control or operate automatically",
+          "coreGlossShort": "to make a process work by machines or computers instead of people",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Technology and business.",
+          "nuance": "automate tasks / a process; automated systems.",
+          "naturalCollocations": [
+            {
+              "phrase": "automate routine tasks",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "We could automate routine tasks and give caseworkers more time with vulnerable families.",
+              "note": "free time for caseworkers",
+              "source": "corpus"
+            },
+            {
+              "text": "I'm always going to be looking for ways to use technology to automate or improve production, to make projects replicable by others.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "delay",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are things a company can do to a process.",
+              "distinction": "To automate a process is to make machines do it; to delay it is to make it happen later.",
+              "exampleContrast": {
+                "target": "We automated the billing.",
+                "other": "We delayed the billing."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Robots doing the packing instead of people make it automatic."
+              },
+              "blankFillTest": {
+                "sentence": "The factory plans to ____ its packing line, so robots will do the work instead of people.",
+                "correctSpelling": "automate"
+              },
+              "additionalDistractors": [
+                "cancel",
+                "advertise"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::7f3361763f8900edf2e7a6b4e510a014fb45d4e40d3ca1a10686a2f84bf6af94::oewn-automate__2.30.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "Single WordNet sense. Common: automated, automation.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b09"
+    },
+    {
+      "headwordId": "ab4b7fa1526b74938f21b947959127921c4a74f6c3ee8888b152148b5a9fa611",
+      "spelling": "headquarter",
+      "totalSensesInSource": 3,
+      "coreSenses": [
+        {
+          "senseId": "wn::ab4b7fa1526b74938f21b947959127921c4a74f6c3ee8888b152148b5a9fa611::oewn-headquarter__2.40.00..",
+          "pos": "verb",
+          "sourceDefinition": "provide with headquarters",
+          "coreGlossShort": "to put the main office of an organisation in a place",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in business contexts.",
+          "nuance": "be headquartered in (a city); noun: headquarters (always with -s).",
+          "naturalCollocations": [
+            {
+              "phrase": "headquarter the company",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The founders decided to headquarter the company near the port despite higher rents.",
+              "note": "Shows this sense in use: near the port.",
+              "source": "corpus"
+            },
+            {
+              "text": "Headquartered in Yarmouth Port, Massachusetts, IFAW operates in 40 countries, rescuing animals and promoting conservation to secure a safe habitat for wildlife.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "close",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are decisions about a company's office.",
+              "distinction": "To headquarter a company somewhere is to put its main office there; to close an office is to shut it.",
+              "exampleContrast": {
+                "target": "The firm is headquartered in Paris.",
+                "other": "The firm closed its Paris office."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A main office set up in Seoul means the firm is based there."
+              },
+              "blankFillTest": {
+                "sentence": "The new tech firm decided to ____ itself in Seoul, where most of its engineers live.",
+                "correctSpelling": "headquarter"
+              },
+              "additionalDistractors": [
+                "sell",
+                "rent"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 8.51,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::ab4b7fa1526b74938f21b947959127921c4a74f6c3ee8888b152148b5a9fa611::oewn-headquarter__2.40.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 8.51
+          },
+          "tier": "C2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: the verb, mostly used as 'be headquartered in'. The noun 'headquarters' (main office) is much more common.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b09"
+    },
+    {
+      "headwordId": "7026f30b1c19dee3ace158c424fe5775daf63825efaecaa5b8171b068082bee2",
+      "spelling": "sophisticate",
+      "totalSensesInSource": 17,
+      "coreSenses": [
+        {
+          "senseId": "wn::7026f30b1c19dee3ace158c424fe5775daf63825efaecaa5b8171b068082bee2::oewn-sophisticate__1.18.00..",
+          "pos": "noun",
+          "sourceDefinition": "a worldly-wise person",
+          "coreGlossShort": "a person with a lot of experience of the world, culture and fashion",
+          "register": [
+            "literature"
+          ],
+          "connotation": "Neutral; slightly literary.",
+          "tone": "Used mainly in literary contexts.",
+          "nuance": "a worldly / urban sophisticate; adj. sophisticated.",
+          "naturalCollocations": [
+            {
+              "phrase": "worldly sophisticate",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Even a worldly sophisticate like Julian felt intimidated by the rituals of court life.",
+              "note": "even he felt nervous",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "beginner",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe someone's level of experience.",
+              "distinction": "A sophisticate knows a lot about culture and the world; a beginner is new to something.",
+              "exampleContrast": {
+                "target": "She was a true city sophisticate.",
+                "other": "This class is for beginners."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Someone who knows every fine restaurant and wine in Paris is very worldly."
+              },
+              "blankFillTest": {
+                "sentence": "He knew every fine restaurant, wine and art gallery in Paris: a true urban ____.",
+                "correctSpelling": "sophisticate"
+              },
+              "additionalDistractors": [
+                "tourist",
+                "stranger"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.22,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::7026f30b1c19dee3ace158c424fe5775daf63825efaecaa5b8171b068082bee2::oewn-sophisticate__1.18.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.22
+          },
+          "tier": "C2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a worldly, experienced person (noun). The adjective 'sophisticated' is far more common; verb senses are rare.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b09"
+    }
+  ]
+}

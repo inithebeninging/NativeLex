@@ -1,0 +1,1326 @@
+{
+  "headwordId": "bcf1564235cdad00eb3ca47331e08aa5e1283d82462ea081edb6d9eaa57206ee",
+  "spelling": "novel",
+  "posList": [
+    "adjective",
+    "noun"
+  ],
+  "usPronunciationArpabet": [
+    "N",
+    "AA1",
+    "V",
+    "AH0",
+    "L"
+  ],
+  "totalSensesInSource": 10,
+  "senseDraftsWithDefinition": 10,
+  "aiTier": {
+    "core": false,
+    "polysemous": false,
+    "confusable": false,
+    "aiPriority": false
+  },
+  "synonymClusterId": 117,
+  "senseDrafts": [
+    {
+      "senseId": "wn::bcf1564235cdad00eb3ca47331e08aa5e1283d82462ea081edb6d9eaa57206ee::oewn-novel__5.00.00.original.00",
+      "pos": "adjective",
+      "sourceDefinition": "original and of a kind not seen before",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "novel",
+          "dependent": "new",
+          "pattern_type": "adj_noun",
+          "logdice": 11.58,
+          "confidence": "high"
+        },
+        {
+          "head": "novel",
+          "dependent": "by",
+          "pattern_type": "noun_prep",
+          "logdice": 12.88,
+          "confidence": "medium"
+        },
+        {
+          "head": "novel",
+          "dependent": "late",
+          "pattern_type": "adj_noun",
+          "logdice": 11.95,
+          "confidence": "medium"
+        },
+        {
+          "head": "novel",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 9.81,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "ca851f7e19853b3567d5e814",
+          "text": "Have you ever read an American novel?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "03f7a2e2076908b214e7273a",
+          "text": "I've purchased his latest novel.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6b",
+          "sentence_id": "df08d02f7e3cde4225fbca91",
+          "text": "The capacity to produce novel utterances is an attribute of every natural language.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "b4412a2ba2e360efbdd34d20",
+          "text": "She was discouraged from publishing her first novel.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "679d1e7e817f24ee94853aa2",
+          "text": "Have you read his latest novel?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "42a248bdd2c4779928651055",
+          "text": "he is busy at present writing a new novel",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [],
+      "synonymDiscriminations": null,
+      "discriminationSkipped": true,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": false,
+        "aiPriority": false
+      },
+      "synonymClusterId": 117,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::bcf1564235cdad00eb3ca47331e08aa5e1283d82462ea081edb6d9eaa57206ee::oewn-novel__5.00.00.new.00",
+      "pos": "adjective",
+      "sourceDefinition": "pleasantly new or different",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "novel",
+          "dependent": "new",
+          "pattern_type": "adj_noun",
+          "logdice": 11.58,
+          "confidence": "high"
+        },
+        {
+          "head": "novel",
+          "dependent": "by",
+          "pattern_type": "noun_prep",
+          "logdice": 12.88,
+          "confidence": "medium"
+        },
+        {
+          "head": "novel",
+          "dependent": "late",
+          "pattern_type": "adj_noun",
+          "logdice": 11.95,
+          "confidence": "medium"
+        },
+        {
+          "head": "novel",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 9.81,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "ca851f7e19853b3567d5e814",
+          "text": "Have you ever read an American novel?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "03f7a2e2076908b214e7273a",
+          "text": "I've purchased his latest novel.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6b",
+          "sentence_id": "df08d02f7e3cde4225fbca91",
+          "text": "The capacity to produce novel utterances is an attribute of every natural language.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "b4412a2ba2e360efbdd34d20",
+          "text": "She was discouraged from publishing her first novel.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "679d1e7e817f24ee94853aa2",
+          "text": "Have you read his latest novel?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "42a248bdd2c4779928651055",
+          "text": "he is busy at present writing a new novel",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [],
+      "synonymDiscriminations": null,
+      "discriminationSkipped": true,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": false,
+        "aiPriority": false
+      },
+      "synonymClusterId": 117,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::bcf1564235cdad00eb3ca47331e08aa5e1283d82462ea081edb6d9eaa57206ee::oewn-novel__1.10.00..",
+      "pos": "noun",
+      "sourceDefinition": "an extended fictional work in prose; usually in the form of a story",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "novel",
+          "dependent": "new",
+          "pattern_type": "adj_noun",
+          "logdice": 11.58,
+          "confidence": "high"
+        },
+        {
+          "head": "novel",
+          "dependent": "by",
+          "pattern_type": "noun_prep",
+          "logdice": 12.88,
+          "confidence": "medium"
+        },
+        {
+          "head": "novel",
+          "dependent": "late",
+          "pattern_type": "adj_noun",
+          "logdice": 11.95,
+          "confidence": "medium"
+        },
+        {
+          "head": "novel",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 9.81,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "ca851f7e19853b3567d5e814",
+          "text": "Have you ever read an American novel?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "03f7a2e2076908b214e7273a",
+          "text": "I've purchased his latest novel.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6b",
+          "sentence_id": "df08d02f7e3cde4225fbca91",
+          "text": "The capacity to produce novel utterances is an attribute of every natural language.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "b4412a2ba2e360efbdd34d20",
+          "text": "She was discouraged from publishing her first novel.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "679d1e7e817f24ee94853aa2",
+          "text": "Have you read his latest novel?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "42a248bdd2c4779928651055",
+          "text": "he is busy at present writing a new novel",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [],
+      "synonymDiscriminations": null,
+      "discriminationSkipped": true,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": false,
+        "aiPriority": false
+      },
+      "synonymClusterId": 117,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::bcf1564235cdad00eb3ca47331e08aa5e1283d82462ea081edb6d9eaa57206ee::oewn-novel__1.06.00..",
+      "pos": "noun",
+      "sourceDefinition": "a printed and bound book that is an extended work of fiction",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "novel",
+          "dependent": "new",
+          "pattern_type": "adj_noun",
+          "logdice": 11.58,
+          "confidence": "high"
+        },
+        {
+          "head": "novel",
+          "dependent": "by",
+          "pattern_type": "noun_prep",
+          "logdice": 12.88,
+          "confidence": "medium"
+        },
+        {
+          "head": "novel",
+          "dependent": "late",
+          "pattern_type": "adj_noun",
+          "logdice": 11.95,
+          "confidence": "medium"
+        },
+        {
+          "head": "novel",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 9.81,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "ca851f7e19853b3567d5e814",
+          "text": "Have you ever read an American novel?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "03f7a2e2076908b214e7273a",
+          "text": "I've purchased his latest novel.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6b",
+          "sentence_id": "df08d02f7e3cde4225fbca91",
+          "text": "The capacity to produce novel utterances is an attribute of every natural language.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "b4412a2ba2e360efbdd34d20",
+          "text": "She was discouraged from publishing her first novel.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "679d1e7e817f24ee94853aa2",
+          "text": "Have you read his latest novel?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "42a248bdd2c4779928651055",
+          "text": "he is busy at present writing a new novel",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [],
+      "synonymDiscriminations": null,
+      "discriminationSkipped": true,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": false,
+        "aiPriority": false
+      },
+      "synonymClusterId": 117,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::cc321da49777fdef4d3ad862::0",
+      "pos": null,
+      "sourceDefinition": "Newly made, formed or evolved; having no precedent; of recent origin; new.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "novel",
+          "dependent": "new",
+          "pattern_type": "adj_noun",
+          "logdice": 11.58,
+          "confidence": "high"
+        },
+        {
+          "head": "novel",
+          "dependent": "by",
+          "pattern_type": "noun_prep",
+          "logdice": 12.88,
+          "confidence": "medium"
+        },
+        {
+          "head": "novel",
+          "dependent": "late",
+          "pattern_type": "adj_noun",
+          "logdice": 11.95,
+          "confidence": "medium"
+        },
+        {
+          "head": "novel",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 9.81,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "ca851f7e19853b3567d5e814",
+          "text": "Have you ever read an American novel?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "03f7a2e2076908b214e7273a",
+          "text": "I've purchased his latest novel.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6b",
+          "sentence_id": "df08d02f7e3cde4225fbca91",
+          "text": "The capacity to produce novel utterances is an attribute of every natural language.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "b4412a2ba2e360efbdd34d20",
+          "text": "She was discouraged from publishing her first novel.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "679d1e7e817f24ee94853aa2",
+          "text": "Have you read his latest novel?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "42a248bdd2c4779928651055",
+          "text": "he is busy at present writing a new novel",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [],
+      "synonymDiscriminations": null,
+      "discriminationSkipped": true,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": false,
+        "aiPriority": false
+      },
+      "synonymClusterId": 117,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::cc321da49777fdef4d3ad862::1",
+      "pos": null,
+      "sourceDefinition": "Original, especially in an interesting way; new and striking; not of the typical or ordinary type.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "novel",
+          "dependent": "new",
+          "pattern_type": "adj_noun",
+          "logdice": 11.58,
+          "confidence": "high"
+        },
+        {
+          "head": "novel",
+          "dependent": "by",
+          "pattern_type": "noun_prep",
+          "logdice": 12.88,
+          "confidence": "medium"
+        },
+        {
+          "head": "novel",
+          "dependent": "late",
+          "pattern_type": "adj_noun",
+          "logdice": 11.95,
+          "confidence": "medium"
+        },
+        {
+          "head": "novel",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 9.81,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "ca851f7e19853b3567d5e814",
+          "text": "Have you ever read an American novel?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "03f7a2e2076908b214e7273a",
+          "text": "I've purchased his latest novel.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6b",
+          "sentence_id": "df08d02f7e3cde4225fbca91",
+          "text": "The capacity to produce novel utterances is an attribute of every natural language.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "b4412a2ba2e360efbdd34d20",
+          "text": "She was discouraged from publishing her first novel.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "679d1e7e817f24ee94853aa2",
+          "text": "Have you read his latest novel?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "42a248bdd2c4779928651055",
+          "text": "he is busy at present writing a new novel",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [],
+      "synonymDiscriminations": null,
+      "discriminationSkipped": true,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": false,
+        "aiPriority": false
+      },
+      "synonymClusterId": 117,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::623697718caa73da5830c98e::0",
+      "pos": null,
+      "sourceDefinition": "A work of prose fiction, longer than a novella.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "novel",
+          "dependent": "new",
+          "pattern_type": "adj_noun",
+          "logdice": 11.58,
+          "confidence": "high"
+        },
+        {
+          "head": "novel",
+          "dependent": "by",
+          "pattern_type": "noun_prep",
+          "logdice": 12.88,
+          "confidence": "medium"
+        },
+        {
+          "head": "novel",
+          "dependent": "late",
+          "pattern_type": "adj_noun",
+          "logdice": 11.95,
+          "confidence": "medium"
+        },
+        {
+          "head": "novel",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 9.81,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "ca851f7e19853b3567d5e814",
+          "text": "Have you ever read an American novel?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "03f7a2e2076908b214e7273a",
+          "text": "I've purchased his latest novel.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6b",
+          "sentence_id": "df08d02f7e3cde4225fbca91",
+          "text": "The capacity to produce novel utterances is an attribute of every natural language.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "b4412a2ba2e360efbdd34d20",
+          "text": "She was discouraged from publishing her first novel.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "679d1e7e817f24ee94853aa2",
+          "text": "Have you read his latest novel?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "42a248bdd2c4779928651055",
+          "text": "he is busy at present writing a new novel",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [],
+      "synonymDiscriminations": null,
+      "discriminationSkipped": true,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": false,
+        "aiPriority": false
+      },
+      "synonymClusterId": 117,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::623697718caa73da5830c98e::1",
+      "pos": null,
+      "sourceDefinition": "A fable; a short tale, especially one of many making up a larger work.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "novel",
+          "dependent": "new",
+          "pattern_type": "adj_noun",
+          "logdice": 11.58,
+          "confidence": "high"
+        },
+        {
+          "head": "novel",
+          "dependent": "by",
+          "pattern_type": "noun_prep",
+          "logdice": 12.88,
+          "confidence": "medium"
+        },
+        {
+          "head": "novel",
+          "dependent": "late",
+          "pattern_type": "adj_noun",
+          "logdice": 11.95,
+          "confidence": "medium"
+        },
+        {
+          "head": "novel",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 9.81,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "ca851f7e19853b3567d5e814",
+          "text": "Have you ever read an American novel?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "03f7a2e2076908b214e7273a",
+          "text": "I've purchased his latest novel.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6b",
+          "sentence_id": "df08d02f7e3cde4225fbca91",
+          "text": "The capacity to produce novel utterances is an attribute of every natural language.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "b4412a2ba2e360efbdd34d20",
+          "text": "She was discouraged from publishing her first novel.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "679d1e7e817f24ee94853aa2",
+          "text": "Have you read his latest novel?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "42a248bdd2c4779928651055",
+          "text": "he is busy at present writing a new novel",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [],
+      "synonymDiscriminations": null,
+      "discriminationSkipped": true,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": false,
+        "aiPriority": false
+      },
+      "synonymClusterId": 117,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::574095945ab3ca103d8404cc::0",
+      "pos": null,
+      "sourceDefinition": "A novelty; something new.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "novel",
+          "dependent": "new",
+          "pattern_type": "adj_noun",
+          "logdice": 11.58,
+          "confidence": "high"
+        },
+        {
+          "head": "novel",
+          "dependent": "by",
+          "pattern_type": "noun_prep",
+          "logdice": 12.88,
+          "confidence": "medium"
+        },
+        {
+          "head": "novel",
+          "dependent": "late",
+          "pattern_type": "adj_noun",
+          "logdice": 11.95,
+          "confidence": "medium"
+        },
+        {
+          "head": "novel",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 9.81,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "ca851f7e19853b3567d5e814",
+          "text": "Have you ever read an American novel?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "03f7a2e2076908b214e7273a",
+          "text": "I've purchased his latest novel.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6b",
+          "sentence_id": "df08d02f7e3cde4225fbca91",
+          "text": "The capacity to produce novel utterances is an attribute of every natural language.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "b4412a2ba2e360efbdd34d20",
+          "text": "She was discouraged from publishing her first novel.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "679d1e7e817f24ee94853aa2",
+          "text": "Have you read his latest novel?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "42a248bdd2c4779928651055",
+          "text": "he is busy at present writing a new novel",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [],
+      "synonymDiscriminations": null,
+      "discriminationSkipped": true,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": false,
+        "aiPriority": false
+      },
+      "synonymClusterId": 117,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::dce00d3e3f4f95a5639e6e98::0",
+      "pos": null,
+      "sourceDefinition": "A new legal constitution.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "novel",
+          "dependent": "new",
+          "pattern_type": "adj_noun",
+          "logdice": 11.58,
+          "confidence": "high"
+        },
+        {
+          "head": "novel",
+          "dependent": "by",
+          "pattern_type": "noun_prep",
+          "logdice": 12.88,
+          "confidence": "medium"
+        },
+        {
+          "head": "novel",
+          "dependent": "late",
+          "pattern_type": "adj_noun",
+          "logdice": 11.95,
+          "confidence": "medium"
+        },
+        {
+          "head": "novel",
+          "dependent": "in",
+          "pattern_type": "noun_prep",
+          "logdice": 9.81,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "ca851f7e19853b3567d5e814",
+          "text": "Have you ever read an American novel?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "03f7a2e2076908b214e7273a",
+          "text": "I've purchased his latest novel.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 8,
+          "source_shard": "s6b",
+          "sentence_id": "df08d02f7e3cde4225fbca91",
+          "text": "The capacity to produce novel utterances is an attribute of every natural language.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 13,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "b4412a2ba2e360efbdd34d20",
+          "text": "She was discouraged from publishing her first novel.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "679d1e7e817f24ee94853aa2",
+          "text": "Have you read his latest novel?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "42a248bdd2c4779928651055",
+          "text": "he is busy at present writing a new novel",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 9,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [],
+      "synonymDiscriminations": null,
+      "discriminationSkipped": true,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": false,
+        "aiPriority": false
+      },
+      "synonymClusterId": 117,
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "_note": "Stage6B 정책 설정값. 최종 확정이 아니며 Stage7 검토 후 조정 가능.",
+  "source_decisions": {
+    "used_now": ["tatoeba_additional", "gutenberg_20_books", "stage5b_wiktionary_examples_already_present",
+                 "state_dept_dialogues_already_present"],
+    "deferred": ["miller_center_presidential_speeches", "federal_reserve_corpus",
+                 "wikipedia_dump", "wikinews_dump"],
+    "deferred_reason": "정부/학술 문어체 편중 회피 + 한꺼번에 받지 않는다는 지시"
+  },
+  "targeted_acquisition_quota": {
+    "pilot_50_word_quota": 30,
+    "beta_600_nonpilot_word_quota": 20,
+    "core_gap_word_quota": 10,
+    "note": "Tatoeba 전체 풀을 전부 소진해도 일부 단어는 quota 미달 가능 - 보고서에 실제 수량과 부족 원인 기록"
+  },
+  "general_expansion_target": {"stage": "250000_milestone", "rank_end": 250000},
+  "quality_filters": "config/quality_filters.json 재사용(Stage6과 동일 구조 + self_contained/era 확장)",
+  "literary_corpus": {
+    "initial_book_count": 20,
+    "era_priority": "1880-1930",
+    "max_books_per_author": 1,
+    "distribution_region_policy": "미국 공개 도메인만으로 전세계 배포 가능 판정하지 않음 - corpus_sources.distribution_status='us_only_confirmed' 고정"
+  },
+  "not_yet_implemented_defer_to_stage7": [
+    "최종 예문 랭킹 및 MMR 다양성 선별", "PMI 기반 콜로케이션 강도 분석", "근접/의미 중복 문장 탐지(현재는 content_hash 완전중복만)",
+    "500,000/1,000,000 문장 확장(디스크/품질 재검토 후 진행)"
+  ]
+}

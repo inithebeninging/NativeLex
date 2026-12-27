@@ -1,0 +1,4303 @@
+{
+  "headwordId": "b562f6b4707bfeb56c30c8d104c47238bf54ea8ba835b6c2f9f5feb0635a8a4d",
+  "spelling": "bark",
+  "posList": [
+    "noun",
+    "verb"
+  ],
+  "usPronunciationArpabet": [
+    "B",
+    "AA1",
+    "R",
+    "K"
+  ],
+  "totalSensesInSource": 31,
+  "senseDraftsWithDefinition": 31,
+  "aiTier": {
+    "core": false,
+    "polysemous": true,
+    "confusable": false,
+    "aiPriority": true
+  },
+  "synonymClusterId": 107,
+  "senseDrafts": [
+    {
+      "senseId": "wn::b562f6b4707bfeb56c30c8d104c47238bf54ea8ba835b6c2f9f5feb0635a8a4d::oewn-bark__1.20.00..",
+      "pos": "noun",
+      "sourceDefinition": "tough protective covering of the woody stems and roots of trees and other woody plants",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::b562f6b4707bfeb56c30c8d104c47238bf54ea8ba835b6c2f9f5feb0635a8a4d::oewn-bark__1.11.02..",
+      "pos": "noun",
+      "sourceDefinition": "a noise resembling the bark of a dog",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::b562f6b4707bfeb56c30c8d104c47238bf54ea8ba835b6c2f9f5feb0635a8a4d::oewn-bark__1.06.00..",
+      "pos": "noun",
+      "sourceDefinition": "a sailing ship with 3 (or more) masts",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::b562f6b4707bfeb56c30c8d104c47238bf54ea8ba835b6c2f9f5feb0635a8a4d::oewn-bark__1.11.00..",
+      "pos": "noun",
+      "sourceDefinition": "the sound made by a dog",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::b562f6b4707bfeb56c30c8d104c47238bf54ea8ba835b6c2f9f5feb0635a8a4d::oewn-bark__2.32.01..",
+      "pos": "verb",
+      "sourceDefinition": "speak in an unfriendly tone",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::b562f6b4707bfeb56c30c8d104c47238bf54ea8ba835b6c2f9f5feb0635a8a4d::oewn-bark__2.35.01..",
+      "pos": "verb",
+      "sourceDefinition": "cover with bark",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::b562f6b4707bfeb56c30c8d104c47238bf54ea8ba835b6c2f9f5feb0635a8a4d::oewn-bark__2.35.00..",
+      "pos": "verb",
+      "sourceDefinition": "remove the bark of a tree",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::b562f6b4707bfeb56c30c8d104c47238bf54ea8ba835b6c2f9f5feb0635a8a4d::oewn-bark__2.32.00..",
+      "pos": "verb",
+      "sourceDefinition": "make barking sounds",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::b562f6b4707bfeb56c30c8d104c47238bf54ea8ba835b6c2f9f5feb0635a8a4d::oewn-bark__2.30.00..",
+      "pos": "verb",
+      "sourceDefinition": "tan (a skin) with bark tannins",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::cf1acc7c5271e6703d638f27::0",
+      "pos": null,
+      "sourceDefinition": "To make a short, loud, explosive noise with the vocal organs (said of animals, especially dogs).",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::cf1acc7c5271e6703d638f27::1",
+      "pos": null,
+      "sourceDefinition": "To make a clamor; to make importunate outcries.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::cf1acc7c5271e6703d638f27::2",
+      "pos": null,
+      "sourceDefinition": "To speak sharply.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::a0dea719aa0cbfa333b0277f::0",
+      "pos": null,
+      "sourceDefinition": "The short, loud, explosive sound uttered by a dog, a fox, and some other animals.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::a0dea719aa0cbfa333b0277f::1",
+      "pos": null,
+      "sourceDefinition": "An abrupt loud vocal utterance.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::a0dea719aa0cbfa333b0277f::2",
+      "pos": null,
+      "sourceDefinition": "The quick opening of the hi-hat cymbal as it is hit, followed by its timely closing.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::a0dea719aa0cbfa333b0277f::3",
+      "pos": null,
+      "sourceDefinition": "(video games) A short, repeatable, and unobtrusive voiceline spoken by an NPC.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::26939a04ed30462168481599::0",
+      "pos": null,
+      "sourceDefinition": "The sound of a dog barking.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::3409b0d9c8cede95a8b3b1d6::0",
+      "pos": null,
+      "sourceDefinition": "The exterior covering of the trunk and branches of a tree or of various other woody plants.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::3409b0d9c8cede95a8b3b1d6::1",
+      "pos": null,
+      "sourceDefinition": "Peruvian bark or Jesuit's bark, the bark of the cinchona from which quinine is produced.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::3409b0d9c8cede95a8b3b1d6::2",
+      "pos": null,
+      "sourceDefinition": "Hard candy made in flat sheets, for instance out of chocolate, peanut butter, toffee or peppermint.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::3409b0d9c8cede95a8b3b1d6::3",
+      "pos": null,
+      "sourceDefinition": "The crust formed on barbecued meat that has had a rub applied to it.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::3409b0d9c8cede95a8b3b1d6::4",
+      "pos": null,
+      "sourceDefinition": "The envelopment or outer covering of anything.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::3409b0d9c8cede95a8b3b1d6::5",
+      "pos": null,
+      "sourceDefinition": "Woodchips.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::1a5e15479459c8f1cb11cd03::0",
+      "pos": null,
+      "sourceDefinition": "To strip the bark from; to peel.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::1a5e15479459c8f1cb11cd03::1",
+      "pos": null,
+      "sourceDefinition": "To abrade or rub off any outer covering from.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::1a5e15479459c8f1cb11cd03::2",
+      "pos": null,
+      "sourceDefinition": "To girdle.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::1a5e15479459c8f1cb11cd03::3",
+      "pos": null,
+      "sourceDefinition": "To cover or enclose with bark, or as with bark.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::790913288f1287b47412c9a8::0",
+      "pos": null,
+      "sourceDefinition": "A small sailing vessel, e.g. a pinnace or a fishing smack; a rowing boat or barge.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::790913288f1287b47412c9a8::1",
+      "pos": null,
+      "sourceDefinition": "A sailing vessel or boat of any kind.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::790913288f1287b47412c9a8::2",
+      "pos": null,
+      "sourceDefinition": "A vessel, typically with three (or more) masts, with the foremasts (or fore- and mainmasts) square-rigged, and mizzenmast schooner-rigged.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::091b7a0338ca6755b794eca5::0",
+      "pos": null,
+      "sourceDefinition": "An Irish person.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "bark",
+          "dependent": "at",
+          "pattern_type": "verb_prep",
+          "logdice": 11.6,
+          "confidence": "high"
+        },
+        {
+          "head": "bark",
+          "dependent": "like",
+          "pattern_type": "verb_prep",
+          "logdice": 11.21,
+          "confidence": "medium"
+        },
+        {
+          "head": "bark",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 8.4,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "c6a559d433af190dd550ad17",
+          "text": "The birch has white bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6b",
+          "sentence_id": "7baac8185c657b81296f1949",
+          "text": "This dog is trained to bark at strangers.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6b",
+          "sentence_id": "b29ff502207ad7125f545c78",
+          "text": "My dog likes to bark at people.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 7,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "ecc5e8d3b3577ce4551b556d",
+          "text": "Mennad's dog started to bark.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 5,
+          "source_shard": "s6",
+          "sentence_id": "862ac5b44e8d5d05fe74f5f8",
+          "text": "Why didn't your dog bark at the intruder?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6",
+          "sentence_id": "092e1cddc750be1375de74e4",
+          "text": "Occasionally, Robert's dog would bark at passing cars.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 4,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "65ea2c5ae47cbee4810e836ea19a4a31ac1e979ecd8c1070b3ab7beb3d3a1082",
+          "otherSpelling": "barque",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "98c10c9b113445f88a56eda451a4e8db03822273bbbd8a1b1c41fc43ccf7bfa4",
+          "otherSpelling": "skin",
+          "relationType": "synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "discriminationSkipped": false,
+      "aiTier": {
+        "core": false,
+        "polysemous": true,
+        "confusable": false,
+        "aiPriority": true
+      },
+      "synonymClusterId": 107,
+      "groundingNotesDraft": "DRAFT: grounded in 8 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    }
+  ]
+}

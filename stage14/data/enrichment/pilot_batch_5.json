@@ -1,0 +1,978 @@
+{
+  "schemaVersion": "stage14-enrichment-v1",
+  "batchLabel": "pilot_batch_5",
+  "words": [
+    {
+      "headwordId": "86c945a2f47e577635885dca7216eb065747198348301724b20118576e9fd36a",
+      "spelling": "albeit",
+      "totalSensesInSource": 1,
+      "excludedSenseRationale": "Only 1 sense exists in the source data; nothing was excluded.",
+      "enrichedAtUtc": "2026-12-19T00:00:00Z",
+      "confidence": "editorial_authored",
+      "coreSenses": [
+        {
+          "senseId": "kaikki::6d0fa31ed3257e568f269747::0",
+          "pos": null,
+          "sourceDefinition": "Although, despite (it) being.",
+          "coreGlossShort": "even though; despite being",
+          "register": [
+            "formal",
+            "academic"
+          ],
+          "connotation": "neutral; carries a slightly elevated, written-register feel rather than any emotional charge",
+          "tone": "Used mid-sentence to concede a qualifying point without breaking the main clause's flow -- it reads as careful, measured writing rather than casual speech.",
+          "nuance": "CORRECTION FROM AN EARLIER DRAFT: it is not true that 'although' only takes full clauses -- 'although' is in fact fully flexible and can ALSO introduce a reduced phrase ('although tired, he kept going' is perfectly standard, alongside 'although he was tired, he kept going'). The real, narrower asymmetry is one-directional: 'albeit' can ONLY introduce a reduced phrase (an adjective, adverb, or short phrase) and can NEVER introduce a full clause with its own subject and verb -- 'albeit he was reluctant' is simply ungrammatical, where 'although he was reluctant' is fine. So in a reduced-phrase context ('small, ___ comfortable'), both words are usually acceptable and differ only in formality; the words stop being interchangeable specifically when the context requires a full clause, where only 'although' works.",
+          "naturalCollocations": [
+            {
+              "phrase": "albeit reluctantly",
+              "source": "corpus"
+            },
+            {
+              "phrase": "albeit briefly",
+              "source": "editorial"
+            },
+            {
+              "phrase": "albeit temporarily",
+              "source": "editorial"
+            },
+            {
+              "phrase": "albeit a small one",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom agreed, albeit reluctantly, to help me.",
+              "note": "Existing Stage7 corpus example -- shows the reduced-phrase pattern (adverb 'reluctantly', no separate subject/verb).",
+              "source": "corpus"
+            },
+            {
+              "text": "She is reasonable, albeit strict.",
+              "note": "Existing Stage7 corpus example -- 'albeit' concedes a qualifying adjective ('strict') against the main claim ('reasonable').",
+              "source": "corpus"
+            },
+            {
+              "text": "The plan worked, albeit after several failed attempts.",
+              "note": "Newly written to show 'albeit' introducing a prepositional phrase rather than just a single adjective/adverb -- the reduced-phrase pattern still holds.",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "although",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both introduce a concession -- a fact that qualifies or contrasts with the main statement.",
+              "distinction": "'Although' is maximally flexible: it can introduce either a full clause with its own subject and verb ('although he had studied hard, he failed') or a reduced phrase ('although tired, he kept going'). 'Albeit' is one-directionally narrower -- it can ONLY introduce a reduced phrase and can NEVER introduce a full clause with its own subject and verb. In a reduced-phrase context, both words are usually acceptable (a formality difference only, not a correctness one); the two genuinely stop being interchangeable only when the context requires a full subject+verb clause, where 'albeit' is simply ungrammatical.",
+              "exampleContrast": {
+                "target": "The room was small, albeit comfortable.",
+                "other": "Although he had studied hard for weeks, he still failed the exam."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "Because 'although' can do everything 'albeit' can plus more (it also accepts full clauses), the only grammatically bulletproof single-answer test has 'although' as the correct answer, never 'albeit' -- there is no sentence where 'albeit' is correct and 'although' is not. See blankFillTest."
+              },
+              "blankFillTest": {
+                "sentence": "____ he had studied hard for weeks, he still failed the exam.",
+                "correctSpelling": "although"
+              },
+              "additionalDistractors": [
+                "notwithstanding",
+                "despite"
+              ]
+            }
+          ],
+          "groundingNotes": "Grounded in the single WordNet/Wiktionary-style gloss present in the bundle plus the two existing Stage7 corpus examples. The grammatical constraint (albeit can never introduce a full subject+verb clause, while although can introduce either a full clause or a reduced phrase) is a well-established, checkable fact about standard English usage.",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "average",
+            "corpusPerMillion": 2.22,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "kaikki::6d0fa31ed3257e568f269747::0",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.22
+          },
+          "level": "C1",
+          "tier": "C1_2"
+        }
+      ]
+    },
+    {
+      "headwordId": "2a1f1d6ea6caf13408d8d9f16d89c9154ed03ce58f7368e2db44dcffaec1f9b4",
+      "spelling": "hesitant",
+      "totalSensesInSource": 2,
+      "excludedSenseRationale": "Both senses exist in the source data; nothing was excluded.",
+      "enrichedAtUtc": "2026-12-19T00:00:00Z",
+      "confidence": "editorial_authored",
+      "coreSenses": [
+        {
+          "senseId": "wn::2a1f1d6ea6caf13408d8d9f16d89c9154ed03ce58f7368e2db44dcffaec1f9b4::oewn-hesitant__5.00.00.indecisive.01",
+          "pos": "adjective",
+          "sourceDefinition": "lacking decisiveness of character; unable to act or decide quickly or firmly",
+          "coreGlossShort": "describing someone's general character as slow/unable to decide or act",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "mildly negative when describing a stable personality trait -- reads as a character description, not a one-time situational reaction",
+          "tone": "Descriptive, often used by a third party characterizing someone ('he's a hesitant leader') rather than by the person about themselves in the moment.",
+          "nuance": "This is the DISPOSITIONAL sense: a lasting trait of a person's character ('hesitant by nature'). It is distinct from the second core sense here (situational hesitation about one specific action) -- compare 'she is a hesitant decision-maker' (describes her in general) with 'she was hesitant to sign the form' (describes one specific moment). The two senses often get conflated by learners because the adjective form is identical; context (a general character claim vs. a specific 'to + verb' complement) is the real signal for which one is meant.",
+          "naturalCollocations": [
+            {
+              "phrase": "a hesitant leader",
+              "source": "editorial"
+            },
+            {
+              "phrase": "hesitant by nature",
+              "source": "editorial"
+            },
+            {
+              "phrase": "hesitant and unsure",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "As a manager, he was always hesitant, rarely making a call without checking with three other people first.",
+              "note": "Newly written to isolate the dispositional (character-trait) reading, since neither existing corpus example shows this sense clearly -- both existing examples are the situational 'hesitant to do X' pattern instead.",
+              "source": "editorial"
+            },
+            {
+              "text": "Tom said that he was really hesitant to do that.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I'm hesitant to bring children into this world.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I didn't think Tom would be so hesitant to do that.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom didn't seem to be as hesitant to do that as Mary seemed to be.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I'm a little hesitant to go there by myself.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I don't think that Tom was hesitant to do that.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom won't be hesitant to do that.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I know Tom is still hesitant to do that.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom seems to be very hesitant to do that.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "indecisive",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe someone who struggles to decide or act.",
+              "distinction": "'Indecisive' is more strongly negative and frames the trait as a flaw or weakness -- it is rarely used neutrally or sympathetically. 'Hesitant' is softer and can carry a sympathetic or even positive undertone (carefulness, humility, not wanting to overstep) alongside the negative reading, depending on context. Both words are grammatically and semantically fine describing the same manager in the same sentence -- the real difference is the impression the speaker chooses to give (sympathetic-but-careful vs. critical-and-flawed), which is why this discrimination uses an impression-choice framing rather than a fill-the-blank one.",
+              "exampleContrast": {
+                "target": "He's a hesitant manager, always wanting a second opinion before committing.",
+                "other": "He's an indecisive manager who can never commit to a plan."
+              },
+              "answerSafety": {
+                "basis": "speaker_intent_or_impression",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both words are acceptable in the same sentence describing this manager -- the choice signals the SPEAKER's attitude (sympathetic vs. critical), not a fact that makes one word wrong. A fill-the-blank framing would have two defensible answers; an impression-based framing is used instead."
+              },
+              "impressionChoice": {
+                "impressionDescription": "The speaker wants to describe the manager sympathetically -- framing the habit of seeking a second opinion as careful and humble, not as a character flaw.",
+                "correctSpelling": "hesitant",
+                "whyCorrect": "'Hesitant' is the word that carries the softer, more sympathetic undertone; 'indecisive' is reserved for when the speaker intends to frame the same behavior critically, as a weakness."
+              },
+              "additionalDistractors": [
+                "pernicious",
+                "scarce"
+              ]
+            }
+          ],
+          "groundingNotes": "Grounded in the WordNet gloss ('lacking decisiveness of CHARACTER') which explicitly marks this as a trait-level, not situational, sense. The register/connotation distinction against 'indecisive' reflects well-established usage (dictionaries and usage guides consistently note 'indecisive' as the more negative/critical term of the pair).",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.11,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::2a1f1d6ea6caf13408d8d9f16d89c9154ed03ce58f7368e2db44dcffaec1f9b4::oewn-hesitant__5.00.00.indecisive.01",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.099
+          },
+          "level": "C2",
+          "tier": "C2_2"
+        },
+        {
+          "senseId": "kaikki::f96b45068af1c3477c815bed::0",
+          "pos": null,
+          "sourceDefinition": "Tending to hesitate, wait, or proceed with caution or reservation.",
+          "coreGlossShort": "reluctant or cautious about one specific action, in the moment",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "neutral to mildly negative, but often softened by politeness -- commonly used as a polite hedge ('I'm hesitant to say...') rather than a strong criticism",
+          "tone": "Frequently self-applied and polite ('I'm hesitant to recommend this') rather than used to criticize someone else.",
+          "nuance": "This is the SITUATIONAL sense. Unlike the dispositional sense above, it does not claim anything about the person's general character -- someone who is usually decisive can still be 'hesitant' about one specific thing. It surfaces in several distinct grammatical frames, not just one: (1) 'hesitant to + verb' -- the most common frame ('hesitant to ask', 'hesitant to commit'); (2) 'hesitant about + noun/gerund' -- a near-equivalent frame taking a noun phrase instead of an infinitive ('hesitant about the decision', 'hesitant about committing'); (3) attributive 'a hesitant + manner noun' -- describing HOW an action was performed, not whether the person will act at all ('a hesitant smile/voice/laugh/step' describes the MANNER of a smile that did happen, not reluctance to smile).",
+          "naturalCollocations": [
+            {
+              "phrase": "hesitant to say",
+              "source": "editorial"
+            },
+            {
+              "phrase": "hesitant to admit",
+              "source": "editorial"
+            },
+            {
+              "phrase": "hesitant to ask",
+              "source": "editorial"
+            },
+            {
+              "phrase": "hesitant about the decision",
+              "source": "editorial"
+            },
+            {
+              "phrase": "hesitant about committing",
+              "source": "editorial"
+            },
+            {
+              "phrase": "a hesitant smile",
+              "source": "editorial"
+            },
+            {
+              "phrase": "a hesitant voice",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom said that he was really hesitant to do that.",
+              "note": "Existing Stage7 corpus example -- 'hesitant to + verb' frame.",
+              "source": "corpus"
+            },
+            {
+              "text": "I'm hesitant to bring children into this world.",
+              "note": "Existing Stage7 corpus example -- same frame, shows the polite/self-applied tone.",
+              "source": "corpus"
+            },
+            {
+              "text": "She seemed hesitant about the whole plan, though she never said why.",
+              "note": "Newly written to isolate the 'hesitant about + noun' frame, which none of the existing corpus examples show.",
+              "source": "editorial"
+            },
+            {
+              "text": "He gave a hesitant smile before answering.",
+              "note": "Newly written to isolate the attributive manner-noun frame -- the smile happened, 'hesitant' describes how.",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "reluctant",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe unwillingness or hesitation about doing a specific thing.",
+              "distinction": "'Reluctant' implies the person would rather NOT do the thing at all -- the resistance is about DESIRE/willingness. 'Hesitant' implies uncertainty or caution about HOW/WHEN/WHETHER-IN-THE-MOMENT to do it, for reasons that need not involve any unwillingness at all (forgetfulness, timing, nerves). Swapping in 'reluctant' becomes actively wrong, not just less natural, when the stated reason is something other than not wanting to -- reluctance cannot be caused by forgetting.",
+              "exampleContrast": {
+                "target": "I'm hesitant to ask again -- I just keep forgetting, that's all.",
+                "other": "I'm reluctant to bring this up -- I really don't want to upset anyone."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "The stated reason ('I just keep forgetting') is a memory lapse, not an unwillingness. 'Reluctant' specifically encodes not wanting to do something; it is semantically incoherent paired with a reason that has nothing to do with desire, which 'hesitant' does not require."
+              },
+              "blankFillTest": {
+                "sentence": "I'm ____ to interrupt during the meeting, not because I don't want to speak up, but because I'm never sure when there's a good pause.",
+                "correctSpelling": "hesitant"
+              },
+              "additionalDistractors": [
+                "ambiguous",
+                "equivocal"
+              ]
+            }
+          ],
+          "groundingNotes": "Grounded in the Wiktionary-style gloss ('tending to hesitate... with caution or reservation') and both existing Stage7 corpus examples, both of which independently show the 'hesitant to + verb' situational pattern.",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 1.11,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::2a1f1d6ea6caf13408d8d9f16d89c9154ed03ce58f7368e2db44dcffaec1f9b4::oewn-hesitant__5.00.00.indecisive.01",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.011
+          },
+          "level": "C2",
+          "tier": "C2_3"
+        }
+      ]
+    },
+    {
+      "headwordId": "b9e63bbcde8aa153516092de509bdcfddcfdfe64258ec8e26726c54422842622",
+      "spelling": "compliment",
+      "totalSensesInSource": 6,
+      "excludedSenseRationale": "Senses 2, 3, 4, 5 (1-indexed from source: the second verb sense 'express respect or esteem for', and three Wiktionary near-duplicates of the noun/verb senses already covered) restate the same two core meanings (praise-as-noun, praise-as-verb) without adding a usage pattern a learner needs to distinguish. Enriching them separately would mean writing near-identical nuance text for senses that do not actually contrast in real usage -- exactly the 'formulaic filling' this pass avoids.",
+      "enrichedAtUtc": "2026-12-19T00:00:00Z",
+      "confidence": "editorial_authored",
+      "coreSenses": [
+        {
+          "senseId": "wn::b9e63bbcde8aa153516092de509bdcfddcfdfe64258ec8e26726c54422842622::oewn-compliment__1.10.00..",
+          "pos": "noun",
+          "sourceDefinition": "a remark (or act) expressing praise and admiration",
+          "coreGlossShort": "a remark that expresses praise or admiration",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "positive -- praise is the default reading, though it can be used ironically/sarcastically in a tone that flips the meaning",
+          "tone": "Ordinarily warm and sincere ('that's a real compliment'); can turn sarcastic with the right delivery ('oh, a real compliment, thanks' said dryly) -- the word itself stays positive, the irony comes from context/tone, not the word.",
+          "nuance": "CRITICAL CONFUSABLE: 'compliment' (praise) is frequently mixed up with the near-homophone 'complement' (something that completes or goes well with something else -- see the synonym-discrimination entry below). They are unrelated meanings that happen to sound and look almost identical, which is the single most common error point for this word, distinct from any synonym-closeness issue.",
+          "naturalCollocations": [
+            {
+              "phrase": "pay someone a compliment",
+              "source": "editorial"
+            },
+            {
+              "phrase": "take something as a compliment",
+              "source": "editorial"
+            },
+            {
+              "phrase": "a backhanded compliment",
+              "source": "editorial"
+            },
+            {
+              "phrase": "compliment on",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "They paid a high compliment to the speaker.",
+              "note": "Existing Stage7 corpus example -- shows the 'pay a compliment' collocation.",
+              "source": "corpus"
+            },
+            {
+              "text": "I will take that as a compliment.",
+              "note": "Existing Stage7 corpus example -- shows the common 'take as a compliment' usage.",
+              "source": "corpus"
+            },
+            {
+              "text": "What's the best compliment you've ever gotten?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "What’s the best compliment you’ve ever received from someone?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I wouldn't mind a compliment from time to time.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "In some cultures, a resounding belch after a meal is considered a compliment to the chef.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "\"The most beautiful compliment I had about this first show is that it’s made for everyone. And I had that a few times,\" said Bourgeois. \"That everyone can recognize themselves.\"",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I'm not sure if it's a compliment or an insult.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Is it a compliment or an insult?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I meant it as a compliment.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "complement",
+              "otherHeadwordId": "e34cd515546ce1eb4569d3c71db1e2e345288abfab13153315c01d3348bb27ea",
+              "sharedMeaning": "None in meaning -- these words share almost no overlap in meaning. They are listed here specifically BECAUSE they are a classic spelling/sound confusable pair, not because they are synonyms.",
+              "distinction": "'Compliment' (this word) is praise -- a nice thing said about someone. 'Complement' is something that completes a set or goes well together with something else (e.g. 'a complement of staff', 'the scarf complements her outfit'). The two are entirely different meanings that happen to be near-homophones and near-identical in spelling: c-o-m-p-l-I-m-e-n-t vs c-o-m-p-l-E-m-e-n-t -- they differ only at the 6th letter (i vs e). A well-established memory aid: complEment complEtes something (E matches E); I like to receive complIments (I matches I).",
+              "exampleContrast": {
+                "target": "She gave me a lovely compliment on my presentation.",
+                "other": "The wine was a perfect complement to the meal."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Complement' is not a speech-act noun (it is not something a person 'gives' or 'pays' to another as an act of speaking), and it does not take 'on' this way ('a complement on my presentation' is semantically broken -- a complement is something that completes or pairs with something, not a remark delivered about a topic). Only 'compliment' fits a 'gave [someone] a ___ on [topic]' frame."
+              },
+              "blankFillTest": {
+                "sentence": "She gave me a lovely ____ on my presentation.",
+                "correctSpelling": "compliment"
+              },
+              "additionalDistractors": [
+                "discrepancy",
+                "caveat"
+              ]
+            },
+            {
+              "otherSpelling": "congratulate",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are positive things you say to someone in a social situation.",
+              "distinction": "'Congratulate' requires a specific, discrete good event or achievement as its object ('congratulate you on your promotion'/'your wedding') -- it marks a one-time milestone, not an ongoing trait. 'Compliment' is broader and can be about an ongoing quality, appearance, skill, or habitual behavior, with no event required. Swapping 'congratulate' into a sentence about an ONGOING TRAIT (not a one-time event) becomes genuinely odd, not just less common: you don't congratulate someone for a standing personal quality, only for something that happened.",
+              "exampleContrast": {
+                "target": "I always compliment her on her patience with difficult customers.",
+                "other": "I congratulated her on getting the promotion."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Her patience with difficult customers' is an ongoing personal trait, not a one-time event -- 'congratulated her on her patience' is semantically off because congratulate requires a discrete achievement/milestone as its object, which an ongoing trait is not."
+              },
+              "blankFillTest": {
+                "sentence": "Every single day for the past three years, I have ____ her on her patience with difficult customers.",
+                "correctSpelling": "compliment"
+              },
+              "additionalDistractors": [
+                "qualify",
+                "substantiate"
+              ]
+            }
+          ],
+          "groundingNotes": "Grounded in the WordNet gloss and both existing Stage7 corpus examples. The compliment/complement confusable pairing is independently confirmed elsewhere in this project's own spelling-confusion data (both words appear in the Pilot50 pool, and this exact pair is the textbook example cited throughout the English-teaching literature for homophone confusion). The 'congratulate' discrimination reflects a real, checkable distributional difference (congratulate collocates overwhelmingly with 'on' + a discrete achievement noun phrase).",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 12.58,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::b9e63bbcde8aa153516092de509bdcfddcfdfe64258ec8e26726c54422842622::oewn-compliment__1.10.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 12.317
+          },
+          "level": "B2",
+          "tier": "B2_2"
+        },
+        {
+          "senseId": "wn::b9e63bbcde8aa153516092de509bdcfddcfdfe64258ec8e26726c54422842622::oewn-compliment__2.32.00..",
+          "pos": "verb",
+          "sourceDefinition": "say something to someone that expresses praise",
+          "coreGlossShort": "to say something that praises someone",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "positive -- the verb form carries the same default-warm reading as the noun sense above, flippable to sarcasm only by delivery/context",
+          "tone": "Same warm-by-default, sarcasm-possible-by-delivery pattern as the noun sense above.",
+          "nuance": "Grammatically takes a person as direct object and the quality/topic introduced by 'on' ('compliment someone ON their cooking'), distinguishing it from 'congratulate' (also 'on', but restricted to achievements -- see discrimination below) and from 'praise' (which can take the quality itself as direct object: 'praise her cooking' vs. 'compliment her ON her cooking', not 'compliment her cooking' in the same direct way, though that pattern does also occur informally).",
+          "naturalCollocations": [
+            {
+              "phrase": "compliment someone on",
+              "source": "corpus"
+            },
+            {
+              "phrase": "compliment someone's work",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "People tend to only compliment you on your language ability when it's apparent that you still don't speak the language well.",
+              "note": "Existing Stage7 corpus example -- shows 'compliment [person] on [quality]' pattern, plus a real pragmatic nuance (compliments on language ability can backhandedly signal the opposite).",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "praise",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean to say something positive about someone/something.",
+              "distinction": "Beyond the register difference (praise is more public/formal, 'critics praised the film'; compliment is conversational/interpersonal), the two take DIFFERENT prepositions when the object is a person plus a topic: 'compliment someone ON something' ('complimented me on my cooking') vs. 'praise someone FOR something' ('praised me for my cooking') -- 'praised me ON my cooking' is a genuine preposition error, not just an unusual choice.",
+              "exampleContrast": {
+                "target": "She complimented me on my cooking.",
+                "other": "The critics praised the restaurant's inventive menu."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both words are grammatically/semantically fine here; 'compliment' only fits the register/context better, not a hard correctness fact."
+              },
+              "additionalDistractors": [
+                "grant",
+                "concede"
+              ],
+              "registerChoice": {
+                "scenarioDescription": "A cozy, one-on-one conversation at home where someone casually tells a friend they liked their cooking, with no public audience or formal occasion involved.",
+                "correctSpelling": "compliment",
+                "whyCorrect": "'Compliment' is the natural word for this small, interpersonal, conversational moment; 'praise' leans more public/formal (praising someone's work in front of others, in a speech, or in writing) and would sound slightly stiff for a casual one-on-one remark."
+              }
+            }
+          ],
+          "groundingNotes": "Grounded in the WordNet gloss and the one existing Stage7 corpus example for this verb usage, which also happens to reveal a genuine pragmatic subtlety (backhanded compliments about language ability) worth keeping rather than discarding as noise.",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 12.58,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::b9e63bbcde8aa153516092de509bdcfddcfdfe64258ec8e26726c54422842622::oewn-compliment__1.10.00..",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.262
+          },
+          "level": "C1",
+          "tier": "C1_3"
+        }
+      ]
+    },
+    {
+      "headwordId": "ff7055e74fca93c10668e94bba14beff3477e9838e1ce53c50830d8185fda3d0",
+      "spelling": "building",
+      "totalSensesInSource": 7,
+      "excludedSenseRationale": "Sense 'the commercial activity involved in repairing old structures or constructing new ones' (industry-level sense, e.g. 'building is a major employer in the region') and 'the occupants of a building' (metonymy, e.g. 'the whole building complained') are real but low-frequency for a general learner and rarely contrastive in practice -- they are mentioned in groundingNotes below rather than given full separate entries to avoid padding. One Wiktionary sense ('Synonym of Tits building', an obscure slang/bird-related sense) was excluded as not relevant to general learners.",
+      "enrichedAtUtc": "2026-12-19T00:00:00Z",
+      "confidence": "editorial_authored",
+      "coreSenses": [
+        {
+          "senseId": "wn::ff7055e74fca93c10668e94bba14beff3477e9838e1ce53c50830d8185fda3d0::oewn-building__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "a structure that has a roof and walls and stands more or less permanently in one place",
+          "coreGlossShort": "a physical structure with a roof and walls (a house, office, etc.)",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "neutral -- carries no built-in positive or negative charge; any attitude (impressed, unimpressed) comes entirely from the modifying adjective, not from the word 'building' itself",
+          "tone": "Plain, concrete, everyday -- no special formality either way.",
+          "nuance": "This is the dominant, concrete-object sense and the one almost all natural collocations in the corpus data attach to (size/age/condition adjectives: tall, new, old, abandoned, big). It contrasts with the process sense below mainly through grammar: this sense is countable and takes size/age adjectives directly ('a tall building'); the process sense below is typically used with 'the building of X' or as an uncountable activity noun.",
+          "naturalCollocations": [
+            {
+              "phrase": "tall building",
+              "source": "corpus"
+            },
+            {
+              "phrase": "new building",
+              "source": "corpus"
+            },
+            {
+              "phrase": "old building",
+              "source": "corpus"
+            },
+            {
+              "phrase": "abandoned building",
+              "source": "corpus"
+            },
+            {
+              "phrase": "big building",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "This is the tallest building in the city.",
+              "note": "Existing Stage7 corpus example.",
+              "source": "corpus"
+            },
+            {
+              "text": "The mosque was taller than any other building in town.",
+              "note": "Existing Stage7 corpus example -- shows comparative use with the concrete-structure sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "How many stacked pennies would equal the height of the Empire State Building?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "edifice",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both refer to a built structure.",
+              "distinction": "'Edifice' is formal/literary register and typically implies an impressively large or grand structure -- it is also commonly used figuratively for a large abstract structure of ideas ('an edifice of lies/theory'). 'Building' is the plain, neutral, everyday word with no size or formality implication. This is a connotation/register mismatch, not a grammatical impossibility, which is why a register-appropriateness framing is used instead of a fill-the-blank one.",
+              "exampleContrast": {
+                "target": "They moved into a new office building downtown.",
+                "other": "The cathedral is a magnificent edifice dating back 800 years."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "Calling an ordinary office block an 'edifice' is unusual/overstated, not wrong -- it is a connotation mismatch (grandeur implied vs. a mundane referent), which is a matter of degree, not a hard rule either word violates."
+              },
+              "registerChoice": {
+                "scenarioDescription": "Describing an ordinary modern office block in a plain, neutral, everyday way, with no intended irony or grandeur.",
+                "correctSpelling": "building",
+                "whyCorrect": "'Edifice' would overstate the grandeur/formality of an ordinary office block; 'building' is the unmarked, neutral default for any structure regardless of size or impressiveness."
+              },
+              "additionalDistractors": [
+                "paradigm",
+                "caveat"
+              ]
+            }
+          ],
+          "groundingNotes": "Grounded in the WordNet gloss and the rich existing Stage7 corpus/collocation data (20 examples, 12 collocations), all of which consistently attach to this concrete-structure reading.",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 179.07,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::ff7055e74fca93c10668e94bba14beff3477e9838e1ce53c50830d8185fda3d0::oewn-building__1.06.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 152.283
+          },
+          "level": "B2",
+          "tier": "B2_1"
+        },
+        {
+          "senseId": "wn::ff7055e74fca93c10668e94bba14beff3477e9838e1ce53c50830d8185fda3d0::oewn-building__1.04.00..",
+          "pos": "noun",
+          "sourceDefinition": "the act of constructing something",
+          "coreGlossShort": "the process/activity of constructing something (not the finished structure)",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "neutral -- a purely descriptive process word with no positive/negative charge of its own, same as the concrete sense above",
+          "tone": "Plain and everyday, same as the concrete sense -- the two are distinguished by grammar/context, not by tone.",
+          "nuance": "This is the PROCESS sense -- 'building' as the ongoing activity, not the resulting object. It is almost always signaled by 'the building of X' or by being modified with process-oriented language ('building took three years') rather than by size/condition adjectives. Confusing the two is rarely a meaning problem for a learner (context usually disambiguates immediately) but is worth flagging explicitly since the same written word covers both a concrete noun and a process noun -- a pattern that trips up learners whose first language marks this distinction with different words.",
+          "naturalCollocations": [
+            {
+              "phrase": "the building of",
+              "source": "editorial"
+            },
+            {
+              "phrase": "building took (time period)",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The building of the new bridge took almost three years and cost far more than planned.",
+              "note": "Newly written -- none of the existing 20 corpus examples for 'building' show the process sense; all are the concrete-structure sense. This isolates the process reading clearly via 'the building of X' plus a duration.",
+              "source": "editorial"
+            },
+            {
+              "text": "his hobby was the building of boats",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Sami was building a car in his garage.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Sami was building a relationship back with his father.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "construction",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both can mean the process of putting up a structure.",
+              "distinction": "'Construction' is the more common, more neutral-to-formal word for the process in everyday and professional use ('under construction', 'construction site', 'the construction industry') -- it is the default choice. 'The building of X' is grammatically valid but noticeably less common and more literary-sounding as a process noun. This is a frequency/register preference, which is why a register-appropriateness framing is used instead of a fill-the-blank one.",
+              "exampleContrast": {
+                "target": "The building of the new bridge took three years.",
+                "other": "Construction of the new bridge took three years."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both 'the building of X' and 'construction of X' are grammatical and natural for this process meaning -- 'construction' is simply more common/default, which is a frequency fact, not a correctness fact."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A professional or engineering context describing the process of erecting a structure in the plain, default way most speakers would choose.",
+                "correctSpelling": "construction",
+                "whyCorrect": "'Construction' is the standard, default term for this process in professional and everyday use; 'the building of X' is a valid but less common, more literary-sounding alternative for the same meaning."
+              },
+              "additionalDistractors": [
+                "paradigm",
+                "discrepancy"
+              ]
+            }
+          ],
+          "groundingNotes": "Grounded in the WordNet gloss. The existing Stage7 corpus examples for 'building' (20 of them) were checked and ALL attach to the concrete-structure sense, not this process sense -- confirmed by inspection, which is why a new example was written here rather than force-fitting an existing one that doesn't actually show this reading (avoids the 'formulaic filling' the task explicitly prohibits).",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 179.07,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::ff7055e74fca93c10668e94bba14beff3477e9838e1ce53c50830d8185fda3d0::oewn-building__1.06.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 11.825
+          },
+          "level": "C1",
+          "tier": "C1_1"
+        }
+      ]
+    },
+    {
+      "headwordId": "2daaafafeb7f4499cb7062a11b1213ed9f9687723bcb81349e6fbff3fda792a1",
+      "spelling": "arrest",
+      "totalSensesInSource": 20,
+      "excludedSenseRationale": "17 of 20 senses excluded. Excluded: 'attract and fix' (verb, e.g. 'arrest one's attention' -- real but low-frequency/literary, mentioned in groundingNotes rather than a full entry), 'cause to come to an abrupt stop' (near-duplicate of the 'hold back/check' sense kept below), and 13 Wiktionary micro-senses that are either exact restatements of the three kept senses (e.g. 'to seize with authority of law' duplicates 'take into custody'; 'to stop the motion of' duplicates 'hold back/check') or genuinely obscure/archaic (a legal ship-detention sense, and literally 'a scurfiness of the back part of the hind leg of a horse' -- a real but extremely obscure veterinary/equestrian sense no general learner needs). Writing distinct nuance/register content for 17 senses that either restate the 3 kept ones or are never encountered by a general learner would be exactly the ungrounded, formulaic data-filling this task prohibits.",
+      "enrichedAtUtc": "2026-12-19T00:00:00Z",
+      "confidence": "editorial_authored",
+      "coreSenses": [
+        {
+          "senseId": "wn::2daaafafeb7f4499cb7062a11b1213ed9f9687723bcb81349e6fbff3fda792a1::oewn-arrest__2.35.00..",
+          "pos": "verb",
+          "sourceDefinition": "take into custody",
+          "coreGlossShort": "to take someone into police custody on suspicion of a crime",
+          "register": [
+            "neutral",
+            "official"
+          ],
+          "connotation": "serious/negative for the person arrested, but neutral/procedural in tone when used by police, news media, or in a factual retelling -- not an emotionally loaded word by itself",
+          "tone": "Neutral-everyday in casual speech ('did they arrest her?'); slightly more formal/procedural in news or legal writing ('was arrested on suspicion of fraud'), but it is the default, unmarked word for this action in BOTH registers -- unlike 'apprehend' (see discrimination), 'arrest' never sounds overly formal.",
+          "nuance": "This is the single most common, default meaning of the word for most learners and the one that should be taught first. It is normally thought of as a police/legal-authority action -- but it is factually incorrect to say ONLY police can ever use the word correctly: many common-law jurisdictions (the US, UK, and others) recognize a 'citizen's arrest', a specific, named legal provision letting an ordinary person detain someone they witness committing a crime until police arrive. So the default assumption (arrests are made by police) is right for the overwhelming majority of real usage, but 'citizen's arrest' is a well-known, real, named exception worth teaching alongside the default rather than denying.",
+          "naturalCollocations": [
+            {
+              "phrase": "arrest someone for (crime)",
+              "source": "corpus"
+            },
+            {
+              "phrase": "under arrest",
+              "source": "corpus"
+            },
+            {
+              "phrase": "place someone under arrest",
+              "source": "editorial"
+            },
+            {
+              "phrase": "arrest warrant",
+              "source": "editorial"
+            },
+            {
+              "phrase": "citizen's arrest",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Are you here to arrest me?",
+              "note": "Existing Stage7 corpus example.",
+              "source": "corpus"
+            },
+            {
+              "text": "Did the police arrest her?",
+              "note": "Existing Stage7 corpus example.",
+              "source": "corpus"
+            },
+            {
+              "text": "Gabor sent some security guards to arrest the man.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I'm not going to arrest you.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "We're not here to arrest you.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The police sometimes arrest innocent people.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "You didn't arrest me because you don't have evidence.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I'm afraid that they're going to arrest Tom.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "apprehend",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean to take a suspected criminal into police custody.",
+              "distinction": "'Apprehend' is more formal and procedural -- common in official police statements and news reports. 'Arrest' is the default, neutral word usable in both casual speech and formal writing. Both words are genuinely acceptable in a formal police-statement sentence; the difference only becomes sharp in the opposite direction, in casual conversation, where 'apprehend' sounds noticeably stiff and out of place -- which is the register scenario tested here.",
+              "exampleContrast": {
+                "target": "The police came to arrest him outside his house.",
+                "other": "Officers were sent to apprehend the suspect near the border."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "In formal/official writing both 'arrest' and 'apprehend' are natural -- the register difference is real but does not make either word wrong there. A casual-conversation scenario is needed to make the choice clear-cut."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A casual conversation between friends, one asking what happened to a mutual friend who got in trouble with the police.",
+                "correctSpelling": "arrest",
+                "whyCorrect": "'Apprehend' sounds stiff and bureaucratic in casual friend-to-friend speech -- a genuine register mismatch; 'arrest' is the natural, unmarked word there."
+              },
+              "additionalDistractors": [
+                "mitigate",
+                "qualify"
+              ]
+            }
+          ],
+          "groundingNotes": "Grounded in the WordNet gloss and both existing Stage7 corpus examples, which show exactly this everyday police-action usage.",
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "under arrest",
+              "wrongPhrase": "in arrest",
+              "whyWrong": "The fixed idiom for being detained by police is \"under arrest\"; \"in arrest\" is not standard English (medicine has the separate fixed phrase \"in cardiac arrest\", a different sense)."
+            }
+          ],
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 96.2,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::2daaafafeb7f4499cb7062a11b1213ed9f9687723bcb81349e6fbff3fda792a1::oewn-arrest__2.35.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 44.891
+          },
+          "level": "B2",
+          "tier": "B2_1"
+        },
+        {
+          "senseId": "wn::2daaafafeb7f4499cb7062a11b1213ed9f9687723bcb81349e6fbff3fda792a1::oewn-arrest__2.33.00..",
+          "pos": "verb",
+          "sourceDefinition": "hold back, as of a danger or an enemy; check the expansion or influence of",
+          "coreGlossShort": "to stop or slow the spread/progress of something (a disease, a process, a decline)",
+          "register": [
+            "formal",
+            "academic"
+          ],
+          "connotation": "neutral-to-positive -- arresting a decline, disease, or decay is usually a desired outcome",
+          "tone": "Formal and somewhat technical/medical-sounding -- this sense is common in medical, scientific, and academic writing ('arrest tumor growth', 'arrest the decay') and distinctly less common in casual speech, where 'stop' or 'slow down' would be used instead.",
+          "nuance": "This sense governs an abstract PROCESS as its object (growth, spread, decline, development), never a person as a direct criminal suspect -- that grammatical pattern (what kind of object follows the verb) is the clearest signal distinguishing this sense from the police-custody sense above. 'Arrested development' (a fixed phrase meaning a process of growth/maturity that stopped early) is a well-known compound built on exactly this sense.",
+          "naturalCollocations": [
+            {
+              "phrase": "arrest the spread of",
+              "source": "editorial"
+            },
+            {
+              "phrase": "arrest the decline",
+              "source": "editorial"
+            },
+            {
+              "phrase": "arrested development",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Doctors were able to arrest the spread of the infection with early treatment.",
+              "note": "Newly written -- none of the 9 existing corpus examples for 'arrest' show this process-stopping sense; all are either the police-custody sense or the cardiac-arrest sense.",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [],
+          "groundingNotes": "Grounded in the WordNet gloss ('check the expansion or influence of'). No existing corpus example showed this sense (verified by inspecting all 9 bundled examples), so a new, clearly-labeled editorial example was written rather than stretching an unrelated existing one to fit.",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 96.2,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::2daaafafeb7f4499cb7062a11b1213ed9f9687723bcb81349e6fbff3fda792a1::oewn-arrest__2.35.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 1.283
+          },
+          "level": "C1",
+          "tier": "C1_2"
+        },
+        {
+          "senseId": "wn::2daaafafeb7f4499cb7062a11b1213ed9f9687723bcb81349e6fbff3fda792a1::oewn-arrest__1.26.00..",
+          "pos": "noun",
+          "sourceDefinition": "the state of inactivity following an interruption",
+          "coreGlossShort": "a state where something (often a bodily process) has come to a stop",
+          "register": [
+            "academic"
+          ],
+          "connotation": "negative/serious -- this noun sense is almost always encountered in a medical emergency context",
+          "tone": "Clinical and serious. For a general learner, this sense is overwhelmingly encountered through ONE specific fixed phrase.",
+          "nuance": "In real usage, this abstract noun sense is almost never used alone ('an arrest occurred') -- it is encountered through the fixed medical compound 'cardiac arrest' (the heart stopping), which is extremely common, high-value vocabulary for a learner (news, health contexts, emergency instructions) despite the abstract noun itself being rare in isolation. Teaching this sense AS the fixed phrase 'cardiac arrest' is more useful than teaching the abstract gloss alone.",
+          "naturalCollocations": [
+            {
+              "phrase": "cardiac arrest",
+              "source": "editorial"
+            },
+            {
+              "phrase": "go into (cardiac) arrest",
+              "source": "editorial"
+            },
+            {
+              "phrase": "in a state of arrest",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "During a cardiac arrest, the defibrillator can deliver a shock to the heart to restore its normal rhythm.",
+              "note": "Existing Stage7 corpus example -- shows exactly the dominant real-world usage of this sense (the fixed medical compound), confirming the fixed-phrase nuance above rather than contradicting it.",
+              "source": "corpus"
+            },
+            {
+              "text": "Sami's arrest ended his reign of terror.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [],
+          "groundingNotes": "Grounded in the WordNet gloss and the one existing Stage7 corpus example, which independently confirms that this sense surfaces in practice almost exclusively through the 'cardiac arrest' compound rather than in free use. No synonym-discrimination entry is included here because 'cardiac arrest' is a fixed medical term without a close everyday near-synonym worth contrasting -- adding one would be exactly the kind of forced, ungrounded entry this task warns against.",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 96.2,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::2daaafafeb7f4499cb7062a11b1213ed9f9687723bcb81349e6fbff3fda792a1::oewn-arrest__2.35.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 16.674
+          },
+          "level": "C1",
+          "tier": "C1_1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+import { describe, expect, it } from 'vitest';
+import { AppState, WAVE_CONFIG } from '../appState.js';
+import { FixedClock } from '../../../stage11/src/types.js';
+import type { ChapterSlice } from '../../../stage12/src/curriculum.js';
+
+/** AppState's field initializers (IndexedDbStorageAdapter, ContentStore) do no I/O in their
+ * constructors -- only their async methods touch indexedDB/fetch -- so `new AppState()` plus
+ * manually setting .chapters/.waves/.clock is a safe, fast way to test the chapter/wave
+ * progression getters directly, without the full async boot() flow. */
+function makeApp(chapters: ChapterSlice[]): AppState {
+  const app = new AppState();
+  app.clock = new FixedClock(new Date('2026-01-01T00:00:00Z'));
+  app.chapters = chapters;
+  app.waves = [];
+  return app;
+}
+
+describe('"웨이브 끝나면 다음 웨이브로 계속 진행 가능, 챕터도 마찬가지" -- wave/chapter continuation', () => {
+  it('starts the first wave in chapter 0 when nothing has happened yet', () => {
+    const app = makeApp([{ chapterIndex: 0, headwordIds: ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j'] }]);
+    expect(app.currentChapterIndex).toBe(0);
+    const wave = app.ensureWaveStarted(10);
+    expect(wave?.chapterIndex).toBe(0);
+    expect(wave?.candidateHeadwordIds).toHaveLength(10);
+  });
+
+  it('offers ANOTHER wave in the SAME chapter when a smaller custom target leaves words unassigned -- never skips ahead just because the last wave completed', () => {
+    // A 10-word chapter with a custom 2-word wave target: WAVE_CONFIG's 2.5x oversupply gives
+    // this wave a candidatePoolSize of round(2*2.5)=5, so it can only claim 5 of the 10 words --
+    // the chapter is NOT exhausted once that wave completes.
+    const app = makeApp([
+      { chapterIndex: 0, headwordIds: ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j'] },
+      { chapterIndex: 1, headwordIds: ['k', 'l'] },
+    ]);
+    const wave1 = app.ensureWaveStarted(2)!;
+    expect(wave1.candidateHeadwordIds).toEqual(['a', 'b', 'c', 'd', 'e']);
+    app.waves = app.waves.map((w) => (w.waveId === wave1.waveId ? { ...w, lessonsCompleted: 12, status: 'completed' as const, completedAtUtc: app.clock.now().toISOString() } : w));
+
+    // The chapter still has 5 unassigned words ('f'..'j') -- currentChapterIndex must stay at 0,
+    // not jump to chapter 1, so the learner is offered a second wave here first.
+    expect(app.currentChapterIndex).toBe(0);
+    const wave2 = app.ensureWaveStarted(2);
+    expect(wave2?.chapterIndex).toBe(0);
+    expect(wave2?.candidateHeadwordIds).toEqual(['f', 'g', 'h', 'i', 'j']);
+  });
+
+  it('advances to the NEXT chapter once the current one is fully assigned and every one of its waves is completed', () => {
+    const app = makeApp([
+      { chapterIndex: 0, headwordIds: ['a', 'b', 'c', 'd'] },
+      { chapterIndex: 1, headwordIds: ['e', 'f', 'g', 'h'] },
+    ]);
+    const wave1 = app.ensureWaveStarted(4)!; // claims all 4 words of chapter 0 in one wave
+    app.waves = app.waves.map((w) => (w.waveId === wave1.waveId ? { ...w, lessonsCompleted: 12, status: 'completed' as const, completedAtUtc: app.clock.now().toISOString() } : w));
+
+    expect(app.currentChapterIndex).toBe(1);
+    const wave2 = app.ensureWaveStarted(4);
+    expect(wave2?.chapterIndex).toBe(1);
+    expect(wave2?.candidateHeadwordIds).toEqual(['e', 'f', 'g', 'h']);
+  });
+
+  it('reports "all chapters complete" (index past the last chapter) only once every chapter is truly exhausted', () => {
+    const app = makeApp([{ chapterIndex: 0, headwordIds: ['a', 'b'] }]);
+    const wave = app.ensureWaveStarted(2)!;
+    app.waves = app.waves.map((w) => (w.waveId === wave.waveId ? { ...w, lessonsCompleted: 12, status: 'completed' as const, completedAtUtc: app.clock.now().toISOString() } : w));
+    expect(app.currentChapterIndex).toBe(1); // past the only chapter -> renderStudy shows "All chapters complete"
+    expect(app.chapters[app.currentChapterIndex]).toBeUndefined();
+  });
+
+  it('a wave in_progress always wins over the completed-chapter walk, regardless of other chapters\' state', () => {
+    const app = makeApp([
+      { chapterIndex: 0, headwordIds: ['a', 'b'] },
+      { chapterIndex: 1, headwordIds: ['c', 'd'] },
+    ]);
+    const wave1 = app.ensureWaveStarted(2)!;
+    app.waves = app.waves.map((w) => (w.waveId === wave1.waveId ? { ...w, lessonsCompleted: 12, status: 'completed' as const, completedAtUtc: app.clock.now().toISOString() } : w));
+    const wave2 = app.ensureWaveStarted(2)!; // now in_progress in chapter 1
+    expect(wave2.status).toBe('in_progress');
+    expect(app.currentChapterIndex).toBe(1);
+    expect(app.currentWave?.waveId).toBe(wave2.waveId);
+  });
+});
+
+describe('"현재 웨이브 초기화" -- resetCurrentWave', () => {
+  it('deletes the in-progress wave entirely, freeing its words back up for a fresh wave in the SAME chapter', () => {
+    const app = makeApp([{ chapterIndex: 0, headwordIds: ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j'] }]);
+    const wave1 = app.ensureWaveStarted(4)!;
+    app.producedThisWave.set(wave1.waveId, new Set(['a']));
+    app.lastLessonIntroducedByWave.set(wave1.waveId, ['a']);
+
+    expect(app.resetCurrentWave()).toBe(true);
+
+    expect(app.currentWave).toBeNull();
+    expect(app.waves.find((w) => w.waveId === wave1.waveId)).toBeUndefined();
+    expect(app.producedThisWave.has(wave1.waveId)).toBe(false);
+    expect(app.lastLessonIntroducedByWave.has(wave1.waveId)).toBe(false);
+    expect(app.currentChapterIndex).toBe(0); // chapter 0 is open again, not skipped
+
+    // A fresh wave in the same chapter can reclaim the SAME words the reset wave had.
+    const wave2 = app.ensureWaveStarted(4)!;
+    expect(wave2.chapterIndex).toBe(0);
+    expect(wave2.candidateHeadwordIds).toEqual(wave1.candidateHeadwordIds);
+  });
+
+  it('is a safe no-op when no wave is currently in progress', () => {
+    const app = makeApp([{ chapterIndex: 0, headwordIds: ['a', 'b'] }]);
+    expect(app.resetCurrentWave()).toBe(false);
+  });
+});
+
+describe('WAVE_CONFIG stays the 12-lesson-budget completion mode this all depends on', () => {
+  it('is lesson_budget_exhausted at exactly 12', () => {
+    expect(WAVE_CONFIG.completion.mode).toBe('lesson_budget_exhausted');
+    expect(WAVE_CONFIG.completion.maxLessonsPerWaveSoftCap).toBe(12);
+  });
+});

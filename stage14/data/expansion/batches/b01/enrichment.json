@@ -1,0 +1,2573 @@
+{
+ "schemaVersion": "stage14-enrichment-v1",
+ "batchLabel": "expansion_b01",
+ "words": [
+  {
+   "headwordId": "50f9c7c948c76e0b50105fc586243606340e53c63efa3b343bf2b084081ab697",
+   "spelling": "opponent",
+   "totalSensesInSource": 10,
+   "coreSenses": [
+    {
+     "senseId": "wn::50f9c7c948c76e0b50105fc586243606340e53c63efa3b343bf2b084081ab697::oewn-opponent__1.18.02..",
+     "pos": "noun",
+     "sourceDefinition": "a contestant that you are matched against",
+     "coreGlossShort": "a person you compete against in a game, fight or contest",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: a rival in a contest, not an enemy.",
+     "tone": "Everyday and sports.",
+     "nuance": "An opponent is the person on the other side of a game or fight; there is no hatred implied. Enemy implies hostility; adversary is formal.",
+     "naturalCollocations": [
+      {
+       "phrase": "formidable opponent",
+       "source": "corpus"
+      },
+      {
+       "phrase": "his opponent",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Tom knocked his opponent out.",
+       "note": "Shows this sense in use: a boxing opponent.",
+       "source": "corpus"
+      },
+      {
+       "text": "Kasparov checkmated his opponent after only a few moves",
+       "note": "Shows this sense in use: a chess opponent.",
+       "source": "corpus"
+      },
+      {
+       "text": "The chess player put his opponent in check.",
+       "note": "Shows this sense in use: a chess opponent.",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom is a formidable opponent.",
+       "note": "a strong rival in a contest",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "enemy",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are people on the other side.",
+       "distinction": "An opponent competes against you in a game or contest; an enemy hates you or fights you in a real conflict.",
+       "exampleContrast": {
+        "target": "Kasparov checkmated his opponent.",
+        "other": "The two countries were enemies for centuries."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "In a friendly chess tournament the other player is not hostile, so only 'opponent' fits."
+       },
+       "blankFillTest": {
+        "sentence": "In a chess tournament, each player tries to checkmate the ____ before the clock runs out.",
+        "correctSpelling": "opponent"
+       },
+       "additionalDistractors": [
+        "ally",
+        "partner"
+       ]
+      },
+      {
+       "otherSpelling": "adversary",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean someone on the other side.",
+       "distinction": "Opponent is the everyday word, especially in sport; adversary is formal or literary.",
+       "exampleContrast": {
+        "target": "She beat her opponent in straight sets.",
+        "other": "He faced a powerful adversary in court."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "A casual live sports commentary calls for the everyday word."
+       },
+       "registerChoice": {
+        "scenarioDescription": "A sports commentator, speaking live and casually, names the player on the other side of the net.",
+        "correctSpelling": "opponent",
+        "whyCorrect": "'Opponent' is the normal sports word; 'adversary' sounds formal or literary."
+       },
+       "additionalDistractors": [
+        "ally"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::50f9c7c948c76e0b50105fc586243606340e53c63efa3b343bf2b084081ab697::oewn-opponent__1.18.00..",
+     "pos": "noun",
+     "sourceDefinition": "someone who offers opposition",
+     "coreGlossShort": "someone who is against an idea, plan or law",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: describes a position, not a character.",
+     "tone": "News, politics, formal writing.",
+     "nuance": "Usually followed by 'of': an opponent of the death penalty. The opposite is a supporter or proponent.",
+     "naturalCollocations": [
+      {
+       "phrase": "opponent of",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Boldi is an opponent of capital punishment.",
+       "note": "against a punishment",
+       "source": "corpus"
+      },
+      {
+       "text": "Opponents of the bill come from across the political spectrum.",
+       "note": "Shows this sense in use: against a bill.",
+       "source": "corpus"
+      },
+      {
+       "text": "Opponents of lethal injection have argued the practice constitutes cruel and unusual punishment on the basis of a number of botched executions.",
+       "note": "Shows this sense in use: against a practice.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "proponent",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both name a person's position on an idea.",
+       "distinction": "An opponent is against the idea; a proponent argues for it.",
+       "exampleContrast": {
+        "target": "She is a vocal opponent of the new tax.",
+        "other": "He is a leading proponent of the new tax."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Campaigning to shut every reactor is opposition, so only 'opponent' fits."
+       },
+       "blankFillTest": {
+        "sentence": "As a lifelong ____ of nuclear power, she campaigned to shut down every reactor in the country.",
+        "correctSpelling": "opponent"
+       },
+       "additionalDistractors": [
+        "supporter",
+        "advocate"
+       ]
+      }
+     ],
+     "collocationDiscriminations": [
+      {
+       "correctPhrase": "opponent of",
+       "wrongPhrase": "opponent against",
+       "whyWrong": "You are an opponent 'of' a policy or idea; 'opponent against' is not the standard pattern."
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the two noun senses (someone you compete against; someone who opposes an idea). The adjective 'hostile' sense is rare and left out.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b01"
+  },
+  {
+   "headwordId": "e7b3cf9190a06e0216a6ec1c0e89165a6b5784d75264b2e4478a910996721214",
+   "spelling": "keen",
+   "totalSensesInSource": 22,
+   "coreSenses": [
+    {
+     "senseId": "wn::e7b3cf9190a06e0216a6ec1c0e89165a6b5784d75264b2e4478a910996721214::oewn-keen__3.00.01..",
+     "pos": "adjective",
+     "sourceDefinition": "having or showing keen interest or intense desire or impatient expectancy",
+     "coreGlossShort": "very interested in something or eager to do it",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Positive: enthusiasm.",
+     "tone": "Conversational, especially British English.",
+     "nuance": "Keen on + noun/-ing (keen on astronomy); keen to + verb (keen to help). 'Not keen on' is a polite way to say you dislike something.",
+     "naturalCollocations": [
+      {
+       "phrase": "keen on",
+       "source": "corpus"
+      },
+      {
+       "phrase": "keen interest",
+       "source": "corpus"
+      },
+      {
+       "phrase": "keen to",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I'm not really keen on redcurrants.",
+       "note": "politely says they don't like something",
+       "source": "corpus"
+      },
+      {
+       "text": "I'm keen on astronomy.",
+       "note": "Shows this sense in use: likes a hobby.",
+       "source": "corpus"
+      },
+      {
+       "text": "Ziri observed the auctioneer with keen interest.",
+       "note": "watches with strong interest",
+       "source": "corpus"
+      },
+      {
+       "text": "Japanese parents are not keen to talk about their own children.",
+       "note": "eager to do something (negative)",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "eager",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean wanting something very much.",
+       "distinction": "Keen takes 'on' (keen on jazz); eager does not ('eager for' or 'eager to').",
+       "exampleContrast": {
+        "target": "I'm keen on jazz.",
+        "other": "She was eager to start."
+       },
+       "answerSafety": {
+        "basis": "grammatical_constraint",
+        "isSingleAnswerSafe": true,
+        "rationale": "'Eager on' is not grammatical, so only 'keen' fits before 'on'."
+       },
+       "blankFillTest": {
+        "sentence": "I'm not very ____ on horror films, so let's watch something else.",
+        "correctSpelling": "keen"
+       },
+       "additionalDistractors": [
+        "anxious",
+        "willing"
+       ]
+      }
+     ],
+     "collocationDiscriminations": [
+      {
+       "correctPhrase": "keen on",
+       "wrongPhrase": "keen in",
+       "whyWrong": "You are 'keen on' a hobby or a thing; 'keen in' is not used."
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::e7b3cf9190a06e0216a6ec1c0e89165a6b5784d75264b2e4478a910996721214::oewn-keen__5.00.00.perceptive.00",
+     "pos": "adjective",
+     "sourceDefinition": "having or demonstrating ability to recognize or draw fine distinctions",
+     "coreGlossShort": "able to notice small details very well (of the senses or the mind)",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Positive: sharp perception.",
+     "tone": "Used mainly in descriptive contexts.",
+     "nuance": "Used with eyes, senses, observation and intelligence: keen eyes, a keen sense of smell, a keen observer.",
+     "naturalCollocations": [
+      {
+       "phrase": "keen sense of smell",
+       "source": "corpus"
+      },
+      {
+       "phrase": "keen eyes",
+       "source": "corpus"
+      },
+      {
+       "phrase": "keen observation",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "This dog has a keen sense of smell.",
+       "note": "a dog's sense of smell",
+       "source": "corpus"
+      },
+      {
+       "text": "The falcon has keen eyes.",
+       "note": "Shows this sense in use: a falcon's eyesight.",
+       "source": "corpus"
+      },
+      {
+       "text": "That is a keen observation.",
+       "note": "Shows this sense in use: a sharp remark.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "eager",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are positive adjectives used with 'keen' in other senses.",
+       "distinction": "Keen can describe how sharp a sense is; eager only describes wanting something.",
+       "exampleContrast": {
+        "target": "The falcon has keen eyes.",
+        "other": "The puppy was eager to play."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A sense of smell can be sharp but cannot 'want' anything, so only 'keen' fits."
+       },
+       "blankFillTest": {
+        "sentence": "Dogs have a ____ sense of smell that can detect drugs hidden in a suitcase.",
+        "correctSpelling": "keen"
+       },
+       "additionalDistractors": [
+        "willing",
+        "fond"
+       ]
+      },
+      {
+       "otherSpelling": "acute",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe a sharp, sensitive sense.",
+       "distinction": "Keen is everyday and descriptive; acute sounds technical or clinical (acute hearing in a medical report).",
+       "exampleContrast": {
+        "target": "She has keen eyes for detail.",
+        "other": "The patient showed acute sensitivity to light."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "A casual chat about a pet calls for the everyday word."
+       },
+       "registerChoice": {
+        "scenarioDescription": "Chatting with a friend, you say your dog notices every smell in the kitchen.",
+        "correctSpelling": "keen",
+        "whyCorrect": "'Keen' is the natural conversational word; 'acute' sounds clinical."
+       },
+       "additionalDistractors": [
+        "eager"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: 'eager, interested' (keen on, keen to) and 'sharp, perceptive' (keen eyes, a keen sense of smell). The 'funeral lament' noun and verb are archaic; 'having a sharp edge' is rare in modern use.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b01"
+  },
+  {
+   "headwordId": "5a08f0949d8f8832c3ef1fbd7eedd2f218aa4cf8a35bfba67b88041a00cab107",
+   "spelling": "cough",
+   "totalSensesInSource": 15,
+   "coreSenses": [
+    {
+     "senseId": "wn::5a08f0949d8f8832c3ef1fbd7eedd2f218aa4cf8a35bfba67b88041a00cab107::oewn-cough__1.26.00..",
+     "pos": "noun",
+     "sourceDefinition": "a sudden noisy expulsion of air from the lungs that clears the air passages; a common symptom of upper respiratory infection or bronchitis or pneumonia or tuberculosis",
+     "coreGlossShort": "the act or sound of pushing air out of your throat suddenly; an illness that makes you do this",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Everyday and medical.",
+     "nuance": "Countable: have a cough, a dry/persistent cough. Not 'have cough'.",
+     "naturalCollocations": [
+      {
+       "phrase": "dry cough",
+       "source": "corpus"
+      },
+      {
+       "phrase": "persistent cough",
+       "source": "corpus"
+      },
+      {
+       "phrase": "have a cough",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I have a dry cough.",
+       "note": "a cough with no mucus",
+       "source": "corpus"
+      },
+      {
+       "text": "Johnson said he has “a temperature and a persistent cough” that he described as “mild symptoms” of the virus.",
+       "note": "a cough that won't go away",
+       "source": "corpus"
+      },
+      {
+       "text": "If you still have a cough, I don't think you should go to work.",
+       "note": "still ill with a cough",
+       "source": "corpus"
+      },
+      {
+       "text": "You have a cough. Drink this herbal tea.",
+       "note": "Shows this sense in use: ill with a cough.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "sneeze",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are sudden bodily reactions that push air out.",
+       "distinction": "A cough comes from the throat and chest; a sneeze comes from the nose.",
+       "exampleContrast": {
+        "target": "I have a dry cough.",
+        "other": "Pepper makes me sneeze."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "An itchy throat produces a cough, not a sneeze."
+       },
+       "blankFillTest": {
+        "sentence": "The smoke made my throat itch, and I couldn't stop a dry ____ for an hour.",
+        "correctSpelling": "cough"
+       },
+       "additionalDistractors": [
+        "yawn",
+        "hiccup"
+       ]
+      }
+     ],
+     "collocationDiscriminations": [
+      {
+       "correctPhrase": "have a cough",
+       "wrongPhrase": "have cough",
+       "whyWrong": "As an illness 'cough' is countable: 'have a cough', not 'have cough'."
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the noun (a cough as an illness or a sound). The verb shares the meaning and appears in the examples; one sense keeps the focus on the countable noun patterns (have a cough, a dry cough).",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b01"
+  },
+  {
+   "headwordId": "428e3c7551742dbe51967b989653070252615d65e0f0b3ae57ee2362957f8a95",
+   "spelling": "province",
+   "totalSensesInSource": 10,
+   "coreSenses": [
+    {
+     "senseId": "wn::428e3c7551742dbe51967b989653070252615d65e0f0b3ae57ee2362957f8a95::oewn-province__1.15.00..",
+     "pos": "noun",
+     "sourceDefinition": "the territory occupied by one of the constituent administrative districts of a nation",
+     "coreGlossShort": "one of the large areas some countries are divided into, with its own local government",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in geography, news contexts.",
+     "nuance": "Used for Canada, China, Spain, Algeria and others; the US and Australia use 'state'. 'The province of X' names one.",
+     "naturalCollocations": [
+      {
+       "phrase": "province of",
+       "source": "corpus"
+      },
+      {
+       "phrase": "neighboring province",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The province of Blida is next to Algiers.",
+       "note": "Shows this sense in use: a named province.",
+       "source": "corpus"
+      },
+      {
+       "text": "They speak Berber in this province.",
+       "note": "language of a region",
+       "source": "corpus"
+      },
+      {
+       "text": "The province of Québec makes about three-quarters of the world's maple syrup supply.",
+       "note": "Shows this sense in use: a Canadian province.",
+       "source": "corpus"
+      },
+      {
+       "text": "Later, Mohammed said, buyers come from a neighboring province to collect that pasty substance, which will be refined into heroin.",
+       "note": "Shows this sense in use: the next region.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "county",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are divisions of a country.",
+       "distinction": "Canada is divided into provinces (and territories); a county is a smaller division used in the UK, Ireland and the US.",
+       "exampleContrast": {
+        "target": "Québec is a province of Canada.",
+        "other": "Kent is a county in England."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Québec is one of Canada's provinces, so only 'province' fits."
+       },
+       "blankFillTest": {
+        "sentence": "Québec is a French-speaking ____ in the east of Canada.",
+        "correctSpelling": "province"
+       },
+       "additionalDistractors": [
+        "continent",
+        "suburb"
+       ]
+      }
+     ],
+     "collocationDiscriminations": [
+      {
+       "correctPhrase": "province of",
+       "wrongPhrase": "province in",
+       "whyWrong": "Before a name, use 'the province of Blida'; 'the province in Blida' would mean a place inside Blida."
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: an administrative region of a country. The 'area of responsibility' sense (it is not my province) is rare; it is left for a later sense wave.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b01"
+  },
+  {
+   "headwordId": "8ff027599b006fcaa364edf2cb840ab07e9907fe4c51edbf21095bc436ed089a",
+   "spelling": "mess",
+   "totalSensesInSource": 29,
+   "coreSenses": [
+    {
+     "senseId": "wn::8ff027599b006fcaa364edf2cb840ab07e9907fe4c51edbf21095bc436ed089a::oewn-mess__1.26.00..",
+     "pos": "noun",
+     "sourceDefinition": "a state of confusion and disorderliness",
+     "coreGlossShort": "a dirty or untidy state",
+     "register": [
+      "informal"
+     ],
+     "connotation": "Mildly negative: the feeling this sense usually carries.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "Countable with 'a': make a mess, clean up the mess, a real mess.",
+     "naturalCollocations": [
+      {
+       "phrase": "clean up the mess",
+       "source": "corpus"
+      },
+      {
+       "phrase": "make a mess",
+       "source": "corpus"
+      },
+      {
+       "phrase": "a real mess",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "My room is a real mess.",
+       "note": "Shows this sense in use: an untidy room.",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom's room was a mess.",
+       "note": "Shows this sense in use: an untidy room.",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom will have to clean up the mess he made.",
+       "note": "tidying after someone",
+       "source": "corpus"
+      },
+      {
+       "text": "make a mess in one's office",
+       "note": "making a place untidy",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "chaos",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe disorder.",
+       "distinction": "Mess is countable (a mess, make a mess); chaos is uncountable and usually means total confusion (the city was in chaos).",
+       "exampleContrast": {
+        "target": "My room is a mess.",
+        "other": "The city was in chaos."
+       },
+       "answerSafety": {
+        "basis": "grammatical_constraint",
+        "isSingleAnswerSafe": true,
+        "rationale": "After 'a terrible' a countable noun is needed; 'a chaos' is not used."
+       },
+       "blankFillTest": {
+        "sentence": "Look at your bedroom: you've made a terrible ____!",
+        "correctSpelling": "mess"
+       },
+       "additionalDistractors": [
+        "clutter",
+        "disorder"
+       ]
+      },
+      {
+       "otherSpelling": "disarray",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean things are untidy or disordered.",
+       "distinction": "Mess is the everyday word; disarray is formal and written.",
+       "exampleContrast": {
+        "target": "Clean up this mess!",
+        "other": "The documents were in disarray."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "A parent scolding a teenager uses the everyday word."
+       },
+       "registerChoice": {
+        "scenarioDescription": "A parent shouts at a teenager about clothes all over the bedroom floor.",
+        "correctSpelling": "mess",
+        "whyCorrect": "'Mess' is everyday speech; 'disarray' is formal writing."
+       },
+       "additionalDistractors": [
+        "order"
+       ]
+      }
+     ],
+     "collocationDiscriminations": [
+      {
+       "correctPhrase": "make a mess",
+       "wrongPhrase": "do a mess",
+       "whyWrong": "You 'make' a mess, not 'do' a mess."
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::8ff027599b006fcaa364edf2cb840ab07e9907fe4c51edbf21095bc436ed089a::oewn-mess__1.26.02..",
+     "pos": "noun",
+     "sourceDefinition": "informal terms for a difficult situation",
+     "coreGlossShort": "a situation that is full of problems, often because someone handled it badly",
+     "register": [
+      "informal"
+     ],
+     "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+     "tone": "Used mainly in conversational contexts.",
+     "nuance": "make a mess of something = handle it badly; this whole mess = this problem situation.",
+     "naturalCollocations": [
+      {
+       "phrase": "made a mess of",
+       "source": "corpus"
+      },
+      {
+       "phrase": "this whole mess",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "He caused this whole mess.",
+       "note": "caused a bad situation",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom has made a mess of his life.",
+       "note": "Shows this sense in use: ruined his life.",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom made a mess of everything.",
+       "note": "Shows this sense in use: ruined everything.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "trouble",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe a bad situation.",
+       "distinction": "You 'make a mess of' something (handle it badly); trouble is uncountable and cannot follow 'a complete ... of'.",
+       "exampleContrast": {
+        "target": "He made a mess of the exam.",
+        "other": "He is in trouble."
+       },
+       "answerSafety": {
+        "basis": "grammatical_constraint",
+        "isSingleAnswerSafe": true,
+        "rationale": "'Make a complete trouble of' is not grammatical."
+       },
+       "blankFillTest": {
+        "sentence": "Tom has made a complete ____ of his finances and now owes everyone money.",
+        "correctSpelling": "mess"
+       },
+       "additionalDistractors": [
+        "problem",
+        "difficulty"
+       ]
+      },
+      {
+       "otherSpelling": "predicament",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean a difficult situation.",
+       "distinction": "Mess is casual and suggests muddle; predicament is formal and suggests being stuck.",
+       "exampleContrast": {
+        "target": "What a mess!",
+        "other": "She found herself in an awkward predicament."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "A text to a friend uses the casual word."
+       },
+       "registerChoice": {
+        "scenarioDescription": "You text a friend: you forgot your passport and missed the flight.",
+        "correctSpelling": "mess",
+        "whyCorrect": "'Mess' is casual; 'predicament' is formal."
+       },
+       "additionalDistractors": [
+        "dilemma"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: an untidy state (a messy room) and a difficult, badly handled situation. The military dining senses and the phrasal verbs (mess up, mess with) are left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b01"
+  },
+  {
+   "headwordId": "a6229f0e6e99bc078aaa7906e3002249165c37596f6f86892b03b0bad8bd6a45",
+   "spelling": "therapy",
+   "totalSensesInSource": 6,
+   "coreSenses": [
+    {
+     "senseId": "wn::a6229f0e6e99bc078aaa7906e3002249165c37596f6f86892b03b0bad8bd6a45::oewn-therapy__1.04.00..",
+     "pos": "noun",
+     "sourceDefinition": "(medicine) the act of caring for someone (as by medication or remedial training etc.)",
+     "coreGlossShort": "treatment that helps someone recover from an illness, injury or mental problem",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Positive: help and recovery.",
+     "tone": "Medical and everyday.",
+     "nuance": "physical therapy, gene therapy; be in therapy = regularly see a therapist to talk about problems.",
+     "naturalCollocations": [
+      {
+       "phrase": "physical therapy",
+       "source": "corpus"
+      },
+      {
+       "phrase": "gene therapy",
+       "source": "corpus"
+      },
+      {
+       "phrase": "undergoing therapy",
+       "source": "corpus"
+      },
+      {
+       "phrase": "in therapy",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Tom might need physical therapy.",
+       "note": "Shows this sense in use: physical treatment.",
+       "source": "corpus"
+      },
+      {
+       "text": "I've been in therapy since I was thirteen.",
+       "note": "regular talking therapy",
+       "source": "corpus"
+      },
+      {
+       "text": "In ethical terms, a great many people are opposed to gene therapy.",
+       "note": "Shows this sense in use: genetic treatment.",
+       "source": "corpus"
+      },
+      {
+       "text": "Marie won't consent to undergoing therapy unless she's under a certain level of stress.",
+       "note": "agreeing to treatment",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "therapist",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are about the same treatment.",
+       "distinction": "Therapy is the treatment; a therapist is the person who gives it.",
+       "exampleContrast": {
+        "target": "She needs physical therapy.",
+        "other": "Her therapist is very patient."
+       },
+       "answerSafety": {
+        "basis": "grammatical_constraint",
+        "isSingleAnswerSafe": true,
+        "rationale": "'Months of physical ...' needs the treatment, not the person."
+       },
+       "blankFillTest": {
+        "sentence": "After the accident, she needed months of physical ____ to walk again.",
+        "correctSpelling": "therapy"
+       },
+       "additionalDistractors": [
+        "therapeutic",
+        "hospital"
+       ]
+      },
+      {
+       "otherSpelling": "treatment",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean care that helps someone get better.",
+       "distinction": "Therapy often means regular sessions, especially talking with a counsellor; treatment is the general medical word.",
+       "exampleContrast": {
+        "target": "He has been in therapy for a year.",
+        "other": "The treatment for the infection is antibiotics."
+       },
+       "answerSafety": {
+        "basis": "speaker_intent_or_impression",
+        "isSingleAnswerSafe": false,
+        "rationale": "Weekly talks with a counsellor are called therapy."
+       },
+       "impressionChoice": {
+        "impressionDescription": "A friend says she sees a counsellor every week to talk about her anxiety.",
+        "correctSpelling": "therapy",
+        "whyCorrect": "'Therapy' is the usual word for regular talking sessions; 'treatment' sounds medical and general."
+       },
+       "additionalDistractors": [
+        "surgery"
+       ]
+      }
+     ],
+     "collocationDiscriminations": [
+      {
+       "correctPhrase": "in therapy",
+       "wrongPhrase": "on therapy",
+       "whyWrong": "You are 'in therapy' (seeing a therapist), not 'on therapy'."
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense: treatment of an illness or problem, including talking therapy.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b01"
+  },
+  {
+   "headwordId": "22ff9d650ccd749b2d64f1b4e341b6818b64c59861cdff1470a8a2a45dd1f0f5",
+   "spelling": "wealthy",
+   "totalSensesInSource": 5,
+   "coreSenses": [
+    {
+     "senseId": "wn::22ff9d650ccd749b2d64f1b4e341b6818b64c59861cdff1470a8a2a45dd1f0f5::oewn-wealthy__5.00.00.rich.00",
+     "pos": "adjective",
+     "sourceDefinition": "having an abundant supply of money or possessions of value",
+     "coreGlossShort": "having a lot of money or valuable possessions",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral to positive.",
+     "tone": "Slightly more formal than 'rich'.",
+     "nuance": "wealthy family, wealthy country, independently wealthy (rich enough not to work). Unlike 'rich', it is not used for food or colour.",
+     "naturalCollocations": [
+      {
+       "phrase": "wealthy family",
+       "source": "corpus"
+      },
+      {
+       "phrase": "wealthy country",
+       "source": "corpus"
+      },
+      {
+       "phrase": "independently wealthy",
+       "source": "corpus"
+      },
+      {
+       "phrase": "very wealthy",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Sami was born into a very wealthy family.",
+       "note": "Shows this sense in use: a rich family.",
+       "source": "corpus"
+      },
+      {
+       "text": "Algeria could have become a very wealthy country when oil prices were very high ten years ago.",
+       "note": "Shows this sense in use: a rich country.",
+       "source": "corpus"
+      },
+      {
+       "text": "He's independently wealthy.",
+       "note": "rich without working",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom married a wealthy widow.",
+       "note": "Shows this sense in use: a rich widow.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "valuable",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both relate to money and worth.",
+       "distinction": "Wealthy describes people or places that have money; valuable describes things that are worth a lot.",
+       "exampleContrast": {
+        "target": "She comes from a wealthy family.",
+        "other": "This painting is very valuable."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A family that owns half the town has money; a family is not 'worth' a price, so only 'wealthy' fits."
+       },
+       "blankFillTest": {
+        "sentence": "Sami was born into a very ____ family that owned half the town.",
+        "correctSpelling": "wealthy"
+       },
+       "additionalDistractors": [
+        "expensive",
+        "precious"
+       ]
+      },
+      {
+       "otherSpelling": "loaded",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean having lots of money.",
+       "distinction": "Wealthy is neutral and suits news and writing; loaded is slang.",
+       "exampleContrast": {
+        "target": "Wealthy residents opposed the plan.",
+        "other": "His dad is loaded."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "A news report calls for the neutral word."
+       },
+       "registerChoice": {
+        "scenarioDescription": "A news report describes the people who live in an expensive neighbourhood.",
+        "correctSpelling": "wealthy",
+        "whyCorrect": "'Wealthy' is neutral and suits the news; 'loaded' is slang."
+       },
+       "additionalDistractors": [
+        "poor"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense: having a lot of money or possessions.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b01"
+  },
+  {
+   "headwordId": "c57e87446c45b252b32cd98bd2e5a1c2693d8d3d87748e6f0c5ae1f97dc0ee05",
+   "spelling": "flash",
+   "totalSensesInSource": 67,
+   "coreSenses": [
+    {
+     "senseId": "wn::c57e87446c45b252b32cd98bd2e5a1c2693d8d3d87748e6f0c5ae1f97dc0ee05::oewn-flash__1.11.00..",
+     "pos": "noun",
+     "sourceDefinition": "a sudden intense burst of radiant energy",
+     "coreGlossShort": "a sudden, short, bright light",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in descriptive contexts.",
+     "nuance": "a flash of lightning; a flash is sudden and brief, a glow is steady.",
+     "naturalCollocations": [
+      {
+       "phrase": "flash of lightning",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "A flash of lightning momentarily lit up the backyard.",
+       "note": "Shows this sense in use: lightning.",
+       "source": "corpus"
+      },
+      {
+       "text": "While he was speaking there came a vivid flash of lightning which lit each of them up for the other—and the light seemed to be the terror of a hopeless love.",
+       "note": "Shows this sense in use: lightning.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "glow",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are kinds of light.",
+       "distinction": "A flash is sudden and lasts a moment; a glow is soft and steady.",
+       "exampleContrast": {
+        "target": "A flash of lightning lit the sky.",
+        "other": "The glow of the fire kept us warm."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Light that appears suddenly for a second is a flash, not a steady glow."
+       },
+       "blankFillTest": {
+        "sentence": "A sudden ____ of lightning lit up the whole valley for a second.",
+        "correctSpelling": "flash"
+       },
+       "additionalDistractors": [
+        "shadow",
+        "shade"
+       ]
+      }
+     ],
+     "collocationDiscriminations": [
+      {
+       "correctPhrase": "flash of lightning",
+       "wrongPhrase": "flash from lightning",
+       "whyWrong": "The fixed phrase is 'a flash of lightning'."
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::c57e87446c45b252b32cd98bd2e5a1c2693d8d3d87748e6f0c5ae1f97dc0ee05::oewn-flash__1.09.00..",
+     "pos": "noun",
+     "sourceDefinition": "a sudden brilliant understanding",
+     "coreGlossShort": "a sudden clever idea or understanding",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Positive: suggests something good or admired.",
+     "tone": "Used mainly in descriptive contexts.",
+     "nuance": "a flash of inspiration / genius / insight: the idea arrives suddenly.",
+     "naturalCollocations": [
+      {
+       "phrase": "flash of genius",
+       "source": "corpus"
+      },
+      {
+       "phrase": "flash of inspiration",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I just had a flash of genius! We need to round up a crew!",
+       "note": "a sudden clever idea",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom stroked his chin thoughtfully. Then, as though struck by a flash of inspiration, he raised his forefinger, sprang from his chair and, speaking with great earnestness, launched himself about the room in meaningful strides before the assembled. \"Gentlemen! We are far too complicated in our thinking. We ought to consider the situation from the humble perspective of a squirrel.\"",
+       "note": "Shows this sense in use: a sudden idea.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "lack",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are followed by 'of' + a quality.",
+       "distinction": "A flash of insight is a sudden moment of understanding; a lack of insight means having none.",
+       "exampleContrast": {
+        "target": "I had a flash of genius.",
+        "other": "He showed a lack of insight."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "She suddenly understood, which matches a flash of insight, not a lack of it."
+       },
+       "blankFillTest": {
+        "sentence": "In a sudden ____ of insight, she realized exactly where she had left her keys.",
+        "correctSpelling": "flash"
+       },
+       "additionalDistractors": [
+        "loss",
+        "shortage"
+       ]
+      }
+     ],
+     "collocationDiscriminations": [
+      {
+       "correctPhrase": "flash of genius",
+       "wrongPhrase": "flash for genius",
+       "whyWrong": "The phrase is 'a flash of genius/inspiration'."
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a sudden burst of light (a flash of lightning) and a sudden idea (a flash of inspiration). The many verb senses and technical nouns (camera flash, news flash, sleeve badge) are left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b01"
+  },
+  {
+   "headwordId": "c913fc6aed7f4a1e4fb3dd9d515786391869d1013cb38d6d98ffb81f8e0e4c45",
+   "spelling": "stroke",
+   "totalSensesInSource": 75,
+   "coreSenses": [
+    {
+     "senseId": "wn::c913fc6aed7f4a1e4fb3dd9d515786391869d1013cb38d6d98ffb81f8e0e4c45::oewn-stroke__1.26.00..",
+     "pos": "noun",
+     "sourceDefinition": "a sudden loss of consciousness resulting when the rupture or occlusion of a blood vessel leads to oxygen lack in the brain",
+     "coreGlossShort": "a sudden illness when blood stops reaching part of the brain, which can cause loss of movement or speech",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Negative: serious illness.",
+     "tone": "Medical and everyday.",
+     "nuance": "have/suffer a stroke; a mild stroke.",
+     "naturalCollocations": [
+      {
+       "phrase": "suffered a stroke",
+       "source": "corpus"
+      },
+      {
+       "phrase": "had a stroke",
+       "source": "corpus"
+      },
+      {
+       "phrase": "mild stroke",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "It's just a mild stroke.",
+       "note": "a not very serious stroke",
+       "source": "corpus"
+      },
+      {
+       "text": "Ziri has had a stroke.",
+       "note": "has been ill with a stroke",
+       "source": "corpus"
+      },
+      {
+       "text": "Beth Jensen suffered a stroke when she was just eight years old, and though she survived, she was almost completely paralyzed and unable to talk as a result.",
+       "note": "a child with a stroke",
+       "source": "corpus"
+      },
+      {
+       "text": "But we lose touch sensitivity as we age and it is deadened in some people who have suffered a stroke.",
+       "note": "people after a stroke",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "fracture",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are sudden medical problems.",
+       "distinction": "A stroke affects the brain (movement, speech); a fracture is a broken bone.",
+       "exampleContrast": {
+        "target": "He had a stroke and lost his speech.",
+        "other": "She has a fracture in her wrist."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Losing speech and movement on one side comes from a stroke, not a broken bone."
+       },
+       "blankFillTest": {
+        "sentence": "After the ____, he could not move the left side of his body or speak clearly.",
+        "correctSpelling": "stroke"
+       },
+       "additionalDistractors": [
+        "sprain",
+        "rash"
+       ]
+      }
+     ],
+     "collocationDiscriminations": [
+      {
+       "correctPhrase": "had a stroke",
+       "wrongPhrase": "made a stroke",
+       "whyWrong": "You 'have' or 'suffer' a stroke; 'make a stroke' is not used for the illness."
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::c913fc6aed7f4a1e4fb3dd9d515786391869d1013cb38d6d98ffb81f8e0e4c45::oewn-stroke__1.11.02..",
+     "pos": "noun",
+     "sourceDefinition": "anything that happens suddenly or by chance without an apparent cause",
+     "coreGlossShort": "a sudden event that happens by chance (a stroke of luck)",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Depends: good or bad luck.",
+     "tone": "Used mainly in idiomatic contexts.",
+     "nuance": "a stroke of (good/bad) luck = something lucky or unlucky that happens suddenly.",
+     "naturalCollocations": [
+      {
+       "phrase": "stroke of good luck",
+       "source": "corpus"
+      },
+      {
+       "phrase": "stroke of bad luck",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "To me, she is a stroke of good luck.",
+       "note": "Shows this sense in use: good luck.",
+       "source": "corpus"
+      },
+      {
+       "text": "the pregnancy was a stroke of bad luck",
+       "note": "Shows this sense in use: bad luck.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "lack",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are followed by 'of luck'.",
+       "distinction": "A stroke of luck is a lucky event; a lack of luck means no luck at all.",
+       "exampleContrast": {
+        "target": "Finding it was a stroke of luck.",
+        "other": "We lost through a lack of luck."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Finding the lost ring is a lucky event, so only 'stroke' fits."
+       },
+       "blankFillTest": {
+        "sentence": "Finding the lost ring in the sand was a real ____ of luck.",
+        "correctSpelling": "stroke"
+       },
+       "additionalDistractors": [
+        "loss",
+        "shortage"
+       ]
+      }
+     ],
+     "collocationDiscriminations": [
+      {
+       "correctPhrase": "stroke of bad luck",
+       "wrongPhrase": "stroke for bad luck",
+       "whyWrong": "The phrase is 'a stroke of (good/bad) luck'."
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the medical emergency (have a stroke) and luck (a stroke of luck). The many sport, swimming, writing and touch senses are left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b01"
+  },
+  {
+   "headwordId": "34fa0a1bb455088ae56293e608d87876d0cda2105f04a6e32d1217c90a387723",
+   "spelling": "barrier",
+   "totalSensesInSource": 11,
+   "coreSenses": [
+    {
+     "senseId": "wn::34fa0a1bb455088ae56293e608d87876d0cda2105f04a6e32d1217c90a387723::oewn-barrier__1.09.00..",
+     "pos": "noun",
+     "sourceDefinition": "any condition that makes it difficult to make progress or to achieve an objective",
+     "coreGlossShort": "something that makes it difficult to do or achieve something",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Negative: an obstacle.",
+     "tone": "Everyday and formal.",
+     "nuance": "a barrier to (trade/progress); a language barrier.",
+     "naturalCollocations": [
+      {
+       "phrase": "language barrier",
+       "source": "corpus"
+      },
+      {
+       "phrase": "barrier to",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "There was a language barrier between Ziri and Rima.",
+       "note": "not sharing a language",
+       "source": "corpus"
+      },
+      {
+       "text": "High tariffs have become a barrier to international trade.",
+       "note": "Shows this sense in use: making trade hard.",
+       "source": "corpus"
+      },
+      {
+       "text": "Unwritten rules present a barrier to neurodivergent people.",
+       "note": "making life hard for a group",
+       "source": "corpus"
+      },
+      {
+       "text": "The language barrier proved to be insurmountable.",
+       "note": "an impossible language problem",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "bridge",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are used figuratively about connecting or separating people.",
+       "distinction": "A barrier blocks communication or progress; a bridge connects.",
+       "exampleContrast": {
+        "target": "There was a language barrier between them.",
+        "other": "Music is a bridge between cultures."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Something that makes it hard to ask for directions blocks communication, so only 'barrier' fits."
+       },
+       "blankFillTest": {
+        "sentence": "The language ____ made it hard for the tourists to ask for directions.",
+        "correctSpelling": "barrier"
+       },
+       "additionalDistractors": [
+        "link",
+        "school"
+       ]
+      }
+     ],
+     "collocationDiscriminations": [
+      {
+       "correctPhrase": "barrier to",
+       "wrongPhrase": "barrier of",
+       "whyWrong": "A barrier 'to' something blocks it; 'barrier of' would describe what the barrier is made of."
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::34fa0a1bb455088ae56293e608d87876d0cda2105f04a6e32d1217c90a387723::oewn-barrier__1.06.00..",
+     "pos": "noun",
+     "sourceDefinition": "a structure or object that impedes free movement",
+     "coreGlossShort": "a fence, wall or other structure that stops people or vehicles from going somewhere",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "crash barrier (on a road), tidal barrier (against the sea).",
+     "naturalCollocations": [
+      {
+       "phrase": "crash barrier",
+       "source": "corpus"
+      },
+      {
+       "phrase": "tidal barrier",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The car's headlights were damaged when it crashed frontally into the barrier.",
+       "note": "a car hits a barrier",
+       "source": "corpus"
+      },
+      {
+       "text": "Lanes are closed on the motorway northbound because of repairs to the crash barrier.",
+       "note": "Shows this sense in use: a road barrier.",
+       "source": "corpus"
+      },
+      {
+       "text": "The tidal barrier and flood walls need to be reinforced.",
+       "note": "Shows this sense in use: a sea barrier.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "bridge",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are structures people build.",
+       "distinction": "A barrier stops people from passing; a bridge lets them cross.",
+       "exampleContrast": {
+        "target": "Police put up a barrier.",
+        "other": "We walked across the bridge."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Stopping a crowd from walking on is the job of a barrier."
+       },
+       "blankFillTest": {
+        "sentence": "Police put up a metal ____ to stop the crowd from walking onto the race track.",
+        "correctSpelling": "barrier"
+       },
+       "additionalDistractors": [
+        "tunnel",
+        "ladder"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: something that makes progress difficult (a language barrier) and a physical structure that blocks the way (a crash barrier). The 'separation' sense overlaps with the physical one.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b01"
+  },
+  {
+   "headwordId": "9704e628edc9fe5c6b7a567d01333c049e9521451688851c8d55b95974b2e306",
+   "spelling": "cluster",
+   "totalSensesInSource": 19,
+   "coreSenses": [
+    {
+     "senseId": "wn::9704e628edc9fe5c6b7a567d01333c049e9521451688851c8d55b95974b2e306::oewn-cluster__1.14.00..",
+     "pos": "noun",
+     "sourceDefinition": "a grouping of a number of similar things",
+     "coreGlossShort": "a group of similar things that are close together",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Descriptive and scientific.",
+     "nuance": "a cluster of houses/stars/flowers; star cluster.",
+     "naturalCollocations": [
+      {
+       "phrase": "cluster of",
+       "source": "corpus"
+      },
+      {
+       "phrase": "star cluster",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "There was a cluster of large rocks in the area.",
+       "note": "rocks close together",
+       "source": "corpus"
+      },
+      {
+       "text": "A cluster of schooling fish was attracted to the bait",
+       "note": "Shows this sense in use: fish close together.",
+       "source": "corpus"
+      },
+      {
+       "text": "The cottage was one of a small lonely cluster standing on the edge of an enormous beech wood.",
+       "note": "houses close together",
+       "source": "corpus"
+      },
+      {
+       "text": "A team of astronomers accidentally discovered a previously unseen dwarf galaxy hiding behind a globular star cluster.",
+       "note": "stars close together",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "pile",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe several things together.",
+       "distinction": "A cluster is a group standing close together; a pile is things lying on top of each other.",
+       "exampleContrast": {
+        "target": "a cluster of houses",
+        "other": "a pile of books"
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Houses stand side by side; they cannot be piled on top of each other."
+       },
+       "blankFillTest": {
+        "sentence": "A small ____ of houses stood together at the foot of the hill.",
+        "correctSpelling": "cluster"
+       },
+       "additionalDistractors": [
+        "heap",
+        "flock"
+       ]
+      }
+     ],
+     "collocationDiscriminations": [
+      {
+       "correctPhrase": "cluster of",
+       "wrongPhrase": "cluster from",
+       "whyWrong": "The pattern is 'a cluster of + things'."
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the noun (a group of similar things close together). The verb 'cluster together' shares the meaning and is left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b01"
+  },
+  {
+   "headwordId": "42c5c90a77e266bcd74592ddb2f469fc57c8cc700e254b17bbd9008a6ce28129",
+   "spelling": "sanction",
+   "totalSensesInSource": 13,
+   "coreSenses": [
+    {
+     "senseId": "wn::42c5c90a77e266bcd74592ddb2f469fc57c8cc700e254b17bbd9008a6ce28129::oewn-sanction__1.04.02..",
+     "pos": "noun",
+     "sourceDefinition": "a mechanism of social control for enforcing a society's standards",
+     "coreGlossShort": "an official penalty, often on trade, used to make a country obey rules",
+     "register": [
+      "formal",
+      "official"
+     ],
+     "connotation": "Negative: punishment.",
+     "tone": "News, politics, international law.",
+     "nuance": "Usually plural: impose/lift sanctions; sanctions against a country.",
+     "naturalCollocations": [
+      {
+       "phrase": "sanctions against",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Sanctions against those perpetrating the genocidal war are essential.",
+       "note": "penalties against a war",
+       "source": "corpus"
+      },
+      {
+       "text": "Such a sanction is an inconceivable aberration in the application of international law.",
+       "note": "a penalty under international law",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "reward",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are given in response to what someone does.",
+       "distinction": "A sanction punishes; a reward is given for good behaviour.",
+       "exampleContrast": {
+        "target": "The UN imposed sanctions.",
+        "other": "She received a reward for her honesty."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Invading a neighbour is punished, not rewarded."
+       },
+       "blankFillTest": {
+        "sentence": "The UN imposed a trade ____ on the country after it invaded its neighbour.",
+        "correctSpelling": "sanction"
+       },
+       "additionalDistractors": [
+        "prize",
+        "gift"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::42c5c90a77e266bcd74592ddb2f469fc57c8cc700e254b17bbd9008a6ce28129::oewn-sanction__1.07.00..",
+     "pos": "noun",
+     "sourceDefinition": "official permission or approval",
+     "coreGlossShort": "official approval or permission",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Positive: approval: the feeling this sense usually carries.",
+     "tone": "Formal and historical writing.",
+     "nuance": "The opposite of the 'penalty' meaning: the sanction of the church = its approval. moral/legal sanction.",
+     "naturalCollocations": [
+      {
+       "phrase": "legal sanction",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "it had the sanction of the church",
+       "note": "approval of the church",
+       "source": "corpus"
+      },
+      {
+       "text": "he tried to give his falsehood the gloss of moral sanction",
+       "note": "Shows this sense in use: moral approval.",
+       "source": "corpus"
+      },
+      {
+       "text": "They will only receive legal sanction in the event that they are accepted by the first international congress of Esperantists to which this work, along with its preamble, is presented.",
+       "note": "Shows this sense in use: legal approval.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "ban",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are decisions by an authority.",
+       "distinction": "A sanction (in this sense) is approval; a ban forbids.",
+       "exampleContrast": {
+        "target": "It had the sanction of the church.",
+        "other": "The council issued a ban on fireworks."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A project needs approval to begin, so only 'sanction' fits."
+       },
+       "blankFillTest": {
+        "sentence": "The project could not begin without the official ____ of the city council.",
+        "correctSpelling": "sanction"
+       },
+       "additionalDistractors": [
+        "refusal",
+        "veto"
+       ]
+      },
+      {
+       "otherSpelling": "permission",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean being allowed.",
+       "distinction": "Sanction is formal (official or moral approval); permission is the everyday word.",
+       "exampleContrast": {
+        "target": "The plan received official sanction.",
+        "other": "Can I have permission to leave?"
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "A history textbook calls for the formal word."
+       },
+       "registerChoice": {
+        "scenarioDescription": "A history textbook says a king needed the church's formal approval before he could be crowned.",
+        "correctSpelling": "sanction",
+        "whyCorrect": "In formal and historical writing 'sanction' means official approval; 'permission' is everyday."
+       },
+       "additionalDistractors": [
+        "penalty"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a penalty against a country or group (sanctions) and, in formal use, official approval -- two nearly opposite meanings. The verb senses follow the noun's approval meaning in WordNet; the modern 'punish' verb use is not in the source.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b01"
+  },
+  {
+   "headwordId": "f1c2c38b975e43f19e1a2165abd878c36cee4ad3efd523a44e1498a25589d342",
+   "spelling": "emission",
+   "totalSensesInSource": 8,
+   "coreSenses": [
+    {
+     "senseId": "wn::f1c2c38b975e43f19e1a2165abd878c36cee4ad3efd523a44e1498a25589d342::oewn-emission__1.04.00..",
+     "pos": "noun",
+     "sourceDefinition": "the act of emitting; causing to flow forth",
+     "coreGlossShort": "the sending out of gas, light, heat or radiation",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral; often negative (pollution).",
+     "tone": "Scientific and environmental writing.",
+     "nuance": "emission of light/gas; emission standards; carbon emissions (plural for the gases).",
+     "naturalCollocations": [
+      {
+       "phrase": "is the emission of",
+       "source": "corpus"
+      },
+      {
+       "phrase": "emission standards",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "a continuous rearrangement of electrons in the solar atoms results in the emission of light",
+       "note": "Shows this sense in use: light.",
+       "source": "corpus"
+      },
+      {
+       "text": "A solar storm is the emission of electrically charged particles on the sun.",
+       "note": "Shows this sense in use: charged particles.",
+       "source": "corpus"
+      },
+      {
+       "text": "That 1970 legislation gave the U.S. government the authority to sanction air polluters and set emission standards. But from the beginning, political and corporate resistance has made it difficult to implement.",
+       "note": "Shows this sense in use: rules for pollution.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "absorption",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe gas or light moving.",
+       "distinction": "Emission sends something out; absorption takes it in.",
+       "exampleContrast": {
+        "target": "the emission of carbon dioxide",
+        "other": "the absorption of water by soil"
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Burning coal sends gas into the air, which is emission."
+       },
+       "blankFillTest": {
+        "sentence": "Burning coal leads to the ____ of large amounts of carbon dioxide into the air.",
+        "correctSpelling": "emission"
+       },
+       "additionalDistractors": [
+        "storage",
+        "collection"
+       ]
+      },
+      {
+       "otherSpelling": "release",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean letting something out.",
+       "distinction": "Emission is the technical environmental word; release is general.",
+       "exampleContrast": {
+        "target": "Car emissions must be reduced.",
+        "other": "The release of the prisoners was delayed."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "A scientific report uses the technical term."
+       },
+       "registerChoice": {
+        "scenarioDescription": "A scientific report on climate policy measures the gases produced by cars.",
+        "correctSpelling": "emission",
+        "whyCorrect": "'Emission(s)' is the standard technical term; 'release' is general."
+       },
+       "additionalDistractors": [
+        "leak"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the act of sending out gas, light or heat (and what is sent out). The bodily and water-flow senses are technical and left out.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b01"
+  },
+  {
+   "headwordId": "2cce4a684da298d953ede42c2ef22466c79e4da41233c3698511e994db021d4e",
+   "spelling": "echo",
+   "totalSensesInSource": 25,
+   "coreSenses": [
+    {
+     "senseId": "wn::2cce4a684da298d953ede42c2ef22466c79e4da41233c3698511e994db021d4e::oewn-echo__1.07.00..",
+     "pos": "noun",
+     "sourceDefinition": "the repetition of a sound resulting from reflection of the sound waves",
+     "coreGlossShort": "a sound that you hear again because it bounces back off a surface",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in descriptive contexts.",
+     "nuance": "hear an echo; the echo of our voices.",
+     "naturalCollocations": [
+      {
+       "phrase": "hear an echo",
+       "source": "corpus"
+      },
+      {
+       "phrase": "heard an echo",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "We heard the echo of our voices from the other side of the valley.",
+       "note": "voices across a valley",
+       "source": "corpus"
+      },
+      {
+       "text": "Did you hear an echo?",
+       "note": "asking about a sound",
+       "source": "corpus"
+      },
+      {
+       "text": "Chloe, who, till then, had never heard an echo, looked first at the sea and listened to the boatmen as they sang, and then turned round to the woods in expectation of seeing the other men who, as she imagined, were responding to the chorus.",
+       "note": "Shows this sense in use: a sound coming back.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "silence",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe what you hear (or don't).",
+       "distinction": "An echo is a sound coming back; silence is the absence of sound.",
+       "exampleContrast": {
+        "target": "We heard an echo.",
+        "other": "There was complete silence."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Voices that come back loudly are an echo, not silence."
+       },
+       "blankFillTest": {
+        "sentence": "When we shouted into the empty cave, our voices came back to us as a loud ____.",
+        "correctSpelling": "echo"
+       },
+       "additionalDistractors": [
+        "whisper",
+        "shadow"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::2cce4a684da298d953ede42c2ef22466c79e4da41233c3698511e994db021d4e::oewn-echo__1.07.02..",
+     "pos": "noun",
+     "sourceDefinition": "a close parallel of a feeling, idea, style, etc.",
+     "coreGlossShort": "something that is similar to and reminds you of something from the past",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Formal and literary writing.",
+     "nuance": "an echo of (an earlier idea, style, event).",
+     "naturalCollocations": [
+      {
+       "phrase": "is the echo of",
+       "source": "corpus"
+      },
+      {
+       "phrase": "echo of",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "his contention contains more than an echo of Rousseau",
+       "note": "an idea like Rousseau's",
+       "source": "corpus"
+      },
+      {
+       "text": "Napoleon III was an echo of the mighty Emperor but an infinitely better man",
+       "note": "like an earlier emperor",
+       "source": "corpus"
+      },
+      {
+       "text": "The echo of the American Civil War still resonates in the United States, and especially in a small Pennsylvania town where one of the war’s most significant battles took place. Each year people descend on Gettysburg to remember and reenact that turbulent in time in American history.",
+       "note": "the war's lasting effect",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "absence",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are followed by 'of' + something earlier.",
+       "distinction": "An echo of something means a part of it is still present; an absence of it means none of it is there.",
+       "exampleContrast": {
+        "target": "His work has an echo of Mozart.",
+        "other": "There was an absence of evidence."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Words that clearly recall her father's are an echo of them."
+       },
+       "blankFillTest": {
+        "sentence": "Her speech contained a clear ____ of her father's famous words from 1968.",
+        "correctSpelling": "echo"
+       },
+       "additionalDistractors": [
+        "denial",
+        "lack"
+       ]
+      }
+     ],
+     "collocationDiscriminations": [
+      {
+       "correctPhrase": "echo of",
+       "wrongPhrase": "echo to",
+       "whyWrong": "Something is 'an echo of' an earlier thing."
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a sound that comes back (hear an echo) and a feature that reminds you of something earlier (an echo of Rousseau). The radar and verb senses are left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b01"
+  },
+  {
+   "headwordId": "b015d4aa048182d23eba1bc989a6364519b84f27103249edab4b0c59740d1032",
+   "spelling": "drift",
+   "totalSensesInSource": 61,
+   "coreSenses": [
+    {
+     "senseId": "wn::b015d4aa048182d23eba1bc989a6364519b84f27103249edab4b0c59740d1032::oewn-drift__1.09.00..",
+     "pos": "noun",
+     "sourceDefinition": "the pervading meaning or tenor",
+     "coreGlossShort": "the general meaning of what someone is saying",
+     "register": [
+      "informal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in conversational contexts.",
+     "nuance": "I get your drift = I understand what you mean; the general drift of a conversation.",
+     "naturalCollocations": [
+      {
+       "phrase": "get your drift",
+       "source": "corpus"
+      },
+      {
+       "phrase": "drift of the conversation",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I get your drift.",
+       "note": "Shows this sense in use: I understand you.",
+       "source": "corpus"
+      },
+      {
+       "text": "caught the general drift of the conversation",
+       "note": "Shows this sense in use: the general meaning.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "volume",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both can describe a conversation.",
+       "distinction": "The drift is the general meaning; the volume is how loud it is.",
+       "exampleContrast": {
+        "target": "I caught the drift of the talk.",
+        "other": "Turn down the volume."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Understanding the meaning without every word is catching the drift, not the volume."
+       },
+       "blankFillTest": {
+        "sentence": "I didn't understand every word, but I caught the general ____ of what she was saying.",
+        "correctSpelling": "drift"
+       },
+       "additionalDistractors": [
+        "noise",
+        "speed"
+       ]
+      }
+     ],
+     "collocationDiscriminations": [
+      {
+       "correctPhrase": "get your drift",
+       "wrongPhrase": "take your drift",
+       "whyWrong": "The idiom is 'get (or catch) someone's drift'."
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::b015d4aa048182d23eba1bc989a6364519b84f27103249edab4b0c59740d1032::oewn-drift__2.38.02..",
+     "pos": "verb",
+     "sourceDefinition": "be in motion due to some air or water current",
+     "coreGlossShort": "to move slowly, carried by water or air",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral; can suggest lack of control.",
+     "tone": "Used mainly in descriptive contexts.",
+     "nuance": "drift away, drift through, drift off to sleep (fall asleep slowly).",
+     "naturalCollocations": [
+      {
+       "phrase": "drift away",
+       "source": "corpus"
+      },
+      {
+       "phrase": "drift through",
+       "source": "corpus"
+      },
+      {
+       "phrase": "drift off to sleep",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Slaves were thrown off the ship to drift.",
+       "note": "Shows this sense in use: carried by the sea.",
+       "source": "corpus"
+      },
+      {
+       "text": "floaters seem to drift through the field of vision",
+       "note": "moving across the eye",
+       "source": "corpus"
+      },
+      {
+       "text": "Brussels, wait for me. I'm coming. Soon, I'll drift away.",
+       "note": "Shows this sense in use: moving slowly away.",
+       "source": "corpus"
+      },
+      {
+       "text": "Stefan started to drift off to sleep.",
+       "note": "falling asleep slowly",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "sink",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe what happens to things in water.",
+       "distinction": "Something that drifts moves slowly on the surface with the current; something that sinks goes down.",
+       "exampleContrast": {
+        "target": "The boat drifted out to sea.",
+        "other": "The stone sank to the bottom."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Moving out to sea with the current is drifting, not going down."
+       },
+       "blankFillTest": {
+        "sentence": "Without oars, the little boat began to ____ slowly out to sea with the current.",
+        "correctSpelling": "drift"
+       },
+       "additionalDistractors": [
+        "anchor",
+        "dive"
+       ]
+      }
+     ],
+     "collocationDiscriminations": [
+      {
+       "correctPhrase": "drift off to sleep",
+       "wrongPhrase": "drift out to sleep",
+       "whyWrong": "The phrase is 'drift off to sleep'."
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the general meaning of what someone says (get someone's drift) and moving slowly with air or water (drift away, drift off to sleep). The mining, linguistic and other technical senses are left out.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b01"
+  },
+  {
+   "headwordId": "9aea8d49de26029761c7aa08d24837bac49339aee641ddb2447405db43e9c42b",
+   "spelling": "convict",
+   "totalSensesInSource": 9,
+   "coreSenses": [
+    {
+     "senseId": "wn::9aea8d49de26029761c7aa08d24837bac49339aee641ddb2447405db43e9c42b::oewn-convict__2.32.00..",
+     "pos": "verb",
+     "sourceDefinition": "find or declare guilty",
+     "coreGlossShort": "to decide officially in court that someone is guilty of a crime",
+     "register": [
+      "official"
+     ],
+     "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+     "tone": "Used mainly in legal and news contexts.",
+     "nuance": "be convicted of + crime (convicted of murder). The opposite is acquit.",
+     "naturalCollocations": [
+      {
+       "phrase": "convicted of",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "That testimony might help convict him, but it would not be admissible in court.",
+       "note": "evidence that may prove guilt",
+       "source": "corpus"
+      },
+      {
+       "text": "Convicted of murder, Yanni was given a life sentence.",
+       "note": "found guilty of murder",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "acquit",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are verdicts a court gives.",
+       "distinction": "To convict is to find guilty; to acquit is to find not guilty.",
+       "exampleContrast": {
+        "target": "The jury convicted him of fraud.",
+        "other": "The jury acquitted her of all charges."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A jury that did not believe his story finds him guilty."
+       },
+       "blankFillTest": {
+        "sentence": "The jury did not believe his story and voted to ____ him of all charges.",
+        "correctSpelling": "convict"
+       },
+       "additionalDistractors": [
+        "release",
+        "forgive"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::9aea8d49de26029761c7aa08d24837bac49339aee641ddb2447405db43e9c42b::oewn-convict__1.18.00..",
+     "pos": "noun",
+     "sourceDefinition": "a person serving a sentence in a jail or prison",
+     "coreGlossShort": "a person who is in prison for a crime",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+     "tone": "News and fiction, especially older texts.",
+     "nuance": "an escaped convict; convict ships (historical).",
+     "naturalCollocations": [
+      {
+       "phrase": "escaped convict",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The police determined that Tom was an escaped convict.",
+       "note": "a prisoner who ran away",
+       "source": "corpus"
+      },
+      {
+       "text": "The convict managed to escape but couldn't stand the cold and turned himself in.",
+       "note": "a prisoner who escaped",
+       "source": "corpus"
+      },
+      {
+       "text": "The convict was pardoned after serving his sentence.",
+       "note": "Shows this sense in use: a pardoned prisoner.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "guard",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are people in a prison.",
+       "distinction": "A convict is a prisoner; a guard watches the prisoners.",
+       "exampleContrast": {
+        "target": "The convict escaped.",
+        "other": "The guard locked the gate."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Only a prisoner is 'released' after years behind bars."
+       },
+       "blankFillTest": {
+        "sentence": "After twenty years behind bars, the ____ was finally released and walked out of the prison gates.",
+        "correctSpelling": "convict"
+       },
+       "additionalDistractors": [
+        "judge",
+        "lawyer"
+       ]
+      },
+      {
+       "otherSpelling": "inmate",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean a person in prison.",
+       "distinction": "Convict is the traditional word in older and literary texts; inmate is the modern official word.",
+       "exampleContrast": {
+        "target": "The convict hid on the moor.",
+        "other": "The prison holds 500 inmates."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "A nineteenth-century novel uses the traditional word."
+       },
+       "registerChoice": {
+        "scenarioDescription": "A nineteenth-century novel describes a man who has escaped from a prison ship.",
+        "correctSpelling": "convict",
+        "whyCorrect": "'Convict' is the traditional, literary word; 'inmate' is modern and official."
+       },
+       "additionalDistractors": [
+        "warden"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the verb (find someone guilty in court) and the noun (a person in prison). Both are common in news and fiction.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b01"
+  },
+  {
+   "headwordId": "574b489f15c7784a93c81f0442001b5bed301d734cd779c929c020ba7c421610",
+   "spelling": "upcoming",
+   "totalSensesInSource": 6,
+   "coreSenses": [
+    {
+     "senseId": "wn::574b489f15c7784a93c81f0442001b5bed301d734cd779c929c020ba7c421610::oewn-upcoming__5.00.00.future.00",
+     "pos": "adjective",
+     "sourceDefinition": "of the relatively near future",
+     "coreGlossShort": "happening soon; going to take place in the near future",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in everyday and news contexts.",
+     "nuance": "Only before a noun: the upcoming exam/elections. Forthcoming is more formal.",
+     "naturalCollocations": [
+      {
+       "phrase": "upcoming exam",
+       "source": "corpus"
+      },
+      {
+       "phrase": "upcoming elections",
+       "source": "editorial"
+      },
+      {
+       "phrase": "upcoming school year",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I'm sure Tom will pass the upcoming exam.",
+       "note": "Shows this sense in use: a test soon.",
+       "source": "corpus"
+      },
+      {
+       "text": "William is running for re-election in the upcoming municipal elections.",
+       "note": "Shows this sense in use: elections soon.",
+       "source": "corpus"
+      },
+      {
+       "text": "We were blissfully unaware of the upcoming changes.",
+       "note": "Shows this sense in use: changes soon.",
+       "source": "corpus"
+      },
+      {
+       "text": "School clubs need to clearly outline the community service projects they plan to do for the upcoming school year.",
+       "note": "the next school year",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "previous",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both place an event in time.",
+       "distinction": "Upcoming means soon, in the future; previous means earlier, in the past.",
+       "exampleContrast": {
+        "target": "the upcoming exam",
+        "other": "the previous exam"
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Counting the days until something means it is in the future."
+       },
+       "blankFillTest": {
+        "sentence": "The children are counting the days until the ____ summer holiday.",
+        "correctSpelling": "upcoming"
+       },
+       "additionalDistractors": [
+        "former",
+        "recent"
+       ]
+      },
+      {
+       "otherSpelling": "forthcoming",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean happening soon.",
+       "distinction": "Upcoming is everyday; forthcoming is formal (official announcements, books about to be published).",
+       "exampleContrast": {
+        "target": "Good luck in your upcoming exam!",
+        "other": "Details will be given in a forthcoming report."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "A text message to a friend uses the everyday word."
+       },
+       "registerChoice": {
+        "scenarioDescription": "A text message to a friend wishing them luck in an exam tomorrow.",
+        "correctSpelling": "upcoming",
+        "whyCorrect": "'Upcoming' is everyday; 'forthcoming' is formal."
+       },
+       "additionalDistractors": [
+        "previous"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense: happening soon.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b01"
+  },
+  {
+   "headwordId": "2c4466c95a5ab211e1b47a390e8c4fbbdf8078433a21cb29f29f3ee8d5494946",
+   "spelling": "galaxy",
+   "totalSensesInSource": 9,
+   "coreSenses": [
+    {
+     "senseId": "wn::2c4466c95a5ab211e1b47a390e8c4fbbdf8078433a21cb29f29f3ee8d5494946::oewn-galaxy__1.14.00..",
+     "pos": "noun",
+     "sourceDefinition": "(astronomy) a collection of star systems; any of the billions of systems each having many stars and nebulae and dust",
+     "coreGlossShort": "a very large group of stars, like the Milky Way",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in science contexts.",
+     "nuance": "our galaxy (the Milky Way), a spiral/dwarf galaxy.",
+     "naturalCollocations": [
+      {
+       "phrase": "dwarf galaxy",
+       "source": "corpus"
+      },
+      {
+       "phrase": "spiral galaxy",
+       "source": "corpus"
+      },
+      {
+       "phrase": "our galaxy",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "There are innumerable stars in the galaxy.",
+       "note": "Shows this sense in use: countless stars.",
+       "source": "corpus"
+      },
+      {
+       "text": "Every thirty years a star explodes in our Galaxy and becomes a supernova.",
+       "note": "Shows this sense in use: our own galaxy.",
+       "source": "corpus"
+      },
+      {
+       "text": "A team of astronomers accidentally discovered a previously unseen dwarf galaxy hiding behind a globular star cluster.",
+       "note": "Shows this sense in use: a small galaxy.",
+       "source": "corpus"
+      },
+      {
+       "text": "The mission of the Compton Gamma-Ray Observatory was to study gamma-ray emissions in not only our galaxy, but other galaxies beyond ours.",
+       "note": "Shows this sense in use: beyond our galaxy.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "planet",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are objects in space.",
+       "distinction": "A galaxy contains billions of stars; a planet is a single body that goes around a star.",
+       "exampleContrast": {
+        "target": "The Milky Way is a galaxy.",
+        "other": "Mars is a planet."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Only a galaxy contains hundreds of billions of stars."
+       },
+       "blankFillTest": {
+        "sentence": "The Milky Way is a spiral ____ that contains hundreds of billions of stars.",
+        "correctSpelling": "galaxy"
+       },
+       "additionalDistractors": [
+        "comet",
+        "moon"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the astronomy sense. The figurative 'a galaxy of stars (famous people)' has no corpus example and the plant sense is technical.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b01"
+  },
+  {
+   "headwordId": "0d3ef6f13853b96e42214e35fcbcb7b3c51e589052cdd137a03310f535e7f55a",
+   "spelling": "slab",
+   "totalSensesInSource": 21,
+   "coreSenses": [
+    {
+     "senseId": "wn::0d3ef6f13853b96e42214e35fcbcb7b3c51e589052cdd137a03310f535e7f55a::oewn-slab__1.06.00..",
+     "pos": "noun",
+     "sourceDefinition": "block consisting of a thick piece of something",
+     "coreGlossShort": "a thick, flat piece of stone, concrete, wood or food",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Descriptive, building.",
+     "nuance": "a concrete/stone slab; a slab of concrete/meat.",
+     "naturalCollocations": [
+      {
+       "phrase": "concrete slab",
+       "source": "corpus"
+      },
+      {
+       "phrase": "slab of concrete",
+       "source": "corpus"
+      },
+      {
+       "phrase": "stone slab",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "the monument consists of two vertical pillars supporting a horizontal slab",
+       "note": "a stone piece on a monument",
+       "source": "corpus"
+      },
+      {
+       "text": "A heavy stone slab was lowered over the grave.",
+       "note": "a stone over a grave",
+       "source": "corpus"
+      },
+      {
+       "text": "To one side of the house was a rectangular concrete slab with a roof over it.",
+       "note": "Shows this sense in use: a concrete floor.",
+       "source": "corpus"
+      },
+      {
+       "text": "A slab of concrete underlies nearly every permanent structure on Earth.",
+       "note": "the base of buildings",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "pebble",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both can be pieces of stone.",
+       "distinction": "A slab is large, thick and flat; a pebble is a small round stone.",
+       "exampleContrast": {
+        "target": "A stone slab covered the grave.",
+        "other": "She threw a pebble into the lake."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Something heavy lowered over a grave is a slab, not a small stone."
+       },
+       "blankFillTest": {
+        "sentence": "A heavy stone ____ was lowered over the grave.",
+        "correctSpelling": "slab"
+       },
+       "additionalDistractors": [
+        "crumb",
+        "grain"
+       ]
+      }
+     ],
+     "collocationDiscriminations": [
+      {
+       "correctPhrase": "slab of concrete",
+       "wrongPhrase": "slab from concrete",
+       "whyWrong": "The pattern is 'a slab of + material'."
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense: a thick flat piece of stone, concrete or similar.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b01"
+  },
+  {
+   "headwordId": "f3359813081b64070554a6a359c8d326e8e1615b4ccf5cbc778a3abeeb90ae74",
+   "spelling": "pant",
+   "totalSensesInSource": 19,
+   "coreSenses": [
+    {
+     "senseId": "wn::f3359813081b64070554a6a359c8d326e8e1615b4ccf5cbc778a3abeeb90ae74::oewn-pant__2.29.00..",
+     "pos": "verb",
+     "sourceDefinition": "breathe noisily, as when one is exhausted",
+     "coreGlossShort": "to breathe quickly and loudly with your mouth open, e.g. after running or in heat",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "pant heavily; dogs pant to cool down.",
+     "naturalCollocations": [
+      {
+       "phrase": "pant heavily",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Dogs often pant heavily after running uphill, even when the weather seems relatively cool.",
+       "note": "Shows this sense in use: dogs after running.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "whisper",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are things you do with your breath or voice.",
+       "distinction": "To pant is to breathe fast and loudly; to whisper is to speak very quietly.",
+       "exampleContrast": {
+        "target": "He was panting after the race.",
+        "other": "She whispered a secret."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "After climbing many stairs you breathe fast and hard."
+       },
+       "blankFillTest": {
+        "sentence": "After running up five floors, I had to stop and ____ for a minute.",
+        "correctSpelling": "pant"
+       },
+       "additionalDistractors": [
+        "sing",
+        "yawn"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: breathe quickly and loudly (verb). 'pant legs' (AmE, trousers) is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b01"
+  }
+ ]
+}

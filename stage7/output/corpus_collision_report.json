@@ -1,0 +1,13 @@
+{
+  "stage6_sentence_rows": 143655,
+  "stage6b_sentence_rows": 354970,
+  "raw_row_sum_reported_as_498625": 498625,
+  "sentence_id_pk_collisions_across_shards": 0,
+  "pk_collision_note": "sentence_id는 서로 다른 해시 입력 접두사(tatoeba/kaikki_wn/state_dept_dialogues vs tatoeba_v2/gb)로 생성되어 두 shard 간 PK 충돌은 설계상 발생하지 않는다. 실측 0건으로 확인.",
+  "stage6_internal_duplicate_content_hash_rows": 8,
+  "stage6b_internal_duplicate_content_hash_rows": 2249,
+  "cross_shard_duplicate_content_hash_pairs": 58,
+  "true_unique_sentence_count_by_content_hash": 496322,
+  "difference_from_reported_498625": 2303,
+  "conclusion": "보고된 498,625건은 두 DB의 행 수 단순 합산이며, content_hash 기준 실제 고유 문장 수는 496,322건이다 (내부중복 stage6 8건 + stage6b 2249건 + 교차중복 58건 만큼 적음). sentence_id 자체(PK) 충돌은 0건."
+}

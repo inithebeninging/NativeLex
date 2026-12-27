@@ -1,0 +1,378 @@
+{
+  "summary": {
+    "words": 20,
+    "admittedWords": 20,
+    "senses": 21,
+    "passedSenses": 21,
+    "failedForDeepTypes": 0,
+    "issues": {
+      "spoiler": 0,
+      "mismatch": 0,
+      "broken": 0
+    },
+    "deepTypeCoverage": {
+      "synonym_meaning_discrimination": 21,
+      "register_choice_discrimination": 1,
+      "impression_choice_discrimination": 1,
+      "collocation_discrimination": 0,
+      "preposition_blank": 0,
+      "error_fix_choice": 0,
+      "collocation_recall": 21
+    }
+  },
+  "failing": [],
+  "results": [
+    {
+      "headwordId": "897b6de88cf8cdd92d8ebb828f4d7380eb5595734c09116bc54f0481eaead44a",
+      "spelling": "vanish",
+      "senses": [
+        {
+          "senseId": "wn::897b6de88cf8cdd92d8ebb828f4d7380eb5595734c09116bc54f0481eaead44a::oewn-vanish__2.39.00..",
+          "deepTypes": [
+            "synonym_meaning_discrimination",
+            "impression_choice_discrimination",
+            "collocation_recall"
+          ],
+          "questionsChecked": 3,
+          "issues": [],
+          "passed": true
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "headwordId": "8ed16af122b8ec9fdbc4bd88aded37dd1926b0b45fbbaf1b9db9874a3502f988",
+      "spelling": "powder",
+      "senses": [
+        {
+          "senseId": "wn::8ed16af122b8ec9fdbc4bd88aded37dd1926b0b45fbbaf1b9db9874a3502f988::oewn-powder__1.27.00..",
+          "deepTypes": [
+            "synonym_meaning_discrimination",
+            "collocation_recall"
+          ],
+          "questionsChecked": 2,
+          "issues": [],
+          "passed": true
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "headwordId": "8052caeaa27b4395f4945aec1938b975091a7b91ea79eae255b59d52a4044f35",
+      "spelling": "wheat",
+      "senses": [
+        {
+          "senseId": "wn::8052caeaa27b4395f4945aec1938b975091a7b91ea79eae255b59d52a4044f35::oewn-wheat__1.13.00..",
+          "deepTypes": [
+            "synonym_meaning_discrimination",
+            "collocation_recall"
+          ],
+          "questionsChecked": 2,
+          "issues": [],
+          "passed": true
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "headwordId": "3782084be7b592c9fccf86fec279e6fb719bb34ebcaaab893dfb6046a45dc74c",
+      "spelling": "lawsuit",
+      "senses": [
+        {
+          "senseId": "wn::3782084be7b592c9fccf86fec279e6fb719bb34ebcaaab893dfb6046a45dc74c::oewn-lawsuit__1.04.00..",
+          "deepTypes": [
+            "synonym_meaning_discrimination",
+            "collocation_recall"
+          ],
+          "questionsChecked": 2,
+          "issues": [],
+          "passed": true
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "headwordId": "2902e9a297d2ee158c415bd33e956e7e99a48b0f7d84019c7b065c1ab9eb87c3",
+      "spelling": "fleet",
+      "senses": [
+        {
+          "senseId": "wn::2902e9a297d2ee158c415bd33e956e7e99a48b0f7d84019c7b065c1ab9eb87c3::oewn-fleet__1.14.00..",
+          "deepTypes": [
+            "synonym_meaning_discrimination",
+            "collocation_recall"
+          ],
+          "questionsChecked": 2,
+          "issues": [],
+          "passed": true
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "headwordId": "d6a941bb49c5a35511d64bb2273f78091350f3abacd35bd6bfb5cb48cdc516a4",
+      "spelling": "accumulate",
+      "senses": [
+        {
+          "senseId": "wn::d6a941bb49c5a35511d64bb2273f78091350f3abacd35bd6bfb5cb48cdc516a4::oewn-accumulate__2.30.00..",
+          "deepTypes": [
+            "synonym_meaning_discrimination",
+            "register_choice_discrimination",
+            "collocation_recall"
+          ],
+          "questionsChecked": 3,
+          "issues": [],
+          "passed": true
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "headwordId": "60f9d7f218303e06838fdfe6ba171c5801e36919487986193c6af2561e0053a3",
+      "spelling": "conceive",
+      "senses": [
+        {
+          "senseId": "wn::60f9d7f218303e06838fdfe6ba171c5801e36919487986193c6af2561e0053a3::oewn-conceive__2.36.00..",
+          "deepTypes": [
+            "synonym_meaning_discrimination",
+            "collocation_recall"
+          ],
+          "questionsChecked": 2,
+          "issues": [],
+          "passed": true
+        },
+        {
+          "senseId": "wn::60f9d7f218303e06838fdfe6ba171c5801e36919487986193c6af2561e0053a3::oewn-conceive__2.29.00..",
+          "deepTypes": [
+            "synonym_meaning_discrimination",
+            "collocation_recall"
+          ],
+          "questionsChecked": 3,
+          "issues": [],
+          "passed": true
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "headwordId": "ad3dd8ce24a6ecd192843643230473e045282b1facf81c477834328f691007af",
+      "spelling": "bold",
+      "senses": [
+        {
+          "senseId": "wn::ad3dd8ce24a6ecd192843643230473e045282b1facf81c477834328f691007af::oewn-bold__3.00.00..",
+          "deepTypes": [
+            "synonym_meaning_discrimination",
+            "collocation_recall"
+          ],
+          "questionsChecked": 2,
+          "issues": [],
+          "passed": true
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "headwordId": "5e5498ace1e18e8097e19f89d079c94d3b138403d4c6e2355f8a848f2f68659c",
+      "spelling": "alien",
+      "senses": [
+        {
+          "senseId": "wn::5e5498ace1e18e8097e19f89d079c94d3b138403d4c6e2355f8a848f2f68659c::oewn-alien__1.18.02..",
+          "deepTypes": [
+            "synonym_meaning_discrimination",
+            "collocation_recall"
+          ],
+          "questionsChecked": 2,
+          "issues": [],
+          "passed": true
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "headwordId": "47916a1c2c4a446cf50cb51ac563647b3e3a62c6d0e4da0ae3404a7a7f1f8c14",
+      "spelling": "weave",
+      "senses": [
+        {
+          "senseId": "wn::47916a1c2c4a446cf50cb51ac563647b3e3a62c6d0e4da0ae3404a7a7f1f8c14::oewn-weave__2.36.00..",
+          "deepTypes": [
+            "synonym_meaning_discrimination",
+            "collocation_recall"
+          ],
+          "questionsChecked": 2,
+          "issues": [],
+          "passed": true
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "headwordId": "9eaa4ca383d0dc01a38e3a07deb6fa6a12f4fcbf2259aea40005a753f27a8747",
+      "spelling": "tactic",
+      "senses": [
+        {
+          "senseId": "wn::9eaa4ca383d0dc01a38e3a07deb6fa6a12f4fcbf2259aea40005a753f27a8747::oewn-tactic__1.09.00..",
+          "deepTypes": [
+            "synonym_meaning_discrimination",
+            "collocation_recall"
+          ],
+          "questionsChecked": 2,
+          "issues": [],
+          "passed": true
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "headwordId": "92091fad7416dbdb66f171d37b0d3f00e852a07e2fb1fe02b5418f51818a72d4",
+      "spelling": "mainstream",
+      "senses": [
+        {
+          "senseId": "wn::92091fad7416dbdb66f171d37b0d3f00e852a07e2fb1fe02b5418f51818a72d4::oewn-mainstream__1.09.00..",
+          "deepTypes": [
+            "synonym_meaning_discrimination",
+            "collocation_recall"
+          ],
+          "questionsChecked": 2,
+          "issues": [],
+          "passed": true
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "headwordId": "d7d49541947db42d15b360ef3e225f81f7a21498884c79e024d53c004c818e18",
+      "spelling": "embed",
+      "senses": [
+        {
+          "senseId": "wn::d7d49541947db42d15b360ef3e225f81f7a21498884c79e024d53c004c818e18::oewn-embed__2.35.00..",
+          "deepTypes": [
+            "synonym_meaning_discrimination",
+            "collocation_recall"
+          ],
+          "questionsChecked": 2,
+          "issues": [],
+          "passed": true
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "headwordId": "832874e483126392137f49d21bc651272ccb41edb6599ec77ac1a5a6b7a94389",
+      "spelling": "portray",
+      "senses": [
+        {
+          "senseId": "wn::832874e483126392137f49d21bc651272ccb41edb6599ec77ac1a5a6b7a94389::oewn-portray__2.32.00..",
+          "deepTypes": [
+            "synonym_meaning_discrimination",
+            "collocation_recall"
+          ],
+          "questionsChecked": 2,
+          "issues": [],
+          "passed": true
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "headwordId": "929bf49a2e494b2e9c16110990d6b7b772b7e7798121eb7c7a1b81b148992726",
+      "spelling": "incidence",
+      "senses": [
+        {
+          "senseId": "wn::929bf49a2e494b2e9c16110990d6b7b772b7e7798121eb7c7a1b81b148992726::oewn-incidence__1.24.00..",
+          "deepTypes": [
+            "synonym_meaning_discrimination",
+            "collocation_recall"
+          ],
+          "questionsChecked": 2,
+          "issues": [],
+          "passed": true
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "headwordId": "4767c9df77dff67577c688b9e77f5a3eedca5b3aeda4495e00a0f93523d35563",
+      "spelling": "carbohydrate",
+      "senses": [
+        {
+          "senseId": "wn::4767c9df77dff67577c688b9e77f5a3eedca5b3aeda4495e00a0f93523d35563::oewn-carbohydrate__1.27.00..",
+          "deepTypes": [
+            "synonym_meaning_discrimination",
+            "collocation_recall"
+          ],
+          "questionsChecked": 2,
+          "issues": [],
+          "passed": true
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "headwordId": "551984ea2ec674342c8ae480456e6a910f5c8811b7390bfe38fa79c4eb51e941",
+      "spelling": "fungus",
+      "senses": [
+        {
+          "senseId": "wn::551984ea2ec674342c8ae480456e6a910f5c8811b7390bfe38fa79c4eb51e941::oewn-fungus__1.20.00..",
+          "deepTypes": [
+            "synonym_meaning_discrimination",
+            "collocation_recall"
+          ],
+          "questionsChecked": 2,
+          "issues": [],
+          "passed": true
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "headwordId": "d88a36ba3bf0b91bc6db73187c4fb5012c2afe49f018b56d37c6174515f2d122",
+      "spelling": "affiliation",
+      "senses": [
+        {
+          "senseId": "wn::d88a36ba3bf0b91bc6db73187c4fb5012c2afe49f018b56d37c6174515f2d122::oewn-affiliation__1.26.00..",
+          "deepTypes": [
+            "synonym_meaning_discrimination",
+            "collocation_recall"
+          ],
+          "questionsChecked": 2,
+          "issues": [],
+          "passed": true
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "headwordId": "23b4e6b671246fe65474f3cf44b40e9e183d8387458cce28a9492df94a5c8aa9",
+      "spelling": "counterpart",
+      "senses": [
+        {
+          "senseId": "wn::23b4e6b671246fe65474f3cf44b40e9e183d8387458cce28a9492df94a5c8aa9::oewn-counterpart__1.09.00..",
+          "deepTypes": [
+            "synonym_meaning_discrimination",
+            "collocation_recall"
+          ],
+          "questionsChecked": 2,
+          "issues": [],
+          "passed": true
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "headwordId": "5e7a14dcccc683c0dd50a0214cea4a0ef2c898d0a1f082044adb9db01a3396d7",
+      "spelling": "orientation",
+      "senses": [
+        {
+          "senseId": "wn::5e7a14dcccc683c0dd50a0214cea4a0ef2c898d0a1f082044adb9db01a3396d7::oewn-orientation__1.04.01..",
+          "deepTypes": [
+            "synonym_meaning_discrimination",
+            "collocation_recall"
+          ],
+          "questionsChecked": 2,
+          "issues": [],
+          "passed": true
+        }
+      ],
+      "admitted": true
+    }
+  ]
+}

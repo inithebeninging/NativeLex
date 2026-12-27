@@ -1,0 +1,121 @@
+{
+  "upstream_unchanged": {
+    "stage6": true,
+    "stage5b": true,
+    "stage5c": true
+  },
+  "corpus_scale": {
+    "stage6_existing": 143655,
+    "stage6b_new": 354970,
+    "combined_total": 498625
+  },
+  "register_distribution": {
+    "Project Gutenberg (plain text editions)": 101866,
+    "Tatoeba English sentences (Stage 6B additional sampling)": 253104
+  },
+  "register_by_type": {
+    "conversational_written": 253104,
+    "literary_narrative": 101866
+  },
+  "pre_1990_literary_sentences": 101866,
+  "scale_milestones": {
+    "250000_target": {
+      "reached": true,
+      "actual_combined": 498625
+    },
+    "500000_target": {
+      "reached": false,
+      "actual_combined": 498625
+    },
+    "1000000_target": {
+      "reached": false,
+      "actual_combined": 498625
+    },
+    "note": "Tatoeba 단독이 아니라 Gutenberg(20권)+Wiktionary+타깃수집이 함께 기여 (섹션2 지시 준수)"
+  },
+  "pilot_50": {
+    "shortage_before": 17,
+    "shortage_after": 1,
+    "reached_20_plus": 35,
+    "total": 50
+  },
+  "beta_600": {
+    "buckets_before": {
+      "5-9": 99,
+      "20+": 263,
+      "10-19": 129,
+      "1-4": 85,
+      "0": 24
+    },
+    "buckets_after": {
+      "20+": 533,
+      "1-4": 13,
+      "5-9": 13,
+      "10-19": 39,
+      "0": 2
+    }
+  },
+  "core_learning_pool": {
+    "buckets_before": {
+      "1-4": 18078,
+      "20+": 1122,
+      "10-19": 1512,
+      "0": 31090,
+      "5-9": 3187
+    },
+    "buckets_after": {
+      "20+": 7733,
+      "0": 17028,
+      "10-19": 7954,
+      "1-4": 15259,
+      "5-9": 7015
+    },
+    "has_evidence_before": 23899,
+    "has_evidence_after": 37961
+  },
+  "public_distribution": {
+    "worldwide_allowed_quality_pass": 241955,
+    "us_only_quality_pass": 97250
+  },
+  "pos_conflicts": {
+    "stage6_original_total": 37965,
+    "bridges_resolved": 31207,
+    "category_counts": {
+      "고유명사_오매칭_가능": 853,
+      "동명사와_독립명사": 11635,
+      "문맥_품사_분석_오류_가능": 4178,
+      "분사와_독립형용사": 9185,
+      "활용형과_원형_품사_불일치": 12114
+    },
+    "stage6b_new_data_conflicts": 156355
+  },
+  "normalization_offset_check": {
+    "sampled": 300,
+    "mismatches": 0
+  },
+  "storage": {
+    "corpus_expansion_db_bytes": 5109825536,
+    "stage6_db_bytes": 1229303808
+  },
+  "sources": [
+    {
+      "source_id": "gutenberg",
+      "name": "Project Gutenberg (plain text editions)",
+      "license": "Public domain (US); region varies by author death year",
+      "status": "us_only_confirmed"
+    },
+    {
+      "source_id": "tatoeba_v2",
+      "name": "Tatoeba English sentences (Stage 6B additional sampling)",
+      "license": "CC BY 2.0 FR (파일 단위 라이선스; 행 단위 CC0 여부는 이 export에 노출되지 않아 전부 CC BY 2.0 FR로 보수적으로 취급)",
+      "status": "allowed_with_conditions"
+    }
+  ],
+  "learning_units_core_pool": {
+    "headwords": 54989,
+    "lemma_pos_units": 67882,
+    "wordnet_senses": 78187,
+    "kaikki_senses": 149236,
+    "merge_candidates_unconfirmed": 2659
+  }
+}

@@ -1,0 +1,1825 @@
+{
+ "schemaVersion": "stage14-enrichment-v1",
+ "batchLabel": "expansion_b19",
+ "words": [
+  {
+   "headwordId": "b63fd00171a402eb63cc6394378c8b4f026815c24b5f3aca010577cb9c7f4ebf",
+   "spelling": "impulse",
+   "totalSensesInSource": 10,
+   "coreSenses": [
+    {
+     "senseId": "wn::b63fd00171a402eb63cc6394378c8b4f026815c24b5f3aca010577cb9c7f4ebf::oewn-impulse__1.12.01..",
+     "pos": "noun",
+     "sourceDefinition": "a sudden desire",
+     "coreGlossShort": "a sudden strong wish to do something, without thinking about it first",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "resist the impulse to...; a sudden impulse; on impulse; an impulse buy.",
+     "naturalCollocations": [
+      {
+       "phrase": "resisted the impulse",
+       "source": "corpus"
+      },
+      {
+       "phrase": "sudden impulse",
+       "source": "corpus"
+      },
+      {
+       "phrase": "impulse buy",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "After reading Tom's forum post, Mary resisted the impulse to post a crude reply.",
+       "note": "Shows this sense in use: not posting a reply.",
+       "source": "corpus"
+      },
+      {
+       "text": "He went out, yielding to a sudden impulse.",
+       "note": "Shows this sense in use: went out suddenly.",
+       "source": "corpus"
+      },
+      {
+       "text": "It was an impulse buy.",
+       "note": "bought without planning",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom resisted the impulse to shout.",
+       "note": "Shows this sense in use: didn't shout.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "plan",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both can be the reason you do something.",
+       "distinction": "An impulse is a sudden wish without thinking; a plan is something decided carefully in advance.",
+       "exampleContrast": {
+        "target": "I bought it on impulse.",
+        "other": "We followed the plan."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Buying shoes without thinking, because you suddenly wanted them, is acting on impulse."
+       },
+       "blankFillTest": {
+        "sentence": "I didn't need new shoes; I bought them on ____ because they looked nice in the window.",
+        "correctSpelling": "impulse"
+       },
+       "additionalDistractors": [
+        "purpose",
+        "credit"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a sudden strong wish to do something (on impulse, impulse buy). Nerve and physics senses are technical.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b19"
+  },
+  {
+   "headwordId": "cf1de86b80b7557856f3c06dd16651ea0f9bd3778e9178b337b8b6d746e177a6",
+   "spelling": "strive",
+   "totalSensesInSource": 5,
+   "coreSenses": [
+    {
+     "senseId": "wn::cf1de86b80b7557856f3c06dd16651ea0f9bd3778e9178b337b8b6d746e177a6::oewn-strive__2.41.00..",
+     "pos": "verb",
+     "sourceDefinition": "attempt by employing effort",
+     "coreGlossShort": "to try very hard to achieve something",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Positive: suggests something good or admired.",
+     "tone": "Formal and motivational.",
+     "nuance": "strive for (perfection / peace); strive to (do). Past: strove / strived.",
+     "naturalCollocations": [
+      {
+       "phrase": "strive for perfection",
+       "source": "corpus"
+      },
+      {
+       "phrase": "strive for",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "What is the goal for which we strive?",
+       "note": "Shows this sense in use: our goal.",
+       "source": "corpus"
+      },
+      {
+       "text": "The way you connect with people is something I strive for.",
+       "note": "Shows this sense in use: something I aim for.",
+       "source": "corpus"
+      },
+      {
+       "text": "Even though we can't be perfect, we still want to strive for perfection.",
+       "note": "Shows this sense in use: perfection.",
+       "source": "corpus"
+      },
+      {
+       "text": "I strive to serve more to the satisfaction of my superior.",
+       "note": "Shows this sense in use: serve better.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "refuse",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe your attitude to a goal.",
+       "distinction": "To strive for something is to try very hard to get it; to refuse is to say no.",
+       "exampleContrast": {
+        "target": "We strive for excellence.",
+        "other": "He refused to help."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A company aiming always to give the best service tries very hard."
+       },
+       "blankFillTest": {
+        "sentence": "Our company will always ____ to give our customers the best possible service.",
+        "correctSpelling": "strive"
+       },
+       "additionalDistractors": [
+        "forget",
+        "pretend"
+       ]
+      },
+      {
+       "otherSpelling": "try",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean make an effort.",
+       "distinction": "Strive is formal and suggests long, serious effort; try is everyday.",
+       "exampleContrast": {
+        "target": "We strive to protect the environment.",
+        "other": "I'll try to call you."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "A university's formal mission statement uses the formal verb."
+       },
+       "registerChoice": {
+        "scenarioDescription": "A university's official mission statement says it makes a long, serious effort to give every student an excellent education.",
+        "correctSpelling": "strive",
+        "whyCorrect": "'Strive' is formal and suggests serious, continued effort; 'try' is everyday."
+       },
+       "additionalDistractors": [
+        "refuse"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: try very hard to achieve something (strive for / to). The two WordNet senses share this idea.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b19"
+  },
+  {
+   "headwordId": "22b5af68826315c14f818b75bbf9bc2cbfade59af60b025ef901b80205a13df3",
+   "spelling": "conspiracy",
+   "totalSensesInSource": 13,
+   "coreSenses": [
+    {
+     "senseId": "wn::22b5af68826315c14f818b75bbf9bc2cbfade59af60b025ef901b80205a13df3::oewn-conspiracy__1.10.00..",
+     "pos": "noun",
+     "sourceDefinition": "a secret agreement between two or more people to perform an unlawful act",
+     "coreGlossShort": "a secret plan by a group of people to do something illegal or harmful",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+     "tone": "Law, news and politics.",
+     "nuance": "conspiracy to (commit fraud); conspiracy theory / theorist.",
+     "naturalCollocations": [
+      {
+       "phrase": "conspiracy theories",
+       "source": "corpus"
+      },
+      {
+       "phrase": "criminal conspiracy",
+       "source": "corpus"
+      },
+      {
+       "phrase": "conspiracy to commit",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The document purportedly proves the conspiracy, but its authenticity is still under question.",
+       "note": "Shows this sense in use: a document as proof.",
+       "source": "corpus"
+      },
+      {
+       "text": "Yanni wrote a book about conspiracy theories.",
+       "note": "Shows this sense in use: a book on them.",
+       "source": "corpus"
+      },
+      {
+       "text": "Sami pled guilty to conspiracy to commit insurance fraud.",
+       "note": "Shows this sense in use: pleaded guilty.",
+       "source": "corpus"
+      },
+      {
+       "text": "As a conspiracy theorist, Tom is always in a certain amount of danger.",
+       "note": "Shows this sense in use: a theorist.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "coincidence",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both explain why events happened together.",
+       "distinction": "A conspiracy is a secret plan by people; a coincidence is when things happen together by chance.",
+       "exampleContrast": {
+        "target": "It was a conspiracy to hide the truth.",
+        "other": "Meeting him there was a coincidence."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Officials secretly working together to hide the truth is a secret plan."
+       },
+       "blankFillTest": {
+        "sentence": "The journalist uncovered a ____ by several officials to hide the truth about the accident.",
+        "correctSpelling": "conspiracy"
+       },
+       "additionalDistractors": [
+        "holiday",
+        "rumour"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a secret plan by a group to do something illegal or harmful; conspiracy theory.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b19"
+  },
+  {
+   "headwordId": "d1032086de1c6dc7d2089cb66919e3fa845c0e7a74c76e6d53700c84f2455c02",
+   "spelling": "decay",
+   "totalSensesInSource": 25,
+   "coreSenses": [
+    {
+     "senseId": "wn::d1032086de1c6dc7d2089cb66919e3fa845c0e7a74c76e6d53700c84f2455c02::oewn-decay__1.19.00..",
+     "pos": "noun",
+     "sourceDefinition": "the organic phenomenon of rotting",
+     "coreGlossShort": "the natural process of rotting or being destroyed; to rot",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+     "tone": "Science and everyday.",
+     "nuance": "tooth decay; fall into decay; leaves / bodies decay.",
+     "naturalCollocations": [
+      {
+       "phrase": "tooth decay",
+       "source": "corpus"
+      },
+      {
+       "phrase": "fall into decay",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Which foods cause tooth decay?",
+       "note": "Shows this sense in use: foods that cause it.",
+       "source": "corpus"
+      },
+      {
+       "text": "Exposed to water, wood will ultimately fall into decay.",
+       "note": "wood exposed to water",
+       "source": "corpus"
+      },
+      {
+       "text": "What's the difference between fermentation and decay?",
+       "note": "Shows this sense in use: vs fermentation.",
+       "source": "corpus"
+      },
+      {
+       "text": "We have to pick those apples right now, otherwise they'll decay.",
+       "note": "Shows this sense in use: apples will rot.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "growth",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe natural changes in living things.",
+       "distinction": "Decay is rotting and breaking down; growth is getting bigger.",
+       "exampleContrast": {
+        "target": "Sugar causes tooth decay.",
+        "other": "Sun helps plant growth."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Sugary drinks damage teeth by rotting them."
+       },
+       "blankFillTest": {
+        "sentence": "Sweets and sugary drinks are a major cause of tooth ____ in children.",
+        "correctSpelling": "decay"
+       },
+       "additionalDistractors": [
+        "colour",
+        "size"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::d1032086de1c6dc7d2089cb66919e3fa845c0e7a74c76e6d53700c84f2455c02::oewn-decay__1.22.02..",
+     "pos": "noun",
+     "sourceDefinition": "the process of gradually becoming inferior",
+     "coreGlossShort": "the process of gradually becoming weaker or worse",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+     "tone": "Used mainly in formal contexts.",
+     "nuance": "signs of decay; urban / moral decay.",
+     "naturalCollocations": [
+      {
+       "phrase": "signs of decay",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The company is showing signs of decay.",
+       "note": "a company in decline",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "progress",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how a situation changes over time.",
+       "distinction": "Decay is a gradual decline; progress is improvement.",
+       "exampleContrast": {
+        "target": "The old city fell into decay.",
+        "other": "We've made great progress."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Closed factories and empty shops show a city getting worse."
+       },
+       "blankFillTest": {
+        "sentence": "With closed factories and empty shops, the old industrial city showed clear signs of ____.",
+        "correctSpelling": "decay"
+       },
+       "additionalDistractors": [
+        "wealth",
+        "growth"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: rotting (tooth decay, fruit decays), and gradually getting worse (urban decay). The physics senses are technical.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b19"
+  },
+  {
+   "headwordId": "7fd1d602bcce342418505a6d6571c9af8440ed3e7835615ac4acac2116528604",
+   "spelling": "toxic",
+   "totalSensesInSource": 5,
+   "coreSenses": [
+    {
+     "senseId": "wn::7fd1d602bcce342418505a6d6571c9af8440ed3e7835615ac4acac2116528604::oewn-toxic__3.00.00..",
+     "pos": "adjective",
+     "sourceDefinition": "of or relating to or caused by a toxin or poison",
+     "coreGlossShort": "poisonous; (of people or relationships) very harmful and unpleasant",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+     "tone": "Science and everyday.",
+     "nuance": "toxic chemicals / waste / gas; a toxic relationship / workplace / boss.",
+     "naturalCollocations": [
+      {
+       "phrase": "toxic work environment",
+       "source": "corpus"
+      },
+      {
+       "phrase": "toxic relationship",
+       "source": "corpus"
+      },
+      {
+       "phrase": "toxic manager",
+       "source": "corpus"
+      },
+      {
+       "phrase": "toxic friends",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Sami and Layla had a very toxic relationship.",
+       "note": "a harmful relationship",
+       "source": "corpus"
+      },
+      {
+       "text": "Oleg takes a highly toxic hallucinogenic.",
+       "note": "Shows this sense in use: a poisonous drug.",
+       "source": "corpus"
+      },
+      {
+       "text": "You need to escape a toxic work environment.",
+       "note": "Shows this sense in use: a harmful workplace.",
+       "source": "corpus"
+      },
+      {
+       "text": "Ziri had some toxic friends.",
+       "note": "Shows this sense in use: harmful friends.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "harmless",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe the effect of a substance.",
+       "distinction": "Toxic means poisonous and harmful; harmless means safe.",
+       "exampleContrast": {
+        "target": "Some mushrooms are toxic.",
+        "other": "This spider is harmless."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Chemicals that kill fish in a river are poisonous."
+       },
+       "blankFillTest": {
+        "sentence": "The factory dumped ____ chemicals into the river, killing thousands of fish.",
+        "correctSpelling": "toxic"
+       },
+       "additionalDistractors": [
+        "fresh",
+        "organic"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: poisonous; and (informal, common) harmful in relationships or workplaces.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b19"
+  },
+  {
+   "headwordId": "15e105b2bf800a41d47f7310503b6975cc960457c3ebddd8d66954f2d1f5b970",
+   "spelling": "ash",
+   "totalSensesInSource": 20,
+   "coreSenses": [
+    {
+     "senseId": "wn::15e105b2bf800a41d47f7310503b6975cc960457c3ebddd8d66954f2d1f5b970::oewn-ash__1.27.01..",
+     "pos": "noun",
+     "sourceDefinition": "the residue that remains when something is burned",
+     "coreGlossShort": "the soft grey powder left after something has burned",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Everyday and nature.",
+     "nuance": "volcanic ash; cigarette ash; ashes (of a dead person).",
+     "naturalCollocations": [
+      {
+       "phrase": "smoke and ash",
+       "source": "corpus"
+      },
+      {
+       "phrase": "turned to ash",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Acid soil is neutralised by ash.",
+       "note": "neutralises acid soil",
+       "source": "corpus"
+      },
+      {
+       "text": "For a non-smoker, the mouth of a smoker tastes like ash and smoke.",
+       "note": "Shows this sense in use: tastes like it.",
+       "source": "corpus"
+      },
+      {
+       "text": "The southern Italian island of Sicily has been covered with a vast plume of smoke and ash.",
+       "note": "Shows this sense in use: a volcanic cloud.",
+       "source": "corpus"
+      },
+      {
+       "text": "Ziri's bones turned to ash in the blaze.",
+       "note": "Shows this sense in use: burned in the blaze.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "smoke",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are produced by fire.",
+       "distinction": "Ash is the powder left after burning; smoke is the grey gas that rises from a fire.",
+       "exampleContrast": {
+        "target": "Clean the ash out of the fireplace.",
+        "other": "Smoke filled the room."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Grey powder covering cars after a volcano erupts is ash."
+       },
+       "blankFillTest": {
+        "sentence": "After the volcano erupted, cars and streets were covered in a thick layer of grey ____.",
+        "correctSpelling": "ash"
+       },
+       "additionalDistractors": [
+        "steam",
+        "lava"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the grey powder left after burning. The ash tree is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b19"
+  },
+  {
+   "headwordId": "6ab7e3e680c6cbccf24f9fe7eba5232657528c0b20d71bdd13322c66c33d5586",
+   "spelling": "pine",
+   "totalSensesInSource": 14,
+   "coreSenses": [
+    {
+     "senseId": "wn::6ab7e3e680c6cbccf24f9fe7eba5232657528c0b20d71bdd13322c66c33d5586::oewn-pine__1.20.00..",
+     "pos": "noun",
+     "sourceDefinition": "a coniferous tree",
+     "coreGlossShort": "a tall evergreen tree with thin sharp leaves (needles) and cones",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in nature contexts.",
+     "nuance": "pine tree / cone / forest / wood.",
+     "naturalCollocations": [
+      {
+       "phrase": "pine tree",
+       "source": "corpus"
+      },
+      {
+       "phrase": "pine cones",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "There used to be a big pine tree in front of my house.",
+       "note": "in front of my house",
+       "source": "corpus"
+      },
+      {
+       "text": "Sami hid behind a pine tree.",
+       "note": "Shows this sense in use: hid behind it.",
+       "source": "corpus"
+      },
+      {
+       "text": "Fibonacci spirals can be found on pine cones.",
+       "note": "Shows this sense in use: spirals on cones.",
+       "source": "corpus"
+      },
+      {
+       "text": "Pine trees are evergreen conifers with needle-like leaves.",
+       "note": "Shows this sense in use: evergreen conifers.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "palm",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are kinds of trees.",
+       "distinction": "A pine has needles and cones and grows in cool places; a palm has large leaves at the top and grows in hot places.",
+       "exampleContrast": {
+        "target": "Pine trees grow in the mountains.",
+        "other": "Palm trees grow on the beach."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A forest with needles and cones in cold mountains is pine."
+       },
+       "blankFillTest": {
+        "sentence": "The cold mountain forest was full of tall ____ trees with needles and cones.",
+        "correctSpelling": "pine"
+       },
+       "additionalDistractors": [
+        "banana",
+        "coconut"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the evergreen tree and its wood. The verb 'pine (for)' (miss someone) is literary.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b19"
+  },
+  {
+   "headwordId": "fb9313a0f8a6dfb0c7a309880d07703733305fbb81833bf999cd134ff16d4c8d",
+   "spelling": "olive",
+   "totalSensesInSource": 16,
+   "coreSenses": [
+    {
+     "senseId": "wn::fb9313a0f8a6dfb0c7a309880d07703733305fbb81833bf999cd134ff16d4c8d::oewn-olive__1.20.01..",
+     "pos": "noun",
+     "sourceDefinition": "small ovoid fruit of the European olive tree; important food and source of oil",
+     "coreGlossShort": "a small green or black fruit grown in Mediterranean countries, eaten or used for oil",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in food contexts.",
+     "nuance": "olive oil; green / black olives; olive tree.",
+     "naturalCollocations": [
+      {
+       "phrase": "olive oil",
+       "source": "corpus"
+      },
+      {
+       "phrase": "olive tree",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Add a tablespoon of olive oil.",
+       "note": "Shows this sense in use: a tablespoon.",
+       "source": "corpus"
+      },
+      {
+       "text": "This olive oil is really good.",
+       "note": "Shows this sense in use: really good oil.",
+       "source": "corpus"
+      },
+      {
+       "text": "Olives are a Mediterranean crop.",
+       "note": "a Mediterranean crop",
+       "source": "corpus"
+      },
+      {
+       "text": "The shepherd had a nap under an olive tree.",
+       "note": "Shows this sense in use: napped under one.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "peanut",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are foods used to make cooking oil.",
+       "distinction": "An olive is a fruit from a Mediterranean tree; a peanut is a nut that grows underground.",
+       "exampleContrast": {
+        "target": "Greek salad has olives.",
+        "other": "Peanut butter is made from peanuts."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Oil used in Italian cooking for salads comes from olives."
+       },
+       "blankFillTest": {
+        "sentence": "Italian salads are often dressed with ____ oil and lemon juice.",
+        "correctSpelling": "olive"
+       },
+       "additionalDistractors": [
+        "coconut",
+        "sesame"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the small fruit and the tree (olive oil). The colour (olive green) is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b19"
+  },
+  {
+   "headwordId": "45ff6385d484f4dce4cef4c2230e355268a73bd8c0348b11c097313b0f36a190",
+   "spelling": "algorithm",
+   "totalSensesInSource": 5,
+   "coreSenses": [
+    {
+     "senseId": "wn::45ff6385d484f4dce4cef4c2230e355268a73bd8c0348b11c097313b0f36a190::oewn-algorithm__1.09.00..",
+     "pos": "noun",
+     "sourceDefinition": "a precise rule (or set of rules) specifying how to solve some problem",
+     "coreGlossShort": "a set of steps or rules that a computer follows to solve a problem",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in computing contexts.",
+     "nuance": "a search / sorting algorithm; the algorithm recommends...",
+     "naturalCollocations": [
+      {
+       "phrase": "powerful algorithm",
+       "source": "corpus"
+      },
+      {
+       "phrase": "sort algorithm",
+       "source": "corpus"
+      },
+      {
+       "phrase": "iterative algorithm",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "TikTok uses a powerful algorithm.",
+       "note": "Shows this sense in use: TikTok's.",
+       "source": "corpus"
+      },
+      {
+       "text": "I need an algorithm to create cellular automata.",
+       "note": "for cellular automata",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom's algorithm must have a glitch.",
+       "note": "Shows this sense in use: has a glitch.",
+       "source": "corpus"
+      },
+      {
+       "text": "This algorithm doesn't converge.",
+       "note": "Shows this sense in use: doesn't converge.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "keyboard",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are connected with computers.",
+       "distinction": "An algorithm is a set of rules for solving a problem; a keyboard is the part you type on.",
+       "exampleContrast": {
+        "target": "The algorithm chooses which videos you see.",
+        "other": "Type on the keyboard."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Rules a site uses to choose which videos to show are an algorithm."
+       },
+       "blankFillTest": {
+        "sentence": "The website's ____ chooses which videos to show you based on what you watched before.",
+        "correctSpelling": "algorithm"
+       },
+       "additionalDistractors": [
+        "screen",
+        "cable"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b19"
+  },
+  {
+   "headwordId": "02cd8b9cc8ed951c6e147897f48677748cf92c87b83023d94ad4ee1c562b2b41",
+   "spelling": "opt",
+   "totalSensesInSource": 2,
+   "coreSenses": [
+    {
+     "senseId": "wn::02cd8b9cc8ed951c6e147897f48677748cf92c87b83023d94ad4ee1c562b2b41::oewn-opt__2.31.00..",
+     "pos": "verb",
+     "sourceDefinition": "select as an alternative over another",
+     "coreGlossShort": "to choose one thing instead of another",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Formal and everyday.",
+     "nuance": "opt for (something); opt to (do); opt in / opt out (of a scheme).",
+     "naturalCollocations": [
+      {
+       "phrase": "opt for",
+       "source": "corpus"
+      },
+      {
+       "phrase": "opt in",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The administration altered decades of policy and compelled states to opt in to the program.",
+       "note": "states joining a program",
+       "source": "corpus"
+      },
+      {
+       "text": "We decided to opt for a more cost-effective alternative for the project.",
+       "note": "Shows this sense in use: a cheaper option.",
+       "source": "corpus"
+      },
+      {
+       "text": "Should I opt for nitrite-free foods?",
+       "note": "Shows this sense in use: nitrite-free foods.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "choose",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean pick one option.",
+       "distinction": "Opt needs 'for' or 'to' (opt for the fish); choose takes a direct object (choose the fish).",
+       "exampleContrast": {
+        "target": "I opted for the vegetarian menu.",
+        "other": "I chose the vegetarian menu."
+       },
+       "answerSafety": {
+        "basis": "grammatical_constraint",
+        "isSingleAnswerSafe": true,
+        "rationale": "Before 'for the cheaper flight' only 'opt' fits."
+       },
+       "blankFillTest": {
+        "sentence": "To save money, we decided to ____ for the cheaper flight.",
+        "correctSpelling": "opt"
+       },
+       "additionalDistractors": [
+        "pick",
+        "select"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense. Common: opt for, opt to, opt in / out.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b19"
+  },
+  {
+   "headwordId": "97903d2d1b7be2ebeb460d2a93594ccb318fa93bce5de1313b7c7bc178cd67b4",
+   "spelling": "hostile",
+   "totalSensesInSource": 11,
+   "coreSenses": [
+    {
+     "senseId": "wn::97903d2d1b7be2ebeb460d2a93594ccb318fa93bce5de1313b7c7bc178cd67b4::oewn-hostile__3.00.01..",
+     "pos": "adjective",
+     "sourceDefinition": "characterized by enmity or ill will",
+     "coreGlossShort": "very unfriendly or aggressive",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+     "tone": "Everyday and politics.",
+     "nuance": "hostile feelings / reaction / act; hostile to(wards) someone.",
+     "naturalCollocations": [
+      {
+       "phrase": "hostile feelings",
+       "source": "corpus"
+      },
+      {
+       "phrase": "hostile act",
+       "source": "corpus"
+      },
+      {
+       "phrase": "hostile army",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Algeria considers this a hostile act.",
+       "note": "Shows this sense in use: a country's view.",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom was aware of everyone's hostile feelings towards him.",
+       "note": "Shows this sense in use: everyone's feelings.",
+       "source": "corpus"
+      },
+      {
+       "text": "The hostile army began to attack.",
+       "note": "Shows this sense in use: the army attacked.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "friendly",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how people behave towards others.",
+       "distinction": "Hostile means unfriendly and aggressive; friendly means kind and pleasant.",
+       "exampleContrast": {
+        "target": "The crowd was hostile.",
+        "other": "The crowd was friendly."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A crowd shouting angrily at a speaker is aggressive."
+       },
+       "blankFillTest": {
+        "sentence": "The crowd was ____: people shouted angrily and threw bottles at the speaker.",
+        "correctSpelling": "hostile"
+       },
+       "additionalDistractors": [
+        "polite",
+        "patient"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::97903d2d1b7be2ebeb460d2a93594ccb318fa93bce5de1313b7c7bc178cd67b4::oewn-hostile__5.00.00.inhospitable.00",
+     "pos": "adjective",
+     "sourceDefinition": "very unfavorable to life or growth",
+     "coreGlossShort": "(of a place or conditions) very difficult or dangerous to live in",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+     "tone": "Used mainly in nature and science contexts.",
+     "nuance": "a hostile environment / climate.",
+     "naturalCollocations": [
+      {
+       "phrase": "hostile environment",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I couldn't survive in such a hostile environment.",
+       "note": "Shows this sense in use: couldn't survive.",
+       "source": "corpus"
+      },
+      {
+       "text": "To survive in a hostile environment, one must be able to improvise and be tenacious.",
+       "note": "improvise to survive",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "fertile",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how good a place is for living things.",
+       "distinction": "Hostile conditions make life hard; fertile land is good for growing plants.",
+       "exampleContrast": {
+        "target": "The desert is a hostile place.",
+        "other": "The valley has fertile soil."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A place with freezing winds and no plants is dangerous to live in."
+       },
+       "blankFillTest": {
+        "sentence": "With freezing winds and no plants, the Antarctic is one of the most ____ places on Earth.",
+        "correctSpelling": "hostile"
+       },
+       "additionalDistractors": [
+        "crowded",
+        "popular"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: unfriendly and aggressive; and (of places) dangerous and difficult to live in. Military and takeover senses are close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b19"
+  },
+  {
+   "headwordId": "a2917ddfe47c221da9b515849b28c5e03afd96f736b9cbe489c97e603f771250",
+   "spelling": "omit",
+   "totalSensesInSource": 6,
+   "coreSenses": [
+    {
+     "senseId": "wn::a2917ddfe47c221da9b515849b28c5e03afd96f736b9cbe489c97e603f771250::oewn-omit__2.31.00..",
+     "pos": "verb",
+     "sourceDefinition": "leave undone or leave out",
+     "coreGlossShort": "to leave something out, either deliberately or by mistake",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in formal and written contexts.",
+     "nuance": "omit details / a word / a chapter; omit something from a list.",
+     "naturalCollocations": [
+      {
+       "phrase": "omit any details",
+       "source": "corpus"
+      },
+      {
+       "phrase": "omit the last chapter",
+       "source": "corpus"
+      },
+      {
+       "phrase": "omit needless words",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "You can omit the last chapter of the book.",
+       "note": "Shows this sense in use: skip a chapter.",
+       "source": "corpus"
+      },
+      {
+       "text": "What did I omit?",
+       "note": "Shows this sense in use: what did I miss?.",
+       "source": "corpus"
+      },
+      {
+       "text": "Omit needless words!",
+       "note": "Shows this sense in use: cut needless words.",
+       "source": "corpus"
+      },
+      {
+       "text": "Don't omit any details.",
+       "note": "include every detail",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "include",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe what goes into a text or list.",
+       "distinction": "To omit something is to leave it out; to include it is to put it in.",
+       "exampleContrast": {
+        "target": "Omit your middle name.",
+        "other": "Include your middle name."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Short of space, the editor had to leave out a paragraph."
+       },
+       "blankFillTest": {
+        "sentence": "The article was too long, so the editor had to ____ the last paragraph.",
+        "correctSpelling": "omit"
+       },
+       "additionalDistractors": [
+        "publish",
+        "repeat"
+       ]
+      },
+      {
+       "otherSpelling": "leave out",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean not include.",
+       "distinction": "Omit is formal and written; leave out is everyday.",
+       "exampleContrast": {
+        "target": "Details have been omitted for privacy.",
+        "other": "Don't leave anyone out."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "Official form instructions use the formal verb."
+       },
+       "registerChoice": {
+        "scenarioDescription": "The instructions on an official application form tell people not to include their middle name if they have none.",
+        "correctSpelling": "omit",
+        "whyCorrect": "'Omit' is formal, used in written instructions; 'leave out' is everyday."
+       },
+       "additionalDistractors": [
+        "include"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: leave out. The two WordNet senses share this idea.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b19"
+  },
+  {
+   "headwordId": "8b06e70f4d6bab07cc4e09e5559d53ede1691314265002a77bce64c440d12a2b",
+   "spelling": "differentiate",
+   "totalSensesInSource": 15,
+   "coreSenses": [
+    {
+     "senseId": "wn::8b06e70f4d6bab07cc4e09e5559d53ede1691314265002a77bce64c440d12a2b::oewn-differentiate__2.31.01..",
+     "pos": "verb",
+     "sourceDefinition": "mark as different",
+     "coreGlossShort": "to see or show the difference between two or more things",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Academic and formal.",
+     "nuance": "differentiate between A and B; differentiate A from B.",
+     "naturalCollocations": [
+      {
+       "phrase": "differentiate between",
+       "source": "corpus"
+      },
+      {
+       "phrase": "differentiate tea from coffee",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Ziri needs to differentiate between romance and friendship.",
+       "note": "romance vs friendship",
+       "source": "corpus"
+      },
+      {
+       "text": "Without our sense of smell, we wouldn't be able to differentiate tea from coffee.",
+       "note": "Shows this sense in use: using smell.",
+       "source": "corpus"
+      },
+      {
+       "text": "English doesn't differentiate between the verbs \"ser\" and \"estar\".",
+       "note": "Shows this sense in use: two Spanish verbs.",
+       "source": "corpus"
+      },
+      {
+       "text": "It's important to differentiate between extremists and the broader Muslim population.",
+       "note": "extremists vs others",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "confuse",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how you see two similar things.",
+       "distinction": "To differentiate is to see the difference; to confuse is to think one is the other.",
+       "exampleContrast": {
+        "target": "Can you differentiate the twins?",
+        "other": "I always confuse the twins."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Young children learning which is real and which is pretend see the difference."
+       },
+       "blankFillTest": {
+        "sentence": "Very young children cannot always ____ between real life and stories.",
+        "correctSpelling": "differentiate"
+       },
+       "additionalDistractors": [
+        "connect",
+        "explain"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: see or show the difference between things (differentiate between A and B). Math and biology senses are technical.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b19"
+  },
+  {
+   "headwordId": "3e3e8e84e722887a4d8913d527f925f3a307b0649b3aff95d10450d5b951e96c",
+   "spelling": "info",
+   "totalSensesInSource": 2,
+   "coreSenses": [
+    {
+     "senseId": "wn::3e3e8e84e722887a4d8913d527f925f3a307b0649b3aff95d10450d5b951e96c::oewn-info__1.10.00..",
+     "pos": "noun",
+     "sourceDefinition": "a message received and understood",
+     "coreGlossShort": "(informal) information",
+     "register": [
+      "informal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Everyday and online.",
+     "nuance": "Uncountable: more info; contact info (not 'an info').",
+     "naturalCollocations": [
+      {
+       "phrase": "more info",
+       "source": "corpus"
+      },
+      {
+       "phrase": "contact info",
+       "source": "corpus"
+      },
+      {
+       "phrase": "some info",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Why don't we exchange LINE info?",
+       "note": "Shows this sense in use: exchange app IDs.",
+       "source": "corpus"
+      },
+      {
+       "text": "Recently I'm gathering up info on our upcoming vacation.",
+       "note": "Shows this sense in use: for the trip.",
+       "source": "corpus"
+      },
+      {
+       "text": "Read my bio for more info.",
+       "note": "Shows this sense in use: read my bio.",
+       "source": "corpus"
+      },
+      {
+       "text": "We need some info about the town.",
+       "note": "Shows this sense in use: about the town.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "information",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean facts about something.",
+       "distinction": "Info is the short informal form, used in chats and casual speech; information is neutral and used everywhere.",
+       "exampleContrast": {
+        "target": "Text me the info.",
+        "other": "For further information, contact the office."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "A casual text message uses the short form."
+       },
+       "registerChoice": {
+        "scenarioDescription": "A friend sends a casual text asking for the details of tonight's party.",
+        "correctSpelling": "info",
+        "whyCorrect": "'Info' is the informal short form used in casual messages."
+       },
+       "additionalDistractors": [
+        "advice"
+       ]
+      },
+      {
+       "otherSpelling": "advice",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are uncountable nouns about things people tell you.",
+       "distinction": "Info is facts; advice is an opinion about what you should do.",
+       "exampleContrast": {
+        "target": "I need some info about the train times.",
+        "other": "Can you give me some advice about my career?"
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Train times and prices are facts."
+       },
+       "blankFillTest": {
+        "sentence": "Check the website for ____ about train times and ticket prices.",
+        "correctSpelling": "info"
+       },
+       "additionalDistractors": [
+        "opinion",
+        "luck"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense. Informal short form of 'information'.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b19"
+  },
+  {
+   "headwordId": "5ffb89cb51d0bb9d14f6b09e0dc3ddd14f7e3d15b7635eccc04f9335d73d18c8",
+   "spelling": "convene",
+   "totalSensesInSource": 7,
+   "coreSenses": [
+    {
+     "senseId": "wn::5ffb89cb51d0bb9d14f6b09e0dc3ddd14f7e3d15b7635eccc04f9335d73d18c8::oewn-convene__2.38.00..",
+     "pos": "verb",
+     "sourceDefinition": "meet formally",
+     "coreGlossShort": "to come together for a formal meeting; to arrange such a meeting",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Official and political.",
+     "nuance": "the committee / assembly will convene; convene a meeting.",
+     "naturalCollocations": [
+      {
+       "phrase": "convene the meeting",
+       "source": "corpus"
+      },
+      {
+       "phrase": "convene tomorrow",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "They convene every evening at the library.",
+       "note": "Shows this sense in use: every evening.",
+       "source": "corpus"
+      },
+      {
+       "text": "The assembly will convene tomorrow.",
+       "note": "Shows this sense in use: the assembly meets.",
+       "source": "corpus"
+      },
+      {
+       "text": "Who will convene the meeting?",
+       "note": "Shows this sense in use: who calls it?.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "dissolve",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe what happens to an official group.",
+       "distinction": "To convene is to meet or bring a group together; to dissolve a group is to end it.",
+       "exampleContrast": {
+        "target": "Parliament will convene on Monday.",
+        "other": "The king dissolved parliament."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Leaders meeting in Geneva to discuss the crisis come together."
+       },
+       "blankFillTest": {
+        "sentence": "World leaders will ____ in Geneva next week to discuss the crisis.",
+        "correctSpelling": "convene"
+       },
+       "additionalDistractors": [
+        "retire",
+        "resign"
+       ]
+      },
+      {
+       "otherSpelling": "meet",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean come together as a group.",
+       "distinction": "Convene is formal, for official groups; meet is everyday.",
+       "exampleContrast": {
+        "target": "The committee will convene at 10 a.m.",
+        "other": "Let's meet for coffee."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "An official parliament announcement uses the formal verb."
+       },
+       "registerChoice": {
+        "scenarioDescription": "An official announcement says when the national parliament's members will come together for their first session.",
+        "correctSpelling": "convene",
+        "whyCorrect": "'Convene' is formal, used for official bodies; 'meet' is everyday."
+       },
+       "additionalDistractors": [
+        "dissolve"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: come together for a formal meeting, or call a meeting. The two WordNet senses share this idea.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b19"
+  },
+  {
+   "headwordId": "cede843a4ea47c4ea756b13a8955b6fd3a900c126861f8b29d1ad9fd9c326c33",
+   "spelling": "rookie",
+   "totalSensesInSource": 8,
+   "coreSenses": [
+    {
+     "senseId": "wn::cede843a4ea47c4ea756b13a8955b6fd3a900c126861f8b29d1ad9fd9c326c33::oewn-rookie__1.18.00..",
+     "pos": "noun",
+     "sourceDefinition": "an awkward and inexperienced youth",
+     "coreGlossShort": "(informal) a person who is new to a job or activity and has little experience",
+     "register": [
+      "informal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Sport, police and work.",
+     "nuance": "a rookie cop / player; a rookie mistake.",
+     "naturalCollocations": [
+      {
+       "phrase": "rookie mistake",
+       "source": "corpus"
+      },
+      {
+       "phrase": "still a rookie",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The rookie breathed new life into the team.",
+       "note": "new life for the team",
+       "source": "corpus"
+      },
+      {
+       "text": "I'm no longer a rookie.",
+       "note": "Shows this sense in use: not new any more.",
+       "source": "corpus"
+      },
+      {
+       "text": "The greenhorn made a rookie mistake.",
+       "note": "a beginner's mistake",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom was still a rookie at that time.",
+       "note": "Shows this sense in use: new at that time.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "veteran",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how much experience someone has.",
+       "distinction": "A rookie is new and inexperienced; a veteran has done it for many years.",
+       "exampleContrast": {
+        "target": "He's a rookie on the team.",
+        "other": "She's a 20-year veteran."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A first-season player is new."
+       },
+       "blankFillTest": {
+        "sentence": "It's only his first season, but the ____ has already scored ten goals.",
+        "correctSpelling": "rookie"
+       },
+       "additionalDistractors": [
+        "coach",
+        "captain"
+       ]
+      },
+      {
+       "otherSpelling": "beginner",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean someone new to something.",
+       "distinction": "Rookie is informal and used in sport, police and jobs; beginner is neutral and used for any skill.",
+       "exampleContrast": {
+        "target": "The rookie cop made an arrest.",
+        "other": "This class is for beginners."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "A sports commentator talking casually about a first-year player uses the informal word."
+       },
+       "registerChoice": {
+        "scenarioDescription": "A TV sports commentator talks casually about a player in his first professional season.",
+        "correctSpelling": "rookie",
+        "whyCorrect": "'Rookie' is the informal word used in sport and jobs; 'beginner' is neutral."
+       },
+       "additionalDistractors": [
+        "veteran"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense. Common in sport, police and work. rookie mistake = a beginner's mistake.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b19"
+  },
+  {
+   "headwordId": "b5858b240573d61246051f5bf7ffb3758154c098d7ce27407c474ebf8d1fbd66",
+   "spelling": "gasp",
+   "totalSensesInSource": 9,
+   "coreSenses": [
+    {
+     "senseId": "wn::b5858b240573d61246051f5bf7ffb3758154c098d7ce27407c474ebf8d1fbd66::oewn-gasp__1.04.00..",
+     "pos": "noun",
+     "sourceDefinition": "a short labored intake of breath with the mouth open",
+     "coreGlossShort": "a short quick breath in through the mouth, from surprise, shock or pain",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Everyday and stories.",
+     "nuance": "a gasp of surprise / horror; an audible / collective gasp.",
+     "naturalCollocations": [
+      {
+       "phrase": "collective gasp",
+       "source": "corpus"
+      },
+      {
+       "phrase": "audible gasp",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "A collective gasp rippled through the auditorium when the pianist abandoned the score.",
+       "note": "Shows this sense in use: a concert surprise.",
+       "source": "corpus"
+      },
+      {
+       "text": "Mary did a Cruyff turn, leaving Tom on his backside and producing an audible gasp from all the other boys.",
+       "note": "Shows this sense in use: a football trick.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "yawn",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both involve opening your mouth and breathing in.",
+       "distinction": "A gasp is a quick breath from surprise; a yawn is a long breath when tired or bored.",
+       "exampleContrast": {
+        "target": "There was a gasp of surprise.",
+        "other": "He gave a big yawn."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "When the magician vanished, the audience breathed in suddenly in surprise."
+       },
+       "blankFillTest": {
+        "sentence": "When the magician disappeared, there was a loud ____ of surprise from the audience.",
+        "correctSpelling": "gasp"
+       },
+       "additionalDistractors": [
+        "laugh",
+        "sneeze"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a short quick breath of surprise or pain (noun); verb 'gasp' is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b19"
+  },
+  {
+   "headwordId": "159b5f72e02a3bc7804b61af80f3f88a3333cf0b3cbbc9897848ee596e0f8db5",
+   "spelling": "ridge",
+   "totalSensesInSource": 23,
+   "coreSenses": [
+    {
+     "senseId": "wn::159b5f72e02a3bc7804b61af80f3f88a3333cf0b3cbbc9897848ee596e0f8db5::oewn-ridge__1.17.01..",
+     "pos": "noun",
+     "sourceDefinition": "a long narrow range of hills",
+     "coreGlossShort": "a long narrow area of high land along the top of a mountain or hills",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Geography and hiking.",
+     "nuance": "a mountain ridge; walk along the ridge; also: mid-ocean ridge.",
+     "naturalCollocations": [
+      {
+       "phrase": "mountain ridge",
+       "source": "corpus"
+      },
+      {
+       "phrase": "mid-ocean ridge",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "We followed a narrow mountain ridge until the radio tower came into view.",
+       "note": "followed it to a tower",
+       "source": "corpus"
+      },
+      {
+       "text": "The mid-ocean ridge is the longest mountain range on Earth.",
+       "note": "longest mountain range",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "valley",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are features of mountain landscapes.",
+       "distinction": "A ridge is the long high top of a mountain; a valley is the low land between mountains.",
+       "exampleContrast": {
+        "target": "We walked along the ridge.",
+        "other": "A river runs through the valley."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Walking along the narrow top of the mountain gives views on both sides."
+       },
+       "blankFillTest": {
+        "sentence": "We walked along the narrow ____ at the top of the mountain, with views on both sides.",
+        "correctSpelling": "ridge"
+       },
+       "additionalDistractors": [
+        "cave",
+        "lake"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a long narrow top of a mountain or hill, and a raised line (ocean ridge, fingerprint ridges). Technical senses are close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b19"
+  },
+  {
+   "headwordId": "53c384d1b6e897f2e613ccfe8c6013fcbf8fdb16cae459e76bbb61291914614f",
+   "spelling": "nominate",
+   "totalSensesInSource": 14,
+   "coreSenses": [
+    {
+     "senseId": "wn::53c384d1b6e897f2e613ccfe8c6013fcbf8fdb16cae459e76bbb61291914614f::oewn-nominate__2.32.00..",
+     "pos": "verb",
+     "sourceDefinition": "propose as a candidate for some honor",
+     "coreGlossShort": "to officially suggest someone for a job, prize or position",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Politics, awards and work.",
+     "nuance": "nominate someone for (an award) / as (chairman); be nominated for an Oscar.",
+     "naturalCollocations": [
+      {
+       "phrase": "nominate candidates",
+       "source": "corpus"
+      },
+      {
+       "phrase": "nominate Don Jones",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The committee invited staff to nominate candidates for a newly established teaching award.",
+       "note": "Shows this sense in use: a teaching award.",
+       "source": "corpus"
+      },
+      {
+       "text": "I would like to nominate Don Jones as chairman.",
+       "note": "Shows this sense in use: as chairman.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "fire",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are decisions about a person's position.",
+       "distinction": "To nominate someone is to suggest them for a job or prize; to fire them is to remove them from a job.",
+       "exampleContrast": {
+        "target": "She was nominated for best actress.",
+        "other": "He was fired for being late."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "An actor suggested officially for an Oscar is nominated."
+       },
+       "blankFillTest": {
+        "sentence": "The actor was ____d for an Oscar for his role in the war film.",
+        "correctSpelling": "nominate"
+       },
+       "additionalDistractors": [
+        "arrest",
+        "punish"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: officially suggest someone for a job, prize or election. 'Appoint' senses are close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b19"
+  },
+  {
+   "headwordId": "0f61677887e8c665271ec70d4b9e18812f4528206ad3161dc70021a0b1bda2e3",
+   "spelling": "node",
+   "totalSensesInSource": 24,
+   "coreSenses": [
+    {
+     "senseId": "wn::0f61677887e8c665271ec70d4b9e18812f4528206ad3161dc70021a0b1bda2e3::oewn-node__1.25.02..",
+     "pos": "noun",
+     "sourceDefinition": "a connecting point at which several lines come together",
+     "coreGlossShort": "a point where lines or parts of a network meet or connect",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Computing and technical.",
+     "nuance": "a network node; lymph node (body).",
+     "naturalCollocations": [
+      {
+       "phrase": "network node",
+       "source": "corpus"
+      },
+      {
+       "phrase": "leaf node",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "A faulty network node disrupted communications between three hospitals during the power outage.",
+       "note": "Shows this sense in use: disrupted hospitals.",
+       "source": "corpus"
+      },
+      {
+       "text": "Ziri chopped the vine off close to the leaf node.",
+       "note": "Shows this sense in use: cut near the leaf.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "cable",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are parts of a computer network.",
+       "distinction": "A node is a connection point (a device) in the network; a cable is the wire between them.",
+       "exampleContrast": {
+        "target": "Each computer is a node.",
+        "other": "Plug in the network cable."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Each computer that connects to the network is a connection point."
+       },
+       "blankFillTest": {
+        "sentence": "In this network, every computer acts as a ____ that can send and receive data.",
+        "correctSpelling": "node"
+       },
+       "additionalDistractors": [
+        "screen",
+        "battery"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a point where lines or parts of a network connect. Plant, body and physics senses are technical.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b19"
+  }
+ ]
+}

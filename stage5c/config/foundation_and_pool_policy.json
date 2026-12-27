@@ -1,0 +1,30 @@
+{
+  "_note": "Stage5C 정책 설정값. 최종 확정이 아니며 Stage6 이후 사용자 검토를 거쳐 조정 가능.",
+  "foundation_policy": {
+    "description": "정책 C와 D의 합집합(섹션3 지시) - 둘 중 하나라도 충족하면 기초 어휘",
+    "policy_C": {"source": "COCA-top5000(lemma rank)", "cutoff_rank": 3000},
+    "policy_D": {"source": "NGSL-1.2 + NGSL-Spoken-1.2"},
+    "excluded_from_foundation": ["NGSL-31k-research"]
+  },
+  "basic_vs_advanced_sense_rule": {
+    "description": "사전 순서를 기본의미로 가정하지 않음. Kaikki senses.topics 필드(전문분야 라벨)가 있으면 심화 신호로 간주",
+    "signal": "kaikki_senses.topics_json non-empty",
+    "limitation": "topics가 없는 비유적/확장적 의미(예: building의 '거주자' 의미)는 심화 신호로 포착되지 않음 - 알려진 한계"
+  },
+  "inflection_independent_sense_rule": {
+    "description": "활용형 철자에 WordNet 직접 의미가 1개 이상 있거나 Kaikki 비-form-of 의미가 1개 이상 있으면 독립 의미로 인정",
+    "inflection_evidence_sources": ["stage4_form_links(Stage2/3 원자료 제공 연결)", "kaikki_forms(grammatical tags)"]
+  },
+  "distribution_eligibility_rule": {
+    "description": "빈도 증거 또는 사전 매칭 중 하나라도 allowed_with_conditions 출처면 공개배포가능",
+    "allowed_with_conditions_frequency_editions": ["NGSL-1.2", "NGSL-Spoken-1.2", "COCA-top5000", "COCA-sample"],
+    "blocked_pending_review_frequency_editions": ["SUBTLEX-US", "NGSL-31k-research"],
+    "dictionary_sources_all_allowed": ["Open English Wordnet 2026", "kaikki.org Wiktionary extract", "CMUdict"]
+  },
+  "not_yet_implemented_defer_to_stage6": [
+    "context-diversity / collocation-based priority score",
+    "final weighting of priority_indicators composite",
+    "최종 베타 600 확정",
+    "구동사/이디엄과 개별 단어 풀 간 명시적 연결(Expression Pool은 현재 독립적으로만 존재)"
+  ]
+}

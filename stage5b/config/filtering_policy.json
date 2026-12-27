@@ -1,0 +1,32 @@
+{
+  "_note": "Stage 5B 비교 실험용 설정값. 최종 확정 정책이 아니며, 사용자 검토 전까지 코드 밖에서 조정 가능하도록 분리했다.",
+  "foundation_threshold_policies": {
+    "A_top1000": {"source": "COCA-top5000(lemma rank)", "cutoff_rank": 1000},
+    "B_top2000": {"source": "COCA-top5000(lemma rank)", "cutoff_rank": 2000},
+    "C_top3000": {"source": "COCA-top5000(lemma rank)", "cutoff_rank": 3000},
+    "D_ngsl_core": {"source": "NGSL-1.2 + NGSL-Spoken-1.2", "cutoff_rank": null}
+  },
+  "advanced_sense_exemption": {
+    "description": "모든 정책 공통: tags_v2에 '심화_의미_학습_후보'가 있으면 기초어휘 제외 대상에서 제외(보존)",
+    "exempt_tag": "심화_의미_학습_후보"
+  },
+  "abbreviation_practicality_rule": {
+    "description": "약어가 NGSL 핵심 또는 COCA-top5000에 있으면 '실용적인 약어'(별도 풀), 없으면 '일반 학습 가치 없는 약어'(제외 후보) - uncertain confidence",
+    "frequency_sources_checked": ["NGSL-1.2", "NGSL-Spoken-1.2", "COCA-top5000"]
+  },
+  "priority_indicator_weights_EXPERIMENTAL": {
+    "_note": "experimental_composite_score 계산에만 사용, 최종 가중치 아님(composite_is_final=0)",
+    "frequency_component_weight": 1.0,
+    "modern_fit_weight": 2.0,
+    "general_learning_value_weight": 2.0,
+    "dictionary_confidence_weight": 1.0,
+    "sense_expansion_weight_per_sense": 0.4,
+    "sense_expansion_cap": 5
+  },
+  "not_yet_implemented": [
+    "corpus-based context-diversity score",
+    "collocation-based priority signal",
+    "person/place/brand/institution sub-classification within proper-noun candidates",
+    "희귀_어휘 및 전문_어휘에 대한 빈도 하한선 확정"
+  ]
+}

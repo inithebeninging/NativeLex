@@ -1,0 +1,18 @@
+{
+  "name": "nativelex-question-factory",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Stage 10 Dynamic Question Factory - framework-independent, offline-capable question generation engine for NativeLex",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "simulate": "tsx src/simulation/run.ts"
+  },
+  "devDependencies": {
+    "typescript": "5.6.3",
+    "vitest": "2.1.8",
+    "tsx": "4.19.2",
+    "@types/node": "22.10.2"
+  }
+}

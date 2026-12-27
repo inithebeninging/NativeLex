@@ -1,0 +1,53 @@
+{
+  "_note": "Stage7 콜로케이션/청크 추출 정책. PMI/logDice는 반드시 일관된 모집단 기준으로 계산한다.",
+
+  "frequency_population": {
+    "_critical": "자연 빈도/결합강도 추정은 일반 수집 코퍼스만 사용한다 - targeted_acquisition과 사전(Wiktionary/Kaikki) 예문은 제외",
+    "stage6_included_source_ids": ["tatoeba", "state_dept_dialogues"],
+    "stage6_excluded_source_ids": ["stage5b_kaikki"],
+    "stage6b_included_acquisition_modes": ["general_sample", "literary_full_pass"],
+    "stage6b_excluded_acquisition_modes": ["targeted_acquisition"],
+    "rationale": "targeted_acquisition은 특정 단어 포함 여부로 선별 수집되어 그 단어의 공기(co-occurrence) 빈도를 구조적으로 과대추정한다. Wiktionary/Kaikki 예문도 사전 편집자가 해당 표제어를 위해 선별 작성한 문장이라 자연 발화 분포를 대표하지 않는다. 두 그룹 모두 '발견'(discovery)에는 쓰되 '빈도 대표성'에는 쓰지 않는다."
+  },
+
+  "pmi_logdice": {
+    "co_occurrence_window": "same_sentence_dependency_edge",
+    "window_note": "PMI/logDice는 토큰 선형거리 윈도우가 아니라 dependency_pattern_occurrences의 실제 문법관계(동일 head-dependent edge)로 공기를 정의한다 - register별 코퍼스 크기가 달라도 일관된 기준",
+    "min_occurrence_thresholds_to_compare": [3, 5, 10],
+    "default_min_occurrence": 5,
+    "ranking_rule": "PMI 단독 랭킹 금지. logDice와 raw 공기빈도를 함께 표시하고, PMI는 저빈도에서 과대평가될 수 있음을 collocation_review.csv에 별도 플래그로 명시",
+    "low_frequency_pmi_flag_threshold": 5
+  },
+
+  "dependency_pattern_types": {
+    "reused_from_stage6_6b": ["verb_particle", "verb_prep", "verb_dobj", "noun_prep", "adj_noun", "adv_adj"],
+    "new_in_stage7": {
+      "adv_verb": "advmod dependent에 verb-POS head (adv_adj는 head가 ADJ인 경우만 다뤘으므로 head가 VERB인 경우를 별도 패턴으로 신설)"
+    }
+  },
+
+  "phrasal_verb_handling": {
+    "method": "dependency_plus_token_span",
+    "forbid_contiguous_string_matching": true,
+    "rationale": "분리 가능 구동사(e.g. 'turn the offer down')는 연속 문자열 매칭으로 찾을 수 없다. verb_particle 패턴의 head_token_index/dependent_token_index를 그대로 span 경계로 사용하고, 중간 토큰은 별도 'internal_span'으로 기록한다."
+  },
+
+  "chunk_extraction": {
+    "ngram_size_range": [2, 5],
+    "candidate_source": "stage5c.kaikki_multiword_entries (225,783건) + 자동 n-gram 발견",
+    "blanket_approval_forbidden": true,
+    "min_occurrence_for_confirmation": 3,
+    "evidence_required": "expression_occurrences(stage6+stage6b) 실제 매칭 1건 이상 + 위 min_occurrence 충족 시에만 confirmed, 미달 시 candidate_unconfirmed",
+    "slot_substitution_support": true,
+    "frequency_vs_learning_value_kept_separate": true
+  },
+
+  "chunk_pattern_types": ["repeated_verb_phrase", "noun_phrase", "prep_phrase", "phrasal_verb", "grammatical_pattern_ngram"],
+
+  "question_prep": {
+    "blank_types_supported": ["word_blank", "inflection_blank", "collocation_blank", "chunk_blank",
+                               "sentence_reassembly", "listening_dictation", "context_meaning_choice"],
+    "alternative_answer_flag_default": true,
+    "note": "본 단계는 데이터 구조 준비만 하며 문항 생성 엔진/UI는 구현하지 않는다"
+  }
+}

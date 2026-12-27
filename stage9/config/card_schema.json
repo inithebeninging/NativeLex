@@ -1,0 +1,86 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "NativeLex Learning Card",
+  "type": "object",
+  "required": ["word", "senses", "usage", "contrast", "schema_version"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "word": {
+      "type": "object",
+      "required": ["headword_id", "spelling"],
+      "properties": {
+        "headword_id": {"type": "string"},
+        "spelling": {"type": "string"},
+        "us_pronunciation_arpabet": {"type": ["array", "null"]},
+        "ipa": {"type": ["string", "null"], "description": "IPA 변환기가 없어 현재 항상 null - 추정 금지"},
+        "stress_pattern": {"type": ["string", "null"]},
+        "pronunciation_variants": {"type": "array"},
+        "pos_list": {"type": "array"},
+        "etymology": {"type": ["string", "null"], "description": "근거 데이터 없음 - 항상 null"},
+        "inflections_and_derivatives": {"type": "array"}
+      }
+    },
+    "senses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["sense_id", "pos", "english_definition", "verification_status"],
+        "properties": {
+          "sense_id": {"type": "string"},
+          "pos": {"type": "string"},
+          "english_definition": {"type": "string"},
+          "korean_gloss": {"type": ["string", "null"], "description": "한국어 사전 데이터 없음 - 항상 null, needs_editorial"},
+          "core_meaning": {"type": ["string", "null"]},
+          "advanced_or_peripheral_meaning": {"type": ["string", "null"]},
+          "register": {"type": "array"},
+          "connotation": {"type": ["string", "null"], "description": "선택 필드 - 근거 없으면 null"},
+          "nuance": {"type": ["string", "null"], "description": "선택 필드 - 비어도 카드/문제 생성 가능"},
+          "usage_context": {"type": ["string", "null"]},
+          "source": {"type": "string"},
+          "verification_status": {"enum": ["dictionary_grounded", "corpus_grounded", "machine_inferred",
+                                             "editorial_verified", "review_required", "unavailable"]},
+          "needs_editorial": {"type": "boolean"}
+        }
+      }
+    },
+    "usage": {
+      "type": "object",
+      "properties": {
+        "examples": {"type": "array", "maxItems": 20},
+        "collocations": {"type": "array"},
+        "chunks": {"type": "array"},
+        "phrasal_verbs": {"type": "array"},
+        "grammar_patterns": {"type": "array"}
+      }
+    },
+    "contrast": {
+      "type": "object",
+      "properties": {
+        "synonyms": {"type": "array"},
+        "antonyms": {"type": "array"},
+        "spelling_confusables": {"type": "array"},
+        "pronunciation_confusables": {"type": "array"},
+        "comparison_explanation_ids": {"type": "array"},
+        "context_distinctions": {"type": "array"},
+        "validated_distractors": {"type": "array", "description": "사람 검수로 승격된 것만 - 현재 항상 빈 배열"}
+      }
+    },
+    "completeness": {
+      "type": "object",
+      "description": "단일 점수 아님 - 항목별 boolean/카운트",
+      "properties": {
+        "has_definition": {"type": "boolean"},
+        "has_pronunciation": {"type": "boolean"},
+        "example_count": {"type": "integer"},
+        "has_collocation": {"type": "boolean"},
+        "has_chunk": {"type": "boolean"},
+        "has_semantic_relation": {"type": "boolean"},
+        "has_spelling_confusion": {"type": "boolean"},
+        "has_pronunciation_confusion": {"type": "boolean"},
+        "has_nuance": {"type": "boolean"},
+        "question_ready_types": {"type": "array"},
+        "distribution_rights": {"type": "string"}
+      }
+    }
+  }
+}

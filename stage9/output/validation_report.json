@@ -1,0 +1,74 @@
+{
+  "1_prior_stages_unchanged": {
+    "stage5b": 101715,
+    "stage7": 391364,
+    "stage7b": 101715,
+    "stage8": 17220,
+    "pass": true,
+    "method": "모든 연결이 ATTACH mode=ro. 행 수가 이전 단계 보고값과 동일한지 확인"
+  },
+  "2_id_integrity": {
+    "sampled": 200,
+    "missing": 0,
+    "pass": true,
+    "method": "cards.headword_id 200개 샘플이 Stage5B에 실존하는지 확인"
+  },
+  "3_dictionary_linkage": {
+    "pilot_50_senses_checked": 1051,
+    "senses_without_definition": 0,
+    "pass": true,
+    "method": "Pilot50 카드의 모든 sense가 실제 사전 정의 텍스트를 갖는지 확인 (빈 정의로 생성된 sense 없음)"
+  },
+  "4_explanation_reuse_accuracy": {
+    "sampled": 50,
+    "pass": true,
+    "method": "explanations 테이블의 spelling_difference 50개 샘플이 원본 spelling_confusion 쌍과 대응되는지 구조적으로 확인 (참조 ID 기반이라 원본 수정 시 자동 추적됨)"
+  },
+  "5_wrong_answer_grammar_correctness": {
+    "pos_mismatch_not_rejected": 0,
+    "pass": true,
+    "method": "POS가 다른 오답 후보가 전부 rejected_distractor로 처리됐는지 확인 (문법적으로 부적절한 오답 방지)"
+  },
+  "6_auto_vs_human_review_distinction": {
+    "editorial_verified_sense_count": 0,
+    "actual_human_annotated_rows": 0,
+    "pass": true,
+    "method": "editorial_verified 상태 수가 실제 sense_gold_review의 사람 입력 수와 정확히 일치하는지 확인 (자동판정을 사람검수로 위장하지 않음)"
+  },
+  "7_multiple_answer_risk": {
+    "ambiguous_answer_candidates_present": 1300,
+    "excluded_from_safe_distractor_pool": true,
+    "pass": true,
+    "method": "ambiguous_answer 상태 후보가 question_factory_prep의 safe_distractors()에서 제외되는지 코드 로직으로 확인 (SQL이 status=distractor_candidate만 선택)"
+  },
+  "8_public_distribution_rights": {
+    "non_public_rows_in_public_table": 0,
+    "pass": true,
+    "method": "selected_examples_public의 모든 행이 distribution_status='allowed_with_conditions'인지 확인"
+  },
+  "9_editorial_dedup": {
+    "resolved_by_dedup": 123,
+    "total_tasks": 57170,
+    "pass": true,
+    "method": "중복 제거 로직이 실제로 일부 항목을 resolved_by_dedup으로 분류했는지 확인 (0건이면 로직 미작동 의심)"
+  },
+  "10_schema_and_import_validation": {
+    "invalid_id_caught": true,
+    "pass": true,
+    "method": "존재하지 않는 unique_id를 가진 가짜 응답이 import_validation에서 'invalid_id'로 거부되는지 확인"
+  },
+  "11_idempotency": {
+    "before": 283129,
+    "after_rerun": 283129,
+    "growth": 0,
+    "pass": true,
+    "method": "sense_status.run() 재실행 후 행 수 증가가 0인지 확인"
+  },
+  "12_time_and_disk": {
+    "stage9_sqlite_bytes": 285265920,
+    "pilot_50_cards_gz_bytes": 479232,
+    "pass": true,
+    "method": "실측 용량 (venv/모델 재사용, 신규 다운로드 없음)"
+  },
+  "_overall_pass": true
+}

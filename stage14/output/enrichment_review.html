@@ -1,0 +1,590 @@
+<title>Pilot Batch Five</title>
+<style>
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #14181a;
+      --paper: #1c2225;
+      --ink: #e8e6e0;
+      --muted: #9aa3a6;
+      --line: #313a3d;
+      --accent: #6fb3a8;
+      --accent-ink: #0f1f1d;
+      --accent-soft: #1b2e2b;
+      --warn: #d98a67;
+      --warn-soft: #2e231d;
+      --code-bg: #10191a;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #14181a;
+    --paper: #1c2225;
+    --ink: #e8e6e0;
+    --muted: #9aa3a6;
+    --line: #313a3d;
+    --accent: #6fb3a8;
+    --accent-ink: #0f1f1d;
+    --accent-soft: #1b2e2b;
+    --warn: #d98a67;
+    --warn-soft: #2e231d;
+    --code-bg: #10191a;
+  }
+  :root {
+    --bg: #f3f1ea;
+    --paper: #fffdf9;
+    --ink: #20262a;
+    --muted: #5c6a6e;
+    --line: #ddd8cc;
+    --accent: #2d6b63;
+    --accent-ink: #eef4f2;
+    --accent-soft: #e4ede9;
+    --warn: #a3502f;
+    --warn-soft: #f3e4d8;
+    --code-bg: #efece2;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.6 Georgia, 'Iowan Old Style', 'Palatino Linotype', serif;
+  }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 56px 28px 120px; }
+
+  header.top {
+    display: flex; flex-direction: column; gap: 10px;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 28px; margin-bottom: 36px;
+  }
+  .eyebrow {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 11.5px; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--accent); font-weight: 700;
+  }
+  h1 {
+    font-size: clamp(34px, 5vw, 46px); margin: 2px 0 6px; font-weight: 400;
+    letter-spacing: -0.5px; text-wrap: balance;
+  }
+  .dek {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    color: var(--muted); font-size: 15px; max-width: 62ch; margin: 0;
+  }
+
+  .stat-row {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px;
+    background: var(--line); border: 1px solid var(--line);
+    border-radius: 10px; overflow: hidden; margin: 28px 0 8px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+  .stat { background: var(--paper); padding: 16px 18px; }
+  .stat .n {
+    font-size: 26px; font-weight: 700; font-variant-numeric: tabular-nums;
+    display: block; color: var(--ink);
+  }
+  .stat .l { font-size: 12px; color: var(--muted); display: block; margin-top: 2px; }
+
+  .note {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 13.5px; color: var(--muted); background: var(--accent-soft);
+    border-left: 3px solid var(--accent); padding: 12px 16px; border-radius: 0 8px 8px 0;
+    margin: 20px 0;
+  }
+  .note b { color: var(--ink); }
+
+  section.method {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 14.5px; color: var(--muted); margin: 32px 0 48px; max-width: 68ch;
+  }
+  section.method h2 { font-family: Georgia, serif; font-size: 20px; color: var(--ink); font-weight: 400; margin-bottom: 10px; }
+
+  h2.section-title {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 12px; letter-spacing: 1.6px; text-transform: uppercase; font-weight: 700;
+    color: var(--muted); margin: 56px 0 18px; display: flex; align-items: center; gap: 12px;
+  }
+  h2.section-title::after { content: ''; flex: 1; height: 1px; background: var(--line); }
+
+  .entry { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 28px 30px; margin-bottom: 26px; }
+  .entry-head { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; margin-bottom: 4px; }
+  .headword { font-size: 32px; font-weight: 400; }
+  .pos-list {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 12.5px; color: var(--muted); font-style: normal;
+  }
+  .sense-count {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 12px; color: var(--muted); margin-left: auto;
+  }
+  .excl-note {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 13px; color: var(--muted); margin: 10px 0 20px; line-height: 1.55;
+  }
+
+  .sense { border-top: 1px solid var(--line); padding-top: 18px; margin-top: 18px; }
+  .sense:first-of-type { border-top: 0; padding-top: 4px; margin-top: 4px; }
+  .sense-gloss { font-size: 18px; font-style: italic; color: var(--ink); margin-bottom: 10px; }
+  .pos-tag {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px;
+    color: var(--accent); font-style: normal; margin-right: 8px;
+  }
+
+  .field-grid {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    display: grid; grid-template-columns: 110px 1fr; gap: 7px 16px; font-size: 14px; margin-bottom: 14px;
+  }
+  .field-grid dt { color: var(--muted); font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.6px; padding-top: 2px; }
+  .field-grid dd { margin: 0; color: var(--ink); line-height: 1.6; }
+
+  .pill-row { display: flex; flex-wrap: wrap; gap: 6px; }
+  .pill {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 11.5px; padding: 3px 10px; border-radius: 20px;
+    background: var(--accent-soft); color: var(--accent); border: 1px solid transparent;
+  }
+
+  .colloc-row { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 2px; }
+  .colloc {
+    font-family: ui-monospace, 'SF Mono', Menlo, monospace;
+    font-size: 12.5px; background: var(--code-bg); padding: 3px 9px; border-radius: 6px; color: var(--ink);
+  }
+  .colloc.editorial { border: 1px dashed var(--line); }
+
+  .examples { list-style: none; padding: 0; margin: 4px 0 0; }
+  .examples li { margin-bottom: 8px; padding-left: 16px; border-left: 2px solid var(--line); }
+  .ex-text { font-size: 15px; }
+  .ex-note {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 12px; color: var(--muted); display: block; margin-top: 2px;
+  }
+  .src-tag {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 10px; text-transform: uppercase; letter-spacing: 0.5px; color: var(--muted);
+  }
+
+  .disc {
+    background: var(--warn-soft); border-radius: 10px; padding: 14px 16px; margin-top: 10px;
+  }
+  .disc-head {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 13px; font-weight: 700; color: var(--warn); margin-bottom: 6px;
+  }
+  .disc p { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 13.5px; margin: 6px 0; color: var(--ink); line-height: 1.6; }
+  .disc .contrast {
+    font-family: ui-monospace, 'SF Mono', Menlo, monospace; font-size: 12.5px;
+    margin-top: 8px; color: var(--muted);
+  }
+  .disc .contrast div { margin-bottom: 3px; }
+
+  .ground {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 11.5px; color: var(--muted); margin-top: 12px; padding-top: 10px;
+    border-top: 1px dotted var(--line); line-height: 1.6;
+  }
+
+  .qcard {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: var(--paper); border: 1px solid var(--line); border-radius: 12px;
+    padding: 20px 22px; margin-bottom: 14px;
+  }
+  .qcard .qword {
+    font-family: Georgia, serif; font-size: 13px; font-style: italic; color: var(--accent); margin-bottom: 8px;
+  }
+  .qcard .qprompt { font-size: 16px; margin-bottom: 12px; line-height: 1.5; }
+  .qcard .qprompt b { font-family: ui-monospace, monospace; background: var(--code-bg); padding: 0 4px; border-radius: 4px; }
+  .opts { display: flex; gap: 10px; margin-bottom: 12px; }
+  .opt {
+    padding: 8px 16px; border-radius: 8px; font-size: 14px; border: 1px solid var(--line);
+  }
+  .opt.correct { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 700; }
+  .qexp { font-size: 12.5px; color: var(--muted); line-height: 1.6; }
+  .qexp summary { cursor: pointer; color: var(--accent); font-size: 12.5px; }
+
+  footer {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--line);
+    font-size: 12.5px; color: var(--muted); line-height: 1.7;
+  }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <span class="eyebrow">Stage 14 &middot; Sense Enrichment &middot; Pilot Batch</span>
+    <h1>Five words, read closely.</h1>
+    <p class="dek">Nuance, register, connotation, tone, and synonym discrimination authored and validated for albeit, hesitant, compliment, building, and arrest &mdash; before the remaining 45 words of Pilot50 are attempted.</p>
+  </header>
+
+  <div class="stat-row">
+    <div class="stat"><span class="n">5 / 50</span><span class="l">words enriched</span></div>
+    <div class="stat"><span class="n">10</span><span class="l">core senses written</span></div>
+    <div class="stat"><span class="n">0</span><span class="l">validation issues</span></div>
+    <div class="stat"><span class="n">9 / 9</span><span class="l">tests passing</span></div>
+  </div>
+
+  <div class="note"><b>On the 1% raw sense-coverage number:</b> Pilot50's 50 words carry 1,051 WordNet/Wiktionary senses between them &mdash; some words (light, bear, lead) have over 90. Enriching all of them would mean writing about senses no learner needs (a golf stance, a horse's leg condition). Each word below names exactly which senses were kept and why the rest were left out.</div>
+
+  <section class="method">
+    <h2>What "grounded" meant in practice</h2>
+    <p>Every field below traces to something real: the word's actual WordNet gloss, an existing corpus example already in the Stage10 bundle, or a specific, checkable usage pattern (a grammatical constraint, a collocation, a register difference). Nothing was written as a generic placeholder &mdash; a validator (<code>enrichmentValidator.ts</code>) now runs against this data automatically, cross-checking every definition against the real bundle and rejecting fields that are missing, too short, or copy-pasted between senses.</p>
+  </section>
+
+  <h2 class="section-title">The entries</h2>
+
+  <!-- ALBEIT -->
+  <article class="entry">
+    <div class="entry-head">
+      <span class="headword">albeit</span>
+      <span class="pos-list">conjunction-like concessive</span>
+      <span class="sense-count">1 of 1 senses kept</span>
+    </div>
+    <p class="excl-note">Only one sense exists in the source data &mdash; nothing was excluded.</p>
+
+    <div class="sense">
+      <div class="sense-gloss"><span class="pos-tag">&mdash;</span>even though; despite being</div>
+      <dl class="field-grid">
+        <dt>Register</dt><dd><div class="pill-row"><span class="pill">formal</span><span class="pill">literary / academic</span></div></dd>
+        <dt>Connotation</dt><dd>Neutral; a slightly elevated, written-register feel rather than any emotional charge.</dd>
+        <dt>Tone</dt><dd>Concedes a qualifying point mid-sentence without breaking the main clause &mdash; reads as careful, measured writing.</dd>
+        <dt>Nuance</dt><dd>Grammatically narrower than "although": it concedes a reduced phrase (an adjective, adverb, or short phrase), not a full clause. "Agreed, albeit reluctantly" is natural; "albeit he was reluctant" is not standard &mdash; you'd reach for "although" there.</dd>
+      </dl>
+      <div class="colloc-row">
+        <span class="colloc">albeit reluctantly</span>
+        <span class="colloc editorial">albeit briefly</span>
+        <span class="colloc editorial">albeit temporarily</span>
+        <span class="colloc editorial">albeit a small one</span>
+      </div>
+      <ul class="examples">
+        <li><span class="ex-text">Tom agreed, albeit reluctantly, to help me.</span><span class="ex-note"><span class="src-tag">corpus</span> &mdash; shows the reduced-phrase pattern (adverb, no separate subject/verb)</span></li>
+        <li><span class="ex-text">She is reasonable, albeit strict.</span><span class="ex-note"><span class="src-tag">corpus</span> &mdash; concedes a single qualifying adjective</span></li>
+        <li><span class="ex-text">The plan worked, albeit after several failed attempts.</span><span class="ex-note"><span class="src-tag">editorial</span> &mdash; shows the pattern extends to a prepositional phrase, not just one word</span></li>
+      </ul>
+      <div class="disc">
+        <div class="disc-head">vs. although</div>
+        <p>Both introduce a concession. "Although" is neutral and grammatically flexible (takes a full clause). "Albeit" is formal/written and structurally narrower &mdash; typically a short phrase, rarely heard in casual speech.</p>
+        <div class="contrast">
+          <div>&#10003; The room was small, <b>albeit</b> comfortable.</div>
+          <div><b>Although</b> the room was small, it was comfortable.</div>
+        </div>
+      </div>
+      <p class="ground">Grounded in: the single source gloss, plus both existing corpus examples, which independently confirm the reduced-phrase pattern.</p>
+    </div>
+  </article>
+
+  <!-- HESITANT -->
+  <article class="entry">
+    <div class="entry-head">
+      <span class="headword">hesitant</span>
+      <span class="pos-list">adjective</span>
+      <span class="sense-count">2 of 2 senses kept</span>
+    </div>
+    <p class="excl-note">Both senses exist in the source data &mdash; nothing was excluded.</p>
+
+    <div class="sense">
+      <div class="sense-gloss"><span class="pos-tag">adj &middot; dispositional</span>lacking decisiveness of character; unable to act or decide quickly or firmly</div>
+      <dl class="field-grid">
+        <dt>Register</dt><dd><div class="pill-row"><span class="pill">neutral</span></div></dd>
+        <dt>Connotation</dt><dd>Mildly negative when describing a stable personality trait &mdash; reads as character description, not a one-off reaction.</dd>
+        <dt>Tone</dt><dd>Descriptive, often used by a third party characterizing someone ("he's a hesitant leader") rather than self-applied in the moment.</dd>
+        <dt>Nuance</dt><dd>The <em>dispositional</em> sense: a lasting trait ("hesitant by nature"), distinct from the situational sense below. Context &mdash; a general character claim vs. a "to + verb" complement &mdash; is the real signal for which is meant.</dd>
+      </dl>
+      <div class="colloc-row">
+        <span class="colloc editorial">a hesitant leader</span>
+        <span class="colloc editorial">hesitant by nature</span>
+        <span class="colloc editorial">hesitant and unsure</span>
+      </div>
+      <ul class="examples">
+        <li><span class="ex-text">As a manager, he was always hesitant, rarely making a call without checking with three other people first.</span><span class="ex-note"><span class="src-tag">editorial</span> &mdash; neither existing example showed this reading; both were the situational sense below</span></li>
+      </ul>
+      <div class="disc">
+        <div class="disc-head">vs. indecisive</div>
+        <p>Both describe struggling to decide. "Indecisive" is more strongly negative, framing it as a flaw. "Hesitant" is softer &mdash; can carry a sympathetic or even positive undertone (carefulness, humility).</p>
+        <div class="contrast">
+          <div>&#10003; He's a <b>hesitant</b> manager, always wanting a second opinion before committing.</div>
+          <div>He's an <b>indecisive</b> manager who can never commit to a plan.</div>
+        </div>
+      </div>
+      <p class="ground">Grounded in: the WordNet gloss explicitly marking this as a trait of "character"; the register contrast with "indecisive" reflects standard usage-guide consensus.</p>
+    </div>
+
+    <div class="sense">
+      <div class="sense-gloss"><span class="pos-tag">situational</span>tending to hesitate, wait, or proceed with caution or reservation</div>
+      <dl class="field-grid">
+        <dt>Register</dt><dd><div class="pill-row"><span class="pill">neutral</span></div></dd>
+        <dt>Connotation</dt><dd>Neutral to mildly negative, often softened by politeness &mdash; frequently a polite hedge rather than a criticism.</dd>
+        <dt>Tone</dt><dd>Commonly self-applied and polite ("I'm hesitant to recommend this") rather than used to criticize someone else.</dd>
+        <dt>Nuance</dt><dd>The <em>situational</em> sense, almost always followed by "to + verb." Says nothing about general character &mdash; a usually-decisive person can still be "hesitant to" do one specific thing.</dd>
+      </dl>
+      <div class="colloc-row">
+        <span class="colloc editorial">hesitant to say</span>
+        <span class="colloc editorial">hesitant to admit</span>
+        <span class="colloc editorial">hesitant to ask</span>
+        <span class="colloc editorial">a hesitant smile</span>
+      </div>
+      <ul class="examples">
+        <li><span class="ex-text">Tom said that he was really hesitant to do that.</span><span class="ex-note"><span class="src-tag">corpus</span> &mdash; textbook "hesitant to + verb" pattern</span></li>
+        <li><span class="ex-text">I'm hesitant to bring children into this world.</span><span class="ex-note"><span class="src-tag">corpus</span> &mdash; same pattern, shows the polite/self-applied tone</span></li>
+      </ul>
+      <div class="disc">
+        <div class="disc-head">vs. reluctant</div>
+        <p>Both describe unwillingness about a specific thing. "Reluctant" implies the person would rather not do it at all. "Hesitant" more often implies uncertainty about how/when, not opposition to doing it.</p>
+        <div class="contrast">
+          <div>&#10003; I'm <b>hesitant</b> to bring this up &mdash; I'm not sure it's the right moment.</div>
+          <div>I'm <b>reluctant</b> to bring this up &mdash; I really don't want to upset anyone.</div>
+        </div>
+      </div>
+      <p class="ground">Grounded in: the Wiktionary-style gloss and both existing corpus examples, which independently show the "hesitant to + verb" pattern.</p>
+    </div>
+  </article>
+
+  <!-- COMPLIMENT -->
+  <article class="entry">
+    <div class="entry-head">
+      <span class="headword">compliment</span>
+      <span class="pos-list">noun, verb</span>
+      <span class="sense-count">2 of 6 senses kept</span>
+    </div>
+    <p class="excl-note">Four Wiktionary/WordNet senses excluded: they restate the same two core meanings (praise-as-noun, praise-as-verb) without adding a contrastive usage pattern &mdash; enriching near-duplicates would mean writing repetitive filler for senses that don't actually differ in practice.</p>
+
+    <div class="sense">
+      <div class="sense-gloss"><span class="pos-tag">noun</span>a remark (or act) expressing praise and admiration</div>
+      <dl class="field-grid">
+        <dt>Register</dt><dd><div class="pill-row"><span class="pill">neutral</span></div></dd>
+        <dt>Connotation</dt><dd>Positive &mdash; praise is the default reading, though it can turn ironic/sarcastic with the right delivery.</dd>
+        <dt>Tone</dt><dd>Ordinarily warm and sincere ("that's a real compliment"); can flip sarcastic in tone without the word itself changing.</dd>
+        <dt>Nuance</dt><dd><b>Critical confusable:</b> frequently mixed up with the near-homophone "complement" (something that completes or pairs well with something else) &mdash; unrelated meanings that happen to look and sound almost identical.</dd>
+      </dl>
+      <div class="colloc-row">
+        <span class="colloc editorial">pay someone a compliment</span>
+        <span class="colloc editorial">take something as a compliment</span>
+        <span class="colloc editorial">a backhanded compliment</span>
+        <span class="colloc">compliment on</span>
+      </div>
+      <ul class="examples">
+        <li><span class="ex-text">They paid a high compliment to the speaker.</span><span class="ex-note"><span class="src-tag">corpus</span></span></li>
+        <li><span class="ex-text">I will take that as a compliment.</span><span class="ex-note"><span class="src-tag">corpus</span></span></li>
+      </ul>
+      <div class="disc">
+        <div class="disc-head">vs. complement &mdash; the spelling/meaning confusable</div>
+        <p>Share almost no meaning. Listed here <em>because</em> it's the classic sound/spelling confusable pair, not because it's a synonym. "Compliment" is praise; "complement" is something that completes a set ("a complement of staff") or pairs well ("the scarf complements her outfit"). Only the 4th letter differs (i vs. e).</p>
+        <div class="contrast">
+          <div>&#10003; She gave me a lovely <b>compliment</b> on my presentation.</div>
+          <div>The wine was a perfect <b>complement</b> to the meal.</div>
+        </div>
+      </div>
+      <div class="disc">
+        <div class="disc-head">vs. congratulate</div>
+        <p>Both are positive social speech acts. "Congratulate" marks one discrete achievement/milestone. "Compliment" is broader &mdash; an ongoing quality, appearance, or skill, no specific event required.</p>
+        <div class="contrast">
+          <div>&#10003; I <b>complimented</b> her on how calm she stayed during the meeting.</div>
+          <div>I <b>congratulated</b> her on getting the promotion.</div>
+        </div>
+      </div>
+      <p class="ground">Grounded in: the WordNet gloss and both corpus examples. The compliment/complement confusable pairing is independently well-documented in English-teaching literature.</p>
+    </div>
+
+    <div class="sense">
+      <div class="sense-gloss"><span class="pos-tag">verb</span>say something to someone that expresses praise</div>
+      <dl class="field-grid">
+        <dt>Register</dt><dd><div class="pill-row"><span class="pill">neutral</span></div></dd>
+        <dt>Connotation</dt><dd>Positive &mdash; the verb carries the same default-warm reading as the noun, flippable to sarcasm only by delivery.</dd>
+        <dt>Tone</dt><dd>Same warm-by-default pattern as the noun sense.</dd>
+        <dt>Nuance</dt><dd>Takes a person as direct object plus the topic via "on" ("compliment someone <em>on</em> their cooking") &mdash; distinct from "praise," which can take the quality itself as direct object.</dd>
+      </dl>
+      <div class="colloc-row">
+        <span class="colloc">compliment someone on</span>
+        <span class="colloc editorial">compliment someone's work</span>
+      </div>
+      <ul class="examples">
+        <li><span class="ex-text">People tend to only compliment you on your language ability when it's apparent that you still don't speak the language well.</span><span class="ex-note"><span class="src-tag">corpus</span> &mdash; shows the pattern, plus a genuine pragmatic subtlety (backhanded compliments)</span></li>
+      </ul>
+      <div class="disc">
+        <div class="disc-head">vs. praise</div>
+        <p>"Praise" is more general and can target a person, work, or an abstract achievement, often in a more public/formal register. "Compliment" is person-directed and conversational &mdash; you compliment a person, rarely an abstract thing in isolation.</p>
+        <div class="contrast">
+          <div>&#10003; She <b>complimented</b> me on my cooking.</div>
+          <div>The critics <b>praised</b> the restaurant's inventive menu.</div>
+        </div>
+      </div>
+      <p class="ground">Grounded in: the WordNet gloss and the one existing corpus example, kept rather than discarded because it reveals a real pragmatic nuance.</p>
+    </div>
+  </article>
+
+  <!-- BUILDING -->
+  <article class="entry">
+    <div class="entry-head">
+      <span class="headword">building</span>
+      <span class="pos-list">noun</span>
+      <span class="sense-count">2 of 7 senses kept</span>
+    </div>
+    <p class="excl-note">Excluded: the industry-level sense ("building is a major employer"), the metonymy sense ("the whole building complained"), and one obscure Wiktionary slang sense unrelated to general use &mdash; real, but low-frequency and non-contrastive for a learner.</p>
+
+    <div class="sense">
+      <div class="sense-gloss"><span class="pos-tag">noun &middot; concrete</span>a structure that has a roof and walls and stands more or less permanently in one place</div>
+      <dl class="field-grid">
+        <dt>Register</dt><dd><div class="pill-row"><span class="pill">neutral</span></div></dd>
+        <dt>Connotation</dt><dd>Neutral &mdash; carries no built-in positive or negative charge; any attitude comes from the modifying adjective, not the word itself.</dd>
+        <dt>Tone</dt><dd>Plain, concrete, everyday &mdash; no special formality.</dd>
+        <dt>Nuance</dt><dd>The dominant sense, and the one nearly all corpus collocations attach to. Countable, takes size/age adjectives directly ("a tall building") &mdash; contrasts grammatically with the process sense below.</dd>
+      </dl>
+      <div class="colloc-row">
+        <span class="colloc">tall building</span><span class="colloc">new building</span><span class="colloc">old building</span><span class="colloc">abandoned building</span><span class="colloc">big building</span>
+      </div>
+      <ul class="examples">
+        <li><span class="ex-text">This is the tallest building in the city.</span><span class="ex-note"><span class="src-tag">corpus</span></span></li>
+        <li><span class="ex-text">The mosque was taller than any other building in town.</span><span class="ex-note"><span class="src-tag">corpus</span></span></li>
+      </ul>
+      <div class="disc">
+        <div class="disc-head">vs. edifice</div>
+        <p>"Edifice" is formal/literary, implying an impressively large or grand structure, often used figuratively ("an edifice of lies"). "Building" is the plain, neutral default &mdash; a shed is still a "building" but sounds odd called an "edifice."</p>
+        <div class="contrast">
+          <div>&#10003; They moved into a new office <b>building</b> downtown.</div>
+          <div>The cathedral is a magnificent <b>edifice</b> dating back 800 years.</div>
+        </div>
+      </div>
+      <p class="ground">Grounded in: the WordNet gloss and rich existing corpus/collocation data (20 examples, 12 collocations), all consistent with this reading.</p>
+    </div>
+
+    <div class="sense">
+      <div class="sense-gloss"><span class="pos-tag">noun &middot; process</span>the act of constructing something</div>
+      <dl class="field-grid">
+        <dt>Register</dt><dd><div class="pill-row"><span class="pill">neutral</span></div></dd>
+        <dt>Connotation</dt><dd>Neutral &mdash; a purely descriptive process word, same as the concrete sense.</dd>
+        <dt>Tone</dt><dd>Plain and everyday; the two senses are told apart by grammar/context, not tone.</dd>
+        <dt>Nuance</dt><dd>The <em>process</em> sense &mdash; the activity, not the resulting object. Signaled by "the building of X" or duration language ("took three years"), not by size/condition adjectives.</dd>
+      </dl>
+      <div class="colloc-row">
+        <span class="colloc editorial">the building of</span><span class="colloc editorial">building took (time period)</span>
+      </div>
+      <ul class="examples">
+        <li><span class="ex-text">The building of the new bridge took almost three years and cost far more than planned.</span><span class="ex-note"><span class="src-tag">editorial</span> &mdash; none of the 20 existing examples showed the process reading; all were concrete-structure</span></li>
+      </ul>
+      <div class="disc">
+        <div class="disc-head">vs. construction</div>
+        <p>"Construction" is the more common, neutral-to-formal default for the process ("under construction," "construction site"). "The building of X" is valid but noticeably more literary-sounding.</p>
+        <div class="contrast">
+          <div>&#10003; The <b>building</b> of the new bridge took three years.</div>
+          <div><b>Construction</b> of the new bridge took three years.</div>
+        </div>
+      </div>
+      <p class="ground">Grounded in: the WordNet gloss. All 20 bundled examples were inspected and found to be the concrete sense, not this one &mdash; which is why a new example was written rather than force-fitting one that didn't fit.</p>
+    </div>
+  </article>
+
+  <!-- ARREST -->
+  <article class="entry">
+    <div class="entry-head">
+      <span class="headword">arrest</span>
+      <span class="pos-list">noun, verb</span>
+      <span class="sense-count">3 of 20 senses kept</span>
+    </div>
+    <p class="excl-note">17 of 20 excluded: near-duplicates of the three kept senses, a literary "attract and fix" sense, a legal ship-detention sense, and &mdash; genuinely &mdash; "a scurfiness of the back part of the hind leg of a horse." Writing distinct nuance for senses that either restate the three below or no general learner will ever encounter would be exactly the formulaic filling this pass avoids.</p>
+
+    <div class="sense">
+      <div class="sense-gloss"><span class="pos-tag">verb &middot; primary</span>take into custody</div>
+      <dl class="field-grid">
+        <dt>Register</dt><dd><div class="pill-row"><span class="pill">neutral</span><span class="pill">legal / official</span></div></dd>
+        <dt>Connotation</dt><dd>Serious for the person arrested, but procedurally neutral in tone when used factually &mdash; not emotionally loaded by itself.</dd>
+        <dt>Tone</dt><dd>Neutral-everyday in speech ("did they arrest her?"); a touch more formal in news/legal writing, but never as stiff as "apprehend."</dd>
+        <dt>Nuance</dt><dd>The default meaning to teach first. An institutional/legal action &mdash; a civilian cannot "arrest" someone in the strict legal sense, only detain informally.</dd>
+      </dl>
+      <div class="colloc-row">
+        <span class="colloc">arrest someone for (crime)</span><span class="colloc">under arrest</span><span class="colloc editorial">place someone under arrest</span><span class="colloc editorial">arrest warrant</span>
+      </div>
+      <ul class="examples">
+        <li><span class="ex-text">Are you here to arrest me?</span><span class="ex-note"><span class="src-tag">corpus</span></span></li>
+        <li><span class="ex-text">Did the police arrest her?</span><span class="ex-note"><span class="src-tag">corpus</span></span></li>
+      </ul>
+      <div class="disc">
+        <div class="disc-head">vs. apprehend</div>
+        <p>"Apprehend" is more formal/procedural &mdash; the word in police statements and news reports, stiff in casual conversation. "Arrest" is the default, neutral word for both registers.</p>
+        <div class="contrast">
+          <div>&#10003; The police came to <b>arrest</b> him outside his house.</div>
+          <div>Officers were sent to <b>apprehend</b> the suspect near the border.</div>
+        </div>
+      </div>
+      <p class="ground">Grounded in: the WordNet gloss and both existing corpus examples, which show exactly this everyday police-action usage.</p>
+    </div>
+
+    <div class="sense">
+      <div class="sense-gloss"><span class="pos-tag">verb &middot; formal/technical</span>hold back, as of a danger or an enemy; check the expansion or influence of</div>
+      <dl class="field-grid">
+        <dt>Register</dt><dd><div class="pill-row"><span class="pill">formal</span><span class="pill">medical / technical</span><span class="pill">literary / academic</span></div></dd>
+        <dt>Connotation</dt><dd>Neutral-to-positive &mdash; arresting a decline, disease, or decay is usually the desired outcome.</dd>
+        <dt>Tone</dt><dd>Formal and technical &mdash; common in medical/scientific/academic writing; casual speech would say "stop" or "slow down" instead.</dd>
+        <dt>Nuance</dt><dd>Governs an abstract <em>process</em> as its object (growth, spread, decline) &mdash; never a person as a criminal suspect. "Arrested development" is a fixed compound built on exactly this sense.</dd>
+      </dl>
+      <div class="colloc-row">
+        <span class="colloc editorial">arrest the spread of</span><span class="colloc editorial">arrest the decline</span><span class="colloc editorial">arrested development</span>
+      </div>
+      <ul class="examples">
+        <li><span class="ex-text">Doctors were able to arrest the spread of the infection with early treatment.</span><span class="ex-note"><span class="src-tag">editorial</span> &mdash; none of the 9 existing examples showed this process-stopping sense</span></li>
+      </ul>
+      <div class="disc">
+        <div class="disc-head">vs. halt</div>
+        <p>"Halt" is general-purpose and register-neutral &mdash; stops anything, anywhere. This "arrest" sense is narrower and more formal, mainly restricted to a gradual process rather than a single physical motion.</p>
+        <div class="contrast">
+          <div>&#10003; The medication helped <b>arrest</b> the disease's progression.</div>
+          <div>The guard <b>halted</b> the car at the checkpoint.</div>
+        </div>
+      </div>
+      <p class="ground">Grounded in: the WordNet gloss ("check the expansion or influence of"). No existing example showed this sense (all 9 inspected), so a clearly-labeled editorial example was written instead of stretching an unrelated one.</p>
+    </div>
+
+    <div class="sense">
+      <div class="sense-gloss"><span class="pos-tag">noun &middot; medical</span>the state of inactivity following an interruption</div>
+      <dl class="field-grid">
+        <dt>Register</dt><dd><div class="pill-row"><span class="pill">medical / technical</span></div></dd>
+        <dt>Connotation</dt><dd>Negative/serious &mdash; almost always encountered in a medical-emergency context.</dd>
+        <dt>Tone</dt><dd>Clinical and serious.</dd>
+        <dt>Nuance</dt><dd>In practice, almost never used alone ("an arrest occurred") &mdash; encountered through the fixed compound "cardiac arrest." Teaching it as that fixed phrase is more useful than the abstract gloss alone.</dd>
+      </dl>
+      <div class="colloc-row">
+        <span class="colloc editorial">cardiac arrest</span><span class="colloc editorial">go into (cardiac) arrest</span><span class="colloc editorial">in a state of arrest</span>
+      </div>
+      <ul class="examples">
+        <li><span class="ex-text">During a cardiac arrest, the defibrillator can deliver a shock to the heart to restore its normal rhythm.</span><span class="ex-note"><span class="src-tag">corpus</span> &mdash; confirms the sense surfaces almost exclusively through this fixed compound</span></li>
+      </ul>
+      <p class="ground">Grounded in: the WordNet gloss and the one existing example. No synonym discrimination is included &mdash; "cardiac arrest" is a fixed medical term without a close everyday near-synonym worth contrasting; forcing one would be exactly the kind of ungrounded entry this pass avoids.</p>
+    </div>
+  </article>
+
+  <h2 class="section-title">Questions the data can already generate</h2>
+  <p class="method" style="margin-top: -6px;">Real output from the new synonym-discrimination generator &mdash; not illustrations. Each blanks the real example sentence above and asks the learner to choose the word that actually fits.</p>
+
+  <div class="qcard">
+    <div class="qword">albeit</div>
+    <div class="qprompt">The room was small, <b>____</b> comfortable.</div>
+    <div class="opts"><span class="opt correct">albeit</span><span class="opt">although</span></div>
+    <details class="qexp"><summary>Explanation shown on a miss</summary>"Although" is neutral and takes a full clause; "albeit" is formal and concedes a short phrase only.</details>
+  </div>
+  <div class="qcard">
+    <div class="qword">hesitant</div>
+    <div class="qprompt">He's a <b>____</b> manager, always wanting a second opinion before committing.</div>
+    <div class="opts"><span class="opt correct">hesitant</span><span class="opt">indecisive</span></div>
+    <details class="qexp"><summary>Explanation shown on a miss</summary>"Indecisive" frames it as a flaw; "hesitant" can read as careful or humble instead.</details>
+  </div>
+  <div class="qcard">
+    <div class="qword">compliment</div>
+    <div class="qprompt">She gave me a lovely <b>____</b> on my presentation.</div>
+    <div class="opts"><span class="opt correct">compliment</span><span class="opt">complement</span></div>
+    <details class="qexp"><summary>Explanation shown on a miss</summary>Unrelated meanings that happen to be near-homophones &mdash; praise vs. "completes a set."</details>
+  </div>
+  <div class="qcard">
+    <div class="qword">building</div>
+    <div class="qprompt">The <b>____</b> of the new bridge took three years.</div>
+    <div class="opts"><span class="opt correct">building</span><span class="opt">construction</span></div>
+    <details class="qexp"><summary>Explanation shown on a miss</summary>Both name the process; "construction" is the more common default in this role.</details>
+  </div>
+  <div class="qcard">
+    <div class="qword">arrest</div>
+    <div class="qprompt">The medication helped <b>____</b> the disease's progression.</div>
+    <div class="opts"><span class="opt correct">arrest</span><span class="opt">halt</span></div>
+    <details class="qexp"><summary>Explanation shown on a miss</summary>"Halt" stops anything; this "arrest" sense is the formal/medical word for stopping a gradual process specifically.</details>
+  </div>
+  <p class="note">5 more questions were generated the same way (10 total, one per synonym-discrimination entry across the two "hesitant," two "compliment," and two "arrest" senses) &mdash; shown here is one per word for readability. Full output: <code>output/sample_questions.json</code>.</p>
+
+  <footer>
+    <p><b>Tests:</b> 9/9 passing &mdash; schema/grounding validator (6 tests, including that it actually rejects a drifted definition, a one-word "nuance," copy-pasted text across senses, and an invalid headword) and the question generator (3 tests, including that it refuses to generate a question when the target word can't be found in its own example sentence).</p>
+    <p><b>Not yet done:</b> the remaining 45 Pilot50 words; the 12-lesson wave curriculum, context-inference word introduction, and article unlock/viewer all wait on this batch's approval, per the staged plan.</p>
+  </footer>
+</div>

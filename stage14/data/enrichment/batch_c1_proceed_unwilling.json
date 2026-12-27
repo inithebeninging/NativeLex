@@ -1,0 +1,839 @@
+{
+  "schemaVersion": "stage14-enrichment-v1",
+  "batchLabel": "pilot50_expansion_batch_c1_8words",
+  "words": [
+    {
+      "headwordId": "789a52c22055bd4ea9a1beba71687dcb50ddf0192a58f7c2b7e0388bbc1417e5",
+      "spelling": "proceed",
+      "totalSensesInSource": 5,
+      "coreSenses": [
+        {
+          "senseId": "wn::789a52c22055bd4ea9a1beba71687dcb50ddf0192a58f7c2b7e0388bbc1417e5::oewn-proceed__2.41.00..",
+          "pos": "verb",
+          "sourceDefinition": "follow a procedure or take a course",
+          "coreGlossShort": "to go ahead with a planned or expected course of action, often after some pause, check, or hesitation",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral-to-formal: proceeding sounds deliberate and orderly, as if following a proper sequence of steps.",
+          "tone": "Formal register -- common in legal, procedural, and instructional writing ('proceed with caution', 'please proceed to checkout'); 'go ahead' is the everyday equivalent.",
+          "nuance": "Proceed specifically implies CONTINUING a course of action that was paused, questioned, or formally authorized -- it is rarely used for a completely spontaneous first action with no prior context or procedure.",
+          "naturalCollocations": [
+            {
+              "phrase": "proceed with",
+              "source": "corpus"
+            },
+            {
+              "phrase": "proceed to",
+              "source": "corpus"
+            },
+            {
+              "phrase": "proceed with caution",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Please don't proceed with that.",
+              "note": "shows proceed as a formal way to say 'go ahead/continue'",
+              "source": "corpus"
+            },
+            {
+              "text": "Once the inspector confirmed the site was safe, the crew was cleared to proceed with demolition.",
+              "note": "shows the characteristic pattern: a pause/check, then formal authorization to continue",
+              "source": "editorial"
+            },
+            {
+              "text": "We should proceed carefully.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "continue",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe moving forward with an action already underway or planned.",
+              "distinction": "'Continue' is the plain, general word for not stopping an ongoing action. 'Proceed' specifically suits a MORE FORMAL or PROCEDURAL context, especially after a pause, check, or explicit authorization -- it would sound oddly stiff in casual conversation about everyday continuing.",
+              "exampleContrast": {
+                "target": "Once cleared by the inspector, the crew was authorized to proceed with demolition.",
+                "other": "She continued eating her breakfast while reading the news."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both words correctly describe moving forward with an action; the real difference is proceed's formal, procedural register versus continue's plain, everyday register, which is a register distinction, not a hard incompatibility."
+              },
+              "registerChoice": {
+                "scenarioDescription": "Casually describing someone continuing to eat breakfast while reading the news, with no formal procedure or authorization involved.",
+                "correctSpelling": "continue",
+                "whyCorrect": "'Continue' is the natural, everyday word for this casual breakfast scene; 'proceed' would sound stiffly formal and procedural for such an ordinary moment."
+              },
+              "additionalDistractors": [
+                "qualify",
+                "substantiate"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle.",
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "proceed with",
+              "wrongPhrase": "proceed for",
+              "whyWrong": "\"proceed\" takes \"with\" when continuing an action (\"proceed with the plan\"); \"proceed for\" is not a grammatical pattern for this verb."
+            }
+          ],
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 55.87,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::789a52c22055bd4ea9a1beba71687dcb50ddf0192a58f7c2b7e0388bbc1417e5::oewn-proceed__2.32.00..",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 5.779
+          },
+          "level": "C1",
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "proceed has 5 Wordnet senses, several of which are close near-duplicates of each other ('follow a procedure or take a course' chosen, 'follow a certain course', 'continue a certain state/condition/activity') and were merged into the single core entry; 'continue talking' (a narrower sense specific to speech) and the literal 'move ahead; travel onward in time or space' sense were excluded as narrower than the general procedural sense.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "611398f63577c8f4f210ba4921dc34df60a0aad06f2b9687ee64b7385ca3ace6",
+      "spelling": "qualify",
+      "totalSensesInSource": 7,
+      "coreSenses": [
+        {
+          "senseId": "wn::611398f63577c8f4f210ba4921dc34df60a0aad06f2b9687ee64b7385ca3ace6::oewn-qualify__2.30.02..",
+          "pos": "verb",
+          "sourceDefinition": "make more specific",
+          "coreGlossShort": "to limit, soften, or add a condition to a statement, making it less absolute",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral-to-careful: qualifying a statement signals intellectual honesty and precision, not weakness or backtracking.",
+          "tone": "Formal/academic/argumentative register -- common when a writer wants to avoid overstating a claim ('I should qualify that...').",
+          "nuance": "This sense (to limit/soften a claim) is distinct from the far more common 'qualify for' sense (be eligible/meet requirements) -- qualifying a STATEMENT means making it more careful and specific, not meeting a requirement yourself.",
+          "naturalCollocations": [
+            {
+              "phrase": "qualify that statement",
+              "source": "editorial"
+            },
+            {
+              "phrase": "I should qualify",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I should qualify that statement -- it's true most of the time, but not always.",
+              "note": "shows qualify meaning to add a limiting condition to a claim, not meeting eligibility requirements",
+              "source": "editorial"
+            },
+            {
+              "text": "The report's conclusion was heavily qualified, with several caveats about the limited sample size.",
+              "note": "shows a claim being made more careful and specific through added conditions, not retracted",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "qualify for",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both use the same base verb 'qualify', so the real distinction is about which pattern/meaning applies.",
+              "distinction": "'Qualify' (this sense, taking a STATEMENT/CLAIM as its object) means to add a limiting condition. 'Qualify for' (followed by a role, benefit, or competition) means to meet the requirements needed for something -- a completely different, unrelated meaning that happens to share the same base verb.",
+              "exampleContrast": {
+                "target": "She qualified her praise by noting the project was still unfinished.",
+                "other": "He finally qualified for the championship after months of training."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "The 'meet requirements' sense of qualify grammatically requires the preposition 'for' plus a goal/role ('qualify for the championship'); a direct object that is a STATEMENT or CLAIM being limited ('qualified her praise') only fits the 'add a condition' sense -- the two patterns are not interchangeable."
+              },
+              "blankFillTest": {
+                "sentence": "She is always careful to ____ her praise with a note about what's still unfinished.",
+                "correctSpelling": "qualify"
+              },
+              "additionalDistractors": [
+                "coin",
+                "harbor"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; this sense was chosen as core specifically because it is the LESS obvious of qualify's two main meanings (the 'qualify for a competition' sense being already widely known), per the advanced-sense-first methodology.",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 11.1,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::611398f63577c8f4f210ba4921dc34df60a0aad06f2b9687ee64b7385ca3ace6::oewn-qualify__2.30.02..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.22
+          },
+          "level": "B2",
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "qualify has 7 senses: 'prove capable or fit; meet requirements' (the well-known 'qualify for' sense, deliberately excluded as core since already widely known), 'pronounce fit or able', the chosen 'make more specific' (limit a claim), 'make fit or prepared', 'specify as a condition in a contract', 'describe the qualities of', and 'add a modifier to a constituent' (a narrow grammar-specific sense). The chosen sense and the grammar-modifier sense are related but the grammar-specific one was excluded as too technical for general learners.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "596f18dff22e57699b07aea49901ae74a1622fa276d4aa852a5fc760c6c39c88",
+      "spelling": "reluctant",
+      "totalSensesInSource": 3,
+      "coreSenses": [
+        {
+          "senseId": "wn::596f18dff22e57699b07aea49901ae74a1622fa276d4aa852a5fc760c6c39c88::oewn-reluctant__5.00.00.unwilling.00",
+          "pos": "adjective",
+          "sourceDefinition": "unwillingness to do something contrary to your custom",
+          "coreGlossShort": "unwilling to do something, often hesitating or resisting before eventually doing it anyway",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Mildly sympathetic: a reluctant person is usually understood as having real, relatable reasons for their hesitation, not simply being stubborn.",
+          "tone": "Common across registers -- natural in both everyday speech and formal writing.",
+          "nuance": "Reluctant specifically implies the person usually DOES eventually act, just unwillingly or with visible resistance -- it describes the manner/attitude of doing something, not a flat refusal. 'Reluctant to do X' is the standard grammatical pattern.",
+          "naturalCollocations": [
+            {
+              "phrase": "reluctant to",
+              "source": "corpus"
+            },
+            {
+              "phrase": "reluctant correspondent",
+              "source": "corpus"
+            },
+            {
+              "phrase": "stubbornly reluctant",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "foreigners stubbornly reluctant to accept our ways",
+              "note": "shows the classic 'reluctant to + verb' pattern describing persistent unwillingness",
+              "source": "corpus"
+            },
+            {
+              "text": "He was a reluctant volunteer, having only signed up after his friend talked him into it.",
+              "note": "shows reluctant describing someone who did end up acting, despite real unwillingness",
+              "source": "editorial"
+            },
+            {
+              "text": "I'm very reluctant to do that.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I'm reluctant to do that.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom isn't as reluctant to do that as Mary is.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "he was reluctant to make his judgment known",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom doesn't seem to be as reluctant to do that as Mary seems to be.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom would be reluctant to do that.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom thinks Mary will be reluctant to do that.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom didn't think Mary would be reluctant to do that.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "unwilling",
+              "otherHeadwordId": "280b8ac55d2dc99a2c786728c2715545dbab8a9e6d0651ec8358a2c60414bb6c",
+              "sharedMeaning": "Both describe a lack of desire to do something.",
+              "distinction": "'Unwilling' can describe a flat, total refusal with no implication the person ever does the thing at all. 'Reluctant' more often implies hesitation followed by eventually doing it anyway, with visible resistance along the way -- a subtler, more process-oriented unwillingness than a flat 'no'.",
+              "exampleContrast": {
+                "target": "She was reluctant to sign, but did so after a long pause.",
+                "other": "He was completely unwilling to sign under any circumstances."
+              },
+              "answerSafety": {
+                "basis": "speaker_intent_or_impression",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both words can grammatically fit many of the same sentences describing resistance to an action; the real difference is the impression of eventual, hesitant compliance 'reluctant' suggests versus the impression of total, possibly permanent refusal 'unwilling' suggests, which is a matter of speaker intent/impression rather than a hard rule."
+              },
+              "impressionChoice": {
+                "impressionDescription": "The speaker wants to convey that the person hesitated and resisted but ultimately went through with signing, not that they refused outright and never signed at all.",
+                "correctSpelling": "reluctant",
+                "whyCorrect": "'Reluctant' conveys the hesitant-but-eventual-compliance impression the speaker wants; 'unwilling' would suggest a more total, ongoing refusal rather than hesitant follow-through."
+              },
+              "additionalDistractors": [
+                "pernicious",
+                "stationary"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; reluctant/unwilling cross-linked to the real unwilling headword.",
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "reluctant to",
+              "wrongPhrase": "reluctant of",
+              "whyWrong": "\"reluctant\" takes the infinitive \"to\" (\"reluctant to agree\"); \"reluctant of\" is ungrammatical -- a common learner confusion with adjectives like \"afraid of\"."
+            }
+          ],
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 18.87,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::596f18dff22e57699b07aea49901ae74a1622fa276d4aa852a5fc760c6c39c88::oewn-reluctant__5.00.00.unwilling.00",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 16.149
+          },
+          "level": "B2",
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "reluctant has 3 Wordnet senses that are close near-duplicates of each other ('unwillingness to do something contrary to custom' chosen, 'disinclined to become involved', 'not eager'); they were merged into a single core entry since no genuinely separate distinction exists between them for a general learner.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "d2f2ba226c280724f65123af50f737e5cc5e94527aa6230ca91d35d59ba1da60",
+      "spelling": "resistant",
+      "totalSensesInSource": 5,
+      "coreSenses": [
+        {
+          "senseId": "wn::d2f2ba226c280724f65123af50f737e5cc5e94527aa6230ca91d35d59ba1da60::oewn-resistant__5.00.00.unsusceptible.00",
+          "pos": "adjective",
+          "sourceDefinition": "relating to or conferring immunity (to disease or infection)",
+          "coreGlossShort": "able to withstand or not be affected by something harmful, such as disease, damage, or a substance",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral-to-positive in most technical contexts: being resistant is a desirable trait (drought-resistant crops, disease-resistant plants), though 'drug-resistant' bacteria is an alarming exception.",
+          "tone": "Scientific/technical/medical register -- extremely common in agriculture, medicine, and materials science ('drought-resistant', 'antibiotic-resistant').",
+          "nuance": "Resistant describes a built-in, often structural/biological capacity to withstand something specific -- almost always followed by 'to' naming the specific threat (resistant TO drought, resistant TO infection), rarely used as a free-standing adjective with no stated threat.",
+          "naturalCollocations": [
+            {
+              "phrase": "drought resistant",
+              "source": "corpus"
+            },
+            {
+              "phrase": "resistant to",
+              "source": "corpus"
+            },
+            {
+              "phrase": "become resistant",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom is growing drought-resistant plants to conserve water.",
+              "note": "shows the common agricultural compound-adjective pattern",
+              "source": "corpus"
+            },
+            {
+              "text": "The report warns that the parasite is becoming resistant to the first-choice drug.",
+              "note": "shows the alarming medical sense -- a pathogen evolving to withstand treatment",
+              "source": "corpus"
+            },
+            {
+              "text": "Antibiotic-resistant bacteria are a serious public health problem.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "immune",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe being protected from a harmful agent.",
+              "distinction": "'Immune' (especially in its core medical sense) implies a specific biological defense system actively recognizing and fighting off a pathogen, typically in a living organism. 'Resistant' is broader -- it can describe any structural or biological capacity to withstand damage, including in non-living things (resistant materials, resistant plants) where 'immune' would not naturally apply.",
+              "exampleContrast": {
+                "target": "The new alloy is highly resistant to corrosion.",
+                "other": "After the vaccine, she was immune to the virus."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Immune' specifically implies an active biological immune response, which a non-living material like a metal alloy does not have -- only 'resistant' correctly describes a material's passive structural capacity to withstand corrosion."
+              },
+              "blankFillTest": {
+                "sentence": "The new alloy is highly ____ to corrosion, even in salt water.",
+                "correctSpelling": "resistant"
+              },
+              "additionalDistractors": [
+                "scarce",
+                "ambiguous"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle.",
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "resistant to",
+              "wrongPhrase": "resistant for",
+              "whyWrong": "\"resistant\" takes \"to\" (\"resistant to change\"); \"resistant for\" is not a grammatical English preposition pattern for this adjective."
+            }
+          ],
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.11,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::d2f2ba226c280724f65123af50f737e5cc5e94527aa6230ca91d35d59ba1da60::oewn-resistant__5.00.00.unsusceptible.00",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.612
+          },
+          "level": "C1",
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "resistant has 5 Wordnet senses: the chosen immunity/withstanding sense, 'able to tolerate environmental conditions or physiological stress' (a close near-duplicate, merged in), 'impervious to being affected' (another close near-duplicate, merged in), 'disposed to or engaged in defiance of established authority' (a different, political/social sense of resistant -- 'resistant to authority' -- excluded as a separate, narrower usage), and 'incapable of absorbing or mixing with' (a narrow chemistry-specific sense, excluded).",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "8b75d306fda93557ca87d2aff76c39b503231a8a77b632ceb98c58c44a55b9a7",
+      "spelling": "reticent",
+      "totalSensesInSource": 3,
+      "coreSenses": [
+        {
+          "senseId": "wn::8b75d306fda93557ca87d2aff76c39b503231a8a77b632ceb98c58c44a55b9a7::oewn-reticent__5.00.00.taciturn.00",
+          "pos": "adjective",
+          "sourceDefinition": "temperamentally disinclined to talk",
+          "coreGlossShort": "reluctant to speak freely or share one's thoughts, feelings, or information",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral-to-respectful: reticence is usually described as a personality trait or considered choice, not as rudeness or hostility.",
+          "tone": "Formal/literary register -- more common in writing than casual speech, where 'quiet' or 'closed off' would be used instead.",
+          "nuance": "Reticent specifically describes someone holding back from SPEAKING or SHARING information, often about themselves or their opinions -- it is not a general word for shyness in all behavior, but specifically about verbal disclosure.",
+          "naturalCollocations": [
+            {
+              "phrase": "be reticent",
+              "source": "corpus"
+            },
+            {
+              "phrase": "reticent about",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "We have been reticent, or maybe just slow, or maybe we've denied the changes going on -- we haven't been proactive.",
+              "note": "shows reticent describing a pattern of holding back from acting/speaking up, in a reflective, self-critical tone",
+              "source": "corpus"
+            },
+            {
+              "text": "She was notably reticent about her reasons for leaving the company, deflecting every question.",
+              "note": "shows the characteristic pattern: reticent about + a topic the person avoids discussing",
+              "source": "editorial"
+            },
+            {
+              "text": "He is reticent and he never speaks unless spoken to.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "shy",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both can describe someone who holds back in social situations.",
+              "distinction": "'Shy' describes a broader personality trait involving general social discomfort (shy around strangers, shy about performing). 'Reticent' specifically describes reluctance to SPEAK or SHARE information or opinions -- a person can be reticent about one specific topic while being perfectly outgoing otherwise, which 'shy' does not capture as precisely.",
+              "exampleContrast": {
+                "target": "He was reticent about his medical diagnosis, even with close friends.",
+                "other": "As a child, she was shy around new people and rarely spoke up in class."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both words are grammatically/semantically fine here; 'reticent' only fits the register/context better, not a hard correctness fact."
+              },
+              "additionalDistractors": [
+                "unwilling",
+                "hesitant"
+              ],
+              "registerChoice": {
+                "scenarioDescription": "A formal profile written for a company newsletter, describing an executive's general tendency to withhold her opinions and avoid disclosing information in meetings.",
+                "correctSpelling": "reticent",
+                "whyCorrect": "'Reticent' is the more formal, precise word for a documented pattern of withholding information/opinions, fitting a written company profile; 'shy' is the everyday word for general social discomfort and would undersell the specific information-withholding trait being described in this formal context."
+              }
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle.",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.48,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::8b75d306fda93557ca87d2aff76c39b503231a8a77b632ceb98c58c44a55b9a7::oewn-reticent__5.00.00.taciturn.00",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.48
+          },
+          "level": "C2",
+          "tier": "C2_2"
+        }
+      ],
+      "excludedSenseRationale": "reticent has 3 Wordnet senses that are related but distinct shades: the chosen 'disinclined to talk' (the dominant, most useful meaning), 'cool and formal in manner' (a related but distinct emotional-distance sense, excluded as narrower), and 'reluctant to draw attention to yourself' (a related but distinct self-effacement sense, excluded as narrower); all three overlap but the core 'disinclined to talk/share' sense is the most broadly useful for general learners.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "55181b5b37d19b9c7b1aa2f01d6daf581b3449dfdf4218c9cc38ba4a52631a1f",
+      "spelling": "scarce",
+      "totalSensesInSource": 3,
+      "coreSenses": [
+        {
+          "senseId": "wn::55181b5b37d19b9c7b1aa2f01d6daf581b3449dfdf4218c9cc38ba4a52631a1f::oewn-scarce__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "deficient in quantity or number compared with the demand",
+          "coreGlossShort": "not enough of something to meet demand; in short supply",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral-to-concerned: scarcity is usually presented as a problem to be managed (resources, jobs, water), not a simple factual observation.",
+          "tone": "Common in both everyday speech and economic/environmental writing ('scarce resources', 'water is scarce').",
+          "nuance": "Scarce specifically compares SUPPLY against DEMAND -- something is scarce relative to how much people want or need it, not simply because there is a small absolute amount (a rare but undesired item is not 'scarce' in the usual economic sense).",
+          "naturalCollocations": [
+            {
+              "phrase": "scarce resources",
+              "source": "editorial"
+            },
+            {
+              "phrase": "become scarce",
+              "source": "editorial"
+            },
+            {
+              "phrase": "scarce in",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Gasoline is scarce around here.",
+              "note": "shows the plain, everyday predicate-adjective use of scarce",
+              "source": "corpus"
+            },
+            {
+              "text": "Clean water has become increasingly scarce in the region as the drought continues.",
+              "note": "shows scarce describing a resource falling short of demand over time",
+              "source": "editorial"
+            },
+            {
+              "text": "Rain is scarce in this country.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Good-quality fruit is scarce in winter and costs a lot.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Succulent plants are well-suited for conditions where water is scarce.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Scarce the first stem uprooted, from the wood / black drops distilled, and stained the earth with gore.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Meat's scarce.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Student exchanges between Japan and Colombia are really scarce.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Meat is scarce.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "rare",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe something that is not common or not available in large quantity.",
+              "distinction": "'Rare' describes something uncommon in an absolute sense, often prized BECAUSE of its rarity (a rare coin, a rare disease), with no necessary reference to demand. 'Scarce' specifically means supply has fallen short of demand -- something can be 'rare' without ever being 'scarce' (nobody needs more of a rare stamp), and something ordinary can suddenly become 'scarce' during a shortage without being inherently rare.",
+              "exampleContrast": {
+                "target": "Toilet paper became scarce during the early days of the pandemic.",
+                "other": "That particular 1943 copper penny is extremely rare."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Toilet paper is an ordinary, normally-abundant item -- calling it 'rare' would wrongly suggest it is inherently uncommon or collectible, when the real issue is a temporary shortfall relative to demand, which is specifically what 'scarce' describes."
+              },
+              "blankFillTest": {
+                "sentence": "Toilet paper became strangely ____ during the early days of the pandemic.",
+                "correctSpelling": "scarce"
+              },
+              "additionalDistractors": [
+                "ambiguous",
+                "stationary"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle.",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 11.47,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::55181b5b37d19b9c7b1aa2f01d6daf581b3449dfdf4218c9cc38ba4a52631a1f::oewn-scarce__3.00.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 10.171
+          },
+          "level": "B2",
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "scarce has 3 Wordnet senses: the chosen adjective sense (deficient relative to demand) and two adverb senses ('only a very short time before' and 'almost not', as in the archaic/literary 'could scarce speak') -- the adverb senses are a now old-fashioned usage pattern (mostly seen in older literature) excluded as less relevant for a general learner's everyday and academic needs.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "b4fb1a1c23a56b6d7505a0b44dc00c449060238f987a094d2f4d32c21e640754",
+      "spelling": "substantiate",
+      "totalSensesInSource": 4,
+      "coreSenses": [
+        {
+          "senseId": "wn::b4fb1a1c23a56b6d7505a0b44dc00c449060238f987a094d2f4d32c21e640754::oewn-substantiate__2.31.00..",
+          "pos": "verb",
+          "sourceDefinition": "establish or strengthen as with new evidence or facts",
+          "coreGlossShort": "to provide evidence or proof that supports a claim, making it more credible",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral-to-rigorous: substantiating a claim is framed as careful, evidence-based verification, carrying intellectual weight.",
+          "tone": "Formal/academic/legal/journalistic register -- common in writing about research, journalism, and legal claims ('the allegations were never substantiated').",
+          "nuance": "Substantiate specifically means backing up a claim with EVIDENCE -- it does not mean simply repeating or insisting on a claim more forcefully. A claim can be stated confidently without ever being substantiated.",
+          "naturalCollocations": [
+            {
+              "phrase": "substantiate the claim",
+              "source": "editorial"
+            },
+            {
+              "phrase": "unable to substantiate",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Sami won't be able to substantiate that alibi.",
+              "note": "shows substantiate meaning to provide supporting evidence for a claim, not simply assert it",
+              "source": "corpus"
+            },
+            {
+              "text": "The newspaper retracted the story after it was unable to substantiate the central allegation.",
+              "note": "shows the common journalistic use -- a claim that could not be backed up with evidence",
+              "source": "editorial"
+            },
+            {
+              "text": "Prosecutors in court have to substantiate their claims in order to prove a suspect is guilty.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Can you substantiate that claim?",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "confirm",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both relate to establishing that something is true.",
+              "distinction": "'Confirm' simply means to verify that something is true or accurate, often by checking against a known fact (confirm a reservation, confirm a date). 'Substantiate' specifically means providing new EVIDENCE OR PROOF to support a claim that was previously unverified or disputed -- it implies an active process of evidence-gathering, not just a quick check.",
+              "exampleContrast": {
+                "target": "Investigators spent months trying to substantiate the whistleblower's allegations.",
+                "other": "She called the hotel to confirm her reservation."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both words relate to establishing truth; the real difference is substantiate's formal, evidence-gathering connotation versus confirm's plain, everyday verification connotation, which is a register/connotation distinction, not a hard incompatibility."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A quick, everyday phone call to double-check that a hotel reservation is still in the system, with no formal evidence-gathering involved.",
+                "correctSpelling": "confirm",
+                "whyCorrect": "'Confirm' is the natural, everyday word for a quick verification check like a reservation; 'substantiate' would sound oddly formal and investigative for such a routine task."
+              },
+              "additionalDistractors": [
+                "qualify",
+                "mitigate"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle.",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::b4fb1a1c23a56b6d7505a0b44dc00c449060238f987a094d2f4d32c21e640754::oewn-substantiate__2.31.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "level": "C2",
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "substantiate has 4 Wordnet senses: the chosen evidence-based sense, 'represent in bodily form' (a rare philosophical/theological usage, excluded), 'make real or concrete; give reality or substance to' (a close near-duplicate of the chosen sense, merged in), and 'solidify, firm, or strengthen' (a more literal physical-hardening sense, excluded as narrower and less common).",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "280b8ac55d2dc99a2c786728c2715545dbab8a9e6d0651ec8358a2c60414bb6c",
+      "spelling": "unwilling",
+      "totalSensesInSource": 2,
+      "coreSenses": [
+        {
+          "senseId": "wn::280b8ac55d2dc99a2c786728c2715545dbab8a9e6d0651ec8358a2c60414bb6c::oewn-unwilling__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "not disposed to and refusing to do something",
+          "coreGlossShort": "not willing to do something; refusing, often firmly",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral-to-firm: unwilling describes a clear, often final refusal, without the softer hesitation implied by 'reluctant'.",
+          "tone": "Common across all registers, from casual speech to formal writing.",
+          "nuance": "Unwilling is the plain, direct negation of 'willing' -- it can describe either a brief moment of refusal or a settled, ongoing unwillingness, and unlike 'reluctant' it carries no strong implication that the person eventually does the thing anyway.",
+          "naturalCollocations": [
+            {
+              "phrase": "unwilling to",
+              "source": "corpus"
+            },
+            {
+              "phrase": "seem unwilling",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom is unwilling to go.",
+              "note": "shows the plain, direct 'unwilling to + verb' pattern",
+              "source": "corpus"
+            },
+            {
+              "text": "The company remained unwilling to negotiate, and the strike continued into its third week.",
+              "note": "shows unwilling describing a firm, ongoing refusal with no implication of eventual compliance",
+              "source": "editorial"
+            },
+            {
+              "text": "You were unwilling to respond.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "You seemed to be unwilling to do that.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "We're unwilling to do that.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Are you unwilling to do that?",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "reluctant",
+              "otherHeadwordId": "596f18dff22e57699b07aea49901ae74a1622fa276d4aa852a5fc760c6c39c88",
+              "sharedMeaning": "Both describe a lack of desire to do something.",
+              "distinction": "'Unwilling' can describe a flat, total refusal with no implication the person ever does the thing. 'Reluctant' more often implies hesitation followed by eventually doing it anyway. They overlap heavily but differ in whether the action is implied to eventually happen.",
+              "exampleContrast": {
+                "target": "The company remained unwilling to negotiate at all, even after the strike dragged on for weeks.",
+                "other": "She was reluctant to sign, but did so after a long pause."
+              },
+              "answerSafety": {
+                "basis": "speaker_intent_or_impression",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both words can grammatically fit sentences about resisting an action; the real difference is the impression of total, ongoing refusal 'unwilling' gives versus the impression of eventual, hesitant compliance 'reluctant' gives, a matter of speaker intent/impression rather than a hard rule."
+              },
+              "impressionChoice": {
+                "impressionDescription": "The speaker wants to convey that the company never budged at all, even after weeks of pressure, not that it eventually gave in after some hesitation.",
+                "correctSpelling": "unwilling",
+                "whyCorrect": "'Unwilling' conveys the total, unmoving refusal the speaker wants to describe; 'reluctant' would wrongly suggest the company eventually came around despite its hesitation."
+              },
+              "additionalDistractors": [
+                "pernicious",
+                "scarce"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; unwilling/reluctant cross-linked to the real reluctant headword.",
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "unwilling to",
+              "wrongPhrase": "unwilling for",
+              "whyWrong": "\"unwilling\" takes the infinitive \"to\" (\"unwilling to help\"); \"unwilling for\" is ungrammatical."
+            }
+          ],
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 7.4,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::280b8ac55d2dc99a2c786728c2715545dbab8a9e6d0651ec8358a2c60414bb6c::oewn-unwilling__3.00.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 7.4
+          },
+          "level": "B2",
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "unwilling has 2 Wordnet senses: the chosen 'not disposed to and refusing' (the dominant, general meaning) and 'in spite of contrary volition' (a narrower, more archaic-leaning usage closer to 'involuntary', excluded as less commonly needed).",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    }
+  ]
+}

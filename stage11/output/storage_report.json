@@ -1,0 +1,25 @@
+{
+  "build_output": {
+    "dist_size_bytes": 118204,
+    "note": "tsc 빌드 산출물(dist/) 전체 크기 -- Stage10 대비 Stage11이 추가로 차지하는 코드 용량"
+  },
+  "dependency_footprint": {
+    "ts_fsrs_node_modules_bytes": 847585,
+    "note": "ts-fsrs 패키지 자체의 node_modules 설치 크기 (번들링 시 tree-shaking으로 더 작아질 수 있음, 실측 번들 크기 아님)"
+  },
+  "per_learner_persisted_state": {
+    "pilot50_words": {
+      "word_count": 50,
+      "json_bytes": 112549,
+      "gzip_bytes": 2868
+    },
+    "beta600_words": {
+      "word_count": 600,
+      "json_bytes": 1355034,
+      "gzip_bytes": 24892
+    },
+    "bytes_per_word_uncompressed": 2259,
+    "note": "FSRS 카드 1개 + 7개 숙련도 레코드 + 집중학습 진행도 1개 + 10단어당 혼동엣지 1개를 단어당 가정한 추정치 -- 실제 사용 패턴(혼동 빈도, 복습 로그 길이)에 따라 달라질 수 있음."
+  },
+  "measured_at_utc": "2026-12-16T10:53:25.751Z"
+}

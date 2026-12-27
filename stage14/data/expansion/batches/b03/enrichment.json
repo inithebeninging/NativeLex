@@ -1,0 +1,1725 @@
+{
+ "schemaVersion": "stage14-enrichment-v1",
+ "batchLabel": "expansion_b03",
+ "words": [
+  {
+   "headwordId": "becb7f739411947cc8ecdfd052078c48b941c0cae8e9e2a66dadc18e1680358c",
+   "spelling": "divorce",
+   "totalSensesInSource": 11,
+   "coreSenses": [
+    {
+     "senseId": "wn::becb7f739411947cc8ecdfd052078c48b941c0cae8e9e2a66dadc18e1680358c::oewn-divorce__1.04.00..",
+     "pos": "noun",
+     "sourceDefinition": "the legal dissolution of a marriage",
+     "coreGlossShort": "the legal ending of a marriage",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Negative: a painful parting.",
+     "tone": "Used mainly in everyday and legal contexts.",
+     "nuance": "get a divorce; want/ask for a divorce.",
+     "naturalCollocations": [
+      {
+       "phrase": "get a divorce",
+       "source": "corpus"
+      },
+      {
+       "phrase": "wants a divorce",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Tom wanted to get a divorce.",
+       "note": "Shows this sense in use: end a marriage.",
+       "source": "corpus"
+      },
+      {
+       "text": "My wife says she wants a divorce. What should I do?",
+       "note": "a wife asks to end it",
+       "source": "corpus"
+      },
+      {
+       "text": "Divorce is generally a painful parting.",
+       "note": "Shows this sense in use: a painful parting.",
+       "source": "corpus"
+      },
+      {
+       "text": "We have to get a divorce.",
+       "note": "we must end the marriage",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "wedding",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are events in the life of a marriage.",
+       "distinction": "A wedding starts a marriage; a divorce legally ends it.",
+       "exampleContrast": {
+        "target": "They had a big wedding.",
+        "other": "They got a divorce after ten years."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Ending a marriage after years of arguing is a divorce."
+       },
+       "blankFillTest": {
+        "sentence": "After ten years of arguing, they decided to end their marriage and get a ____.",
+        "correctSpelling": "divorce"
+       },
+       "additionalDistractors": [
+        "honeymoon",
+        "engagement"
+       ]
+      }
+     ],
+     "collocationDiscriminations": [
+      {
+       "correctPhrase": "get a divorce",
+       "wrongPhrase": "take a divorce",
+       "whyWrong": "The common phrase is 'get a divorce'."
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the legal end of a marriage (noun). The verbs are close and left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b03"
+  },
+  {
+   "headwordId": "4aaeb2c6fe16abe6d31eb80ab9b79d22cd8ad7cfa20346430615c7c88ee10689",
+   "spelling": "compromise",
+   "totalSensesInSource": 15,
+   "coreSenses": [
+    {
+     "senseId": "wn::4aaeb2c6fe16abe6d31eb80ab9b79d22cd8ad7cfa20346430615c7c88ee10689::oewn-compromise__1.10.00..",
+     "pos": "noun",
+     "sourceDefinition": "an accommodation in which both sides make concessions",
+     "coreGlossShort": "an agreement in which each side gives up part of what it wanted",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Positive: practical; can suggest giving up principles.",
+     "tone": "Negotiation, relationships.",
+     "nuance": "reach a compromise; a reasonable compromise.",
+     "naturalCollocations": [
+      {
+       "phrase": "reach a compromise",
+       "source": "corpus"
+      },
+      {
+       "phrase": "reasonable compromise",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "A reasonable compromise must be found.",
+       "note": "Shows this sense in use: a fair middle way.",
+       "source": "corpus"
+      },
+      {
+       "text": "How did you manage to achieve a compromise?",
+       "note": "Shows this sense in use: managed to agree.",
+       "source": "corpus"
+      },
+      {
+       "text": "A compromise was reached to placate both sides.",
+       "note": "Shows this sense in use: both sides calmed.",
+       "source": "corpus"
+      },
+      {
+       "text": "In the end, we reached a compromise.",
+       "note": "Shows this sense in use: finally agreed.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "conflict",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how two sides deal with a disagreement.",
+       "distinction": "A compromise settles the disagreement; a conflict is the fight itself.",
+       "exampleContrast": {
+        "target": "They reached a compromise.",
+        "other": "The conflict lasted years."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "An agreement both sides can accept is a compromise."
+       },
+       "blankFillTest": {
+        "sentence": "After hours of talks, the two sides finally reached a ____ that both could accept.",
+        "correctSpelling": "compromise"
+       },
+       "additionalDistractors": [
+        "deadlock",
+        "dispute"
+       ]
+      }
+     ],
+     "collocationDiscriminations": [
+      {
+       "correctPhrase": "reach a compromise",
+       "wrongPhrase": "arrive a compromise",
+       "whyWrong": "'Reach a compromise' or 'arrive at a compromise': 'arrive' needs 'at'."
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: an agreement where both sides give up something (noun). The verb 'expose to danger' (compromise security) is left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b03"
+  },
+  {
+   "headwordId": "e33e472c5ffcf14db8156b767787eda877ebc08c6cd5fefe735894d31ccb8b55",
+   "spelling": "boost",
+   "totalSensesInSource": 18,
+   "coreSenses": [
+    {
+     "senseId": "wn::e33e472c5ffcf14db8156b767787eda877ebc08c6cd5fefe735894d31ccb8b55::oewn-boost__2.38.00..",
+     "pos": "verb",
+     "sourceDefinition": "increase",
+     "coreGlossShort": "to increase or improve something",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Positive: suggests something good or admired.",
+     "tone": "Used mainly in news and everyday contexts.",
+     "nuance": "boost confidence / the economy / sales / your immune system.",
+     "naturalCollocations": [
+      {
+       "phrase": "boost confidence",
+       "source": "corpus"
+      },
+      {
+       "phrase": "boost food security",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I take vitamins to boost my immune system.",
+       "note": "strengthen the immune system",
+       "source": "corpus"
+      },
+      {
+       "text": "Finance Ministry officials tried to boost confidence in recovery.",
+       "note": "Shows this sense in use: raise confidence.",
+       "source": "corpus"
+      },
+      {
+       "text": "Yanni wants to boost his productivity.",
+       "note": "Shows this sense in use: raise productivity.",
+       "source": "corpus"
+      },
+      {
+       "text": "John's letters helped boost Jessica's confidence so much.",
+       "note": "raise someone's confidence",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "reduce",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe a change in an amount.",
+       "distinction": "To boost is to increase; to reduce is to make smaller.",
+       "exampleContrast": {
+        "target": "Lower prices boosted sales.",
+        "other": "The company reduced costs."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Cutting prices in a slow season is meant to increase sales."
+       },
+       "blankFillTest": {
+        "sentence": "The shop cut its prices to ____ sales during the slow summer months.",
+        "correctSpelling": "boost"
+       },
+       "additionalDistractors": [
+        "lower",
+        "limit"
+       ]
+      },
+      {
+       "otherSpelling": "increase",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean make something bigger.",
+       "distinction": "Boost is short and lively, typical of news headlines; increase is neutral and general.",
+       "exampleContrast": {
+        "target": "Tax cut to boost spending",
+        "other": "Spending increased by 3%."
+       },
+       "answerSafety": {
+        "basis": "speaker_intent_or_impression",
+        "isSingleAnswerSafe": false,
+        "rationale": "A punchy headline uses the lively word."
+       },
+       "impressionChoice": {
+        "impressionDescription": "A short newspaper headline announces that a tax cut will make shoppers spend more.",
+        "correctSpelling": "boost",
+        "whyCorrect": "'Boost' is the lively headline word; 'increase' is neutral."
+       },
+       "additionalDistractors": [
+        "reduce"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: increase or improve something (verb). The noun 'a boost' (an energy boost) is close and left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b03"
+  },
+  {
+   "headwordId": "1c5a16180bc6b9c6b3787772501bbc4733e6081345e9b9cf4dabf3d432678cdd",
+   "spelling": "fulfill",
+   "totalSensesInSource": 8,
+   "coreSenses": [
+    {
+     "senseId": "wn::1c5a16180bc6b9c6b3787772501bbc4733e6081345e9b9cf4dabf3d432678cdd::oewn-fulfill__2.36.00..",
+     "pos": "verb",
+     "sourceDefinition": "put in effect",
+     "coreGlossShort": "to do what you promised or are required to do; to make a hope come true",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Positive: suggests something good or admired.",
+     "tone": "Formal; also everyday (fulfill your dreams).",
+     "nuance": "fulfill a promise / duty / obligation / dream. British spelling: fulfil.",
+     "naturalCollocations": [
+      {
+       "phrase": "fulfill his promise",
+       "source": "corpus"
+      },
+      {
+       "phrase": "fulfill my duty",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I tried to fulfill my duty.",
+       "note": "Shows this sense in use: do one's duty.",
+       "source": "corpus"
+      },
+      {
+       "text": "I have a commitment that I should fulfill.",
+       "note": "a commitment to keep",
+       "source": "corpus"
+      },
+      {
+       "text": "Ziri was determined to fulfill his promise.",
+       "note": "Shows this sense in use: keep his promise.",
+       "source": "corpus"
+      },
+      {
+       "text": "I'll help you fulfill your dreams.",
+       "note": "make dreams come true",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "break",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe what you do with a promise.",
+       "distinction": "To fulfill a promise is to do what you said; to break it is to fail to do it.",
+       "exampleContrast": {
+        "target": "She fulfilled her promise.",
+        "other": "He broke his promise."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Someone who always keeps their word does what they promised."
+       },
+       "blankFillTest": {
+        "sentence": "He always keeps his word: when he makes a promise, he works hard to ____ it.",
+        "correctSpelling": "fulfill"
+       },
+       "additionalDistractors": [
+        "forget",
+        "ignore"
+       ]
+      },
+      {
+       "otherSpelling": "keep",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean do what you promised.",
+       "distinction": "Fulfill is formal (contracts, duties); keep a promise is everyday.",
+       "exampleContrast": {
+        "target": "The company must fulfill its obligations.",
+        "other": "I always keep my promises."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "A formal contract uses the formal verb."
+       },
+       "registerChoice": {
+        "scenarioDescription": "A formal contract states that the supplier must carry out all of its obligations.",
+        "correctSpelling": "fulfill",
+        "whyCorrect": "'Fulfill' is the formal word; 'keep' is everyday."
+       },
+       "additionalDistractors": [
+        "break"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: do what was promised or required, make a wish come true. American spelling; British 'fulfil'.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b03"
+  },
+  {
+   "headwordId": "e65362c8cd56fc6864bd3d95997bb9f18df6511688210fad74d8515fee27b9b3",
+   "spelling": "praise",
+   "totalSensesInSource": 6,
+   "coreSenses": [
+    {
+     "senseId": "wn::e65362c8cd56fc6864bd3d95997bb9f18df6511688210fad74d8515fee27b9b3::oewn-praise__1.10.00..",
+     "pos": "noun",
+     "sourceDefinition": "an expression of approval and commendation",
+     "coreGlossShort": "words that show approval or admiration",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Positive: suggests something good or admired.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "Uncountable: much praise, high praise (not 'a praise').",
+     "naturalCollocations": [
+      {
+       "phrase": "special praise",
+       "source": "corpus"
+      },
+      {
+       "phrase": "verbal praise",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "He gets too much praise.",
+       "note": "Shows this sense in use: too much approval.",
+       "source": "corpus"
+      },
+      {
+       "text": "Try to motivate kids with verbal praise.",
+       "note": "approving words for kids",
+       "source": "corpus"
+      },
+      {
+       "text": "People ask you for criticism, but they only want praise.",
+       "note": "people want approval",
+       "source": "corpus"
+      },
+      {
+       "text": "Three other people were singled out for special praise.",
+       "note": "Shows this sense in use: chosen for approval.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "criticism",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are comments on someone's work.",
+       "distinction": "Praise says it is good; criticism points out what is wrong.",
+       "exampleContrast": {
+        "target": "The film received praise.",
+        "other": "The film received criticism."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Judges who loved the dish gave approval."
+       },
+       "blankFillTest": {
+        "sentence": "The young chef's first dish received high ____ from the judges, who loved it.",
+        "correctSpelling": "praise"
+       },
+       "additionalDistractors": [
+        "blame",
+        "complaint"
+       ]
+      },
+      {
+       "otherSpelling": "compliment",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are words of approval.",
+       "distinction": "Praise is uncountable (a lot of praise); compliment is countable (a compliment, compliments).",
+       "exampleContrast": {
+        "target": "Children need a lot of praise.",
+        "other": "She paid me a compliment."
+       },
+       "answerSafety": {
+        "basis": "grammatical_constraint",
+        "isSingleAnswerSafe": true,
+        "rationale": "After 'a lot of' with no plural -s, only the uncountable noun fits."
+       },
+       "blankFillTest": {
+        "sentence": "Teachers should give children a lot of ____ for their hard work.",
+        "correctSpelling": "praise"
+       },
+       "additionalDistractors": [
+        "reward",
+        "prize"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: words of approval (noun). Religious praise and the verb are close and left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b03"
+  },
+  {
+   "headwordId": "60e1664ad0305ec358be88277763760107ea57e774d7d51ba9f032432eacc99d",
+   "spelling": "stability",
+   "totalSensesInSource": 5,
+   "coreSenses": [
+    {
+     "senseId": "wn::60e1664ad0305ec358be88277763760107ea57e774d7d51ba9f032432eacc99d::oewn-stability__1.26.00..",
+     "pos": "noun",
+     "sourceDefinition": "a stable order (especially of society)",
+     "coreGlossShort": "a steady state without sudden changes or trouble, especially in a country",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Positive: suggests something good or admired.",
+     "tone": "Politics and economics.",
+     "nuance": "political / economic / international stability.",
+     "naturalCollocations": [
+      {
+       "phrase": "political stability",
+       "source": "corpus"
+      },
+      {
+       "phrase": "international stability",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Algeria is enjoying political stability.",
+       "note": "a calm political situation",
+       "source": "corpus"
+      },
+      {
+       "text": "Algeria isn't a danger to international stability.",
+       "note": "Shows this sense in use: world order.",
+       "source": "corpus"
+      },
+      {
+       "text": "This could undermine Algeria's stability.",
+       "note": "could weaken steadiness",
+       "source": "corpus"
+      },
+      {
+       "text": "The FAO chief said good nutrition spurs economic growth, peace and stability.",
+       "note": "peace and steadiness",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "chaos",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe the condition of a country.",
+       "distinction": "Stability is calm and order; chaos is complete disorder.",
+       "exampleContrast": {
+        "target": "The country enjoys stability.",
+        "other": "The war left the country in chaos."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "After the war, the country enjoys peace and order."
+       },
+       "blankFillTest": {
+        "sentence": "After years of war, the country finally enjoys peace and political ____.",
+        "correctSpelling": "stability"
+       },
+       "additionalDistractors": [
+        "crisis",
+        "tension"
+       ]
+      }
+     ],
+     "collocationDiscriminations": [
+      {
+       "correctPhrase": "political stability",
+       "wrongPhrase": "politic stability",
+       "whyWrong": "The adjective is 'political'."
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: steady order, especially political or economic. The physical sense (stability of a vehicle) is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b03"
+  },
+  {
+   "headwordId": "0c3f5e9d2376aedc81b0d16d6fa8704de54a8e09a760f8e993d86360b3891f6f",
+   "spelling": "tail",
+   "totalSensesInSource": 49,
+   "coreSenses": [
+    {
+     "senseId": "wn::0c3f5e9d2376aedc81b0d16d6fa8704de54a8e09a760f8e993d86360b3891f6f::oewn-tail__1.05.00..",
+     "pos": "noun",
+     "sourceDefinition": "the posterior part of the body of a vertebrate especially when elongated and extending beyond the trunk or main part of the body",
+     "coreGlossShort": "the long part at the back of an animal's body",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "wag its tail (dogs); a long/bushy tail.",
+     "naturalCollocations": [
+      {
+       "phrase": "wagging its tail",
+       "source": "corpus"
+      },
+      {
+       "phrase": "long tail",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "A rat is an animal which has a long tail and looks like a large mouse.",
+       "note": "Shows this sense in use: a rat's long tail.",
+       "source": "corpus"
+      },
+      {
+       "text": "My cat has a big, white, bushy tail.",
+       "note": "Shows this sense in use: a cat's bushy tail.",
+       "source": "corpus"
+      },
+      {
+       "text": "A puppy followed me wagging its tail.",
+       "note": "Shows this sense in use: a happy puppy.",
+       "source": "corpus"
+      },
+      {
+       "text": "Don't step on the dog's tail.",
+       "note": "Shows this sense in use: a dog's tail.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "paw",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are parts of an animal's body.",
+       "distinction": "A tail is at the back of the body; a paw is a foot.",
+       "exampleContrast": {
+        "target": "The dog wagged its tail.",
+        "other": "The cat licked its paw."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A happy dog moves its tail from side to side."
+       },
+       "blankFillTest": {
+        "sentence": "The happy dog ran to the door, wagging its ____.",
+        "correctSpelling": "tail"
+       },
+       "additionalDistractors": [
+        "ear",
+        "nose"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: an animal's tail. The coin side, aircraft rear and 'follow someone' verb are left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b03"
+  },
+  {
+   "headwordId": "a9aa5465e53fbeed63cf5a57dd6a76d8f068b3a2ad41ae00f72e0a2d643ce5af",
+   "spelling": "evolve",
+   "totalSensesInSource": 13,
+   "coreSenses": [
+    {
+     "senseId": "wn::a9aa5465e53fbeed63cf5a57dd6a76d8f068b3a2ad41ae00f72e0a2d643ce5af::oewn-evolve__2.30.00..",
+     "pos": "verb",
+     "sourceDefinition": "undergo development or evolution",
+     "coreGlossShort": "to develop gradually over time",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral to positive.",
+     "tone": "Formal and scientific.",
+     "nuance": "evolve with time / into something.",
+     "naturalCollocations": [
+      {
+       "phrase": "evolve with",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Yanni wants to evolve in his life.",
+       "note": "Shows this sense in use: grow as a person.",
+       "source": "corpus"
+      },
+      {
+       "text": "His views could evolve with more exposure.",
+       "note": "views could change slowly",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "vanish",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe what happens to something over time.",
+       "distinction": "To evolve is to change and develop; to vanish is to disappear.",
+       "exampleContrast": {
+        "target": "Languages evolve.",
+        "other": "The old customs vanished."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Languages keep changing as new words appear."
+       },
+       "blankFillTest": {
+        "sentence": "Languages constantly ____ as new words appear and old ones change their meaning.",
+        "correctSpelling": "evolve"
+       },
+       "additionalDistractors": [
+        "collapse",
+        "freeze"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: develop gradually. The biological sense (species evolve) is the same idea.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b03"
+  },
+  {
+   "headwordId": "8f147c9ff55965fc5bb2444ec063deb2bd45a53437fba3cea7510e45f20de12f",
+   "spelling": "gear",
+   "totalSensesInSource": 21,
+   "coreSenses": [
+    {
+     "senseId": "wn::8f147c9ff55965fc5bb2444ec063deb2bd45a53437fba3cea7510e45f20de12f::oewn-gear__1.06.01..",
+     "pos": "noun",
+     "sourceDefinition": "equipment consisting of miscellaneous articles needed for a particular operation or sport etc.",
+     "coreGlossShort": "the equipment and clothes needed for an activity",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "Uncountable: camping/fishing/protective gear (not 'a gear' in this sense).",
+     "naturalCollocations": [
+      {
+       "phrase": "protective gear",
+       "source": "corpus"
+      },
+      {
+       "phrase": "camping gear",
+       "source": "corpus"
+      },
+      {
+       "phrase": "fishing gear",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I started getting the fishing gear out of the tent.",
+       "note": "equipment for fishing",
+       "source": "corpus"
+      },
+      {
+       "text": "Lukas removed his protective gear.",
+       "note": "Shows this sense in use: safety clothing.",
+       "source": "corpus"
+      },
+      {
+       "text": "He wanted to go back to the clearing to retrieve the camping gear.",
+       "note": "equipment for camping",
+       "source": "corpus"
+      },
+      {
+       "text": "Pack up your gear.",
+       "note": "Shows this sense in use: pack your things.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "jewellery",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are things people wear or carry.",
+       "distinction": "Gear is practical equipment for an activity; jewellery is decoration.",
+       "exampleContrast": {
+        "target": "Pack your hiking gear.",
+        "other": "She wore gold jewellery."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Helmets and fire-resistant jackets are safety equipment."
+       },
+       "blankFillTest": {
+        "sentence": "Firefighters must wear protective ____ such as helmets and fire-resistant jackets.",
+        "correctSpelling": "gear"
+       },
+       "additionalDistractors": [
+        "makeup",
+        "perfume"
+       ]
+      },
+      {
+       "otherSpelling": "equipment",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean the things needed for an activity.",
+       "distinction": "Gear is casual and used for sport, camping and outdoor activities; equipment is the general, more formal word.",
+       "exampleContrast": {
+        "target": "Grab your gear, let's go!",
+        "other": "The lab bought new equipment."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "A casual message to a friend before a trip uses the casual word."
+       },
+       "registerChoice": {
+        "scenarioDescription": "A friend casually texts you to bring your tent and sleeping bag for the weekend trip.",
+        "correctSpelling": "gear",
+        "whyCorrect": "'Gear' is casual; 'equipment' is general and more formal."
+       },
+       "additionalDistractors": [
+        "jewellery"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: equipment for an activity. The mechanical gear (toothed wheel; change gear) is left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b03"
+  },
+  {
+   "headwordId": "6e158fb00b447dbc9c46f1d104036aa9e950c2ed83707f7f9fda3a13d78b6a01",
+   "spelling": "dialect",
+   "totalSensesInSource": 7,
+   "coreSenses": [
+    {
+     "senseId": "wn::6e158fb00b447dbc9c46f1d104036aa9e950c2ed83707f7f9fda3a13d78b6a01::oewn-dialect__1.10.00..",
+     "pos": "noun",
+     "sourceDefinition": "the usage or vocabulary that is characteristic of a specific group of people",
+     "coreGlossShort": "a form of a language spoken in one area, with its own words and grammar",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Everyday and linguistics.",
+     "nuance": "local / regional dialect; speak a dialect.",
+     "naturalCollocations": [
+      {
+       "phrase": "local dialect",
+       "source": "corpus"
+      },
+      {
+       "phrase": "Arabic dialect",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I don't understand the local dialect.",
+       "note": "can't understand local speech",
+       "source": "corpus"
+      },
+      {
+       "text": "I love my Italian dialect.",
+       "note": "a regional language form",
+       "source": "corpus"
+      },
+      {
+       "text": "It's hard to understand the Osaka dialect.",
+       "note": "a city's way of speaking",
+       "source": "corpus"
+      },
+      {
+       "text": "At what point does a dialect become a new language?",
+       "note": "language or dialect?",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "accent",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how a group of people speaks.",
+       "distinction": "A dialect has its own words and grammar; an accent is only a way of pronouncing.",
+       "exampleContrast": {
+        "target": "They speak a local dialect.",
+        "other": "She has a French accent."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Different words, not just pronunciation, mean a dialect."
+       },
+       "blankFillTest": {
+        "sentence": "The villagers use many words that city people have never heard, because they speak a local ____.",
+        "correctSpelling": "dialect"
+       },
+       "additionalDistractors": [
+        "alphabet",
+        "slogan"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b03"
+  },
+  {
+   "headwordId": "ab2d6d30e5a6d9e27f705370f01ae8a0ddd6f1689aafe684ab6ffad04e53f451",
+   "spelling": "immune",
+   "totalSensesInSource": 11,
+   "coreSenses": [
+    {
+     "senseId": "wn::ab2d6d30e5a6d9e27f705370f01ae8a0ddd6f1689aafe684ab6ffad04e53f451::oewn-immune__5.00.00.unsusceptible.00",
+     "pos": "adjective",
+     "sourceDefinition": "relating to or conferring immunity (to disease or infection)",
+     "coreGlossShort": "relating to the body's defence against disease",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in medical and health contexts.",
+     "nuance": "immune system; immune response.",
+     "naturalCollocations": [
+      {
+       "phrase": "immune system",
+       "source": "corpus"
+      },
+      {
+       "phrase": "immune response",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I take vitamins to boost my immune system.",
+       "note": "strengthen the defence",
+       "source": "corpus"
+      },
+      {
+       "text": "When a person develops cancer, the body mounts an immune response against the renegade cells but it is often too weak to halt their spread.",
+       "note": "Shows this sense in use: the body reacts.",
+       "source": "corpus"
+      },
+      {
+       "text": "The immune system weakens with age.",
+       "note": "defence weakens with age",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "digestive",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both name systems of the body.",
+       "distinction": "The immune system fights disease; the digestive system processes food.",
+       "exampleContrast": {
+        "target": "The immune system fights viruses.",
+        "other": "The digestive system breaks down food."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Fighting off infections is the job of the immune system."
+       },
+       "blankFillTest": {
+        "sentence": "Vitamins and good sleep help your ____ system fight off infections.",
+        "correctSpelling": "immune"
+       },
+       "additionalDistractors": [
+        "nervous",
+        "muscular"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::ab2d6d30e5a6d9e27f705370f01ae8a0ddd6f1689aafe684ab6ffad04e53f451::oewn-immune__5.00.00.unaffected.00",
+     "pos": "adjective",
+     "sourceDefinition": "(usually followed by ‘to’) not affected by a given influence",
+     "coreGlossShort": "not affected by something, or protected from a disease",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Everyday and medical.",
+     "nuance": "immune to + noun (immune to criticism / a disease).",
+     "naturalCollocations": [
+      {
+       "phrase": "immune to",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "You're not immune to the virus.",
+       "note": "not protected from a virus",
+       "source": "corpus"
+      },
+      {
+       "text": "He is always immune to criticism.",
+       "note": "criticism doesn't affect him",
+       "source": "corpus"
+      },
+      {
+       "text": "I'm immune to smallpox.",
+       "note": "protected from a disease",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "free",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both can mean not affected by something.",
+       "distinction": "Immune takes 'to' (immune to criticism); free takes 'from' or 'of' (free from criticism).",
+       "exampleContrast": {
+        "target": "He is immune to criticism.",
+        "other": "The area is free from crime."
+       },
+       "answerSafety": {
+        "basis": "grammatical_constraint",
+        "isSingleAnswerSafe": true,
+        "rationale": "Before 'to criticism' only 'immune' fits."
+       },
+       "blankFillTest": {
+        "sentence": "He has heard so many insults that he seems completely ____ to criticism.",
+        "correctSpelling": "immune"
+       },
+       "additionalDistractors": [
+        "safe",
+        "protected"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: relating to the body's defence against disease, and 'not affected by' (immune to). The noun is rare.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b03"
+  },
+  {
+   "headwordId": "192095c40aaccb196ed34978f0dda1f49513f8c4c9b11202e337c87ff6ef36be",
+   "spelling": "shuttle",
+   "totalSensesInSource": 13,
+   "coreSenses": [
+    {
+     "senseId": "wn::192095c40aaccb196ed34978f0dda1f49513f8c4c9b11202e337c87ff6ef36be::oewn-shuttle__1.06.01..",
+     "pos": "noun",
+     "sourceDefinition": "public transport that consists of a bus or train or airplane that flies back and forth between two points",
+     "coreGlossShort": "a bus, train or plane that travels regularly between two places",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in travel contexts.",
+     "nuance": "shuttle bus; airport shuttle; space shuttle.",
+     "naturalCollocations": [
+      {
+       "phrase": "shuttle bus",
+       "source": "corpus"
+      },
+      {
+       "phrase": "space shuttle",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "There is a free shuttle bus to the hotel.",
+       "note": "a free bus to the hotel",
+       "source": "corpus"
+      },
+      {
+       "text": "During reentry and landing, the Space Shuttle is a glider.",
+       "note": "a spacecraft that returns",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "taxi",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both carry passengers.",
+       "distinction": "A shuttle runs back and forth on a fixed route on a schedule; a taxi takes you wherever you ask.",
+       "exampleContrast": {
+        "target": "Take the airport shuttle.",
+        "other": "Call a taxi."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A bus that runs between two fixed places every twenty minutes is a shuttle."
+       },
+       "blankFillTest": {
+        "sentence": "A free ____ bus runs between the airport and the hotel every twenty minutes.",
+        "correctSpelling": "shuttle"
+       },
+       "additionalDistractors": [
+        "truck",
+        "tram"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a vehicle that goes back and forth on a regular route. The badminton and weaving senses are left out.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b03"
+  },
+  {
+   "headwordId": "a4f5e042115d2ecd97514da817fea4191902a2274d2682bb243d53aa6df23e6f",
+   "spelling": "tuck",
+   "totalSensesInSource": 26,
+   "coreSenses": [
+    {
+     "senseId": "wn::a4f5e042115d2ecd97514da817fea4191902a2274d2682bb243d53aa6df23e6f::oewn-tuck__2.35.00..",
+     "pos": "verb",
+     "sourceDefinition": "fit snugly into",
+     "coreGlossShort": "to push something into a small or comfortable place; (tuck in) to make someone comfortable in bed",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Warm (bedtime): the feeling this sense usually carries.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "tuck someone in; tuck your shirt in; tucked under/inside.",
+     "naturalCollocations": [
+      {
+       "phrase": "tuck me in",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Can you tuck me in?",
+       "note": "Shows this sense in use: make me snug in bed.",
+       "source": "corpus"
+      },
+      {
+       "text": "In winter I tuck myself up in a duvet.",
+       "note": "wrap myself in a duvet",
+       "source": "corpus"
+      },
+      {
+       "text": "I fill up my humidifier, pull down the blind over my window, and tuck myself in between a pair of well-worn, scratchy cotton sheets.",
+       "note": "settle between sheets",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "wake",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are things a parent does to a child in bed.",
+       "distinction": "To tuck a child in is to settle them comfortably for sleep; to wake them is to end their sleep.",
+       "exampleContrast": {
+        "target": "She tucked the children in.",
+        "other": "She woke the children at seven."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "After a bedtime story, a parent settles the children for sleep."
+       },
+       "blankFillTest": {
+        "sentence": "Every night after the story, she would ____ the children in and turn off the light.",
+        "correctSpelling": "tuck"
+       },
+       "additionalDistractors": [
+        "dress",
+        "feed"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: put something into a snug place; tuck someone in (in bed). The noun senses are left out.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b03"
+  },
+  {
+   "headwordId": "ceb335baedb411b5c0e9a1ac54e8c0ea782dfb1836cbd4fe41fffdc4a0bca141",
+   "spelling": "elevate",
+   "totalSensesInSource": 15,
+   "coreSenses": [
+    {
+     "senseId": "wn::ceb335baedb411b5c0e9a1ac54e8c0ea782dfb1836cbd4fe41fffdc4a0bca141::oewn-elevate__2.38.00..",
+     "pos": "verb",
+     "sourceDefinition": "raise from a lower to a higher position",
+     "coreGlossShort": "to lift something to a higher position",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Formal; medical instructions.",
+     "nuance": "elevate your feet/leg (above the heart).",
+     "naturalCollocations": [
+      {
+       "phrase": "elevate your feet",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Elevate your feet.",
+       "note": "Shows this sense in use: raise your feet.",
+       "source": "corpus"
+      },
+      {
+       "text": "Miroslav was instructed to elevate his foot to reduce the swelling caused by the centipede bite.",
+       "note": "raise a foot to reduce swelling",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "lower",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe moving something up or down.",
+       "distinction": "To elevate is to raise; to lower is to move down.",
+       "exampleContrast": {
+        "target": "Elevate the injured leg.",
+        "other": "Lower your arm slowly."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Reducing swelling needs the leg raised on a pillow."
+       },
+       "blankFillTest": {
+        "sentence": "After the injury, the doctor told him to ____ his leg on a pillow to reduce the swelling.",
+        "correctSpelling": "elevate"
+       },
+       "additionalDistractors": [
+        "bend",
+        "twist"
+       ]
+      },
+      {
+       "otherSpelling": "raise",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean lift higher.",
+       "distinction": "Elevate is formal and medical; raise is everyday.",
+       "exampleContrast": {
+        "target": "Elevate the limb above heart level.",
+        "other": "Raise your hand."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "Written nursing instructions use the formal medical verb."
+       },
+       "registerChoice": {
+        "scenarioDescription": "A nurse's written care instructions say to keep the injured foot higher than the heart.",
+        "correctSpelling": "elevate",
+        "whyCorrect": "'Elevate' is the formal medical word; 'raise' is everyday."
+       },
+       "additionalDistractors": [
+        "lower"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: raise to a higher position (physically). 'Raise in rank or quality' (elevate the taste) is close and left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b03"
+  },
+  {
+   "headwordId": "5ba6d4afbda5a62d210e117f8585a0b92a5674da4c5ba04e745ca29559ab13d2",
+   "spelling": "lump",
+   "totalSensesInSource": 22,
+   "coreSenses": [
+    {
+     "senseId": "wn::5ba6d4afbda5a62d210e117f8585a0b92a5674da4c5ba04e745ca29559ab13d2::oewn-lump__1.26.01..",
+     "pos": "noun",
+     "sourceDefinition": "an abnormal protuberance or localized enlargement",
+     "coreGlossShort": "a small hard swelling on or under the skin",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Negative (injury, illness).",
+     "tone": "Everyday and medical.",
+     "nuance": "a lump on your head; a painful lump; a lump in your throat (emotion).",
+     "naturalCollocations": [
+      {
+       "phrase": "lump on",
+       "source": "corpus"
+      },
+      {
+       "phrase": "big lump",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Tom has a lump on his head where he bumped it.",
+       "note": "a bump after hitting the head",
+       "source": "corpus"
+      },
+      {
+       "text": "He banged his head against a shelf and got a big lump.",
+       "note": "swelling after banging the head",
+       "source": "corpus"
+      },
+      {
+       "text": "He has a huge lump on his foot.",
+       "note": "a swelling on the foot",
+       "source": "corpus"
+      },
+      {
+       "text": "She has a lump on her forehead.",
+       "note": "a swelling on the forehead",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "hole",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are changes to a surface.",
+       "distinction": "A lump sticks out from the surface; a hole goes into it.",
+       "exampleContrast": {
+        "target": "He has a lump on his head.",
+        "other": "There's a hole in my sock."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Hitting your head makes a swelling that sticks out."
+       },
+       "blankFillTest": {
+        "sentence": "He hit his head on the shelf and now has a big ____ on his forehead.",
+        "correctSpelling": "lump"
+       },
+       "additionalDistractors": [
+        "freckle",
+        "wrinkle"
+       ]
+      }
+     ],
+     "collocationDiscriminations": [
+      {
+       "correctPhrase": "lump on",
+       "wrongPhrase": "lump at",
+       "whyWrong": "A swelling is 'on' a part of the body: a lump on his head."
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a hard swelling on the body. 'A piece of something' (a lump of sugar), 'lump sum' and the verb are left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b03"
+  },
+  {
+   "headwordId": "b59c10799144a0587f6388e60db5ff3b4c613d03651a27bcd857a512ff21a083",
+   "spelling": "morphological",
+   "totalSensesInSource": 4,
+   "coreSenses": [
+    {
+     "senseId": "wn::b59c10799144a0587f6388e60db5ff3b4c613d03651a27bcd857a512ff21a083::oewn-morphological__3.01.00..",
+     "pos": "adjective",
+     "sourceDefinition": "relating to or concerned with the morphology of plants and animals",
+     "coreGlossShort": "relating to the shape and structure of plants or animals",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in scientific contexts.",
+     "nuance": "morphological characteristics / features / differences.",
+     "naturalCollocations": [
+      {
+       "phrase": "morphological characteristics",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The botanist carefully recorded the morphological characteristics of the trees.",
+       "note": "recorded the trees' shape features",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "chemical",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe properties studied in science.",
+       "distinction": "Morphological features concern shape and structure; chemical features concern substances.",
+       "exampleContrast": {
+        "target": "The leaves have different morphological features.",
+        "other": "The water has unusual chemical properties."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Leaf shapes are features of form and structure."
+       },
+       "blankFillTest": {
+        "sentence": "The botanist compared the leaf shapes and other ____ features of the two plants.",
+        "correctSpelling": "morphological"
+       },
+       "additionalDistractors": [
+        "musical",
+        "financial"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: relating to shape and structure (biology). The linguistics sense (word formation) is close; geology is technical.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b03"
+  },
+  {
+   "headwordId": "2627fac5aae4600ffcf1842bbfa9ea70d01ff2cfb0783e444b1557193c38f978",
+   "spelling": "archaeology",
+   "totalSensesInSource": 5,
+   "coreSenses": [
+    {
+     "senseId": "wn::2627fac5aae4600ffcf1842bbfa9ea70d01ff2cfb0783e444b1557193c38f978::oewn-archaeology__1.09.00..",
+     "pos": "noun",
+     "sourceDefinition": "the branch of anthropology that studies prehistoric people and their cultures",
+     "coreGlossShort": "the study of ancient people by digging up and examining what they left behind",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in academic contexts.",
+     "nuance": "study archaeology; interested in archaeology.",
+     "naturalCollocations": [
+      {
+       "phrase": "interested in archaeology",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Tom became very interested in archaeology.",
+       "note": "became interested in the subject",
+       "source": "corpus"
+      },
+      {
+       "text": "Archaeology studies human culture by examining the ancient objects found buried such as pottery and tools.",
+       "note": "studies ancient objects",
+       "source": "corpus"
+      },
+      {
+       "text": "History and archaeology are related subjects.",
+       "note": "Shows this sense in use: related to history.",
+       "source": "corpus"
+      },
+      {
+       "text": "Archaeology is critical to the study of all history, but especially prehistory.",
+       "note": "important for prehistory",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "astronomy",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are fields of scientific study.",
+       "distinction": "Archaeology studies ancient human remains and objects; astronomy studies stars and planets.",
+       "exampleContrast": {
+        "target": "She studied archaeology in Egypt.",
+        "other": "Astronomy studies the stars."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Digging up old pots to learn about ancient people is archaeology."
+       },
+       "blankFillTest": {
+        "sentence": "Students of ____ dig up old pots and tools to learn how ancient people lived.",
+        "correctSpelling": "archaeology"
+       },
+       "additionalDistractors": [
+        "economics",
+        "linguistics"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense. American spelling also 'archeology'.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b03"
+  },
+  {
+   "headwordId": "b09cfb79f1a3892deec1417243d65f6f2faee9dbe30e90dce54c1c14915e7825",
+   "spelling": "simulate",
+   "totalSensesInSource": 5,
+   "coreSenses": [
+    {
+     "senseId": "wn::b09cfb79f1a3892deec1417243d65f6f2faee9dbe30e90dce54c1c14915e7825::oewn-simulate__2.36.02..",
+     "pos": "verb",
+     "sourceDefinition": "create a representation or simulation of",
+     "coreGlossShort": "to create conditions or a model that imitate something real",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Scientific and technical.",
+     "nuance": "simulate conditions / gravity / a natural habitat.",
+     "naturalCollocations": [
+      {
+       "phrase": "simulate their natural habitat",
+       "source": "corpus"
+      },
+      {
+       "phrase": "simulate Earth gravity",
+       "source": "corpus"
+      },
+      {
+       "phrase": "simulate real-life situations",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Using real-time ray tracing is a way to more accurately simulate how light moves and interacts with things in a scene.",
+       "note": "imitate how light moves",
+       "source": "corpus"
+      },
+      {
+       "text": "The colony's habitat ring rotated at just the right axial speed to simulate Earth gravity.",
+       "note": "create artificial gravity",
+       "source": "corpus"
+      },
+      {
+       "text": "I like short dialogues that simulate real-life situations condensed into a few sentences. They can be quite instructive.",
+       "note": "imitate real situations",
+       "source": "corpus"
+      },
+      {
+       "text": "An aviary is a large enclosure for birds, often containing shrubbery and other plants to simulate their natural habitat.",
+       "note": "copy the birds' habitat",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "observe",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are ways of studying something.",
+       "distinction": "To simulate something is to create a copy or model of it; to observe it is to watch the real thing.",
+       "exampleContrast": {
+        "target": "The program simulates a flight.",
+        "other": "Scientists observed the birds."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Planting trees in a cage creates a copy of the natural habitat."
+       },
+       "blankFillTest": {
+        "sentence": "The zoo planted trees and bushes in the cage to ____ the birds' natural habitat.",
+        "correctSpelling": "simulate"
+       },
+       "additionalDistractors": [
+        "photograph",
+        "measure"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: create a model or imitation of something. 'Pretend' (simulate interest) is close and left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b03"
+  },
+  {
+   "headwordId": "09c367e6ba4986693bb1efff3f84511223c6e617bcabf3a6c5b4ec23fb53a162",
+   "spelling": "spite",
+   "totalSensesInSource": 9,
+   "coreSenses": [
+    {
+     "senseId": "wn::09c367e6ba4986693bb1efff3f84511223c6e617bcabf3a6c5b4ec23fb53a162::oewn-spite__1.07.00..",
+     "pos": "noun",
+     "sourceDefinition": "malevolence by virtue of being malicious or spiteful or nasty",
+     "coreGlossShort": "a wish to hurt or upset someone, especially because you feel they have hurt you",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "out of spite; also the fixed phrase 'in spite of' (= despite).",
+     "naturalCollocations": [
+      {
+       "phrase": "out of spite",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "He published the private correspondence out of spite after his former colleague received the award.",
+       "note": "published letters to hurt him",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "kindness",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are reasons for doing something to another person.",
+       "distinction": "Spite is wanting to hurt someone; kindness is wanting to help them.",
+       "exampleContrast": {
+        "target": "He broke it out of spite.",
+        "other": "She helped me out of kindness."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Scratching a neighbour's car after an argument is done to hurt him."
+       },
+       "blankFillTest": {
+        "sentence": "After the argument, he scratched his neighbour's car out of pure ____.",
+        "correctSpelling": "spite"
+       },
+       "additionalDistractors": [
+        "love",
+        "habit"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the wish to hurt someone (out of spite). 'In spite of' (= despite) is a separate fixed phrase, shown in the note.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b03"
+  },
+  {
+   "headwordId": "67318fff8d43f1714e96ee6ea39d1a9975a287bbeef1fed2ed78f9167be49950",
+   "spelling": "diagnose",
+   "totalSensesInSource": 4,
+   "coreSenses": [
+    {
+     "senseId": "wn::67318fff8d43f1714e96ee6ea39d1a9975a287bbeef1fed2ed78f9167be49950::oewn-diagnose__2.31.00..",
+     "pos": "verb",
+     "sourceDefinition": "determine or distinguish the nature of a problem or an illness through a diagnostic analysis",
+     "coreGlossShort": "to find out what illness someone has, or what is causing a problem",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Medical and technical.",
+     "nuance": "diagnose a condition / disease; be diagnosed with (cancer).",
+     "naturalCollocations": [
+      {
+       "phrase": "diagnose the condition",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Clinicians sometimes struggle to diagnose the condition because its early symptoms resemble ordinary fatigue.",
+       "note": "early symptoms look like fatigue",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "cure",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are things doctors do with illnesses.",
+       "distinction": "To diagnose is to find out what the illness is; to cure is to make the patient well.",
+       "exampleContrast": {
+        "target": "The doctor diagnosed flu.",
+        "other": "The medicine cured the infection."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Blood tests help a doctor find out what the illness is."
+       },
+       "blankFillTest": {
+        "sentence": "The doctor ordered blood tests to help her ____ the cause of his headaches.",
+        "correctSpelling": "diagnose"
+       },
+       "additionalDistractors": [
+        "prevent",
+        "inject"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: find out what illness or problem someone or something has. The two WordNet senses share this idea.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b03"
+  }
+ ]
+}

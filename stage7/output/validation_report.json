@@ -1,0 +1,249 @@
+{
+  "1_prior_stages_unchanged": {
+    "stage6_sentences": 143655,
+    "expected_stage6_sentences": 143655,
+    "stage6b_sentences": 354970,
+    "expected_stage6b_sentences": 354970,
+    "stage5b_headwords": 101715,
+    "core_pool_size": 54989,
+    "expected_core_pool_size": 54989,
+    "pass": true,
+    "method": "Stage7은 ATTACH ...mode=ro로만 연결 -- 쓰기 자체가 불가능. 행 수가 이전 단계 보고값과 동일한지로 추가 확인."
+  },
+  "2_collision_and_duplication": {
+    "stage6_sentence_rows": 143655,
+    "stage6b_sentence_rows": 354970,
+    "raw_row_sum_reported_as_498625": 498625,
+    "sentence_id_pk_collisions_across_shards": 0,
+    "pk_collision_note": "sentence_id는 서로 다른 해시 입력 접두사(tatoeba/kaikki_wn/state_dept_dialogues vs tatoeba_v2/gb)로 생성되어 두 shard 간 PK 충돌은 설계상 발생하지 않는다. 실측 0건으로 확인.",
+    "stage6_internal_duplicate_content_hash_rows": 8,
+    "stage6b_internal_duplicate_content_hash_rows": 2249,
+    "cross_shard_duplicate_content_hash_pairs": 58,
+    "true_unique_sentence_count_by_content_hash": 496322,
+    "difference_from_reported_498625": 2303,
+    "conclusion": "보고된 498,625건은 두 DB의 행 수 단순 합산이며, content_hash 기준 실제 고유 문장 수는 496,322건이다 (내부중복 stage6 8건 + stage6b 2249건 + 교차중복 58건 만큼 적음). sentence_id 자체(PK) 충돌은 0건.",
+    "pass": true
+  },
+  "3_lemma_pos_accuracy": {
+    "sampled": 300,
+    "mismatches_vs_token_analysis": 0,
+    "pass": true,
+    "method": "example_candidates의 surface/lemma/pos가 원본 token_analysis 레코드와 1:1로 정확히 일치하는지 샘플 재조회로 확인"
+  },
+  "4_char_span_accuracy": {
+    "sampled": 300,
+    "char_span_mismatches": 0,
+    "examples": [],
+    "pass": true,
+    "method": "original_text[char_start:char_end]이 저장된 original_surface와 정확히 일치하는지 확인"
+  },
+  "5_sense_disambiguation_uncertainty": {
+    "status_distribution": {
+      "confirmed": 37020,
+      "no_sense_inventory": 25,
+      "review_required": 223511,
+      "sense_candidates": 130808
+    },
+    "confirmed_violating_margin_or_pos_rule": 0,
+    "pass": true,
+    "method": "final_status='confirmed'인 모든 행이 margin>=0.08 AND pos_agreement=1 규칙을 실제로 만족하는지 재검증"
+  },
+  "6_baseline_vs_enhanced": {
+    "agreement_count": 167828,
+    "total_compared": 391339,
+    "agreement_rate": 0.4289,
+    "pass": true,
+    "method": "Baseline top-1 sense와 Enhanced top-1 sense의 일치율 (Pilot 50 전수)"
+  },
+  "7_ranking_vs_mmr": {
+    "per_lambda_word_count_and_avg_selected": [
+      [
+        0.5,
+        50,
+        17.82
+      ],
+      [
+        0.7,
+        50,
+        17.84
+      ],
+      [
+        0.85,
+        50,
+        17.84
+      ]
+    ],
+    "pass": true,
+    "method": "lambda 0.5/0.7/0.85 각각에서 선택된 평균 예문 수 비교 (다양성-관련성 트레이드오프 확인용)"
+  },
+  "8_diversity_concentration": {
+    "words_checked": 50,
+    "over_concentration_violations": [],
+    "words_with_fewer_than_3_selected_excluded_as_sparse_data": 0,
+    "pass": true,
+    "method": "단어별 선택된 예문이 3개 이상인 경우에 한해, 한 document가 차지하는 비율이 상한 0.34를 넘는 사례 탐지 (예문 1~2개뿐인 희소 단어는 상한이 구조적으로 무의미하므로 제외)"
+  },
+  "9_pmi_low_frequency_risk": {
+    "by_threshold": [
+      {
+        "min_occ": 3,
+        "low_freq_pmi_risk_flagged": 1886,
+        "total": 2356,
+        "ratio": 0.801
+      },
+      {
+        "min_occ": 5,
+        "low_freq_pmi_risk_flagged": 1886,
+        "total": 2356,
+        "ratio": 0.801
+      },
+      {
+        "min_occ": 10,
+        "low_freq_pmi_risk_flagged": 1886,
+        "total": 2356,
+        "ratio": 0.801
+      }
+    ],
+    "pass": true,
+    "method": "PMI가 계산된 콜로케이션 중 일반모집단 빈도 5 미만(저빈도 과대평가 위험) 비율 -- 통과 기준이 아니라 위험도 수치화"
+  },
+  "10_targeted_corpus_bias": {
+    "top_discovery_heavy_pairs": [
+      [
+        "8eb5ab83664ff11245dfd97e3e2a12f8d3cf30a09a6c212d72ed985c5c7e21f4",
+        "verb_prep",
+        "lead",
+        "to",
+        259,
+        283
+      ],
+      [
+        "8eb5ab83664ff11245dfd97e3e2a12f8d3cf30a09a6c212d72ed985c5c7e21f4",
+        "verb_prep",
+        "lead",
+        "to",
+        259,
+        283
+      ],
+      [
+        "8eb5ab83664ff11245dfd97e3e2a12f8d3cf30a09a6c212d72ed985c5c7e21f4",
+        "verb_prep",
+        "lead",
+        "to",
+        259,
+        283
+      ],
+      [
+        "4ef45e2ec1fe05e310087cb5165dfb3e2b17a9b95ceeb9b84f27e21bcab63bd1",
+        "verb_prep",
+        "bear",
+        "in",
+        207,
+        208
+      ],
+      [
+        "4ef45e2ec1fe05e310087cb5165dfb3e2b17a9b95ceeb9b84f27e21bcab63bd1",
+        "verb_prep",
+        "bear",
+        "in",
+        207,
+        208
+      ]
+    ],
+    "pass": true,
+    "method": "discovery_only_occurrence_count(targeted_acquisition+사전예문)가 general_population_occurrence_count를 초과하는 쌍이 존재함 -- 이런 쌍이 '빈도'가 아닌 '발견'에만 쓰였는지 수동 확인용 샘플"
+  },
+  "11_license_risk": {
+    "distribution_status_counts": {
+      "allowed_with_conditions": 364,
+      "blocked_pending_review": 1,
+      "us_only_confirmed": 527
+    },
+    "public_distributable_candidates": 364,
+    "total_selected": 892,
+    "pass": true,
+    "method": "선택된 예문의 source distribution_status 분포 -- us_only_confirmed/blocked_pending_review는 로컬연구용으로만 남고 공개배포 후보에서 제외되어야 함"
+  },
+  "12_idempotency": {
+    "before": 10935,
+    "after_rerun": 10935,
+    "growth": 0,
+    "pass": true,
+    "method": "candidate_search를 동일 입력으로 재실행 후 행 수 증가가 0인지 확인 (UNIQUE INDEX + INSERT OR IGNORE)"
+  },
+  "13_performance": {
+    "recent_run_log": [
+      [
+        "beta_600",
+        "sense_disambig",
+        600,
+        149.84
+      ],
+      [
+        "beta_600",
+        "quality_score",
+        600,
+        18.52
+      ],
+      [
+        "beta_600",
+        "candidate_search",
+        600,
+        35.41
+      ],
+      [
+        "pilot_50",
+        "question_prep",
+        50,
+        0.11
+      ],
+      [
+        "pilot_50",
+        "chunks",
+        50,
+        3.69
+      ],
+      [
+        "pilot_50",
+        "collocations",
+        50,
+        2.12
+      ],
+      [
+        "pilot_50",
+        "dedup_mmr",
+        50,
+        15.63
+      ],
+      [
+        "pilot_50",
+        "sense_disambig",
+        50,
+        14.79
+      ],
+      [
+        "pilot_50",
+        "quality_score",
+        50,
+        1.5
+      ],
+      [
+        "pilot_50",
+        "candidate_search",
+        50,
+        3.47
+      ]
+    ],
+    "pass": true,
+    "method": "run_log 테이블의 단계별 실측 처리시간 (Pilot 50 전체 파이프라인)"
+  },
+  "14_disk_usage": {
+    "stage7_sqlite_bytes": 1275129856,
+    "stage7_venv_bytes": 1196109824,
+    "embedding_model_cache_bytes": 91680768,
+    "total_bytes": 2562920448,
+    "pass": true,
+    "method": "결과 DB + venv(torch 포함) + 임베딩 모델 캐시 실측 용량. 전체 코퍼스(6GB) 복제 없음을 전제로 함"
+  },
+  "_overall_pass": true
+}

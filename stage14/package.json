@@ -1,0 +1,19 @@
+{
+  "name": "nativelex-sense-enrichment",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Stage 14 Pilot50 sense enrichment (nuance/register/connotation/tone/synonym-discrimination/collocation/context) + synonym-discrimination question generator",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "validate": "tsx src/validate.ts",
+    "fulfillment": "tsx src/fulfillmentReport.ts"
+  },
+  "devDependencies": {
+    "typescript": "5.6.3",
+    "vitest": "2.1.8",
+    "tsx": "4.19.2",
+    "@types/node": "22.10.2"
+  }
+}

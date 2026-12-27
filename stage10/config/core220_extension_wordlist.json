@@ -1,0 +1,856 @@
+{
+ "schemaVersion": "core220-wordlist-v1",
+ "note": "170 words added to Pilot50 to make Core220. Same three categories as Pilot50 (polysemous / confusable / advanced). Filter: one Stage4 headword, >=1 dictionary sense, not a pure inflection, public-distribution eligible, >=8 corpus occurrences in Stage6/6B.",
+ "words": [
+  {
+   "spelling": "bank",
+   "headwordId": "4e1d7abb8a7eb004f99440d0f35dcc1d6f240760bd0773d352b1525bbd565e6d",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "bark",
+   "headwordId": "b562f6b4707bfeb56c30c8d104c47238bf54ea8ba835b6c2f9f5feb0635a8a4d",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "bat",
+   "headwordId": "b2066345bbaa0f452d61daca9b794cf3821b1205222808c2d39d4490cea3c726",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "bow",
+   "headwordId": "7120501ee4aebe4f3c820350d7bc0deef32fc14b21f0f87df4444437595b4060",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "charge",
+   "headwordId": "33829e45a9ddc70421baedb51413eb99d06e96e518c550c5d59998156f239b69",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "check",
+   "headwordId": "977a0be5b459b8914ab7c286cbb34e0945c0b1e0044ae532daaf1857fb6e8779",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "court",
+   "headwordId": "3d33a7a9fa73abb366cbad34af4123d53f687f25b0e891f2d92e17899665627d",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "cover",
+   "headwordId": "b7078e5b59afcd1993649de42ef607e0b9baee77ffc5dad08eeb47da85abf36d",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "draft",
+   "headwordId": "6ae048f08fcab44bfbc8463f074bfdb40f94c6bdf56d3aad9a7e1c05e5d5b5c1",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "drive",
+   "headwordId": "bfc2f23ba08baaa6f77927aa2309dd775f3f9c89121997ed7d9b15c983a30308",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "figure",
+   "headwordId": "85385c11e1397b76df2bbbca5c762478e9838e1e7406cc7ede9acae1d3a03535",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "file",
+   "headwordId": "bfdde6f5651ac5e4e6711f3c2836d5f8c5c4b381a50eb87c51d990b7eb36501b",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "firm",
+   "headwordId": "e18fa3dda67ab439f7a81b855e2d2427c3cf7f48fb0f28c743b142192a41beff",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "flat",
+   "headwordId": "df55e4df1c0bd28149cf57530c42b1fb21d390757dc7365b780d18220b384eae",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "frame",
+   "headwordId": "6403d742dd3b2c3057824808325fa33bf51bd2508d294e9d2204b12a7e0cf79f",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "issue",
+   "headwordId": "f80768a970467c673a886f7ac8b8f76daebf2b800c8083d65699e9eccf45751c",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "launch",
+   "headwordId": "6164c16405ffad14780cca15e85cf8688c355069ccb5b8dfa55b25603379a449",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "lean",
+   "headwordId": "f1898790b4f9d2a5835729cdca2021128c279d2a0c3b144eba8c2961abc21f67",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "mark",
+   "headwordId": "839ad40585f204ddb942826a0147efd032b63e1fa24c131e3b463e53e7a56448",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "match",
+   "headwordId": "7c820ad751d2e934e299eae80bc7dffb3f2227912a81d617b43ddf66af613a58",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "novel",
+   "headwordId": "bcf1564235cdad00eb3ca47331e08aa5e1283d82462ea081edb6d9eaa57206ee",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "patient",
+   "headwordId": "ab037c09d7df9a3c7a164a9a6956575beaf29b2d7a12b75b4ac5ab8753e30663",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "pitch",
+   "headwordId": "bc761759f7acf58c430cb975b42aa1879ee238a553052d7a7a5acfd1ebc8ce76",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "plain",
+   "headwordId": "945603a8f587786b463c3f94fce115c0fae88fac2728cc96ddf5981cf7f61741",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "plant",
+   "headwordId": "afa266913e9793ec7a774e538e05f70df859d4a3c2898f161c743c6c7cf47000",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "post",
+   "headwordId": "751c1407721fe6e0c45cf5f05f59954b8aa75364595ba6b32abb051a6b0dc09e",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "press",
+   "headwordId": "e6f9696c8a766ee8c3cd0016078905cddaeb24d54be50406b2faa7a5d211b74a",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "ring",
+   "headwordId": "d37b4cb06465c4847b38fbcb15a47516b2b2c97a2ddf611bd6f7fd2adf479fd1",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "rock",
+   "headwordId": "afc7b4dcb3fe8575e4e55fad5d6001d2e17229ae0c39b650bb7d6439becdb2d1",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "scale",
+   "headwordId": "58fee802997c811cb417f6088514c2f27a04ce787febc3ee31376d491f20ff0e",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "seal",
+   "headwordId": "8fd22f288de775ebcc9ca1dcbb86d3fe2a85bd67cf9817317630b5af96c68bf4",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "settle",
+   "headwordId": "d8bceb02eb0f82f8753be68aadf3cde7a5ec4b407a897bda186fa8f4e96ff24b",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "sharp",
+   "headwordId": "6104050f1420d823d47a7f7b2e0c6b6d028ab7e0e958a091d9c0f63098f476ca",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "shed",
+   "headwordId": "0f8392b8b754aa9f968ed3b8af54135229db83498bfc12321a9f071f5e9c53af",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "sink",
+   "headwordId": "25295eb160a2ad7e3a0da1244038eac1851027c73ecfd64767b920e2cad626cf",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "square",
+   "headwordId": "ed4cd4e9160a7573526a52574efbe04e38fb45c189b9fb4b7a2d2e07f5ed2bfb",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "stake",
+   "headwordId": "22b28d964aca90dad7edc757484faa07b0c913c26323d90c22c7ad8fe9359781",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "stick",
+   "headwordId": "6c20e7f019287e01de049a1b318a8ba4f2b5f725c5bb9eb286d82f7fe2211485",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "stock",
+   "headwordId": "eeb9a271f91f43795586b686ac3cb8d2094b228034a5617e53a5a32c56d5b9ad",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "strike",
+   "headwordId": "e7403e04a6f5ca0e3236661bce91e66cf89c90c7c0077b7d42924f80e23c85b6",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "suit",
+   "headwordId": "c296803a28f8acbed1cc78bb97fbee421bb1f086f3d1b2dbd474084d3da954b6",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "tap",
+   "headwordId": "3d8a46fcec7f90402349e2693afa2ae46c160b0c005fd4aa8cf521c662c63dcd",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "tie",
+   "headwordId": "1bde72f703a89a121b7189fe360d36de2559407e122841efaca0197e9b1f8ddd",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "tip",
+   "headwordId": "75940fd681449ec318043c38a93e168367fa11b3874a6fd365b2b888d4edde59",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "upset",
+   "headwordId": "8c575fd95dfb4230939cdc26c6cc8675b6211e8e5b84a82020356d9a294f994d",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "wave",
+   "headwordId": "13ab692863bab30e9edcdd1f3fff72359c12c2994f3f2da0f7112eb93c6f5285",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "yield",
+   "headwordId": "b2f101290b5357a9e42e1cb6f92fa9f19d88569c20d55a278441d9d459519119",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "conduct",
+   "headwordId": "74aefd115ad9c04450008c794acfd7901d9307a10df73fc96a734989aed29c48",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "contract",
+   "headwordId": "304aeb6aeb9281204cf0b2723b2d0d855d70719de14de5aa270752aa275e307b",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "odd",
+   "headwordId": "102e069c3720545aa2d57c42829b73b9b3d49f9fa0c35e8bbfa22838dc9fd30e",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "refuse",
+   "headwordId": "af913eb7dd1306fb51740072d9d51810052c62d998cf89f2a97a76d1761d892c",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "row",
+   "headwordId": "32d78dbd6700ffcd6e9b0a3ee27eacb94a9d577f27cabb6e08b6447fab06785c",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "tear",
+   "headwordId": "e442e8a11b46e65a7e37dee364d3d79b2cbf4e881a69fe213f500302b2fddb14",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "fair",
+   "headwordId": "da6a726b1a6357b471534732097c09cbef6a53b5bda28e4d8f62c08590561eb0",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "spare",
+   "headwordId": "fed6b2cacda10892acb3d826ffc2b6e4fe9d81712de50315f04d2c71867ed35d",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "tender",
+   "headwordId": "4e2628962376c95e2f227d1ff08120c820e2dffa636865a521747831d98ed1b5",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "trace",
+   "headwordId": "c9613997237f65491e06a014bcfff2df59b60534cf4c5d1eaf001e4764d4f15b",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "trust",
+   "headwordId": "01befc8002e096a3dae61d300a623f518fee8493f537cf985555dbeb39aeaa45",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "vessel",
+   "headwordId": "9aee30d6bde81b0b532215af7460e0d110e66623677e0f068dc20759b7f94749",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "appeal",
+   "headwordId": "e29d5d4389ba3ce6560babc056af95f752866194ac9c2328c03ef03409caac61",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "bill",
+   "headwordId": "7d540111ef92fd16337bbce643a5aabe7a503ef8cad0a004dc7c3fcafe5a287b",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "board",
+   "headwordId": "9b71b1c022bd84e4d9b4aef5507b0818b6f39da332bf32b2973452be3d5f6774",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "branch",
+   "headwordId": "fcce49047e714afffc4f1581b5ce472263ed7631521c9c8d5bcded98d3988d6d",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "cast",
+   "headwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+   "category": "polysemous"
+  },
+  {
+   "spelling": "adapt",
+   "headwordId": "dbad8a926d31b1135a5e7428748fd27668315fed942ed77cd9829eec3d6c9348",
+   "category": "confusable"
+  },
+  {
+   "spelling": "adopt",
+   "headwordId": "23e351660d92a76e199319f2ccd6912a700f30d7f5074c02af311e95b501d107",
+   "category": "confusable"
+  },
+  {
+   "spelling": "advice",
+   "headwordId": "c540d292082877f97dc1949f14e52df4222195c907b306c7c843ced5a47cec85",
+   "category": "confusable"
+  },
+  {
+   "spelling": "advise",
+   "headwordId": "920627f77dfdd865ea4dae14087c085e814cb4625acc166c06a38c3813efefe1",
+   "category": "confusable"
+  },
+  {
+   "spelling": "elude",
+   "headwordId": "ffb4e7e0989c4f7c12cce39acb77afbaf4a4543869631cee5c50ff54b883b75d",
+   "category": "confusable"
+  },
+  {
+   "spelling": "assure",
+   "headwordId": "034ee02e6ba18716a52bf29e34f961fcb5cd03977d35b9011f4bc6eabb44ac2b",
+   "category": "confusable"
+  },
+  {
+   "spelling": "ensure",
+   "headwordId": "7b021eb36fd84fbc58b376c6dd490cb332ead8e3f9d038a21582978a94f0ad3e",
+   "category": "confusable"
+  },
+  {
+   "spelling": "insure",
+   "headwordId": "dcfc9ead18300384eda036cd0474381197a5129b392b1b7a15a34f7e1727f03a",
+   "category": "confusable"
+  },
+  {
+   "spelling": "censor",
+   "headwordId": "93b1b4485b5a55056dc3650425b1b7a613a06d8fd51477999f8f1cd144b53ace",
+   "category": "confusable"
+  },
+  {
+   "spelling": "censure",
+   "headwordId": "58d0dda00d1d0fcf7dda38092123d017895455510c2d90791fda664359fd015a",
+   "category": "confusable"
+  },
+  {
+   "spelling": "site",
+   "headwordId": "292ff8da54f30950d0702cb21ed85764579cba86ca4334beb9b659d1ac0c6cf8",
+   "category": "confusable"
+  },
+  {
+   "spelling": "council",
+   "headwordId": "1f8d7f4bb0b562030240a0ed75df8aecc6b007135baecbe432f9d38b988953de",
+   "category": "confusable"
+  },
+  {
+   "spelling": "counsel",
+   "headwordId": "089e3587bfc9d2ba19a9d94cd8aeceb2369783e08f61ab42abeb5462d3716e25",
+   "category": "confusable"
+  },
+  {
+   "spelling": "credible",
+   "headwordId": "9e633c581cee6ed3baa478b1afda5c1bbcb4a7fdd2e60add2fcccb4523ca4baa",
+   "category": "confusable"
+  },
+  {
+   "spelling": "credulous",
+   "headwordId": "9828c3e71e296f4e36c2c17a39a387d2b455a7c4792875724deb422ae3b24900",
+   "category": "confusable"
+  },
+  {
+   "spelling": "discreet",
+   "headwordId": "abac9b6d86f6f5a7da38314ba09184130a10338cc061eb7d7c076e1cbab05378",
+   "category": "confusable"
+  },
+  {
+   "spelling": "discrete",
+   "headwordId": "61609b145126e58ddd0be518bf687f527efa9858a1b44dfff78191da618306b3",
+   "category": "confusable"
+  },
+  {
+   "spelling": "uninterested",
+   "headwordId": "bf803ce2f811398b9fa383f4b34d04c1eb6fa937fb268e50ed4c388a1dd7c4d1",
+   "category": "confusable"
+  },
+  {
+   "spelling": "eminent",
+   "headwordId": "3ff6a18db5ed19d56234dcf8583e4d41c6e98eb7ef267c484e3fabe9e614a458",
+   "category": "confusable"
+  },
+  {
+   "spelling": "imminent",
+   "headwordId": "bb5401b5e7d34f2d6cea850d82a237cdca3caa3c65d6dfa46acfc404d138cdfb",
+   "category": "confusable"
+  },
+  {
+   "spelling": "explicit",
+   "headwordId": "152be4ba7befb9d3ec2b3c822c18e1d53a8d0a0d5120bd758f31b2231ff24f68",
+   "category": "confusable"
+  },
+  {
+   "spelling": "implicit",
+   "headwordId": "ed834a69acad6088fe062f44b129941a42aab7b57c15ef7f8b44a4cbeb88b029",
+   "category": "confusable"
+  },
+  {
+   "spelling": "imply",
+   "headwordId": "3ab231011d271b3b05443e50cdc8c5dadc1c04df8a5273b6fe2c7a78f9b23fed",
+   "category": "confusable"
+  },
+  {
+   "spelling": "infer",
+   "headwordId": "de8e42e68a61a1acf729b5e238c3b7a167bcddb8c96ae72170ece9436d234442",
+   "category": "confusable"
+  },
+  {
+   "spelling": "loath",
+   "headwordId": "bf29b51ab1d94a503fe36ca5b0d5deb3431cbfae108b3f493dc97290e591cf81",
+   "category": "confusable"
+  },
+  {
+   "spelling": "loathe",
+   "headwordId": "d46b07714fdee13dcf082e516fceb4a82dd09f0c1ad80a56f9272478e7cc77bd",
+   "category": "confusable"
+  },
+  {
+   "spelling": "loose",
+   "headwordId": "1eb8483710f54a1cb9b8882b6f18da99c39032eb52cba0ce9911e5e59bae134b",
+   "category": "confusable"
+  },
+  {
+   "spelling": "moral",
+   "headwordId": "670dce85f3822b314ce7f06faf79f0048f5b918bc7628bfe498c87c743a5639b",
+   "category": "confusable"
+  },
+  {
+   "spelling": "morale",
+   "headwordId": "3f3012cca7efc9502fe59b53bd0d32e6a70263e857935e9d5be7fd379ccbbdcb",
+   "category": "confusable"
+  },
+  {
+   "spelling": "personal",
+   "headwordId": "72312d587423e4d5f515ac74fc8573734f9e3c8bc2a32edc46c1fbed9512e0cc",
+   "category": "confusable"
+  },
+  {
+   "spelling": "personnel",
+   "headwordId": "2e8e278aec3baad9aa880f3bbb89617dfcbbff93c99ee9c532a97340ea4fd747",
+   "category": "confusable"
+  },
+  {
+   "spelling": "precede",
+   "headwordId": "4794525e40a17840fff82b801264641720e263cbf2f58ec633c7c79ac840dcf4",
+   "category": "confusable"
+  },
+  {
+   "spelling": "prescribe",
+   "headwordId": "3ef254769a7e06332e4ec7b9d6ab61fc4995f324777974a7600f0b8a21b0e153",
+   "category": "confusable"
+  },
+  {
+   "spelling": "conscious",
+   "headwordId": "18becd6894a16635a725541cc898893f584baa05698f521b36fcf96b855ca006",
+   "category": "confusable"
+  },
+  {
+   "spelling": "conscience",
+   "headwordId": "270c43ead39a9051869162a13a94eb56eab1da879fdc44169e05d24e2ca36ea9",
+   "category": "confusable"
+  },
+  {
+   "spelling": "continual",
+   "headwordId": "6c39e5c63970f54d97e3bea93ec0183c4da235c216de8e7138ace4228bb5b8a5",
+   "category": "confusable"
+  },
+  {
+   "spelling": "continuous",
+   "headwordId": "f2a58fc77b9faf860e5b80828d4e08ba829c6fce5497b934799a4c9b9d11bfac",
+   "category": "confusable"
+  },
+  {
+   "spelling": "economic",
+   "headwordId": "8512bae9a908953efc9aad6fdbf9f218f485d5e97ad4ee9a3f9439054996dbad",
+   "category": "confusable"
+  },
+  {
+   "spelling": "economical",
+   "headwordId": "dfde6cd05f714eb1674f8339b5097e466c7d861ae3d7982d756cb687f2cadf31",
+   "category": "confusable"
+  },
+  {
+   "spelling": "historic",
+   "headwordId": "00c275ea7f578e8a071b2419b9faa8a5b0302e2e12d8c0e3e36ffb2d6dfdaeac",
+   "category": "confusable"
+  },
+  {
+   "spelling": "historical",
+   "headwordId": "1e573cd09004872234c556146aab838ddb563a9476581b94921aae207b306203",
+   "category": "confusable"
+  },
+  {
+   "spelling": "respectively",
+   "headwordId": "b637a159c441c1041174e2978bc44d996c7d3a89fde7863cc83ee5b9dcd07d20",
+   "category": "confusable"
+  },
+  {
+   "spelling": "respectfully",
+   "headwordId": "6379ff52f067c34e95abfefe94a008f7e6dc64c8ff662c8890ccd6f662dc6e67",
+   "category": "confusable"
+  },
+  {
+   "spelling": "averse",
+   "headwordId": "86042e4418bf72bb31574d1625f5f96d701126403328fab2b7042329913777a6",
+   "category": "confusable"
+  },
+  {
+   "spelling": "adverse",
+   "headwordId": "b363971f6c252a55371eabb95c5df008cf9c5d2f98d4b79c700f20827b984a44",
+   "category": "confusable"
+  },
+  {
+   "spelling": "immoral",
+   "headwordId": "9347abd7f3c8a4c1169d81560115a1f18b3eac320647474da33262dc479988f5",
+   "category": "confusable"
+  },
+  {
+   "spelling": "alleviate",
+   "headwordId": "72042a9760e28268b5ba3d1fc4cd74da73e25ea5a58d4bfb05d93d33f81712db",
+   "category": "advanced"
+  },
+  {
+   "spelling": "arbitrary",
+   "headwordId": "62c09d5eee8c9e4f3eaa6b499b0f0c8e4a714b48f1c32b847fcd0c693cd58876",
+   "category": "advanced"
+  },
+  {
+   "spelling": "articulate",
+   "headwordId": "dc2df00c39a61d9fe63c693b809a4f052e30b9090982849fc4b46a7566fbb162",
+   "category": "advanced"
+  },
+  {
+   "spelling": "benevolent",
+   "headwordId": "0bb7786104ae3d4e43334ed228c7a3e56a25cf60b84c80c4cb3dbc2ccd9efb1b",
+   "category": "advanced"
+  },
+  {
+   "spelling": "candid",
+   "headwordId": "87891f557c71e17d1b5f652587d0cd6d07d93a5581bf9adb43b3f537ef5dd5b2",
+   "category": "advanced"
+  },
+  {
+   "spelling": "coherent",
+   "headwordId": "34e9756724849251e1e434f95461789f8937603f481a1c4b62cef66ef8424f7f",
+   "category": "advanced"
+  },
+  {
+   "spelling": "comprehensive",
+   "headwordId": "1fa7f8153e694b1038a6ac4e0478a11c9fbb9ba1e5f218020593360e2d654ec6",
+   "category": "advanced"
+  },
+  {
+   "spelling": "concise",
+   "headwordId": "544882875e2cf05e5d75ec711c4c3e0e102615edaa2c01eedd36fd5b01f50246",
+   "category": "advanced"
+  },
+  {
+   "spelling": "conspicuous",
+   "headwordId": "faa920830a77f6eb1af1e67978ee9ad14fd43005590317848f7f1e214a595bf9",
+   "category": "advanced"
+  },
+  {
+   "spelling": "contemplate",
+   "headwordId": "58c2ffc7de5138ed5852b8f15acf04dee89007103644be2539fe54e0ac525345",
+   "category": "advanced"
+  },
+  {
+   "spelling": "conventional",
+   "headwordId": "17e7349fd35e5e4194aec0f1b2b3cb760e8d532eb8b61d2dd83b2920c3be2516",
+   "category": "advanced"
+  },
+  {
+   "spelling": "cumulative",
+   "headwordId": "f754ed6e7ad7fa3154edbf4de59017f2bd30b53f5115f9f96cc72da7f81b0372",
+   "category": "advanced"
+  },
+  {
+   "spelling": "diligent",
+   "headwordId": "c7d1a5a65912ac09fcb57bb6e5eb871ac1b19f0a5d9dc04b7c5b92135fffe689",
+   "category": "advanced"
+  },
+  {
+   "spelling": "dilemma",
+   "headwordId": "580a1e1acda6bcf297b15bac913052af9a2c8d8b561ccc31b0530a8c9c6d991a",
+   "category": "advanced"
+  },
+  {
+   "spelling": "discern",
+   "headwordId": "35f53219fb38a5880efe75fc64b72e8130de7e28f27d1c2ab252c60df68f87ce",
+   "category": "advanced"
+  },
+  {
+   "spelling": "empirical",
+   "headwordId": "3c72f782db03fc3e7594e23b188226af6442a648c6d6a0cdfc89688bbe8e2f9b",
+   "category": "advanced"
+  },
+  {
+   "spelling": "enhance",
+   "headwordId": "ab554781bd62631b328d1ff5ac11a4dc398561177e8831eb64c8e68b382e7d31",
+   "category": "advanced"
+  },
+  {
+   "spelling": "feasible",
+   "headwordId": "994aaedf8662fed2a2a3d33ea62799cc492c8b61e03fb93eabbaca5bd80a596e",
+   "category": "advanced"
+  },
+  {
+   "spelling": "fragile",
+   "headwordId": "2f719805489b73c94c596e8ef702660c961f1d124eb7d753276518417dcfacfe",
+   "category": "advanced"
+  },
+  {
+   "spelling": "hypothesis",
+   "headwordId": "143e7810ed78c531bf3835adfc1957d87a8dd8b9e72173d295734df82754041c",
+   "category": "advanced"
+  },
+  {
+   "spelling": "implement",
+   "headwordId": "89cd871c86eace99ecef82648c51d2070b0045303ca042ab42c296f04a53a040",
+   "category": "advanced"
+  },
+  {
+   "spelling": "inevitable",
+   "headwordId": "fd1ead6d322996f3832799b354e05e83bcbb3ee25e9fd8874defdfa1a0e1162d",
+   "category": "advanced"
+  },
+  {
+   "spelling": "inherent",
+   "headwordId": "95f0e81823b33fee4030a7d7c849f391a3765fc8410ea438e3b99f8bafda285d",
+   "category": "advanced"
+  },
+  {
+   "spelling": "intricate",
+   "headwordId": "04f35a63404596226e1bd3b51473cf0a5f769c2bd8c10c06359d83de50f8be6f",
+   "category": "advanced"
+  },
+  {
+   "spelling": "intrinsic",
+   "headwordId": "e971ad728eb3f1c7211286c5bfc064b3a2f92c410be69e7c4119aecc00958c54",
+   "category": "advanced"
+  },
+  {
+   "spelling": "lucid",
+   "headwordId": "1c057d73b6f280b8cfa65f4f830a736185957d18a82cf1710477955da9b5329b",
+   "category": "advanced"
+  },
+  {
+   "spelling": "meticulous",
+   "headwordId": "87d1bbbc225ff4f35d0b3dc2f87e2a23db8d48b15fa9d62e356ebffa9a0e6bf8",
+   "category": "advanced"
+  },
+  {
+   "spelling": "mundane",
+   "headwordId": "17637c7f1ecf36eeee12e8b37e8e07830b42d7d3f7330b07185f5a7716da7c2c",
+   "category": "advanced"
+  },
+  {
+   "spelling": "nostalgia",
+   "headwordId": "e5c138400857fee63f8f555ae4a93e9b1e0311dc47e97f0cc0e543f979155fe3",
+   "category": "advanced"
+  },
+  {
+   "spelling": "novice",
+   "headwordId": "260e92b1ee16a3b33be546f93cb3f3c0d1e919d67c89406b3f51b23afc0fff36",
+   "category": "advanced"
+  },
+  {
+   "spelling": "obsolete",
+   "headwordId": "2d4211a0f2e96a71e3986ba7b43f3cfd03648d2826cd4ef49e7487a1d139ddfc",
+   "category": "advanced"
+  },
+  {
+   "spelling": "ominous",
+   "headwordId": "fdf0e4b0caf2211e47351f4eb08c224d80b0be936e5968cf0c3cf9a29eef5225",
+   "category": "advanced"
+  },
+  {
+   "spelling": "plausible",
+   "headwordId": "b9df817ebf4d3fbe0f02dec6b895dbdb58e7cca8ec2f78b62dfda1e12b79653f",
+   "category": "advanced"
+  },
+  {
+   "spelling": "pragmatic",
+   "headwordId": "f29cecc61b360f3687d890a3c43577d4ced111380f945e09d7e30c679498bff5",
+   "category": "advanced"
+  },
+  {
+   "spelling": "precarious",
+   "headwordId": "3eeb3ce018e809c69bb003c2d53dd3d6894e8fc5edfa1f3c06aa326a02f4657c",
+   "category": "advanced"
+  },
+  {
+   "spelling": "preliminary",
+   "headwordId": "8bf07a9f15a076772c2dc321990ac0ca49fff539bd7dd0c1a2aaeb902a7eb669",
+   "category": "advanced"
+  },
+  {
+   "spelling": "prevalent",
+   "headwordId": "ffca8896b62b0eb20174b430bef523fd2bbf5ccfaf880be6a880f04950447f16",
+   "category": "advanced"
+  },
+  {
+   "spelling": "profound",
+   "headwordId": "fc486bba0c46d36cbbc58f02c767c08e0bc1c0348dfc6f6aca66d841ad30486c",
+   "category": "advanced"
+  },
+  {
+   "spelling": "prolific",
+   "headwordId": "c863ba08c9450e6e9a3ddebe41f029a24a20aa5da758a155419458100bfb6b33",
+   "category": "advanced"
+  },
+  {
+   "spelling": "prudent",
+   "headwordId": "f4f91e0cf4662dc13121be5447cc43b70525f5c3d28f9a2b19bc12a21b380800",
+   "category": "advanced"
+  },
+  {
+   "spelling": "redundant",
+   "headwordId": "e9511560fccf06d5be84e6f284e1e095524774d2814dba3091c248d4a22c1a9c",
+   "category": "advanced"
+  },
+  {
+   "spelling": "resilient",
+   "headwordId": "d2e029510d61b321da78d47b8e15c06525cd78e44bc1f03e7b0a248a8e632d48",
+   "category": "advanced"
+  },
+  {
+   "spelling": "rigorous",
+   "headwordId": "9ba2bfbb91ab38ee49c98f4e239dab8f4906f4de246326c795b3254cd401fd4b",
+   "category": "advanced"
+  },
+  {
+   "spelling": "scrutiny",
+   "headwordId": "b350cff5c91b437b7e85656b75de06b2b067995939a45864cac53d98a1d74363",
+   "category": "advanced"
+  },
+  {
+   "spelling": "skeptical",
+   "headwordId": "cc6fc077c0e2c781d29f1f1526db47bf6b3eda2c6304d014126ecdabb0e00be8",
+   "category": "advanced"
+  },
+  {
+   "spelling": "spontaneous",
+   "headwordId": "c091d27af3098093e9dfd79b882b0915a7c4dc4ae3a08c49d129b0227f8f1f8e",
+   "category": "advanced"
+  },
+  {
+   "spelling": "subtle",
+   "headwordId": "a372ddd583ec5e1085b427569f7be223ec7de8e3dcfbf0701fbd715fd6b340fb",
+   "category": "advanced"
+  },
+  {
+   "spelling": "superficial",
+   "headwordId": "7bad2928f38bbf4d55660a52ab5c21fd6929a545cded4bad8ef0cea8ba0ef58e",
+   "category": "advanced"
+  },
+  {
+   "spelling": "sustain",
+   "headwordId": "6072bdb1f18c6b12ec51319f618b30c82a87c4d20efc2c0c1fe2fd61d51f8b40",
+   "category": "advanced"
+  },
+  {
+   "spelling": "tedious",
+   "headwordId": "0481cbd03bfad6c3e659b495bb59619233d64cbf9005944d8369fc222427f9ba",
+   "category": "advanced"
+  },
+  {
+   "spelling": "tentative",
+   "headwordId": "d8dad58a954e6943f1052be9d34499bb1dfd9649defc843cfa9a2a454de41c50",
+   "category": "advanced"
+  },
+  {
+   "spelling": "trivial",
+   "headwordId": "0f5b91211124a1011072b598810b5a2cfa94763d85ef5e1769ab08ed1748e7c9",
+   "category": "advanced"
+  },
+  {
+   "spelling": "undermine",
+   "headwordId": "3282dfa3d5f923c6bafbb74e9e3aae9bf8e3a87fa66e848dfa8ba240ce4f5f91",
+   "category": "advanced"
+  },
+  {
+   "spelling": "unprecedented",
+   "headwordId": "23502d91fe9da83aefd71319e00f493f5af801e944d1dcb60ccccd4ce8512e9a",
+   "category": "advanced"
+  },
+  {
+   "spelling": "versatile",
+   "headwordId": "d7541cfb7d47c14dad1e2be54922f719ecf45c0546970d81d0bc29eb1aa5be13",
+   "category": "advanced"
+  },
+  {
+   "spelling": "viable",
+   "headwordId": "394096195eaf10d8d19749034c4c1a00d4452c025ec081a7e6adc5f7342e70d4",
+   "category": "advanced"
+  },
+  {
+   "spelling": "vivid",
+   "headwordId": "68d57bb213814a51b2fcd4869c81adccc38551037be2c013f8bfe384473bce8a",
+   "category": "advanced"
+  },
+  {
+   "spelling": "vulnerable",
+   "headwordId": "531bdd1f2d0b4589d0076811855e64eb4459974bcfd9625881e73ff993e9c617",
+   "category": "advanced"
+  },
+  {
+   "spelling": "wary",
+   "headwordId": "b75239a6933fc1ce5e2e699906e52be22ad97162d3994cf709405daf6ef3ef46",
+   "category": "advanced"
+  },
+  {
+   "spelling": "zealous",
+   "headwordId": "68c9d01acc84799814072d919afdfec3c793345e62367d3f1e6769d042a2c0cb",
+   "category": "advanced"
+  }
+ ]
+}

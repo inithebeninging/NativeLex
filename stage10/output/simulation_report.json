@@ -1,0 +1,28 @@
+{
+  "totalRuns": 2000,
+  "words": 50,
+  "runsPerWord": 40,
+  "outcome": {
+    "noQuestion": 0,
+    "repeatFallback": 0,
+    "generated": 2000
+  },
+  "repeatRate": 0.7674,
+  "readinessViolations": 0,
+  "reproducible": true,
+  "normalizationChecks": [
+    {
+      "desc": "mcq whitespace tolerance",
+      "pass": true
+    },
+    {
+      "desc": "typed_word case tolerance (non-spelling)",
+      "pass": true
+    },
+    {
+      "desc": "definition_to_word rejects different word (not forgiving spelling)",
+      "pass": true
+    }
+  ],
+  "issuesFound": 0
+}

@@ -1,0 +1,1065 @@
+{
+  "headwordId": "c540d292082877f97dc1949f14e52df4222195c907b306c7c843ced5a47cec85",
+  "spelling": "advice",
+  "posList": [
+    "noun"
+  ],
+  "usPronunciationArpabet": [
+    "AE0",
+    "D",
+    "V",
+    "AY1",
+    "S"
+  ],
+  "totalSensesInSource": 10,
+  "senseDraftsWithDefinition": 10,
+  "aiTier": {
+    "core": false,
+    "polysemous": false,
+    "confusable": false,
+    "aiPriority": false
+  },
+  "synonymClusterId": 124,
+  "senseDrafts": [
+    {
+      "senseId": "wn::c540d292082877f97dc1949f14e52df4222195c907b306c7c843ced5a47cec85::oewn-advice__1.10.00..",
+      "pos": "noun",
+      "sourceDefinition": "a proposal for an appropriate course of action",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "advice",
+          "dependent": "good",
+          "pattern_type": "adj_noun",
+          "logdice": 12.45,
+          "confidence": "high"
+        },
+        {
+          "head": "advice",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.09,
+          "confidence": "high"
+        },
+        {
+          "head": "advice",
+          "dependent": "about",
+          "pattern_type": "noun_prep",
+          "logdice": 11.91,
+          "confidence": "medium"
+        },
+        {
+          "head": "advice",
+          "dependent": "from",
+          "pattern_type": "noun_prep",
+          "logdice": 11.66,
+          "confidence": "medium"
+        },
+        {
+          "head": "advice",
+          "dependent": "on",
+          "pattern_type": "noun_prep",
+          "logdice": 10.51,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "b585f31c6341d4191821c3c7",
+          "text": "Tom gave me some friendly advice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "e1f932fa56c08de6685482c8",
+          "text": "Nobody likes unsolicited advice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "1f41f894bb699821584e0d47",
+          "text": "he needs advice from someone who's been around",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 1,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [],
+      "synonymDiscriminations": null,
+      "discriminationSkipped": true,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": false,
+        "aiPriority": false
+      },
+      "synonymClusterId": 124,
+      "groundingNotesDraft": "DRAFT: grounded in 3 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::de775aaabe22e8b65b3f7dfb::0",
+      "pos": null,
+      "sourceDefinition": "An opinion offered to guide behavior in an effort to be helpful.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "advice",
+          "dependent": "good",
+          "pattern_type": "adj_noun",
+          "logdice": 12.45,
+          "confidence": "high"
+        },
+        {
+          "head": "advice",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.09,
+          "confidence": "high"
+        },
+        {
+          "head": "advice",
+          "dependent": "about",
+          "pattern_type": "noun_prep",
+          "logdice": 11.91,
+          "confidence": "medium"
+        },
+        {
+          "head": "advice",
+          "dependent": "from",
+          "pattern_type": "noun_prep",
+          "logdice": 11.66,
+          "confidence": "medium"
+        },
+        {
+          "head": "advice",
+          "dependent": "on",
+          "pattern_type": "noun_prep",
+          "logdice": 10.51,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "b585f31c6341d4191821c3c7",
+          "text": "Tom gave me some friendly advice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "e1f932fa56c08de6685482c8",
+          "text": "Nobody likes unsolicited advice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "1f41f894bb699821584e0d47",
+          "text": "he needs advice from someone who's been around",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 1,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [],
+      "synonymDiscriminations": null,
+      "discriminationSkipped": true,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": false,
+        "aiPriority": false
+      },
+      "synonymClusterId": 124,
+      "groundingNotesDraft": "DRAFT: grounded in 3 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::de775aaabe22e8b65b3f7dfb::1",
+      "pos": null,
+      "sourceDefinition": "Deliberate consideration; knowledge.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "advice",
+          "dependent": "good",
+          "pattern_type": "adj_noun",
+          "logdice": 12.45,
+          "confidence": "high"
+        },
+        {
+          "head": "advice",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.09,
+          "confidence": "high"
+        },
+        {
+          "head": "advice",
+          "dependent": "about",
+          "pattern_type": "noun_prep",
+          "logdice": 11.91,
+          "confidence": "medium"
+        },
+        {
+          "head": "advice",
+          "dependent": "from",
+          "pattern_type": "noun_prep",
+          "logdice": 11.66,
+          "confidence": "medium"
+        },
+        {
+          "head": "advice",
+          "dependent": "on",
+          "pattern_type": "noun_prep",
+          "logdice": 10.51,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "b585f31c6341d4191821c3c7",
+          "text": "Tom gave me some friendly advice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "e1f932fa56c08de6685482c8",
+          "text": "Nobody likes unsolicited advice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "1f41f894bb699821584e0d47",
+          "text": "he needs advice from someone who's been around",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 1,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [],
+      "synonymDiscriminations": null,
+      "discriminationSkipped": true,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": false,
+        "aiPriority": false
+      },
+      "synonymClusterId": 124,
+      "groundingNotesDraft": "DRAFT: grounded in 3 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::de775aaabe22e8b65b3f7dfb::2",
+      "pos": null,
+      "sourceDefinition": "Information or news given; intelligence.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "advice",
+          "dependent": "good",
+          "pattern_type": "adj_noun",
+          "logdice": 12.45,
+          "confidence": "high"
+        },
+        {
+          "head": "advice",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.09,
+          "confidence": "high"
+        },
+        {
+          "head": "advice",
+          "dependent": "about",
+          "pattern_type": "noun_prep",
+          "logdice": 11.91,
+          "confidence": "medium"
+        },
+        {
+          "head": "advice",
+          "dependent": "from",
+          "pattern_type": "noun_prep",
+          "logdice": 11.66,
+          "confidence": "medium"
+        },
+        {
+          "head": "advice",
+          "dependent": "on",
+          "pattern_type": "noun_prep",
+          "logdice": 10.51,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "b585f31c6341d4191821c3c7",
+          "text": "Tom gave me some friendly advice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "e1f932fa56c08de6685482c8",
+          "text": "Nobody likes unsolicited advice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "1f41f894bb699821584e0d47",
+          "text": "he needs advice from someone who's been around",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 1,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [],
+      "synonymDiscriminations": null,
+      "discriminationSkipped": true,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": false,
+        "aiPriority": false
+      },
+      "synonymClusterId": 124,
+      "groundingNotesDraft": "DRAFT: grounded in 3 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::de775aaabe22e8b65b3f7dfb::3",
+      "pos": null,
+      "sourceDefinition": "In language about financial transactions executed by formal documents, an advisory document.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "advice",
+          "dependent": "good",
+          "pattern_type": "adj_noun",
+          "logdice": 12.45,
+          "confidence": "high"
+        },
+        {
+          "head": "advice",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.09,
+          "confidence": "high"
+        },
+        {
+          "head": "advice",
+          "dependent": "about",
+          "pattern_type": "noun_prep",
+          "logdice": 11.91,
+          "confidence": "medium"
+        },
+        {
+          "head": "advice",
+          "dependent": "from",
+          "pattern_type": "noun_prep",
+          "logdice": 11.66,
+          "confidence": "medium"
+        },
+        {
+          "head": "advice",
+          "dependent": "on",
+          "pattern_type": "noun_prep",
+          "logdice": 10.51,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "b585f31c6341d4191821c3c7",
+          "text": "Tom gave me some friendly advice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "e1f932fa56c08de6685482c8",
+          "text": "Nobody likes unsolicited advice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "1f41f894bb699821584e0d47",
+          "text": "he needs advice from someone who's been around",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 1,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [],
+      "synonymDiscriminations": null,
+      "discriminationSkipped": true,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": false,
+        "aiPriority": false
+      },
+      "synonymClusterId": 124,
+      "groundingNotesDraft": "DRAFT: grounded in 3 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::de775aaabe22e8b65b3f7dfb::4",
+      "pos": null,
+      "sourceDefinition": "In commercial language, information communicated by letter; used chiefly in reference to drafts or bills of exchange.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "advice",
+          "dependent": "good",
+          "pattern_type": "adj_noun",
+          "logdice": 12.45,
+          "confidence": "high"
+        },
+        {
+          "head": "advice",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.09,
+          "confidence": "high"
+        },
+        {
+          "head": "advice",
+          "dependent": "about",
+          "pattern_type": "noun_prep",
+          "logdice": 11.91,
+          "confidence": "medium"
+        },
+        {
+          "head": "advice",
+          "dependent": "from",
+          "pattern_type": "noun_prep",
+          "logdice": 11.66,
+          "confidence": "medium"
+        },
+        {
+          "head": "advice",
+          "dependent": "on",
+          "pattern_type": "noun_prep",
+          "logdice": 10.51,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "b585f31c6341d4191821c3c7",
+          "text": "Tom gave me some friendly advice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "e1f932fa56c08de6685482c8",
+          "text": "Nobody likes unsolicited advice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "1f41f894bb699821584e0d47",
+          "text": "he needs advice from someone who's been around",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 1,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [],
+      "synonymDiscriminations": null,
+      "discriminationSkipped": true,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": false,
+        "aiPriority": false
+      },
+      "synonymClusterId": 124,
+      "groundingNotesDraft": "DRAFT: grounded in 3 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::de775aaabe22e8b65b3f7dfb::5",
+      "pos": null,
+      "sourceDefinition": "A communication providing information, such as how an uncertain area of law might apply to possible future actions.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "advice",
+          "dependent": "good",
+          "pattern_type": "adj_noun",
+          "logdice": 12.45,
+          "confidence": "high"
+        },
+        {
+          "head": "advice",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.09,
+          "confidence": "high"
+        },
+        {
+          "head": "advice",
+          "dependent": "about",
+          "pattern_type": "noun_prep",
+          "logdice": 11.91,
+          "confidence": "medium"
+        },
+        {
+          "head": "advice",
+          "dependent": "from",
+          "pattern_type": "noun_prep",
+          "logdice": 11.66,
+          "confidence": "medium"
+        },
+        {
+          "head": "advice",
+          "dependent": "on",
+          "pattern_type": "noun_prep",
+          "logdice": 10.51,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "b585f31c6341d4191821c3c7",
+          "text": "Tom gave me some friendly advice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "e1f932fa56c08de6685482c8",
+          "text": "Nobody likes unsolicited advice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "1f41f894bb699821584e0d47",
+          "text": "he needs advice from someone who's been around",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 1,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [],
+      "synonymDiscriminations": null,
+      "discriminationSkipped": true,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": false,
+        "aiPriority": false
+      },
+      "synonymClusterId": 124,
+      "groundingNotesDraft": "DRAFT: grounded in 3 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::de775aaabe22e8b65b3f7dfb::6",
+      "pos": null,
+      "sourceDefinition": "Counseling to perform a specific legal act.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "advice",
+          "dependent": "good",
+          "pattern_type": "adj_noun",
+          "logdice": 12.45,
+          "confidence": "high"
+        },
+        {
+          "head": "advice",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.09,
+          "confidence": "high"
+        },
+        {
+          "head": "advice",
+          "dependent": "about",
+          "pattern_type": "noun_prep",
+          "logdice": 11.91,
+          "confidence": "medium"
+        },
+        {
+          "head": "advice",
+          "dependent": "from",
+          "pattern_type": "noun_prep",
+          "logdice": 11.66,
+          "confidence": "medium"
+        },
+        {
+          "head": "advice",
+          "dependent": "on",
+          "pattern_type": "noun_prep",
+          "logdice": 10.51,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "b585f31c6341d4191821c3c7",
+          "text": "Tom gave me some friendly advice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "e1f932fa56c08de6685482c8",
+          "text": "Nobody likes unsolicited advice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "1f41f894bb699821584e0d47",
+          "text": "he needs advice from someone who's been around",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 1,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [],
+      "synonymDiscriminations": null,
+      "discriminationSkipped": true,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": false,
+        "aiPriority": false
+      },
+      "synonymClusterId": 124,
+      "groundingNotesDraft": "DRAFT: grounded in 3 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::de775aaabe22e8b65b3f7dfb::7",
+      "pos": null,
+      "sourceDefinition": "Counseling to perform a specific illegal act.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "advice",
+          "dependent": "good",
+          "pattern_type": "adj_noun",
+          "logdice": 12.45,
+          "confidence": "high"
+        },
+        {
+          "head": "advice",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.09,
+          "confidence": "high"
+        },
+        {
+          "head": "advice",
+          "dependent": "about",
+          "pattern_type": "noun_prep",
+          "logdice": 11.91,
+          "confidence": "medium"
+        },
+        {
+          "head": "advice",
+          "dependent": "from",
+          "pattern_type": "noun_prep",
+          "logdice": 11.66,
+          "confidence": "medium"
+        },
+        {
+          "head": "advice",
+          "dependent": "on",
+          "pattern_type": "noun_prep",
+          "logdice": 10.51,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "b585f31c6341d4191821c3c7",
+          "text": "Tom gave me some friendly advice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "e1f932fa56c08de6685482c8",
+          "text": "Nobody likes unsolicited advice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "1f41f894bb699821584e0d47",
+          "text": "he needs advice from someone who's been around",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 1,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [],
+      "synonymDiscriminations": null,
+      "discriminationSkipped": true,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": false,
+        "aiPriority": false
+      },
+      "synonymClusterId": 124,
+      "groundingNotesDraft": "DRAFT: grounded in 3 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::de775aaabe22e8b65b3f7dfb::8",
+      "pos": null,
+      "sourceDefinition": "In aspect-oriented programming, the code whose execution is triggered when a join point is reached.",
+      "coreGlossShort": null,
+      "register": [
+        "conversational_written"
+      ],
+      "registerAutoApplied": true,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "advice",
+          "dependent": "good",
+          "pattern_type": "adj_noun",
+          "logdice": 12.45,
+          "confidence": "high"
+        },
+        {
+          "head": "advice",
+          "dependent": "of",
+          "pattern_type": "noun_prep",
+          "logdice": 9.09,
+          "confidence": "high"
+        },
+        {
+          "head": "advice",
+          "dependent": "about",
+          "pattern_type": "noun_prep",
+          "logdice": 11.91,
+          "confidence": "medium"
+        },
+        {
+          "head": "advice",
+          "dependent": "from",
+          "pattern_type": "noun_prep",
+          "logdice": 11.66,
+          "confidence": "medium"
+        },
+        {
+          "head": "advice",
+          "dependent": "on",
+          "pattern_type": "noun_prep",
+          "logdice": 10.51,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "b585f31c6341d4191821c3c7",
+          "text": "Tom gave me some friendly advice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 6,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6",
+          "sentence_id": "e1f932fa56c08de6685482c8",
+          "text": "Nobody likes unsolicited advice.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 4,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "1f41f894bb699821584e0d47",
+          "text": "he needs advice from someone who's been around",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "rerun_mmr_public_core220",
+          "wordCount": 8,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 1,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [],
+      "synonymDiscriminations": null,
+      "discriminationSkipped": true,
+      "aiTier": {
+        "core": false,
+        "polysemous": false,
+        "confusable": false,
+        "aiPriority": false
+      },
+      "synonymClusterId": 124,
+      "groundingNotesDraft": "DRAFT: grounded in 3 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    }
+  ]
+}

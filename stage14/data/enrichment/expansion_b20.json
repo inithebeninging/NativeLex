@@ -1,0 +1,2431 @@
+{
+  "schemaVersion": "stage14-enrichment-v1",
+  "batchLabel": "expansion_b20",
+  "words": [
+    {
+      "headwordId": "019e919eebed48b8b7ec2573ec4eade8fd519c5b629d344296a357f5bae4e537",
+      "spelling": "trunk",
+      "totalSensesInSource": 25,
+      "coreSenses": [
+        {
+          "senseId": "wn::019e919eebed48b8b7ec2573ec4eade8fd519c5b629d344296a357f5bae4e537::oewn-trunk__1.06.01..",
+          "pos": "noun",
+          "sourceDefinition": "compartment in an automobile that carries luggage or shopping or tools",
+          "coreGlossShort": "(American English) the space at the back of a car for bags and luggage",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Everyday; American English.",
+          "nuance": "the trunk of a car (British English: boot).",
+          "naturalCollocations": [
+            {
+              "phrase": "trunk of your car",
+              "source": "corpus"
+            },
+            {
+              "phrase": "opened the trunk",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "You should clean out the trunk of your car.",
+              "note": "Shows this sense in use: clean it out.",
+              "source": "corpus"
+            },
+            {
+              "text": "Yanni left his back brace in the trunk of his car.",
+              "note": "left his brace there",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom put the money in the trunk.",
+              "note": "Shows this sense in use: put money in it.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom opened the trunk.",
+              "note": "Shows this sense in use: opened it.",
+              "source": "corpus"
+            },
+            {
+              "text": "he put his golf bag in the trunk",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Don't put anything else in the trunk.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Why don't we put this in the trunk?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Yanni opened his trunk and started rummaging around.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "hood",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are parts of a car that open.",
+              "distinction": "The trunk is at the back for luggage; the hood is at the front over the engine.",
+              "exampleContrast": {
+                "target": "Put the bags in the trunk.",
+                "other": "Open the hood to check the engine."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Suitcases go in the space at the back of the car."
+              },
+              "blankFillTest": {
+                "sentence": "Put the suitcases in the ____ of the car before we leave for the airport.",
+                "correctSpelling": "trunk"
+              },
+              "additionalDistractors": [
+                "roof",
+                "wheel"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 37.37,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::019e919eebed48b8b7ec2573ec4eade8fd519c5b629d344296a357f5bae4e537::oewn-trunk__1.06.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 12.456
+          },
+          "tier": "B2_2"
+        },
+        {
+          "senseId": "wn::019e919eebed48b8b7ec2573ec4eade8fd519c5b629d344296a357f5bae4e537::oewn-trunk__1.20.00..",
+          "pos": "noun",
+          "sourceDefinition": "the main stem of a tree; usually covered with bark; the bole is usually the part that is commercially useful for lumber",
+          "coreGlossShort": "the thick main stem of a tree",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in nature contexts.",
+          "nuance": "a tree trunk; a thick / hollow trunk.",
+          "naturalCollocations": [
+            {
+              "phrase": "trunk of the tree",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Ziri sees the trunk of the tree.",
+              "note": "Shows this sense in use: sees it.",
+              "source": "corpus"
+            },
+            {
+              "text": "parts of the trunk of this tree can regrow",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "branch",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are parts of a tree.",
+              "distinction": "The trunk is the main thick stem; a branch grows out from the trunk.",
+              "exampleContrast": {
+                "target": "The trunk is very thick.",
+                "other": "A bird sat on a branch."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Three people needed to put their arms around the main stem."
+              },
+              "blankFillTest": {
+                "sentence": "The old oak tree's ____ was so thick that three people could not reach around it.",
+                "correctSpelling": "trunk"
+              },
+              "additionalDistractors": [
+                "leaf",
+                "root"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 37.37,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::019e919eebed48b8b7ec2573ec4eade8fd519c5b629d344296a357f5bae4e537::oewn-trunk__1.06.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 12.456
+          },
+          "tier": "C1_1"
+        },
+        {
+          "senseId": "wn::019e919eebed48b8b7ec2573ec4eade8fd519c5b629d344296a357f5bae4e537::oewn-trunk__1.05.01..",
+          "pos": "noun",
+          "sourceDefinition": "a long flexible snout as of an elephant",
+          "coreGlossShort": "the long nose of an elephant",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in animals contexts.",
+          "nuance": "an elephant's trunk.",
+          "naturalCollocations": [
+            {
+              "phrase": "elephant's trunk",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The elephant's trunk is so prehensile that it can pick up a coin from the ground.",
+              "note": "Shows this sense in use: can pick up a coin.",
+              "source": "corpus"
+            },
+            {
+              "text": "The elephant's trunk has several functions, including breathing, olfaction, touching, grasping, and sound production. The animal's sense of smell is about four times more sensitive than that of a bloodhound.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "We believe, as the Zulus say, that no elephant ever found its trunk too heavy.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Male elephant seals can be easily identified by their large proboscis, which resembles an elephant’s trunk (and is the source of their name).",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "tusk",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are parts of an elephant's head.",
+              "distinction": "The trunk is the long flexible nose; a tusk is a long hard tooth.",
+              "exampleContrast": {
+                "target": "The elephant drank with its trunk.",
+                "other": "Ivory comes from tusks."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "An elephant sprays water with its long nose."
+              },
+              "blankFillTest": {
+                "sentence": "The elephant sucked up water with its ____ and sprayed it over its back.",
+                "correctSpelling": "trunk"
+              },
+              "additionalDistractors": [
+                "tail",
+                "ear"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 37.37,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::019e919eebed48b8b7ec2573ec4eade8fd519c5b629d344296a357f5bae4e537::oewn-trunk__1.06.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 12.456
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: the back of a car for luggage (AmE; BrE 'boot'), a tree's main stem, and an elephant's long nose. Body and luggage-box senses are close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b20"
+    },
+    {
+      "headwordId": "4b3f81fc73770863be7506d2507c81b1fb7ceb86f2f12075b054e5ea5cbdc10d",
+      "spelling": "jaw",
+      "totalSensesInSource": 25,
+      "coreSenses": [
+        {
+          "senseId": "wn::4b3f81fc73770863be7506d2507c81b1fb7ceb86f2f12075b054e5ea5cbdc10d::oewn-jaw__1.08.01..",
+          "pos": "noun",
+          "sourceDefinition": "the bones of the skull that frame the mouth and serve to open it; the bones that hold the teeth",
+          "coreGlossShort": "the bones of the face that hold the teeth and open and close the mouth",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in body and medical contexts.",
+          "nuance": "upper / lower jaw; broke his jaw; jaw pain; idioms: my jaw dropped, jaw-dropping.",
+          "naturalCollocations": [
+            {
+              "phrase": "jaw pain",
+              "source": "corpus"
+            },
+            {
+              "phrase": "jaw dropped",
+              "source": "corpus"
+            },
+            {
+              "phrase": "broke his jaw",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Gustavo broke his jaw.",
+              "note": "Shows this sense in use: an injury.",
+              "source": "corpus"
+            },
+            {
+              "text": "I sometimes dislocate my jaw.",
+              "note": "Shows this sense in use: it dislocates.",
+              "source": "corpus"
+            },
+            {
+              "text": "The dentist identified an irregular occlusion as the source of the jaw pain.",
+              "note": "Shows this sense in use: the dentist's view.",
+              "source": "corpus"
+            },
+            {
+              "text": "Donald's jaw dropped from indignation.",
+              "note": "Shows this sense in use: shocked face.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "elbow",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are parts of the body with joints.",
+              "distinction": "The jaw is in your face and opens your mouth; the elbow is the joint in the middle of your arm.",
+              "exampleContrast": {
+                "target": "He broke his jaw.",
+                "other": "He hurt his elbow."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Pain when chewing is in the bones of the mouth."
+              },
+              "blankFillTest": {
+                "sentence": "After the dentist's visit, my ____ hurt every time I chewed food.",
+                "correctSpelling": "jaw"
+              },
+              "additionalDistractors": [
+                "knee",
+                "shoulder"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 22.94,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::4b3f81fc73770863be7506d2507c81b1fb7ceb86f2f12075b054e5ea5cbdc10d::oewn-jaw__1.08.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 22.939
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: the bones of the mouth. Idioms: my jaw dropped, jaw-dropping. Tool and 'talk' verb senses are left out.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b20"
+    },
+    {
+      "headwordId": "ddf5e1769058c1d1b99d77baaf75ba1a68f8c461f36204db0f6292319c3783e9",
+      "spelling": "corrupt",
+      "totalSensesInSource": 17,
+      "coreSenses": [
+        {
+          "senseId": "wn::ddf5e1769058c1d1b99d77baaf75ba1a68f8c461f36204db0f6292319c3783e9::oewn-corrupt__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "lacking in integrity",
+          "coreGlossShort": "dishonest, especially using power for money or personal gain",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Negative; strong: the feeling this sense usually carries.",
+          "tone": "Used mainly in politics and news contexts.",
+          "nuance": "corrupt politicians / officials / government.",
+          "naturalCollocations": [
+            {
+              "phrase": "corrupt politicians",
+              "source": "corpus"
+            },
+            {
+              "phrase": "corrupt government",
+              "source": "corpus"
+            },
+            {
+              "phrase": "corrupt mafia",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The most corrupt government has the most laws.",
+              "note": "Shows this sense in use: more laws.",
+              "source": "corpus"
+            },
+            {
+              "text": "There are corrupt politicians.",
+              "note": "Shows this sense in use: they exist.",
+              "source": "corpus"
+            },
+            {
+              "text": "Many corrupt politicians were arrested in Algeria.",
+              "note": "Shows this sense in use: many arrested.",
+              "source": "corpus"
+            },
+            {
+              "text": "The corrupt government officials fled the country.",
+              "note": "Shows this sense in use: officials fled.",
+              "source": "corpus"
+            },
+            {
+              "text": "The journal article unmasked the corrupt politician",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The president protected his corrupt friends.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Russia is a corrupt house that should fall.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "They say that if you're working-class that you should vote left-wing. But what happens when every left-wing party is so corrupt that they stopped representing the average citizen a long time ago?",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "honest",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how people use power or money.",
+              "distinction": "Corrupt means dishonest and taking bribes; honest means telling the truth and following the rules.",
+              "exampleContrast": {
+                "target": "a corrupt judge",
+                "other": "an honest judge"
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "An official taking money from companies is dishonest."
+              },
+              "blankFillTest": {
+                "sentence": "The ____ official was arrested for taking money from companies in exchange for contracts.",
+                "correctSpelling": "corrupt"
+              },
+              "additionalDistractors": [
+                "lazy",
+                "elderly"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 5.55,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::ddf5e1769058c1d1b99d77baaf75ba1a68f8c461f36204db0f6292319c3783e9::oewn-corrupt__3.00.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 5.55
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: dishonest, especially taking bribes (adjective). The data sense (corrupt file) and verb are close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b20"
+    },
+    {
+      "headwordId": "003d03489439eae99383e6664ffd1e30cfe83ac14bb4f1e921d18a43252b272c",
+      "spelling": "multiply",
+      "totalSensesInSource": 15,
+      "coreSenses": [
+        {
+          "senseId": "wn::003d03489439eae99383e6664ffd1e30cfe83ac14bb4f1e921d18a43252b272c::oewn-multiply__2.31.00..",
+          "pos": "verb",
+          "sourceDefinition": "combine by multiplication",
+          "coreGlossShort": "to add a number to itself a particular number of times (multiply 3 by 4 = 12)",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in mathematics contexts.",
+          "nuance": "multiply A by B; times.",
+          "naturalCollocations": [
+            {
+              "phrase": "multiply the length",
+              "source": "corpus"
+            },
+            {
+              "phrase": "First multiply",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "First multiply, then divide, then subtract and finally add.",
+              "note": "Shows this sense in use: order of operations.",
+              "source": "corpus"
+            },
+            {
+              "text": "To calculate the volume, multiply the length by the width by the depth.",
+              "note": "Shows this sense in use: volume.",
+              "source": "corpus"
+            },
+            {
+              "text": "To calculate the capacity, multiply the length by the width by the depth.",
+              "note": "Shows this sense in use: capacity.",
+              "source": "corpus"
+            },
+            {
+              "text": "When multiplying fractions, you must first multiply the numerators. Next, multiply the denominators. Last, you must simplify the fraction if needed.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "So let's see how you did on your first brain-strengthening exercise. What country, what mountain range, and — even trickier — what alpine pass did we mention just a minute or so ago? Don't remember, even though we specifically asked you to? How about this? Can you multiply the number 17 by two, three, four — all the way to ten without pausing or writing anything down? No can do? Well, good friend, you are an excellent candidate for a daily regimen of mental jumping jacks.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "divide",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are basic maths operations.",
+              "distinction": "To multiply is 3 × 4 = 12; to divide is 12 ÷ 4 = 3.",
+              "exampleContrast": {
+                "target": "Multiply 6 by 2 to get 12.",
+                "other": "Divide 12 by 2 to get 6."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "To get the area, you multiply the length by the width."
+              },
+              "blankFillTest": {
+                "sentence": "To find the area of a rectangle, ____ the length by the width.",
+                "correctSpelling": "multiply"
+              },
+              "additionalDistractors": [
+                "subtract",
+                "count"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 5.18,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::003d03489439eae99383e6664ffd1e30cfe83ac14bb4f1e921d18a43252b272c::oewn-multiply__2.31.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 5.18
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: do multiplication (multiply A by B), and increase a lot (bacteria multiply).",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b20"
+    },
+    {
+      "headwordId": "4933daa991dd1fe2ed8aa7f872a721f729003cfcc7e1c46d930119231ecdd211",
+      "spelling": "rifle",
+      "totalSensesInSource": 17,
+      "coreSenses": [
+        {
+          "senseId": "wn::4933daa991dd1fe2ed8aa7f872a721f729003cfcc7e1c46d930119231ecdd211::oewn-rifle__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "a shoulder firearm with a long barrel and a rifled bore",
+          "coreGlossShort": "a long gun that you hold against your shoulder to fire",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Hunting, military and news.",
+          "nuance": "a hunting / high-powered rifle; fire a rifle.",
+          "naturalCollocations": [
+            {
+              "phrase": "high-powered rifle",
+              "source": "corpus"
+            },
+            {
+              "phrase": "shot a rifle",
+              "source": "corpus"
+            },
+            {
+              "phrase": "sell the rifle",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom owns a high-powered rifle.",
+              "note": "Shows this sense in use: owns a strong one.",
+              "source": "corpus"
+            },
+            {
+              "text": "Rodrigo wants to sell the rifle.",
+              "note": "Shows this sense in use: wants to sell it.",
+              "source": "corpus"
+            },
+            {
+              "text": "Have you ever shot a rifle?",
+              "note": "Shows this sense in use: ever fired one?.",
+              "source": "corpus"
+            },
+            {
+              "text": "He leaned his rifle against the wall",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Give me the rifle!",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom raised his rifle and pointed it at Mary.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom aimed his rifle at the tiger.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Sami dug his rifle up.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "That is a high caliber rifle.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "What's that rifle on the counter?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "sword",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are weapons, so they are easy to confuse.",
+              "distinction": "A rifle is a long gun; a sword is a long metal blade.",
+              "exampleContrast": {
+                "target": "The hunter carried a rifle.",
+                "other": "The knight carried a sword."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A hunter firing at deer from far away uses a gun."
+              },
+              "blankFillTest": {
+                "sentence": "The hunter used a ____ to shoot deer from two hundred metres away.",
+                "correctSpelling": "rifle"
+              },
+              "additionalDistractors": [
+                "shield",
+                "spear"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 75.11,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::4933daa991dd1fe2ed8aa7f872a721f729003cfcc7e1c46d930119231ecdd211::oewn-rifle__1.06.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 75.106
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a long gun fired from the shoulder. 'Rifle through' (search quickly) is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b20"
+    },
+    {
+      "headwordId": "1753349916e9c28fbcd1eca8c4eb5906081485e08cba8358a55fac44461241fb",
+      "spelling": "commissioner",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::1753349916e9c28fbcd1eca8c4eb5906081485e08cba8358a55fac44461241fb::oewn-commissioner__1.18.00..",
+          "pos": "noun",
+          "sourceDefinition": "a government administrator",
+          "coreGlossShort": "a senior official in charge of a government department, police force or organisation",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Government and news.",
+          "nuance": "police commissioner; high commissioner; EU commissioner.",
+          "naturalCollocations": [
+            {
+              "phrase": "police commissioner",
+              "source": "corpus"
+            },
+            {
+              "phrase": "high commissioner",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The divisional commissioner coordinates multiple departments and contributes to the implementation of security policies.",
+              "note": "coordinates departments",
+              "source": "corpus"
+            },
+            {
+              "text": "\"Under what circumstances was the body discovered?\" asked the commissioner.",
+              "note": "asked about the body",
+              "source": "corpus"
+            },
+            {
+              "text": "The police commissioner is responsible for leading local or specialized internal security services.",
+              "note": "leads security services",
+              "source": "corpus"
+            },
+            {
+              "text": "The high commissioner’s spokeswoman said the government had shown some willingness to initiate reforms.",
+              "note": "Shows this sense in use: a spokeswoman.",
+              "source": "corpus"
+            },
+            {
+              "text": "The U.N. high commissioner for human rights has issued a warning about the misuse of surveillance technology in the wake of reports spyware was used to hack smartphones of human rights activists, business executives and journalists.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Women must be at the heart of climate action if the world is to limit the deadly impact of disasters such as floods, former Irish president and U.N. rights commissioner Mary Robinson said on Monday.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "His car theft charges were dropped, after the police commissioner's house mysteriously burnt down.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "volunteer",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are people who work for an organisation.",
+              "distinction": "A commissioner is a senior official in charge; a volunteer works without being paid.",
+              "exampleContrast": {
+                "target": "The police commissioner announced a new plan.",
+                "other": "Volunteers helped at the event."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "The official in charge of the whole police force is the commissioner."
+              },
+              "blankFillTest": {
+                "sentence": "The police ____, who is in charge of the city's whole police force, held a press conference.",
+                "correctSpelling": "commissioner"
+              },
+              "additionalDistractors": [
+                "cadet",
+                "tourist"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 6.29,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::1753349916e9c28fbcd1eca8c4eb5906081485e08cba8358a55fac44461241fb::oewn-commissioner__1.18.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 6.29
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a senior official in charge of a government department or police force. The two WordNet senses are close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b20"
+    },
+    {
+      "headwordId": "e791eb833fb088a42b6edc6a1721d6338d55e397b92adb11cb340ba2bbb8b2c2",
+      "spelling": "accusation",
+      "totalSensesInSource": 5,
+      "coreSenses": [
+        {
+          "senseId": "wn::e791eb833fb088a42b6edc6a1721d6338d55e397b92adb11cb340ba2bbb8b2c2::oewn-accusation__1.10.01..",
+          "pos": "noun",
+          "sourceDefinition": "an assertion that someone is guilty of a fault or offence",
+          "coreGlossShort": "a statement saying that someone has done something wrong or illegal",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+          "tone": "Used mainly in legal and everyday contexts.",
+          "nuance": "deny / make an accusation; an accusation of (corruption); false accusations.",
+          "naturalCollocations": [
+            {
+              "phrase": "denied the accusation",
+              "source": "corpus"
+            },
+            {
+              "phrase": "deny the accusation",
+              "source": "editorial"
+            },
+            {
+              "phrase": "direct accusation",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom denied the accusation immediately.",
+              "note": "Shows this sense in use: denied it at once.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom didn't try to deny Mary's accusation.",
+              "note": "Shows this sense in use: didn't deny it.",
+              "source": "corpus"
+            },
+            {
+              "text": "The accusation was, without a doubt, absolutely ungrounded.",
+              "note": "Shows this sense in use: groundless.",
+              "source": "corpus"
+            },
+            {
+              "text": "The author shies away from any direct accusation of misconduct on the part of the authorities.",
+              "note": "Shows this sense in use: of misconduct.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "apology",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are things people say after a problem.",
+              "distinction": "An accusation says someone did something wrong; an apology says sorry for your own wrong.",
+              "exampleContrast": {
+                "target": "He denied the accusation.",
+                "other": "He accepted her apology."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Saying the minister took money claims he did wrong."
+              },
+              "blankFillTest": {
+                "sentence": "The minister angrily denied the ____ that he had taken money from the company.",
+                "correctSpelling": "accusation"
+              },
+              "additionalDistractors": [
+                "invitation",
+                "promise"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 9.25,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::e791eb833fb088a42b6edc6a1721d6338d55e397b92adb11cb340ba2bbb8b2c2::oewn-accusation__1.10.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 9.25
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a claim that someone has done something wrong. The two WordNet senses share this idea.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b20"
+    },
+    {
+      "headwordId": "47c796fa652150c4e3aa49823a7255418bf4f2d8173b568f9ff0ddd61728e592",
+      "spelling": "telescope",
+      "totalSensesInSource": 11,
+      "coreSenses": [
+        {
+          "senseId": "wn::47c796fa652150c4e3aa49823a7255418bf4f2d8173b568f9ff0ddd61728e592::oewn-telescope__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "a magnifier of images of distant objects",
+          "coreGlossShort": "an instrument with lenses that makes distant things look bigger and closer",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Science and astronomy.",
+          "nuance": "look through a telescope; a space telescope.",
+          "naturalCollocations": [
+            {
+              "phrase": "observe the night sky",
+              "source": "corpus"
+            },
+            {
+              "phrase": "used a telescope",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I bought a telescope in order to observe the night sky.",
+              "note": "Shows this sense in use: to watch the sky.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom used a telescope to look at the night sky.",
+              "note": "Shows this sense in use: looked at the sky.",
+              "source": "corpus"
+            },
+            {
+              "text": "My children asked me to buy them a telescope.",
+              "note": "Shows this sense in use: the kids wanted one.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom got a telescope for his birthday.",
+              "note": "Shows this sense in use: a birthday gift.",
+              "source": "corpus"
+            },
+            {
+              "text": "Isaac Newton invented the reflecting telescope in 1668",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "When you are using an \"altazimuth\" telescope mount, the altitude is measured vertically from the ground at 0 degrees to the zenith straight overhead at 90 degrees, and the azimuth is measured horizontally, where 0 degrees points due north, 90 degrees is east, 180 degrees is south, and 270 degrees is west.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The Roman Space Telescope is set for launch in the next five years and will investigate long-standing astronomical mysteries, such as the force behind the universe’s expansion, and search for distant planets beyond our solar system.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Clyde used a telescope he built himself to study Mars and Jupiter. He then drew pictures of what he saw.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The European Space Agency's ARIEL space telescope is scheduled for launch in 2028 and will observe some 1,000 planets, a sampling large enough to identify patterns and outliers.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "microscope",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are instruments that make things look bigger.",
+              "distinction": "A telescope makes distant things look closer; a microscope makes very small things look bigger.",
+              "exampleContrast": {
+                "target": "Look at the moon through a telescope.",
+                "other": "Look at cells under a microscope."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Seeing the rings of Saturn needs an instrument for distant things."
+              },
+              "blankFillTest": {
+                "sentence": "Through the ____, we could clearly see the rings around Saturn.",
+                "correctSpelling": "telescope"
+              },
+              "additionalDistractors": [
+                "mirror",
+                "camera"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 9.99,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::47c796fa652150c4e3aa49823a7255418bf4f2d8173b568f9ff0ddd61728e592::oewn-telescope__1.06.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 9.99
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: an instrument for seeing far away (stars). Verb senses (shorten) are left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b20"
+    },
+    {
+      "headwordId": "d1ebb8a4e1ae5e301a51619c31e77870c0c2d5de5fd9dc412aa02a1b5686aa4a",
+      "spelling": "barn",
+      "totalSensesInSource": 8,
+      "coreSenses": [
+        {
+          "senseId": "wn::d1ebb8a4e1ae5e301a51619c31e77870c0c2d5de5fd9dc412aa02a1b5686aa4a::oewn-barn__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "an outlying farm building for storing grain or animal feed and housing farm animals",
+          "coreGlossShort": "a large farm building for storing crops or keeping animals",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in farming contexts.",
+          "nuance": "a barn owl; barn dance.",
+          "naturalCollocations": [
+            {
+              "phrase": "painted our barn",
+              "source": "corpus"
+            },
+            {
+              "phrase": "repaint the barn",
+              "source": "corpus"
+            },
+            {
+              "phrase": "left the barn",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "We took advantage of the good weather and painted our barn.",
+              "note": "Shows this sense in use: painted it.",
+              "source": "corpus"
+            },
+            {
+              "text": "We need to repaint the barn.",
+              "note": "Shows this sense in use: needs paint.",
+              "source": "corpus"
+            },
+            {
+              "text": "Ziri immediately left the barn.",
+              "note": "Shows this sense in use: left it quickly.",
+              "source": "corpus"
+            },
+            {
+              "text": "The barn likely has been empty for years.",
+              "note": "Shows this sense in use: empty for years.",
+              "source": "corpus"
+            },
+            {
+              "text": "The department of bio-resource engineering at my university, UBC, had its own red club \"barn house\" near the big parking lot.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "dry rot did the job of destroying the barn",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Do you have a barn?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I found Tom smoking behind the barn.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The barn was struck by lightning.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom took the horses to the barn.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "garage",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are buildings for storing things.",
+              "distinction": "A barn is a farm building for crops and animals; a garage is a building for a car.",
+              "exampleContrast": {
+                "target": "The cows sleep in the barn.",
+                "other": "Park the car in the garage."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Hay for cows in winter is stored in a farm building."
+              },
+              "blankFillTest": {
+                "sentence": "The farmer stores hay in the ____ for the cows to eat in winter.",
+                "correctSpelling": "barn"
+              },
+              "additionalDistractors": [
+                "kitchen",
+                "office"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 41.07,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::d1ebb8a4e1ae5e301a51619c31e77870c0c2d5de5fd9dc412aa02a1b5686aa4a::oewn-barn__1.06.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 41.068
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a large farm building. The physics unit is technical.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b20"
+    },
+    {
+      "headwordId": "5b8dc1c7da8672c0ad8d918ecf461fb204c69ccc736a8258dabcc4c7c2f4bab2",
+      "spelling": "chew",
+      "totalSensesInSource": 14,
+      "coreSenses": [
+        {
+          "senseId": "wn::5b8dc1c7da8672c0ad8d918ecf461fb204c69ccc736a8258dabcc4c7c2f4bab2::oewn-chew__2.34.00..",
+          "pos": "verb",
+          "sourceDefinition": "chew (food); to bite and grind with the teeth",
+          "coreGlossShort": "to bite food many times with your teeth before swallowing it",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "chew food / gum; chew with your mouth open; idiom: bite off more than you can chew.",
+          "naturalCollocations": [
+            {
+              "phrase": "chew your food",
+              "source": "corpus"
+            },
+            {
+              "phrase": "chew with your mouth open",
+              "source": "editorial"
+            },
+            {
+              "phrase": "chew bubblegum",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Dogs chew stuff.",
+              "note": "Shows this sense in use: dogs do it.",
+              "source": "corpus"
+            },
+            {
+              "text": "Chew your food and don't swallow it!",
+              "note": "don't swallow quickly",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom's mother told him that it was bad manners to chew with his mouth open.",
+              "note": "Shows this sense in use: bad manners.",
+              "source": "corpus"
+            },
+            {
+              "text": "You bit off more than you could chew.",
+              "note": "Shows this sense in use: took on too much.",
+              "source": "corpus"
+            },
+            {
+              "text": "She didn't chew the melon.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "When death approaches, all you can do is slowly chew your fingernails.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Without molars you cannot chew.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "swallow",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are things you do when eating.",
+              "distinction": "To chew is to bite food many times; to swallow is to make it go down your throat.",
+              "exampleContrast": {
+                "target": "Chew your food well.",
+                "other": "Swallow the pill with water."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Before swallowing, you bite food many times."
+              },
+              "blankFillTest": {
+                "sentence": "Little children should ____ their food slowly and carefully at every meal.",
+                "correctSpelling": "chew"
+              },
+              "additionalDistractors": [
+                "cook",
+                "smell"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 14.06,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::5b8dc1c7da8672c0ad8d918ecf461fb204c69ccc736a8258dabcc4c7c2f4bab2::oewn-chew__2.34.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 14.059
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: bite food many times with your teeth. Idiom: bite off more than you can chew.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b20"
+    },
+    {
+      "headwordId": "8df70392e237ce981ed5e0cadba2350c59804159e311be1090c45f6d59106238",
+      "spelling": "finite",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::8df70392e237ce981ed5e0cadba2350c59804159e311be1090c45f6d59106238::oewn-finite__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "bounded or limited in magnitude or spatial or temporal extent",
+          "coreGlossShort": "having a limit or an end",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in science and formal contexts.",
+          "nuance": "finite resources / supply / number. Opposite: infinite.",
+          "naturalCollocations": [
+            {
+              "phrase": "finite resource",
+              "source": "corpus"
+            },
+            {
+              "phrase": "finite supply",
+              "source": "corpus"
+            },
+            {
+              "phrase": "finite set",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Oil is a finite supply and supplies will eventually run dry.",
+              "note": "Shows this sense in use: oil will run dry.",
+              "source": "corpus"
+            },
+            {
+              "text": "Languages can form an infinite number of sentences with a finite set of elements.",
+              "note": "Shows this sense in use: infinite sentences.",
+              "source": "corpus"
+            },
+            {
+              "text": "Love is not a finite resource.",
+              "note": "Shows this sense in use: love isn't limited.",
+              "source": "corpus"
+            },
+            {
+              "text": "In Algiers, space is finite.",
+              "note": "Shows this sense in use: space in Algiers.",
+              "source": "corpus"
+            },
+            {
+              "text": "Anyone who believes exponential growth can go on forever in a finite world is either a madman or an economist.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Extraterrestrials could be seen as gods if their powers dazzle us, but they’d differ from an immanent or transcendent God by being finite, physical beings within the universe, not its root. A hierarchy of beings—us, them, and beyond—fits both religious and speculative frameworks, potentially stretching from the mundane to the near-divine. Whether there’s an ultimate God atop it all, or just an endless progression of \"higher\" entities, depends on your worldview. What do you think—does the idea of a cosmic pecking order resonate with you, or do you lean toward a singular divine capstone?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Death ends man's finite existence.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "However, there may be some deficiencies due to extreme patient load and finite resources.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "For the sake of completeness, let us mention that the ring R, considered as a module over itself, has submodules of arbitrarily large finite length.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "infinite",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how much of something there is.",
+              "distinction": "Finite means limited; infinite means without end.",
+              "exampleContrast": {
+                "target": "Oil is a finite resource.",
+                "other": "Space seems infinite."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Oil and gas will run out one day, so they are limited."
+              },
+              "blankFillTest": {
+                "sentence": "Oil and gas are ____ resources: one day they will run out.",
+                "correctSpelling": "finite"
+              },
+              "additionalDistractors": [
+                "renewable",
+                "cheap"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 5.92,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::8df70392e237ce981ed5e0cadba2350c59804159e311be1090c45f6d59106238::oewn-finite__3.00.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 5.92
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: limited, having an end. The grammar sense (finite verbs) is technical.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b20"
+    },
+    {
+      "headwordId": "bfe759e32ea8bab2e9e920aaa38488da5a04ffa0b8d79109db842682551a0b4a",
+      "spelling": "cue",
+      "totalSensesInSource": 18,
+      "coreSenses": [
+        {
+          "senseId": "wn::bfe759e32ea8bab2e9e920aaa38488da5a04ffa0b8d79109db842682551a0b4a::oewn-cue__1.09.01..",
+          "pos": "noun",
+          "sourceDefinition": "a stimulus that provides information about what to do",
+          "coreGlossShort": "a signal that tells someone it is time to do or say something",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Theatre and everyday.",
+          "nuance": "your cue to (do); miss your cue; take your cue from someone; on cue.",
+          "naturalCollocations": [
+            {
+              "phrase": "missed her cue",
+              "source": "corpus"
+            },
+            {
+              "phrase": "your cue",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I'll take my cue from you.",
+              "note": "Shows this sense in use: follow your lead.",
+              "source": "corpus"
+            },
+            {
+              "text": "When I cough twice, that's your cue to come into the room.",
+              "note": "Shows this sense in use: cough twice.",
+              "source": "corpus"
+            },
+            {
+              "text": "Mary missed her cue to speak.",
+              "note": "Shows this sense in use: didn't speak.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "queue",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both sound the same.",
+              "distinction": "A cue is a signal to do something; a queue is a line of people waiting.",
+              "exampleContrast": {
+                "target": "That's your cue to enter.",
+                "other": "We stood in a long queue."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "When the music stops, the actor knows it's time to come on: a signal."
+              },
+              "blankFillTest": {
+                "sentence": "When the music stops, that's your ____ to walk onto the stage.",
+                "correctSpelling": "cue"
+              },
+              "additionalDistractors": [
+                "ticket",
+                "costume"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 5.18,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::bfe759e32ea8bab2e9e920aaa38488da5a04ffa0b8d79109db842682551a0b4a::oewn-cue__1.09.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.59
+          },
+          "tier": "C2_2"
+        },
+        {
+          "senseId": "wn::bfe759e32ea8bab2e9e920aaa38488da5a04ffa0b8d79109db842682551a0b4a::oewn-cue__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "sports implement consisting of a tapering rod used to strike a cue ball in pool or billiards",
+          "coreGlossShort": "a long stick used to hit the ball in pool, snooker or billiards",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in sport and games contexts.",
+          "nuance": "pool / snooker cue; cue ball.",
+          "naturalCollocations": [
+            {
+              "phrase": "pool cue",
+              "source": "corpus"
+            },
+            {
+              "phrase": "snooker cue",
+              "source": "corpus"
+            },
+            {
+              "phrase": "cue stick",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "You can't play pool without a cue stick.",
+              "note": "can't play without one",
+              "source": "corpus"
+            },
+            {
+              "text": "Some blue chalk fell from the tip of the snooker cue on to the green baize.",
+              "note": "Shows this sense in use: chalk on the tip.",
+              "source": "corpus"
+            },
+            {
+              "text": "The cue ball is white.",
+              "note": "Shows this sense in use: the white ball.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom got into a bar fight and used a pool cue as a weapon.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom was jolted as he was taking his turn, and hit a red ball instead of the cue ball.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "racket",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are things you hit a ball with.",
+              "distinction": "A cue is a long thin stick for pool or snooker; a racket has strings for tennis or badminton.",
+              "exampleContrast": {
+                "target": "He chalked the tip of his cue.",
+                "other": "She swung her tennis racket."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "In snooker, you hit the white ball with a stick."
+              },
+              "blankFillTest": {
+                "sentence": "In snooker, players hit the white ball with a long wooden ____.",
+                "correctSpelling": "cue"
+              },
+              "additionalDistractors": [
+                "bat",
+                "club"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 5.18,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::bfe759e32ea8bab2e9e920aaa38488da5a04ffa0b8d79109db842682551a0b4a::oewn-cue__1.09.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 2.59
+          },
+          "tier": "C2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a signal for someone to do something (your cue), and the stick in pool / snooker. 'Take your cue from' is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b20"
+    },
+    {
+      "headwordId": "bffc4ffaae609aee04ef167a280cc97d694aca56d472e04864cb35c12e8191f3",
+      "spelling": "equilibrium",
+      "totalSensesInSource": 8,
+      "coreSenses": [
+        {
+          "senseId": "wn::bffc4ffaae609aee04ef167a280cc97d694aca56d472e04864cb35c12e8191f3::oewn-equilibrium__1.26.00..",
+          "pos": "noun",
+          "sourceDefinition": "a stable situation in which forces cancel one another",
+          "coreGlossShort": "a state of balance in which opposing forces or influences are equal",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in science and formal contexts.",
+          "nuance": "in equilibrium; maintain / restore equilibrium; mental equilibrium.",
+          "naturalCollocations": [
+            {
+              "phrase": "in equilibrium",
+              "source": "corpus"
+            },
+            {
+              "phrase": "physical equilibrium",
+              "source": "corpus"
+            },
+            {
+              "phrase": "his equilibrium",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "What is the time evolution of a system that is not quite in equilibrium?",
+              "note": "a system not balanced",
+              "source": "corpus"
+            },
+            {
+              "text": "Sami couldn't find his equilibrium.",
+              "note": "couldn't find balance",
+              "source": "corpus"
+            },
+            {
+              "text": "She does yoga every day to maintain her mental and physical equilibrium.",
+              "note": "Shows this sense in use: yoga for balance.",
+              "source": "corpus"
+            },
+            {
+              "text": "The equilibrium of soul and body is disturbed; and she fortifies herself in an obstinate idealism that cannot come to terms with the assaults of life.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "An immediate challenge, she says, is whether the political elite can find “some kind of equilibrium that is good for the stability of the country.”",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "According to the IAU, a \"dwarf planet\" is a celestial body that (a) is in orbit around the Sun, (b) has sufficient mass for its self-gravity to overcome rigid body forces so that it assumes a hydrostatic equilibrium (nearly round) shape, (c) has not cleared the neighbourhood around its orbit, and (d) is not a satellite.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "We could apply the theory of punctuated equilibrium to languages.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The zeroth law of thermodynamics states that when two objects are separately in thermodynamic equilibrium with a third object, they are in equilibrium with each other.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "chaos",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe the state of a system.",
+              "distinction": "Equilibrium is a calm, balanced state; chaos is complete disorder.",
+              "exampleContrast": {
+                "target": "The market reached equilibrium.",
+                "other": "The city was in chaos."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Supply and demand being equal means the market is balanced."
+              },
+              "blankFillTest": {
+                "sentence": "When supply and demand are equal, the market is said to be in ____.",
+                "correctSpelling": "equilibrium"
+              },
+              "additionalDistractors": [
+                "debt",
+                "danger"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.96,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::bffc4ffaae609aee04ef167a280cc97d694aca56d472e04864cb35c12e8191f3::oewn-equilibrium__1.26.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.96
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a state of balance (physical, chemical, mental). The ear sense is technical.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b20"
+    },
+    {
+      "headwordId": "8691fb171e2809eef407ca52f105748f521c16e137634481c871aaabb69ca473",
+      "spelling": "maximize",
+      "totalSensesInSource": 4,
+      "coreSenses": [
+        {
+          "senseId": "wn::8691fb171e2809eef407ca52f105748f521c16e137634481c871aaabb69ca473::oewn-maximize__2.30.00..",
+          "pos": "verb",
+          "sourceDefinition": "make as big or large as possible",
+          "coreGlossShort": "to make something as large or as great as possible",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Business and formal.",
+          "nuance": "maximize profits / chances / efficiency. Opposite: minimize.",
+          "naturalCollocations": [
+            {
+              "phrase": "maximize profits",
+              "source": "corpus"
+            },
+            {
+              "phrase": "maximize your profits",
+              "source": "corpus"
+            },
+            {
+              "phrase": "maximize bargaining power",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "We need to maximize this opportunity.",
+              "note": "use this opportunity",
+              "source": "corpus"
+            },
+            {
+              "text": "Yanni wants to maximize his chances of healing.",
+              "note": "Shows this sense in use: chances of healing.",
+              "source": "corpus"
+            },
+            {
+              "text": "Farmers in the region planted vineyards on the adret slopes to maximize sun exposure.",
+              "note": "Shows this sense in use: more sun.",
+              "source": "corpus"
+            },
+            {
+              "text": "All workers should be in one big union to maximize bargaining power.",
+              "note": "Shows this sense in use: one big union.",
+              "source": "corpus"
+            },
+            {
+              "text": "Maximize your profits!",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "You need to maximize your profits.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The business owner wants to maximize profit.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "minimize",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe changing the size of something.",
+              "distinction": "To maximize is to make as big as possible; to minimize is to make as small as possible.",
+              "exampleContrast": {
+                "target": "Maximize your savings.",
+                "other": "Minimize your costs."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A company wants to make its profits as big as possible."
+              },
+              "blankFillTest": {
+                "sentence": "Every company wants to ____ its profits and keep its costs low.",
+                "correctSpelling": "maximize"
+              },
+              "additionalDistractors": [
+                "reduce",
+                "hide"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::8691fb171e2809eef407ca52f105748f521c16e137634481c871aaabb69ca473::oewn-maximize__2.30.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: make as large as possible; make the best use of. The two WordNet senses share this idea.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b20"
+    },
+    {
+      "headwordId": "7572c9a4c20287d291e47c72281fa92aae01b0c5f964b2c6f32dc1c3fa1d1ba5",
+      "spelling": "deploy",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::7572c9a4c20287d291e47c72281fa92aae01b0c5f964b2c6f32dc1c3fa1d1ba5::oewn-deploy__2.35.00..",
+          "pos": "verb",
+          "sourceDefinition": "to distribute systematically or strategically",
+          "coreGlossShort": "to move soldiers or equipment into position so they are ready to use; (of devices) to open and start working",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Military, technical and news.",
+          "nuance": "deploy troops / missiles; deploy an app; airbags deploy.",
+          "naturalCollocations": [
+            {
+              "phrase": "deploy hundreds of thousands of troops",
+              "source": "corpus"
+            },
+            {
+              "phrase": "failed to deploy",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Philae's harpoons did not deploy.",
+              "note": "harpoons didn't work",
+              "source": "corpus"
+            },
+            {
+              "text": "China will need to deploy hundreds of thousands of troops to invade Taiwan.",
+              "note": "needed for an invasion",
+              "source": "corpus"
+            },
+            {
+              "text": "The airbags failed to deploy.",
+              "note": "Shows this sense in use: airbags didn't open.",
+              "source": "corpus"
+            },
+            {
+              "text": "During the first week of its journey, the spacecraft will deploy its high-gain antenna and magnetometer boom.",
+              "note": "a spacecraft antenna",
+              "source": "corpus"
+            },
+            {
+              "text": "Algerian troops are able to quickly deploy in any part of the national territory in the event of an armed conflict with a neighboring country.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The international aid group Doctors Without Borders prepared Sunday to deploy dozens of medical personnel and logistic experts to neighboring Cebu Island in the coming days, along with 200 tons of medical and relief items.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "\"I was an investment banker, the child of refugees, who felt unfulfilled with their own life and my contribution to society,” he said. “So I felt young people had to choose: be good or be cold-hearted investment bankers. So I created The Hult Prize as a platform to equip them, arm them, and then deploy capital to these young people and their ideas; capital that can help them change the world.\"",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "withdraw",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe moving troops.",
+              "distinction": "To deploy troops is to send them into position; to withdraw them is to bring them back.",
+              "exampleContrast": {
+                "target": "The army deployed troops to the border.",
+                "other": "The army withdrew its troops."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Sending 5,000 soldiers to the border puts them in position."
+              },
+              "blankFillTest": {
+                "sentence": "The government decided to ____ five thousand soldiers to the border.",
+                "correctSpelling": "deploy"
+              },
+              "additionalDistractors": [
+                "train",
+                "pay"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.59,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::7572c9a4c20287d291e47c72281fa92aae01b0c5f964b2c6f32dc1c3fa1d1ba5::oewn-deploy__2.35.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.59
+          },
+          "tier": "C2_1"
+        }
+      ],
+      "excludedSenseRationale": "Single WordNet sense. Also: deploy software, airbags deploy.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b20"
+    },
+    {
+      "headwordId": "24bd6d086517718250969d7c258a40cfef8ed6f9d1495f9ec408e4617747bbd6",
+      "spelling": "mediate",
+      "totalSensesInSource": 13,
+      "coreSenses": [
+        {
+          "senseId": "wn::24bd6d086517718250969d7c258a40cfef8ed6f9d1495f9ec408e4617747bbd6::oewn-mediate__2.32.00..",
+          "pos": "verb",
+          "sourceDefinition": "act between parties with a view to reconciling differences",
+          "coreGlossShort": "to try to end a disagreement between two groups by talking to both of them",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral; positive: the feeling this sense usually carries.",
+          "tone": "Politics, work and everyday.",
+          "nuance": "mediate between A and B; mediate a dispute; mediator.",
+          "naturalCollocations": [
+            {
+              "phrase": "mediate between",
+              "source": "corpus"
+            },
+            {
+              "phrase": "mediate in arguments",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "An independent advisor has been brought in to mediate between the unions and the employers.",
+              "note": "unions and employers",
+              "source": "corpus"
+            },
+            {
+              "text": "He always tends to mediate in arguments between friends.",
+              "note": "Shows this sense in use: between friends.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "provoke",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe a role in a conflict.",
+              "distinction": "To mediate is to help two sides agree; to provoke is to make someone angry on purpose.",
+              "exampleContrast": {
+                "target": "She mediated between the two sides.",
+                "other": "He provoked a fight."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Norway helping two countries agree on peace plays a middle role."
+              },
+              "blankFillTest": {
+                "sentence": "Norway offered to ____ between the two countries to help them reach a peace agreement.",
+                "correctSpelling": "mediate"
+              },
+              "additionalDistractors": [
+                "invade",
+                "compete"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.85,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::24bd6d086517718250969d7c258a40cfef8ed6f9d1495f9ec408e4617747bbd6::oewn-mediate__2.32.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.85
+          },
+          "tier": "C2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: try to help two sides agree. The adjective senses are rare.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b20"
+    },
+    {
+      "headwordId": "aa3b80b60ce190f53d32e4f0eea78a1e2701eccc4d560bf4f4f00d008833bb48",
+      "spelling": "exponential",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::aa3b80b60ce190f53d32e4f0eea78a1e2701eccc4d560bf4f4f00d008833bb48::oewn-exponential__3.01.00..",
+          "pos": "adjective",
+          "sourceDefinition": "of or involving exponents",
+          "coreGlossShort": "(of an increase) becoming faster and faster as the amount gets bigger",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Mathematics and news.",
+          "nuance": "exponential growth / increase / rate; the exponential function.",
+          "naturalCollocations": [
+            {
+              "phrase": "exponential growth",
+              "source": "corpus"
+            },
+            {
+              "phrase": "exponential rate",
+              "source": "corpus"
+            },
+            {
+              "phrase": "exponential function",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The exponential function is strictly increasing.",
+              "note": "Shows this sense in use: strictly increasing.",
+              "source": "corpus"
+            },
+            {
+              "text": "Anyone who believes exponential growth can go on forever in a finite world is either a madman or an economist.",
+              "note": "growth in a finite world",
+              "source": "corpus"
+            },
+            {
+              "text": "Ebola seems to be spreading at an exponential rate, which is very worrying to say the least.",
+              "note": "Shows this sense in use: Ebola spreading.",
+              "source": "corpus"
+            },
+            {
+              "text": "Looking at that graphic, one can tell extremely easily that we are following an exponential growth.",
+              "note": "Shows this sense in use: following the graph.",
+              "source": "corpus"
+            },
+            {
+              "text": "This sentence could very well be unique, given the exponential rise in possible word combinations as a sentence is made longer.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The greatest shortcoming of the human race is our inability to understand the exponential function.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Er, Sir? What's written on the blackboard isn't an exponential function but a trigonometric one ...",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Hey, sir, the function on the blackboard is not exponential, but trigonometric.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The exponential function has a horizontal asymptote.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "gradual",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how fast something increases.",
+              "distinction": "Exponential growth gets faster and faster; gradual growth is slow and steady.",
+              "exampleContrast": {
+                "target": "The virus showed exponential growth.",
+                "other": "There was a gradual rise in prices."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Users doubling every month means growth that keeps speeding up."
+              },
+              "blankFillTest": {
+                "sentence": "The app saw ____ growth: its number of users doubled every month.",
+                "correctSpelling": "exponential"
+              },
+              "additionalDistractors": [
+                "slight",
+                "steady"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::aa3b80b60ce190f53d32e4f0eea78a1e2701eccc4d560bf4f4f00d008833bb48::oewn-exponential__3.01.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: (of growth) becoming faster and faster. The math function is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b20"
+    },
+    {
+      "headwordId": "0b1c13f939ebb9f0143e945a23da3457824013c9d49a6c5751937af64e3b17b0",
+      "spelling": "calculus",
+      "totalSensesInSource": 9,
+      "coreSenses": [
+        {
+          "senseId": "wn::0b1c13f939ebb9f0143e945a23da3457824013c9d49a6c5751937af64e3b17b0::oewn-calculus__1.09.00..",
+          "pos": "noun",
+          "sourceDefinition": "the branch of mathematics that is concerned with limits and with the differentiation and integration of functions",
+          "coreGlossShort": "a branch of advanced mathematics that deals with rates of change",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Mathematics and school.",
+          "nuance": "study / learn calculus; calculus notes / class.",
+          "naturalCollocations": [
+            {
+              "phrase": "calculus notes",
+              "source": "corpus"
+            },
+            {
+              "phrase": "studying calculus",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I'll pay you back with my calculus notes.",
+              "note": "Shows this sense in use: pay back with notes.",
+              "source": "corpus"
+            },
+            {
+              "text": "I hate calculus.",
+              "note": "Shows this sense in use: I hate it.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom's favorite subject is calculus.",
+              "note": "Shows this sense in use: favourite subject.",
+              "source": "corpus"
+            },
+            {
+              "text": "Learning languages is much more fun than studying calculus.",
+              "note": "less fun than languages",
+              "source": "corpus"
+            },
+            {
+              "text": "You all learned way back in calculus that you can do integration by substitution. Remember that?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "grammar",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are school subjects with rules.",
+              "distinction": "Calculus is advanced mathematics; grammar is the rules of a language.",
+              "exampleContrast": {
+                "target": "She studies calculus at university.",
+                "other": "English grammar is hard."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Engineers need advanced maths about rates of change."
+              },
+              "blankFillTest": {
+                "sentence": "Engineering students must study ____, the advanced mathematics of change and motion.",
+                "correctSpelling": "calculus"
+              },
+              "additionalDistractors": [
+                "poetry",
+                "history"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.37,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::0b1c13f939ebb9f0143e945a23da3457824013c9d49a6c5751937af64e3b17b0::oewn-calculus__1.09.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.37
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: the branch of mathematics. The medical senses (stone, dental tartar) are technical.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b20"
+    },
+    {
+      "headwordId": "da9a0bdcecb9744193d851c8f5e2a558377340f06582f92890c68c7a7f408897",
+      "spelling": "spatial",
+      "totalSensesInSource": 3,
+      "coreSenses": [
+        {
+          "senseId": "wn::da9a0bdcecb9744193d851c8f5e2a558377340f06582f92890c68c7a7f408897::oewn-spatial__3.01.00..",
+          "pos": "adjective",
+          "sourceDefinition": "pertaining to or involving or having the nature of space",
+          "coreGlossShort": "relating to space and the position, size and shape of things",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in science and design contexts.",
+          "nuance": "spatial awareness / relationships / skills.",
+          "naturalCollocations": [
+            {
+              "phrase": "spatial relationships",
+              "source": "corpus"
+            },
+            {
+              "phrase": "spatial disorientation",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Architects used virtual models to examine the spatial relationships between adjoining public spaces.",
+              "note": "Shows this sense in use: architects' models.",
+              "source": "corpus"
+            },
+            {
+              "text": "Vertigo is a feeling of spatial disorientation.",
+              "note": "Shows this sense in use: vertigo.",
+              "source": "corpus"
+            },
+            {
+              "text": "Many of you think of living in a different country. I think about living on a different moon or planet, or in a spatial superstructure, as in a space station, as I see in sci-fi.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "he specified the spatial relations of every piece of furniture on the stage",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Touching invisible buttons floating in the air may seem strange, but so-called spatial computing is a new way of interacting with cars, games and even touchscreens.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Stress on the fragile human body in space may lead to the thinking that robots will be the way to go in space. Maybe, humanity's machine children will inherit spatial manifest destiny. Humans may be like goldfish in their fishbowl that is the Earth.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Health researchers increasingly seek to use climate and weather datasets in their studies, but often face challenges in accessing, wrangling, understanding, and applying climate data stored in complex and unfamiliar spatial data formats.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "It is used under the condition with spatial gradient field of 72 T/m (value extrapolated) and less.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "the first dimension to concentrate on is the spatial one",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "verbal",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe kinds of thinking skills.",
+              "distinction": "Spatial skills are about shapes and positions; verbal skills are about words.",
+              "exampleContrast": {
+                "target": "Pilots need good spatial awareness.",
+                "other": "Writers need good verbal skills."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Imagining how shapes turn in your head is a skill with space."
+              },
+              "blankFillTest": {
+                "sentence": "Architects need strong ____ skills to imagine how a building will look from every side.",
+                "correctSpelling": "spatial"
+              },
+              "additionalDistractors": [
+                "social",
+                "musical"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::da9a0bdcecb9744193d851c8f5e2a558377340f06582f92890c68c7a7f408897::oewn-spatial__3.01.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Single WordNet sense.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b20"
+    },
+    {
+      "headwordId": "db4023ce2897162dbf6d4db0a3f9033463c296156eb9e840a2c7919dea33984c",
+      "spelling": "precipitate",
+      "totalSensesInSource": 23,
+      "coreSenses": [
+        {
+          "senseId": "wn::db4023ce2897162dbf6d4db0a3f9033463c296156eb9e840a2c7919dea33984c::oewn-precipitate__2.36.00..",
+          "pos": "verb",
+          "sourceDefinition": "bring about abruptly",
+          "coreGlossShort": "to make something, especially something bad, happen suddenly or sooner",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+          "tone": "Used mainly in news and economics contexts.",
+          "nuance": "precipitate a crisis / war / collapse.",
+          "naturalCollocations": [
+            {
+              "phrase": "precipitate a crisis",
+              "source": "corpus"
+            },
+            {
+              "phrase": "precipitate a financial crisis",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "A sudden withdrawal of credit could precipitate a crisis among heavily indebted regional banks.",
+              "note": "withdrawal of credit",
+              "source": "corpus"
+            },
+            {
+              "text": "A sudden decline in stock prices could precipitate a financial crisis.",
+              "note": "a fall in stock prices",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "prevent",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe an effect on whether a crisis happens.",
+              "distinction": "To precipitate a crisis is to make it happen suddenly; to prevent it is to stop it happening.",
+              "exampleContrast": {
+                "target": "The scandal precipitated his resignation.",
+                "other": "Quick action prevented a disaster."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Killing the prince made the war start suddenly."
+              },
+              "blankFillTest": {
+                "sentence": "The killing of the prince helped to ____ the First World War.",
+                "correctSpelling": "precipitate"
+              },
+              "additionalDistractors": [
+                "end",
+                "avoid"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 8.51,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::db4023ce2897162dbf6d4db0a3f9033463c296156eb9e840a2c7919dea33984c::oewn-precipitate__2.36.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 8.51
+          },
+          "tier": "C2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: make something bad happen suddenly (verb). Chemistry, rain and 'hasty' senses are technical or rare.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b20"
+    }
+  ]
+}

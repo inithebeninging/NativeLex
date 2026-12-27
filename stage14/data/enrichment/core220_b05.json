@@ -1,0 +1,2690 @@
+{
+  "schemaVersion": "stage14-enrichment-v1",
+  "batchLabel": "core220_extension_b05",
+  "words": [
+    {
+      "headwordId": "dbad8a926d31b1135a5e7428748fd27668315fed942ed77cd9829eec3d6c9348",
+      "spelling": "adapt",
+      "totalSensesInSource": 7,
+      "coreSenses": [
+        {
+          "senseId": "wn::dbad8a926d31b1135a5e7428748fd27668315fed942ed77cd9829eec3d6c9348::oewn-adapt__2.30.02..",
+          "pos": "verb",
+          "sourceDefinition": "adapt or conform oneself to new or different conditions",
+          "coreGlossShort": "to change your behaviour to fit a new situation",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive: suggests flexibility.",
+          "tone": "Everyday and formal.",
+          "nuance": "Adapt (to) = change to fit; adopt = take something as your own. Adapt also means change something for a new use (adapt a novel for film).",
+          "naturalCollocations": [
+            {
+              "phrase": "adapt to",
+              "source": "corpus"
+            },
+            {
+              "phrase": "adapt themselves to",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Children quickly adapt themselves to their new life.",
+              "note": "children adapting to a new life",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom is able to adapt to stressful situations.",
+              "note": "adapting to stressful situations",
+              "source": "corpus"
+            },
+            {
+              "text": "You have to adapt.",
+              "note": "'You have to adapt.'",
+              "source": "corpus"
+            },
+            {
+              "text": "You have to adapt to the situation.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Teenagers must adapt to today's harsh realities.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "As far as I understand despite my limited knowledge, here in Venezuela we must adapt to the prevailing mentality and social order. Therefore, an individual must live among opportunism, poverty, manipulation and superficiality. It might be a very characteristic Latino idiosyncrasy to behave as in the book \"Chronicle of a Death Foretold\" by Gabriel García Márquez when it comes to dealing with delicate situations. Everybody knows what's happening, but nobody raises his voice and even if somebody did, nobody would support him. Only enlightenment through education could end the ignorance that is a scourge on our people, from which many other problems arise. However, it's unlikely to expect a government to propose to spread values that threaten its own interests, because it's better for them to keep society ignorant in order to manipulate it with ease.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "It isn't going to be easy for us to adapt to these changes.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "How do you adapt to different cultural norms and etiquette?",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "adopt",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words differ by one letter and are often confused.",
+              "distinction": "Adopt means take something (a child, an idea, a policy) as your own; adapt means change to fit new conditions. 'Adopt to' is not used.",
+              "exampleContrast": {
+                "target": "She adapted quickly to her new school.",
+                "other": "They adopted a new policy."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Adopt' is never followed by 'to' + a situation; 'adapt to a new climate' is the only grammatical choice."
+              },
+              "blankFillTest": {
+                "sentence": "It took the family a few months to ____ to the cold climate.",
+                "correctSpelling": "adapt"
+              },
+              "additionalDistractors": [
+                "admit",
+                "adore"
+              ]
+            }
+          ],
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "adapt themselves to",
+              "wrongPhrase": "adapt themselves with",
+              "whyWrong": "You adapt (yourself) 'to' new conditions; 'adapt with' is not the standard pattern."
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 13.69,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::dbad8a926d31b1135a5e7428748fd27668315fed942ed77cd9829eec3d6c9348::oewn-adapt__2.30.02..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 8.996
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "adapt has two closely related WordNet senses; the intransitive 'adjust yourself to new conditions' is kept because it is the one learners confuse with 'adopt'. The transitive 'change something to suit a purpose' is noted in the nuance.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "23e351660d92a76e199319f2ccd6912a700f30d7f5074c02af311e95b501d107",
+      "spelling": "adopt",
+      "totalSensesInSource": 14,
+      "coreSenses": [
+        {
+          "senseId": "wn::23e351660d92a76e199319f2ccd6912a700f30d7f5074c02af311e95b501d107::oewn-adopt__2.30.00..",
+          "pos": "verb",
+          "sourceDefinition": "take into one's family",
+          "coreGlossShort": "to legally take another person's child into your family as your own",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Warm, positive; it presents the person or thing in a favourable light.",
+          "tone": "Everyday and legal contexts.",
+          "nuance": "Adopt a child / a girl / a dog; the child is 'adopted'.",
+          "naturalCollocations": [
+            {
+              "phrase": "adopt a child",
+              "source": "corpus"
+            },
+            {
+              "phrase": "adopt a girl",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Since they had no children of their own, they decided to adopt a girl.",
+              "note": "a couple deciding to adopt a girl",
+              "source": "corpus"
+            },
+            {
+              "text": "They adopted a baby boy from an orphanage in 2019.",
+              "note": "a clear family-adoption sentence",
+              "source": "editorial"
+            },
+            {
+              "text": "After the terrible loss of their unborn child, they decided to adopt one.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "adapt",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words differ by one letter.",
+              "distinction": "Adapt means change to fit new conditions; adopt means take as your own, including a child.",
+              "exampleContrast": {
+                "target": "They adopted two children.",
+                "other": "The children adapted to their new home."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Taking a child into your family is adopting; 'adapt a baby' would mean changing the baby."
+              },
+              "blankFillTest": {
+                "sentence": "Since they had no children of their own, they decided to ____ a baby girl.",
+                "correctSpelling": "adopt"
+              },
+              "additionalDistractors": [
+                "admire",
+                "adjust"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 29.23,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::23e351660d92a76e199319f2ccd6912a700f30d7f5074c02af311e95b501d107::oewn-adopt__2.40.02..",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 3.654
+          },
+          "tier": "C1_2"
+        },
+        {
+          "senseId": "wn::23e351660d92a76e199319f2ccd6912a700f30d7f5074c02af311e95b501d107::oewn-adopt__2.40.02..",
+          "pos": "verb",
+          "sourceDefinition": "choose and follow; as of theories, ideas, policies, strategies or plans",
+          "coreGlossShort": "to start using a plan, method or idea",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Business, government and academic language.",
+          "nuance": "Adopt a policy / a method / a diet / an approach.",
+          "naturalCollocations": [
+            {
+              "phrase": "adopt a policy",
+              "source": "corpus"
+            },
+            {
+              "phrase": "adopt a new method",
+              "source": "editorial"
+            },
+            {
+              "phrase": "adopt a diet",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Our high school has decided to adopt a new teaching method.",
+              "note": "a school adopting a new teaching method",
+              "source": "corpus"
+            },
+            {
+              "text": "might I respectfully suggest to the Town Council that they should adopt a policy of masterly inactivity?",
+              "note": "a council adopting a policy",
+              "source": "corpus"
+            },
+            {
+              "text": "My great-granduncle's doctor advised him to adopt a low sodium diet.",
+              "note": "advice to adopt a low-sodium diet",
+              "source": "corpus"
+            },
+            {
+              "text": "No one is required to adopt our model, but nor can anyone impose theirs on us.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "all the reporters were expected to adopt the style of the newspaper",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "adept",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words look very similar.",
+              "distinction": "Adept is an adjective meaning skilled; adopt is a verb meaning start using.",
+              "exampleContrast": {
+                "target": "The school adopted a new timetable.",
+                "other": "She is adept at languages."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "After 'decided to' a verb is needed; 'adept' is an adjective."
+              },
+              "blankFillTest": {
+                "sentence": "Our school has decided to ____ a new teaching method next year.",
+                "correctSpelling": "adopt"
+              },
+              "additionalDistractors": [
+                "admit",
+                "adore"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 29.23,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::23e351660d92a76e199319f2ccd6912a700f30d7f5074c02af311e95b501d107::oewn-adopt__2.40.02..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 15.832
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "adopt has seven WordNet senses; most are variations of 'take something as your own'. Kept: 'take into your family' and 'start using an idea or policy', the two senses in the examples.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "c540d292082877f97dc1949f14e52df4222195c907b306c7c843ced5a47cec85",
+      "spelling": "advice",
+      "totalSensesInSource": 10,
+      "coreSenses": [
+        {
+          "senseId": "wn::c540d292082877f97dc1949f14e52df4222195c907b306c7c843ced5a47cec85::oewn-advice__1.10.00..",
+          "pos": "noun",
+          "sourceDefinition": "a proposal for an appropriate course of action",
+          "coreGlossShort": "an opinion about what someone should do",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral to positive.",
+          "tone": "Used in everyday speech and writing.",
+          "nuance": "Advice is an uncountable noun (some advice, a piece of advice); 'advise' is the verb. Pronounced with /s/.",
+          "naturalCollocations": [
+            {
+              "phrase": "some friendly advice",
+              "source": "corpus"
+            },
+            {
+              "phrase": "advice from",
+              "source": "corpus"
+            },
+            {
+              "phrase": "advice on",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom gave me some friendly advice.",
+              "note": "giving some friendly advice",
+              "source": "corpus"
+            },
+            {
+              "text": "Nobody likes unsolicited advice.",
+              "note": "nobody liking unsolicited advice",
+              "source": "corpus"
+            },
+            {
+              "text": "he needs advice from someone who's been around",
+              "note": "needing advice from someone experienced",
+              "source": "corpus"
+            },
+            {
+              "text": "Will you take right and true advice?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom usually gives good advice.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Perhaps you should take your own advice.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom gave Mary some good advice about how to write songs.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom gave me good advice.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I seem to remember giving you my advice on this.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "OK, what would you like advice on?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "advise",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words are the noun and verb of the same idea.",
+              "distinction": "Advice is the noun (uncountable); advise is the verb. 'Some advise' is wrong.",
+              "exampleContrast": {
+                "target": "She gave me good advice.",
+                "other": "She advised me to rest."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "After 'some' a noun is needed; 'advise' is a verb."
+              },
+              "blankFillTest": {
+                "sentence": "Can you give me some ____ about choosing a university?",
+                "correctSpelling": "advice"
+              },
+              "additionalDistractors": [
+                "advisable",
+                "adviser"
+              ]
+            }
+          ],
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "advice from",
+              "wrongPhrase": "advice by",
+              "whyWrong": "You get advice 'from' a person; 'advice by someone' is not the normal pattern."
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 80.29,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::c540d292082877f97dc1949f14e52df4222195c907b306c7c843ced5a47cec85::oewn-advice__1.10.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 80.286
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "advice has one WordNet sense, which is kept.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "920627f77dfdd865ea4dae14087c085e814cb4625acc166c06a38c3813efefe1",
+      "spelling": "advise",
+      "totalSensesInSource": 11,
+      "coreSenses": [
+        {
+          "senseId": "wn::920627f77dfdd865ea4dae14087c085e814cb4625acc166c06a38c3813efefe1::oewn-advise__2.32.00..",
+          "pos": "verb",
+          "sourceDefinition": "give advice to",
+          "coreGlossShort": "to tell someone what you think they should do",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral, helpful; the word itself carries no strong positive or negative feeling.",
+          "tone": "Everyday and formal.",
+          "nuance": "Advise is the verb (pronounced with /z/): advise someone to do something / advise someone on something.",
+          "naturalCollocations": [
+            {
+              "phrase": "advise you to",
+              "source": "corpus"
+            },
+            {
+              "phrase": "advise you on",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I advise you to just ignore Tom.",
+              "note": "advising someone to ignore Tom",
+              "source": "corpus"
+            },
+            {
+              "text": "I will advise you on the matter.",
+              "note": "advising someone on a matter",
+              "source": "corpus"
+            },
+            {
+              "text": "What kind of bed would you advise us not to buy?",
+              "note": "what kind of bed you would advise not to buy",
+              "source": "corpus"
+            },
+            {
+              "text": "No! I am not Prince Hamlet, nor was meant to be; am an attendant lord, one that will do to swell a progress, start a scene or two, advise the prince; no doubt, an easy tool, deferential, glad to be of use, politic, cautious, and meticulous; full of high sentence, but a bit obtuse; at times, indeed, almost ridiculous— almost, at times, the Fool.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "advice",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words are the verb and noun of the same idea.",
+              "distinction": "Advise is the verb; advice is the noun. 'I advice you' is wrong.",
+              "exampleContrast": {
+                "target": "I advise you to wait.",
+                "other": "My advice is to wait."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "After the subject 'I' a verb is needed; 'advice' is a noun."
+              },
+              "blankFillTest": {
+                "sentence": "I ____ you to book your tickets early because they sell out fast.",
+                "correctSpelling": "advise"
+              },
+              "additionalDistractors": [
+                "suggestion",
+                "opinion"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 51.06,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::920627f77dfdd865ea4dae14087c085e814cb4625acc166c06a38c3813efefe1::oewn-advise__2.32.01..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 6.858
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "advise also means 'formally inform' (please be advised); kept is the core sense 'give advice to'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "ffb4e7e0989c4f7c12cce39acb77afbaf4a4543869631cee5c50ff54b883b75d",
+      "spelling": "elude",
+      "totalSensesInSource": 7,
+      "coreSenses": [
+        {
+          "senseId": "wn::ffb4e7e0989c4f7c12cce39acb77afbaf4a4543869631cee5c50ff54b883b75d::oewn-elude__2.38.00..",
+          "pos": "verb",
+          "sourceDefinition": "escape, either physically or mentally",
+          "coreGlossShort": "to escape from someone who is trying to catch you",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral; suggests cleverness.",
+          "tone": "Formal and news language.",
+          "nuance": "Elude capture, elude the police, elude reporters. It is confused with 'allude' (mention indirectly).",
+          "naturalCollocations": [
+            {
+              "phrase": "elude capture",
+              "source": "corpus"
+            },
+            {
+              "phrase": "elude the eager public",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom managed to elude capture.",
+              "note": "managing to elude capture",
+              "source": "corpus"
+            },
+            {
+              "text": "In order to elude the eager public, the movie star checked into the hotel under a false name.",
+              "note": "a movie star eluding the public",
+              "source": "corpus"
+            },
+            {
+              "text": "The fighter jet used the afterburner to elude the enemy aircraft.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "allude",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words sound very similar.",
+              "distinction": "Allude (to) means mention something indirectly; elude means escape from.",
+              "exampleContrast": {
+                "target": "The thief eluded the police for months.",
+                "other": "She alluded to her past."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Escaping from the police is eluding; 'allude the police' is meaningless (allude needs 'to' and means 'refer')."
+              },
+              "blankFillTest": {
+                "sentence": "The thief managed to ____ the police for three months before he was caught.",
+                "correctSpelling": "elude"
+              },
+              "additionalDistractors": [
+                "invite",
+                "admire"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.59,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::ffb4e7e0989c4f7c12cce39acb77afbaf4a4543869631cee5c50ff54b883b75d::oewn-elude__2.38.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.014
+          },
+          "tier": "C2_2"
+        }
+      ],
+      "excludedSenseRationale": "elude has three senses; 'escape from someone' and 'avoid answering' overlap. Kept: 'escape, be impossible to catch', the sense in the examples.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "034ee02e6ba18716a52bf29e34f961fcb5cd03977d35b9011f4bc6eabb44ac2b",
+      "spelling": "assure",
+      "totalSensesInSource": 9,
+      "coreSenses": [
+        {
+          "senseId": "wn::034ee02e6ba18716a52bf29e34f961fcb5cd03977d35b9011f4bc6eabb44ac2b::oewn-assure__2.32.00..",
+          "pos": "verb",
+          "sourceDefinition": "inform positively and with certainty and confidence",
+          "coreGlossShort": "to tell someone that something is definitely true so they stop worrying",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Reassuring; it presents the person or thing in a favourable light.",
+          "tone": "Everyday and formal.",
+          "nuance": "Assure takes a person as object: assure someone (that)... Ensure takes a result: ensure that something happens.",
+          "naturalCollocations": [
+            {
+              "phrase": "assure you",
+              "source": "corpus"
+            },
+            {
+              "phrase": "I assure you",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I assure you that I'm completely content with my own brain.",
+              "note": "'I assure you that I'm completely content'",
+              "source": "corpus"
+            },
+            {
+              "text": "They're fighting fiercely now but I assure you they'll bury the hatchet before long.",
+              "note": "assuring someone two fighters will make peace",
+              "source": "corpus"
+            },
+            {
+              "text": "I can assure success.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I assure you, my good Lestrade, that I have an excellent reason for everything that I do.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I can assure you that chances are in your favor.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "ensure",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are about certainty.",
+              "distinction": "Ensure means make certain that something happens (no person object); assure means tell a person confidently. 'I ensure you' is wrong.",
+              "exampleContrast": {
+                "target": "I assure you the room is clean.",
+                "other": "Please ensure the room is clean."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Ensure' cannot take a person ('you') as its object in this sense; only 'assure you that' is grammatical."
+              },
+              "blankFillTest": {
+                "sentence": "I ____ you that your package will arrive tomorrow.",
+                "correctSpelling": "assure"
+              },
+              "additionalDistractors": [
+                "insist",
+                "explain"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 54.02,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::034ee02e6ba18716a52bf29e34f961fcb5cd03977d35b9011f4bc6eabb44ac2b::oewn-assure__2.32.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 47.47
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "assure has five WordNet senses that overlap with ensure; the kept sense is 'tell someone confidently so they stop worrying', which is what assure alone means in modern use.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "7b021eb36fd84fbc58b376c6dd490cb332ead8e3f9d038a21582978a94f0ad3e",
+      "spelling": "ensure",
+      "totalSensesInSource": 4,
+      "coreSenses": [
+        {
+          "senseId": "wn::7b021eb36fd84fbc58b376c6dd490cb332ead8e3f9d038a21582978a94f0ad3e::oewn-ensure__2.32.00..",
+          "pos": "verb",
+          "sourceDefinition": "make certain of",
+          "coreGlossShort": "to make certain that something happens",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Formal, official and business language.",
+          "nuance": "Ensure (that) something happens; no person object. American English sometimes uses 'insure' this way, but ensure is standard.",
+          "naturalCollocations": [
+            {
+              "phrase": "ensure that",
+              "source": "corpus"
+            },
+            {
+              "phrase": "ensure good quality",
+              "source": "corpus"
+            },
+            {
+              "phrase": "ensure safety",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Please ensure that you do not put your passport in your suitcase.",
+              "note": "'Please ensure that you do not put your passport in your suitcase.'",
+              "source": "corpus"
+            },
+            {
+              "text": "This text is proofread by our regular proofreader. To ensure good quality, we also used a spell checker and a grammar checker.",
+              "note": "using a checker to ensure good quality",
+              "source": "corpus"
+            },
+            {
+              "text": "The treaty was signed bilaterally by both nations to ensure mutual cooperation.",
+              "note": "a treaty to ensure cooperation",
+              "source": "corpus"
+            },
+            {
+              "text": "My Government will bring forward proposals to reform adult social care in England to ensure dignity in old age.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I can ensure a job for you.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "If the experience and judiciousness of people over fifty were eliminated from the world, there would be little left to ensure its further existence.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Before welcoming a beautiful tomorrow, every rich man will ensure that he gets sufficient rest!",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I will ensure that your salary increases after one year.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tebboune is undertaking reforms to ensure an economic takeoff of Algeria.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "By collaborating with neighboring countries and international organizations, Algeria has fostered a global dialogue on desertification, sharing knowledge and best practices to amplify impact and ensure sustainable development for all.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "assure",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are about certainty.",
+              "distinction": "Assure needs a person as object (assure someone); ensure takes the result (ensure that...).",
+              "exampleContrast": {
+                "target": "Please ensure that the door is locked.",
+                "other": "I assure you the door is locked."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Please assure that the door is locked' is not standard because assure needs a person object; only 'ensure that' fits."
+              },
+              "blankFillTest": {
+                "sentence": "Please ____ that the door is locked before you leave the office.",
+                "correctSpelling": "ensure"
+              },
+              "additionalDistractors": [
+                "explain",
+                "enjoy"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 4.44,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::7b021eb36fd84fbc58b376c6dd490cb332ead8e3f9d038a21582978a94f0ad3e::oewn-ensure__2.32.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 4.175
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "ensure has two near-identical WordNet senses; both mean 'make certain something happens' and are kept as one.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "dcfc9ead18300384eda036cd0474381197a5129b392b1b7a15a34f7e1727f03a",
+      "spelling": "insure",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::dcfc9ead18300384eda036cd0474381197a5129b392b1b7a15a34f7e1727f03a::oewn-insure__2.32.00..",
+          "pos": "verb",
+          "sourceDefinition": "protect by insurance",
+          "coreGlossShort": "to buy insurance so you get money if something is damaged or lost",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral, practical; the word itself carries no strong positive or negative feeling.",
+          "tone": "Business and everyday.",
+          "nuance": "Insure a car / a house / against fire. Modern usage keeps insure for insurance and ensure for 'make certain'.",
+          "naturalCollocations": [
+            {
+              "phrase": "insure the house",
+              "source": "editorial"
+            },
+            {
+              "phrase": "insure against",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "We insured the house against fire and flood.",
+              "note": "the insurance sense with the typical 'against' pattern",
+              "source": "editorial"
+            },
+            {
+              "text": "Is your car insured?",
+              "note": "a short everyday use of insure for insurance",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "ensure",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both come from the same old word and sound similar.",
+              "distinction": "Ensure means make certain; insure means protect with insurance.",
+              "exampleContrast": {
+                "target": "They insured the house for $300,000.",
+                "other": "Please ensure the windows are closed."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Buying protection against fire is insurance; 'ensure the house against fire' is not used."
+              },
+              "blankFillTest": {
+                "sentence": "We decided to ____ our house against fire and flood damage.",
+                "correctSpelling": "insure"
+              },
+              "additionalDistractors": [
+                "paint",
+                "rent"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 0 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.96,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::dcfc9ead18300384eda036cd0474381197a5129b392b1b7a15a34f7e1727f03a::oewn-insure__2.32.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.592
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "insure also has 'make certain' senses (mostly American and old-fashioned, as in the US Constitution); kept is the main modern sense 'protect with insurance'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "93b1b4485b5a55056dc3650425b1b7a613a06d8fd51477999f8f1cd144b53ace",
+      "spelling": "censor",
+      "totalSensesInSource": 13,
+      "coreSenses": [
+        {
+          "senseId": "wn::93b1b4485b5a55056dc3650425b1b7a613a06d8fd51477999f8f1cd144b53ace::oewn-censor__2.41.00..",
+          "pos": "verb",
+          "sourceDefinition": "forbid the public distribution of (a movie or a newspaper)",
+          "coreGlossShort": "to remove or ban parts of books, films or news that are considered unacceptable",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Usually negative, linked to limits on free speech.",
+          "tone": "Political, media and news language.",
+          "nuance": "Censor = cut or ban content; censure = criticize formally. A censor is also the official who does it.",
+          "naturalCollocations": [
+            {
+              "phrase": "censor books",
+              "source": "corpus"
+            },
+            {
+              "phrase": "censor the news",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "A lot of the same people whining about \"free speech\" will, in the same breath, push to censor books on racism and LGBTQ issues from school libraries.",
+              "note": "people pushing to censor books",
+              "source": "corpus"
+            },
+            {
+              "text": "The government censored the newspapers during the war.",
+              "note": "the political sense of controlling the press",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "censure",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words look and sound similar.",
+              "distinction": "Censure means criticize someone formally; censor means remove or ban content.",
+              "exampleContrast": {
+                "target": "The film was censored in several countries.",
+                "other": "Parliament censured the minister."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Cutting scenes from a film is censoring; you cannot 'censure' (criticize formally) scenes out of a film."
+              },
+              "blankFillTest": {
+                "sentence": "The government tried to ____ the film by cutting all the violent scenes.",
+                "correctSpelling": "censor"
+              },
+              "additionalDistractors": [
+                "water",
+                "borrow"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.85,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::93b1b4485b5a55056dc3650425b1b7a613a06d8fd51477999f8f1cd144b53ace::oewn-censor__2.41.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.85
+          },
+          "tier": "C2_2"
+        }
+      ],
+      "excludedSenseRationale": "censor's noun senses ('person who condemns', 'official who checks publications') are rarer than the verb; kept is the verb 'remove or ban parts of books, films or news'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "58d0dda00d1d0fcf7dda38092123d017895455510c2d90791fda664359fd015a",
+      "spelling": "censure",
+      "totalSensesInSource": 10,
+      "coreSenses": [
+        {
+          "senseId": "wn::58d0dda00d1d0fcf7dda38092123d017895455510c2d90791fda664359fd015a::oewn-censure__2.32.00..",
+          "pos": "verb",
+          "sourceDefinition": "rebuke formally",
+          "coreGlossShort": "to criticize someone strongly and officially",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Strongly negative; it presents the situation or person in an unfavourable light.",
+          "tone": "Formal, political and legal language.",
+          "nuance": "Parliaments or committees censure people (an official reprimand). Not the same as 'censor' (ban content).",
+          "naturalCollocations": [
+            {
+              "phrase": "censure the minister",
+              "source": "editorial"
+            },
+            {
+              "phrase": "a vote of censure",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "A serious linguistic institution won't ever censure a translation, it does not matter how dirty or rude it feels when reading it.",
+              "note": "an institution that won't censure a translation",
+              "source": "corpus"
+            },
+            {
+              "text": "The senate voted to censure the senator for lying.",
+              "note": "the official reprimand sense in politics",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "censor",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words look and sound similar.",
+              "distinction": "Censor means remove or ban content; censure means criticize officially.",
+              "exampleContrast": {
+                "target": "The committee censured him for his behaviour.",
+                "other": "The letters were censored."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A person can be officially criticized for lying; you cannot 'censor' (cut parts of) a senator."
+              },
+              "blankFillTest": {
+                "sentence": "The senate voted to ____ the senator for lying to the committee.",
+                "correctSpelling": "censure"
+              },
+              "additionalDistractors": [
+                "elect",
+                "applaud"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.74,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::58d0dda00d1d0fcf7dda38092123d017895455510c2d90791fda664359fd015a::oewn-censure__2.32.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.082
+          },
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "censure's ecclesiastical sense (excommunication) is rare; kept are the noun and verb meaning 'formal, strong criticism', treated as one sense here (the verb).",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "292ff8da54f30950d0702cb21ed85764579cba86ca4334beb9b659d1ac0c6cf8",
+      "spelling": "site",
+      "totalSensesInSource": 13,
+      "coreSenses": [
+        {
+          "senseId": "wn::292ff8da54f30950d0702cb21ed85764579cba86ca4334beb9b659d1ac0c6cf8::oewn-site__1.10.00..",
+          "pos": "noun",
+          "sourceDefinition": "a computer connected to the internet that maintains a series of web pages on the World Wide Web; a computer connected to the internet that maintains a series of web pages on the World Wide Web",
+          "coreGlossShort": "a website on the internet",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Internet and everyday.",
+          "nuance": "Site = website. Often confused with 'sight' (vision) and 'cite' (quote).",
+          "naturalCollocations": [
+            {
+              "phrase": "an excellent site",
+              "source": "corpus"
+            },
+            {
+              "phrase": "web site",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "This is an excellent site for learning French.",
+              "note": "an excellent site for learning French",
+              "source": "corpus"
+            },
+            {
+              "text": "I found a very interesting site I'd like to recommend.",
+              "note": "recommending an interesting site",
+              "source": "corpus"
+            },
+            {
+              "text": "Who cares what the site looks like on Internet Explorer.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "the Israeli web site was damaged by hostile hackers",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Calling themselves \"anonymous\", the hackers hoped to flood the company's pages with web traffic, crashing the site — or at least gumming things up enough to make life miserable for the credit card giant.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "You can get further details of our products from our internet site, http://www.jpgarden.com.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "How can I embed the debt clock on my Web site?",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The Global Seed Vault opened near the North Pole on 26 February, and an Internet project aimed at promoting biodiversity went on line. The so-called \"doomsday\" vault is in the remote Norwegian archipelago of Svalbard and is designed to protect millions of seeds from climate change and other disasters. The Encyclopedia of Life web site is just a click away and is meant as a source of information about all living things.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The Al-Aqsa Mosque is the third holiest site in the Muslim world.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "sight",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words sound the same.",
+              "distinction": "Sight means the ability to see or something you see; a site is a website or place.",
+              "exampleContrast": {
+                "target": "This site has free lessons.",
+                "other": "She lost her sight."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Free lessons are offered on a website; 'sight' is vision, not something with lessons."
+              },
+              "blankFillTest": {
+                "sentence": "This ____ offers free online lessons for learning French.",
+                "correctSpelling": "site"
+              },
+              "additionalDistractors": [
+                "sauce",
+                "pillow"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 14.06,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::292ff8da54f30950d0702cb21ed85764579cba86ca4334beb9b659d1ac0c6cf8::oewn-site__1.15.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 2.441
+          },
+          "tier": "C1_2"
+        },
+        {
+          "senseId": "wn::292ff8da54f30950d0702cb21ed85764579cba86ca4334beb9b659d1ac0c6cf8::oewn-site__1.15.00..",
+          "pos": "noun",
+          "sourceDefinition": "the piece of land on which something is located (or is to be located)",
+          "coreGlossShort": "a place where something is, was or will be built",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Construction, history and news.",
+          "nuance": "Building site, construction site, World Heritage Site.",
+          "naturalCollocations": [
+            {
+              "phrase": "building site",
+              "source": "editorial"
+            },
+            {
+              "phrase": "World Heritage Site",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Colonia del Sacramento, today considered a World Heritage Site, was founded in 1680 by Portuguese troops that settled on the banks of the La Plata river.",
+              "note": "a World Heritage Site",
+              "source": "corpus"
+            },
+            {
+              "text": "a burned-over site in the forest",
+              "note": "a burned-over site in a forest",
+              "source": "corpus"
+            },
+            {
+              "text": "Hard hats must be worn on the building site.",
+              "note": "the construction sense in a common sign",
+              "source": "editorial"
+            },
+            {
+              "text": "This is an excellent site for learning French.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I found a very interesting site I'd like to recommend.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "If you want to experiment in a non-native language, perhaps you should try a site such as http://lang-8.com instead.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Our next camp site is in Kabylie, Algeria.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I'm very glad to have found this site, because it rocks!",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The Genoese built a fortress on the site of present day Monaco in 1215.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The sport also requires a little ingenuity. The things he lifts in competition are a bit unusual, often looking more like debris from a construction site than regulation weights. For instance, one piece of equipment looks like a yoke with a concrete block attached to either end, another, like a large metal log. Therefore Mr. Pfister has to make most of his training equipment himself. The strongman even keeps an old car at his house to practice flipping over heavy objects. He uses these 180 kilo stone balls for a variety of exercises involving lifting and walking.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "cite",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words sound the same.",
+              "distinction": "Cite is a verb meaning quote a source; a site is a place.",
+              "exampleContrast": {
+                "target": "Workers wore helmets on the building site.",
+                "other": "Please cite your sources."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "After 'the building' a noun is needed; 'cite' is a verb."
+              },
+              "blankFillTest": {
+                "sentence": "All workers must wear helmets on the building ____.",
+                "correctSpelling": "site"
+              },
+              "additionalDistractors": [
+                "sight",
+                "seat"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 14.06,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::292ff8da54f30950d0702cb21ed85764579cba86ca4334beb9b659d1ac0c6cf8::oewn-site__1.15.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 11.618
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "site also means 'position in relation to surroundings' and the verb 'place something'. Kept: 'a website' and 'a place where something is or happens'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "1f8d7f4bb0b562030240a0ed75df8aecc6b007135baecbe432f9d38b988953de",
+      "spelling": "council",
+      "totalSensesInSource": 7,
+      "coreSenses": [
+        {
+          "senseId": "wn::1f8d7f4bb0b562030240a0ed75df8aecc6b007135baecbe432f9d38b988953de::oewn-council__1.14.01..",
+          "pos": "noun",
+          "sourceDefinition": "a body serving in an administrative capacity",
+          "coreGlossShort": "a group of people chosen to govern a town or make decisions for an organization",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral, official; the word itself carries no strong positive or negative feeling.",
+          "tone": "Government and news language.",
+          "nuance": "City council, town council; a member is a 'councillor'. Different from 'counsel' (advice or a lawyer).",
+          "naturalCollocations": [
+            {
+              "phrase": "the city council",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a member of the council",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Following a noise complaint from a nearby resident, the city council has issued the music venue with a noise abatement notice.",
+              "note": "a city council issuing a noise notice",
+              "source": "corpus"
+            },
+            {
+              "text": "I'm a member of the administrative council.",
+              "note": "being a member of an administrative council",
+              "source": "corpus"
+            },
+            {
+              "text": "might I respectfully suggest to the Town Council that they should adopt a policy of masterly inactivity?",
+              "note": "a town council asked to adopt a policy",
+              "source": "corpus"
+            },
+            {
+              "text": "I helped a little by binding printouts that the student council could use.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The Phocians having ploughed up some consecrated ground belonging to the temple of Apollo, the Amphyctionic council, according to the superstition of the age, imposed a fine on the sacrilegious offenders.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "This study grant was given to me by the departmental council.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "A senior State Department official who briefed reporters on the day's meetings said the broader the support for the resolution in the 15-member council, the more \"catalytic\" the measure will be in drawing other countries into what is to be a U.N. force under an American commander.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The council distrusted Flavio.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "counsel",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words sound exactly the same.",
+              "distinction": "Counsel means advice or a lawyer; a council is a governing group.",
+              "exampleContrast": {
+                "target": "The city council voted on the plan.",
+                "other": "She asked for legal counsel."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A group that votes on building a park is a governing body; 'counsel' is advice or a lawyer."
+              },
+              "blankFillTest": {
+                "sentence": "The city ____ voted to build a new park near the river.",
+                "correctSpelling": "council"
+              },
+              "additionalDistractors": [
+                "counter",
+                "courier"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 24.42,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::1f8d7f4bb0b562030240a0ed75df8aecc6b007135baecbe432f9d38b988953de::oewn-council__1.14.01..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 21.459
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "council's church-assembly sense is historical; kept is 'a group of elected people who govern a town or advise an organization', which covers the other examples.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "089e3587bfc9d2ba19a9d94cd8aeceb2369783e08f61ab42abeb5462d3716e25",
+      "spelling": "counsel",
+      "totalSensesInSource": 10,
+      "coreSenses": [
+        {
+          "senseId": "wn::089e3587bfc9d2ba19a9d94cd8aeceb2369783e08f61ab42abeb5462d3716e25::oewn-counsel__1.10.00..",
+          "pos": "noun",
+          "sourceDefinition": "something that provides direction or advice as to a decision or course of action",
+          "coreGlossShort": "advice, especially from someone wise or experienced",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Respectful, serious.",
+          "tone": "Formal and literary; the legal 'counsel' (lawyer) is also formal.",
+          "nuance": "Counsel is a formal word for advice; seek someone's counsel. Different from 'council' (a governing group).",
+          "naturalCollocations": [
+            {
+              "phrase": "seek my counsel",
+              "source": "editorial"
+            },
+            {
+              "phrase": "wise counsel",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "She made the decision by herself, without seeking my counsel.",
+              "note": "making a decision without seeking someone's counsel",
+              "source": "corpus"
+            },
+            {
+              "text": "Night brings counsel.",
+              "note": "'Night brings counsel.'",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "council",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words sound exactly the same.",
+              "distinction": "A council is a governing group; counsel is advice.",
+              "exampleContrast": {
+                "target": "She sought her father's counsel.",
+                "other": "The council met on Monday."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Someone's personal advice is 'counsel'; 'her grandmother's council' (governing group) makes no sense."
+              },
+              "blankFillTest": {
+                "sentence": "Before deciding, she sought her grandmother's wise ____.",
+                "correctSpelling": "counsel"
+              },
+              "additionalDistractors": [
+                "recipe",
+                "mirror"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 13.32,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::089e3587bfc9d2ba19a9d94cd8aeceb2369783e08f61ab42abeb5462d3716e25::oewn-counsel__1.18.00..",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.43
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "counsel also means 'a lawyer'; kept is 'advice' (noun) and its verb 'advise', which the examples show.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "9e633c581cee6ed3baa478b1afda5c1bbcb4a7fdd2e60add2fcccb4523ca4baa",
+      "spelling": "credible",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::9e633c581cee6ed3baa478b1afda5c1bbcb4a7fdd2e60add2fcccb4523ca4baa::oewn-credible__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "capable of being believed",
+          "coreGlossShort": "able to be believed; convincing",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Positive; it presents the person or thing in a favourable light.",
+          "tone": "Formal, news and legal language.",
+          "nuance": "Credible = believable (a credible witness, credible evidence). Credulous = too ready to believe.",
+          "naturalCollocations": [
+            {
+              "phrase": "a credible witness",
+              "source": "corpus"
+            },
+            {
+              "phrase": "credible evidence",
+              "source": "corpus"
+            },
+            {
+              "phrase": "not remotely credible",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom was a credible witness.",
+              "note": "Shows this sense in context: a credible witness",
+              "source": "corpus"
+            },
+            {
+              "text": "We lack credible evidence.",
+              "note": "lacking credible evidence",
+              "source": "corpus"
+            },
+            {
+              "text": "Jamie Reed's allegations are not even remotely credible.",
+              "note": "allegations not remotely credible",
+              "source": "corpus"
+            },
+            {
+              "text": "This is credible.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Are the official numbers credible?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "People are often quite sceptical about things if no credible evidence is given.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "U.N. human rights spokeswoman, Liz Throssel, tells VOA more than one-third of the detainees gave credible accounts of being subjected to torture or ill-treatment.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Gen Z’s online experience with social media could be what makes them more likely to spot the difference between credible sources and fake news.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Greenhouse gas emissions from human activities are the only factors that can account for the observed warming over the last century; there are no credible alternative human or natural explanations supported by the observational evidence.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "When we are successful, and we will be, we have a real chance at this new world order, an order in which a credible United Nations can use its peacekeeping role to fulfill the promise and vision of the U.N.'s founders.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "credulous",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both come from the Latin for 'believe'.",
+              "distinction": "Credulous describes a person who believes things too easily; credible describes evidence or a story that deserves belief.",
+              "exampleContrast": {
+                "target": "The witness gave a credible account.",
+                "other": "Credulous people fall for scams."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Evidence cannot be 'too ready to believe'; only 'credible' can describe evidence."
+              },
+              "blankFillTest": {
+                "sentence": "The police found no ____ evidence that he was at the scene.",
+                "correctSpelling": "credible"
+              },
+              "additionalDistractors": [
+                "generous",
+                "edible"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 3.7,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::9e633c581cee6ed3baa478b1afda5c1bbcb4a7fdd2e60add2fcccb4523ca4baa::oewn-credible__3.00.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 3.056
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "credible has a WordNet sense that records a common misuse for 'credulous'; that sense is left out so learners see only the correct 'believable' meaning.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "9828c3e71e296f4e36c2c17a39a387d2b455a7c4792875724deb422ae3b24900",
+      "spelling": "credulous",
+      "totalSensesInSource": 4,
+      "coreSenses": [
+        {
+          "senseId": "wn::9828c3e71e296f4e36c2c17a39a387d2b455a7c4792875724deb422ae3b24900::oewn-credulous__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "disposed to believe on little evidence",
+          "coreGlossShort": "too ready to believe what people tell you",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Negative: suggests naivety.",
+          "tone": "Formal and literary.",
+          "nuance": "Credulous people believe without evidence; 'credible' describes believable things, not people who believe.",
+          "naturalCollocations": [
+            {
+              "phrase": "very credulous",
+              "source": "editorial"
+            },
+            {
+              "phrase": "the most credulous",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Lyusya is a very naïve and credulous girl.",
+              "note": "a naïve and credulous girl",
+              "source": "corpus"
+            },
+            {
+              "text": "so credulous he believes everything he reads",
+              "note": "so credulous he believes everything he reads",
+              "source": "corpus"
+            },
+            {
+              "text": "the gimmick would convince none but the most credulous",
+              "note": "a gimmick convincing only the most credulous",
+              "source": "corpus"
+            },
+            {
+              "text": "Did you know \"credulous\" is not in the dictionary?",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "It is extraordinary how credulous the peasants are about here!",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "credible",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both come from the Latin for 'believe'.",
+              "distinction": "Credible means believable; credulous means too easily believing.",
+              "exampleContrast": {
+                "target": "He is so credulous that he believes every rumour.",
+                "other": "Her story was credible."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Believing everything online describes a person who believes too easily, which is 'credulous'; 'credible' describes believable things."
+              },
+              "blankFillTest": {
+                "sentence": "He is so ____ that he believes everything he reads online.",
+                "correctSpelling": "credulous"
+              },
+              "additionalDistractors": [
+                "generous",
+                "curious"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.96,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::9828c3e71e296f4e36c2c17a39a387d2b455a7c4792875724deb422ae3b24900::oewn-credulous__3.00.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.673
+          },
+          "tier": "C2_2"
+        }
+      ],
+      "excludedSenseRationale": "credulous has two close senses; both mean 'believing things too easily' and are kept as one.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "abac9b6d86f6f5a7da38314ba09184130a10338cc061eb7d7c076e1cbab05378",
+      "spelling": "discreet",
+      "totalSensesInSource": 5,
+      "coreSenses": [
+        {
+          "senseId": "wn::abac9b6d86f6f5a7da38314ba09184130a10338cc061eb7d7c076e1cbab05378::oewn-discreet__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "marked by prudence or modesty and wise self-restraint",
+          "coreGlossShort": "careful not to attract attention or reveal private things",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive: tactful; it presents the person or thing in a favourable light.",
+          "tone": "Everyday and formal.",
+          "nuance": "Discreet = careful and tactful about secrets. Discrete = separate (a technical word).",
+          "naturalCollocations": [
+            {
+              "phrase": "be discreet",
+              "source": "corpus"
+            },
+            {
+              "phrase": "more discreet",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Try to be as discreet as possible.",
+              "note": "trying to be as discreet as possible",
+              "source": "corpus"
+            },
+            {
+              "text": "Next time, you need to be a little more discreet.",
+              "note": "needing to be more discreet next time",
+              "source": "corpus"
+            },
+            {
+              "text": "I'm not sneaky. I'm just discreet.",
+              "note": "'I'm not sneaky. I'm just discreet.'",
+              "source": "corpus"
+            },
+            {
+              "text": "She told me that she'd be discreet.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "We said we'd be discreet.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom told me that he hoped that Mary would be discreet.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "It chanced that this Hugo came to love (if, indeed, so dark a passion may be known under so bright a name) the daughter of a yeoman who held lands near the Baskerville estate. But the young maiden, being discreet and of good repute, would ever avoid him, for she feared his evil name.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "He's not being discreet.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "discrete",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words sound exactly the same.",
+              "distinction": "Discrete means separate and distinct (discrete parts); discreet means tactful about private things.",
+              "exampleContrast": {
+                "target": "Please be discreet about my health.",
+                "other": "The process has three discrete stages."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Keeping a secret is tactful behaviour; 'discrete' (separate) does not describe how you treat a secret."
+              },
+              "blankFillTest": {
+                "sentence": "Please be ____ and don't tell anyone about my new job yet.",
+                "correctSpelling": "discreet"
+              },
+              "additionalDistractors": [
+                "distant",
+                "delicious"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 7.77,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::abac9b6d86f6f5a7da38314ba09184130a10338cc061eb7d7c076e1cbab05378::oewn-discreet__3.00.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 7.77
+          },
+          "tier": "C2_1"
+        }
+      ],
+      "excludedSenseRationale": "discreet has three overlapping WordNet senses; all describe careful, tactful behaviour and are kept as one.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "61609b145126e58ddd0be518bf687f527efa9858a1b44dfff78191da618306b3",
+      "spelling": "discrete",
+      "totalSensesInSource": 8,
+      "coreSenses": [
+        {
+          "senseId": "wn::61609b145126e58ddd0be518bf687f527efa9858a1b44dfff78191da618306b3::oewn-discrete__5.00.00.separate.00",
+          "pos": "adjective",
+          "sourceDefinition": "constituting a separate entity or part",
+          "coreGlossShort": "separate and distinct",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Formal, scientific and mathematical.",
+          "nuance": "Discrete = separate parts (discrete steps, discrete data). Not to be confused with discreet (tactful).",
+          "naturalCollocations": [
+            {
+              "phrase": "discrete stages",
+              "source": "editorial"
+            },
+            {
+              "phrase": "discrete data",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The project is divided into four discrete stages.",
+              "note": "shows the 'separate parts' meaning plainly",
+              "source": "editorial"
+            },
+            {
+              "text": "Digital signals are discrete, not continuous.",
+              "note": "the technical contrast discrete vs continuous",
+              "source": "editorial"
+            },
+            {
+              "text": "Let's try to be discrete about this.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Every march is composed of discrete steps.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I'm very discrete.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I am very discrete.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The researchers found that, although a large proportion of their test subjects didn’t have the traditional risk factors for atherosclerosis, they did show discrete signs, such as a greater waist circumference, and visceral fat covering the internal organs within the chest and abdomen.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The king made appropriate adjustments for the vile being. The king knew the being's childlike mind would continue to lure him in. The vile being had a taste for that which he could not have and it clouded his sense of reality. He never saw it coming until it was too late. The fear and anger in the vile being's eyes was matched by the king's discrete nodding.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "discreet",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words sound exactly the same.",
+              "distinction": "Discreet means tactful; discrete means separate and distinct.",
+              "exampleContrast": {
+                "target": "The course has five discrete units.",
+                "other": "She was discreet about the problem."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Stages of a project can be separate; they cannot be tactful."
+              },
+              "blankFillTest": {
+                "sentence": "The project is divided into four ____ stages, each with its own goal.",
+                "correctSpelling": "discrete"
+              },
+              "additionalDistractors": [
+                "delicious",
+                "dizzy"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 0 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.37,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::61609b145126e58ddd0be518bf687f527efa9858a1b44dfff78191da618306b3::oewn-discrete__5.00.00.separate.00",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.37
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "discrete has one WordNet sense, kept. The only bundle example uses 'discrete' where 'discreet' is meant (a common misspelling), so editorial examples are used instead.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "bf803ce2f811398b9fa383f4b34d04c1eb6fa937fb268e50ed4c388a1dd7c4d1",
+      "spelling": "uninterested",
+      "totalSensesInSource": 4,
+      "coreSenses": [
+        {
+          "senseId": "wn::bf803ce2f811398b9fa383f4b34d04c1eb6fa937fb268e50ed4c388a1dd7c4d1::oewn-uninterested__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "not having or showing interest",
+          "coreGlossShort": "not interested in something",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral to slightly negative.",
+          "tone": "Everyday and formal.",
+          "nuance": "Uninterested = not interested; disinterested (careful use) = neutral, with nothing to gain.",
+          "naturalCollocations": [
+            {
+              "phrase": "uninterested in",
+              "source": "corpus"
+            },
+            {
+              "phrase": "seemed uninterested",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I'm uninterested in sex.",
+              "note": "being uninterested in sex",
+              "source": "corpus"
+            },
+            {
+              "text": "The students seemed completely uninterested in the lecture.",
+              "note": "the 'not interested' sense in a common setting",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "interesting",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both relate to interest.",
+              "distinction": "Interesting describes the thing that causes interest; uninterested describes a person who feels no interest.",
+              "exampleContrast": {
+                "target": "He seemed uninterested in the game.",
+                "other": "The game was interesting."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Students who keep looking at their phones feel no interest, which contradicts 'interesting' (and 'interesting in' is ungrammatical)."
+              },
+              "blankFillTest": {
+                "sentence": "The students looked bored and ____ in the lecture, checking their phones.",
+                "correctSpelling": "uninterested"
+              },
+              "additionalDistractors": [
+                "hungry",
+                "tall"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.37,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::bf803ce2f811398b9fa383f4b34d04c1eb6fa937fb268e50ed4c388a1dd7c4d1::oewn-uninterested__3.00.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.37
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "uninterested has two near-identical senses; both mean 'not interested' and are kept as one.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "3ff6a18db5ed19d56234dcf8583e4d41c6e98eb7ef267c484e3fabe9e614a458",
+      "spelling": "eminent",
+      "totalSensesInSource": 5,
+      "coreSenses": [
+        {
+          "senseId": "wn::3ff6a18db5ed19d56234dcf8583e4d41c6e98eb7ef267c484e3fabe9e614a458::oewn-eminent__5.00.00.superior.01",
+          "pos": "adjective",
+          "sourceDefinition": "standing above others in quality or position",
+          "coreGlossShort": "famous and respected, especially in a profession",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Positive, respectful.",
+          "tone": "Formal and written contexts.",
+          "nuance": "Eminent = famous and respected (an eminent scientist). Imminent = about to happen.",
+          "naturalCollocations": [
+            {
+              "phrase": "an eminent scientist",
+              "source": "corpus"
+            },
+            {
+              "phrase": "the most eminent",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "We had our landlord's company at supper, and had learned from him that the most eminent of American financiers, who shall not otherwise be identified here, was in the habit, when coming to Leghorn, of letting him know that he was bringing a party of friends, and commanding of him a banquet such as he alone knew how to furnish a millionaire of that princely quality.",
+              "note": "the most eminent of American financiers",
+              "source": "corpus"
+            },
+            {
+              "text": "Eminem is an eminent rapper.",
+              "note": "Shows this sense in context: an eminent rapper",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom is an eminent scientist.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "\"Can I have everyone's attention? Our eminent guest has arrived.\" \"What, the emperor of China?\" \"Tom! A little more seriousness from you, Ms Miller, if you please!\"",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The Zimbabwe Bird is the country's pre-eminent emblem, and is found on the national flag, bank notes and coins, many official buildings, and official documents.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "His person was not eminent enough, either by nature or circumstance, to deserve a public memorial simply for his own sake, after the lapse of a century and a half from the era in which he flourished.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "He is eminent for his great discoveries.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "imminent",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words sound very similar.",
+              "distinction": "Imminent means about to happen; eminent means famous and respected.",
+              "exampleContrast": {
+                "target": "She is an eminent surgeon.",
+                "other": "A storm is imminent."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A professor who won awards is respected; a person cannot be 'about to happen'."
+              },
+              "blankFillTest": {
+                "sentence": "An ____ professor from Oxford gave a lecture on climate change.",
+                "correctSpelling": "eminent"
+              },
+              "additionalDistractors": [
+                "empty",
+                "angry"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.22,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::3ff6a18db5ed19d56234dcf8583e4d41c6e98eb7ef267c484e3fabe9e614a458::oewn-eminent__5.00.00.superior.01",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.22
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "eminent's 'of imposing height' sense is literary; kept is 'famous and respected in a profession'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "bb5401b5e7d34f2d6cea850d82a237cdca3caa3c65d6dfa46acfc404d138cdfb",
+      "spelling": "imminent",
+      "totalSensesInSource": 2,
+      "coreSenses": [
+        {
+          "senseId": "wn::bb5401b5e7d34f2d6cea850d82a237cdca3caa3c65d6dfa46acfc404d138cdfb::oewn-imminent__5.00.00.close.01",
+          "pos": "adjective",
+          "sourceDefinition": "close in time; about to occur",
+          "coreGlossShort": "about to happen very soon",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Often negative (danger), sometimes neutral.",
+          "tone": "Formal and news language.",
+          "nuance": "Imminent danger / attack / arrival. Eminent = famous and respected.",
+          "naturalCollocations": [
+            {
+              "phrase": "imminent approach",
+              "source": "corpus"
+            },
+            {
+              "phrase": "imminent danger",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I cannot sleep. I am just electrified by the knowledge of our imminent approach toward Pluto.",
+              "note": "the imminent approach toward Pluto",
+              "source": "corpus"
+            },
+            {
+              "text": "hagridden … by visions of an imminent heaven or hell upon earth",
+              "note": "visions of an imminent heaven or hell",
+              "source": "corpus"
+            },
+            {
+              "text": "Forecasters warned that a major storm was imminent.",
+              "note": "the 'about to happen' sense in a news warning",
+              "source": "editorial"
+            },
+            {
+              "text": "I've gotten through many a panic attack by accepting the death I think is imminent.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Laziness is fear of imminent work.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The danger was imminent.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Atrocity crimes are imminent unless there is a cessation of hostilities.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The arrival is imminent.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "A storm is imminent.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "On the evening of the day when the Lord Keeper and his daughter were saved from such imminent peril, two strangers were seated in the most private apartment of a small obscure inn, or rather alehouse, called the Tod's Den, about three or four miles from the Castle of Ravenswood.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "eminent",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words sound very similar.",
+              "distinction": "Eminent means famous and respected; imminent means about to happen.",
+              "exampleContrast": {
+                "target": "Rain is imminent.",
+                "other": "He is an eminent historian."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A storm that is about to arrive is imminent; storms are not famous or respected."
+              },
+              "blankFillTest": {
+                "sentence": "Forecasters warned that a major storm was ____, so people stayed home.",
+                "correctSpelling": "imminent"
+              },
+              "additionalDistractors": [
+                "generous",
+                "polite"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.96,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::bb5401b5e7d34f2d6cea850d82a237cdca3caa3c65d6dfa46acfc404d138cdfb::oewn-imminent__5.00.00.close.01",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.96
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "imminent has one WordNet sense, kept.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "152be4ba7befb9d3ec2b3c822c18e1d53a8d0a0d5120bd758f31b2231ff24f68",
+      "spelling": "explicit",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::152be4ba7befb9d3ec2b3c822c18e1d53a8d0a0d5120bd758f31b2231ff24f68::oewn-explicit__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "precisely and clearly expressed or readily observable; leaving nothing to implication",
+          "coreGlossShort": "stated clearly and directly, with nothing hidden",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral; with sexual content it means graphic.",
+          "tone": "Formal and everyday.",
+          "nuance": "Explicit = said directly; implicit = suggested but not said.",
+          "naturalCollocations": [
+            {
+              "phrase": "explicit instructions",
+              "source": "editorial"
+            },
+            {
+              "phrase": "sexually explicit",
+              "source": "corpus"
+            },
+            {
+              "phrase": "quite explicit",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "his threat to kill me was quite explicit",
+              "note": "a threat to kill that was quite explicit",
+              "source": "corpus"
+            },
+            {
+              "text": "Most drag shows are not sexually explicit.",
+              "note": "shows that are not sexually explicit",
+              "source": "corpus"
+            },
+            {
+              "text": "Ziri's story contains explicit depictions of violence against animals.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "a distastefully explicit report on the Royal couple's marital life",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "It's very jarring to hear uncensored songs with explicit lyrics playing in stores.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "He was explicit in his instruction.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "hesitates to be explicit on so ticklish a matter",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "We know that Interlingua follows natural languages, but we need more explicit grammar descriptions of exclamatory phrases in Interlingua.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "implicit",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how clearly something is communicated.",
+              "distinction": "Implicit means suggested but not said; explicit means said directly.",
+              "exampleContrast": {
+                "target": "She gave explicit instructions.",
+                "other": "There was an implicit agreement."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Instructions that leave nothing to guess are stated directly, which contradicts 'implicit'."
+              },
+              "blankFillTest": {
+                "sentence": "The teacher gave ____ instructions, so nobody had to guess what to do.",
+                "correctSpelling": "explicit"
+              },
+              "additionalDistractors": [
+                "expensive",
+                "sleepy"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.59,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::152be4ba7befb9d3ec2b3c822c18e1d53a8d0a0d5120bd758f31b2231ff24f68::oewn-explicit__3.00.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.59
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "explicit has a second, technical sense ('according to the primary meaning of a term'); kept is 'stated clearly and directly'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "ed834a69acad6088fe062f44b129941a42aab7b57c15ef7f8b44a4cbeb88b029",
+      "spelling": "implicit",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::ed834a69acad6088fe062f44b129941a42aab7b57c15ef7f8b44a4cbeb88b029::oewn-implicit__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "implied though not directly expressed; inherent in the nature of something",
+          "coreGlossShort": "understood or suggested without being said directly",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Formal and academic.",
+          "nuance": "An implicit agreement is understood without words; explicit means stated.",
+          "naturalCollocations": [
+            {
+              "phrase": "an implicit agreement",
+              "source": "corpus"
+            },
+            {
+              "phrase": "remain implicit",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "an implicit agreement not to raise the subject",
+              "note": "an implicit agreement not to raise a subject",
+              "source": "corpus"
+            },
+            {
+              "text": "The evaluation may remain implicit.",
+              "note": "an evaluation that may remain implicit",
+              "source": "corpus"
+            },
+            {
+              "text": "\"Mary, history says that the Roman Empire had bread and circuses for the masses, but really it was a vast conspiracy by the Roman oligarchy to change the very structure of Latin itself. By using a method of 'pronounic decoupling', the implicit mechanisms of Latin were disengaged and its speakers were hardly ever able to understand each other. And that's why I got drunk last night,\" said Tom.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "there was implicit criticism in his voice",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "the oak is implicit in the acorn",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "explicit",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how clearly something is communicated.",
+              "distinction": "Explicit means said directly; implicit means understood without being said.",
+              "exampleContrast": {
+                "target": "There was an implicit rule.",
+                "other": "The rule was made explicit."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "An agreement nobody ever said aloud was not stated directly, which contradicts 'explicit'."
+              },
+              "blankFillTest": {
+                "sentence": "Nobody ever said it aloud, but there was an ____ agreement not to discuss money.",
+                "correctSpelling": "implicit"
+              },
+              "additionalDistractors": [
+                "expensive",
+                "noisy"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.74,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::ed834a69acad6088fe062f44b129941a42aab7b57c15ef7f8b44a4cbeb88b029::oewn-implicit__3.00.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.74
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "implicit also means 'complete, without doubt' (implicit trust); kept is 'suggested but not directly said'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "3ab231011d271b3b05443e50cdc8c5dadc1c04df8a5273b6fe2c7a78f9b23fed",
+      "spelling": "imply",
+      "totalSensesInSource": 9,
+      "coreSenses": [
+        {
+          "senseId": "wn::3ab231011d271b3b05443e50cdc8c5dadc1c04df8a5273b6fe2c7a78f9b23fed::oewn-imply__2.32.00..",
+          "pos": "verb",
+          "sourceDefinition": "express or state indirectly",
+          "coreGlossShort": "to suggest something without saying it directly",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; can hint at criticism.",
+          "tone": "Everyday and academic ('correlation does not imply causation').",
+          "nuance": "The speaker implies; the listener infers. 'Are you implying that...?'",
+          "naturalCollocations": [
+            {
+              "phrase": "imply that",
+              "source": "corpus"
+            },
+            {
+              "phrase": "didn't mean to imply",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I didn't mean to imply that at all.",
+              "note": "not meaning to imply something",
+              "source": "corpus"
+            },
+            {
+              "text": "Correlation doesn't imply causation.",
+              "note": "'Correlation doesn't imply causation.'",
+              "source": "corpus"
+            },
+            {
+              "text": "\"The economy has opened up a faultline in the Atlantic,\" announces La Stampa, reporting on the impact of recent remarks by Barack Obama which imply that the poor management of the Eurozone crisis is to blame for the feeble outlook for growth in the US.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Being LGBT theoretically does not imply a political affiliation, but when a party is promising to destroy your life, believe them.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "infer",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are about meaning that is not stated directly.",
+              "distinction": "Infer is what the listener does (work something out); imply is what the speaker does (suggest it).",
+              "exampleContrast": {
+                "target": "Are you implying that I lied?",
+                "other": "I inferred from her tone that she was angry."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "The speaker ('you') is suggesting something; 'infer' is done by the listener, so 'Are you inferring that I'm lying?' does not fit a speaker making a suggestion."
+              },
+              "blankFillTest": {
+                "sentence": "Are you trying to ____ that I'm lying? Just say it directly.",
+                "correctSpelling": "imply"
+              },
+              "additionalDistractors": [
+                "invite",
+                "injure"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 11.84,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::3ab231011d271b3b05443e50cdc8c5dadc1c04df8a5273b6fe2c7a78f9b23fed::oewn-imply__2.32.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 11.839
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "imply has logic and 'suggest guilt' senses; kept is 'suggest something without saying it directly', which covers most real use.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "de8e42e68a61a1acf729b5e238c3b7a167bcddb8c96ae72170ece9436d234442",
+      "spelling": "infer",
+      "totalSensesInSource": 9,
+      "coreSenses": [
+        {
+          "senseId": "wn::de8e42e68a61a1acf729b5e238c3b7a167bcddb8c96ae72170ece9436d234442::oewn-infer__2.31.00..",
+          "pos": "verb",
+          "sourceDefinition": "reason by deduction; establish by deduction",
+          "coreGlossShort": "to work out a conclusion from facts or clues",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Academic and formal.",
+          "nuance": "Infer something from something. The listener infers; the speaker implies.",
+          "naturalCollocations": [
+            {
+              "phrase": "infer from",
+              "source": "corpus"
+            },
+            {
+              "phrase": "we can infer",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "From the diagram, we can infer a continual increase in revenue over the past several months.",
+              "note": "inferring a rise in revenue from a diagram",
+              "source": "corpus"
+            },
+            {
+              "text": "What can you infer from Tom's conduct?",
+              "note": "what you can infer from someone's conduct",
+              "source": "corpus"
+            },
+            {
+              "text": "on the assumption that he has been injured, we can infer that he will not play",
+              "note": "inferring that an injured player won't play",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "imply",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are about meaning that is not stated directly.",
+              "distinction": "Imply is what the speaker or data suggests; infer is what you conclude from it. You infer 'from' something.",
+              "exampleContrast": {
+                "target": "From the graph, we can infer that sales rose.",
+                "other": "The graph implies that sales rose."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Imply from the graph' is ungrammatical; only 'infer from' takes a source with 'from'."
+              },
+              "blankFillTest": {
+                "sentence": "From the graph, we can ____ that sales rose every month.",
+                "correctSpelling": "infer"
+              },
+              "additionalDistractors": [
+                "insist",
+                "invite"
+              ]
+            }
+          ],
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "infer from",
+              "wrongPhrase": "infer of",
+              "whyWrong": "You infer a conclusion 'from' evidence; 'infer of' is not used."
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 4.07,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::de8e42e68a61a1acf729b5e238c3b7a167bcddb8c96ae72170ece9436d234442::oewn-infer__2.31.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 4.07
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "infer has five logic-related senses; kept is 'reach a conclusion from evidence', the main everyday and academic meaning.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    }
+  ]
+}

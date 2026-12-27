@@ -1,0 +1,2069 @@
+{
+  "schemaVersion": "stage14-enrichment-v1",
+  "batchLabel": "expansion_b14",
+  "words": [
+    {
+      "headwordId": "790a8530a8df24f58780ef4a1b9cb628825e3e9891d33bfd7f5251468107c87f",
+      "spelling": "stack",
+      "totalSensesInSource": 39,
+      "coreSenses": [
+        {
+          "senseId": "wn::790a8530a8df24f58780ef4a1b9cb628825e3e9891d33bfd7f5251468107c87f::oewn-stack__1.14.00..",
+          "pos": "noun",
+          "sourceDefinition": "an orderly pile",
+          "coreGlossShort": "a neat pile of things placed one on top of another",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "a stack of books / plates / pancakes; stacks of (informal: a lot of).",
+          "naturalCollocations": [
+            {
+              "phrase": "stack of books",
+              "source": "corpus"
+            },
+            {
+              "phrase": "stack of pancakes",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom came out of Mary's office, carrying a stack of books.",
+              "note": "Shows this sense in use: carrying books.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom was carrying a large stack of books.",
+              "note": "a large pile of books",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom made a big stack of pancakes.",
+              "note": "Shows this sense in use: a pile of pancakes.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "row",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how several things are arranged.",
+              "distinction": "A stack is things piled one on top of another; a row is things side by side in a line.",
+              "exampleContrast": {
+                "target": "a stack of plates",
+                "other": "a row of chairs"
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Plates placed one on top of another form a stack."
+              },
+              "blankFillTest": {
+                "sentence": "There was a tall ____ of plates on the table, one on top of another.",
+                "correctSpelling": "stack"
+              },
+              "additionalDistractors": [
+                "line",
+                "circle"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 11.84,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::790a8530a8df24f58780ef4a1b9cb628825e3e9891d33bfd7f5251468107c87f::oewn-stack__1.14.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 11.839
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a neat pile of things. The verb (stack the dishes) is close; computing and chimney senses are technical.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b14"
+    },
+    {
+      "headwordId": "a50f4fd33d9fe4132408ac188daff5ea5bc1e869fde41959457a88bf227ac511",
+      "spelling": "explode",
+      "totalSensesInSource": 24,
+      "coreSenses": [
+        {
+          "senseId": "wn::a50f4fd33d9fe4132408ac188daff5ea5bc1e869fde41959457a88bf227ac511::oewn-explode__2.30.00..",
+          "pos": "verb",
+          "sourceDefinition": "burst outward, usually with noise",
+          "coreGlossShort": "to burst violently with a loud noise",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Negative: danger: the feeling this sense usually carries.",
+          "tone": "Used mainly in everyday and news contexts.",
+          "nuance": "a bomb / grenade explodes.",
+          "naturalCollocations": [
+            {
+              "phrase": "explode with",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Flash grenades explode with a loud bang and cause disorientation.",
+              "note": "Shows this sense in use: grenades go off.",
+              "source": "corpus"
+            },
+            {
+              "text": "Powders of aluminium, magnesium, silicon, etc. explode.",
+              "note": "Shows this sense in use: metal powders burst.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "melt",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe something changing suddenly or gradually.",
+              "distinction": "To explode is to burst violently; to melt is to become liquid from heat.",
+              "exampleContrast": {
+                "target": "The bomb exploded.",
+                "other": "The ice melted."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A bomb is in danger of bursting violently."
+              },
+              "blankFillTest": {
+                "sentence": "The bomb could ____ at any moment, so the police moved everyone away.",
+                "correctSpelling": "explode"
+              },
+              "additionalDistractors": [
+                "freeze",
+                "shrink"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 12.95,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::a50f4fd33d9fe4132408ac188daff5ea5bc1e869fde41959457a88bf227ac511::oewn-explode__2.30.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 6.475
+          },
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::a50f4fd33d9fe4132408ac188daff5ea5bc1e869fde41959457a88bf227ac511::oewn-explode__2.31.00..",
+          "pos": "verb",
+          "sourceDefinition": "show a violent emotional reaction",
+          "coreGlossShort": "to suddenly become very angry or emotional",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "explode with anger; my head is about to explode (too much stress).",
+          "naturalCollocations": [
+            {
+              "phrase": "about to explode",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "My head is about to explode from too much study!",
+              "note": "Shows this sense in use: too much studying.",
+              "source": "corpus"
+            },
+            {
+              "text": "Be careful around me. My anger can explode right in your face.",
+              "note": "Shows this sense in use: anger can burst out.",
+              "source": "corpus"
+            },
+            {
+              "text": "I felt like my head was about to explode.",
+              "note": "under great pressure",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "relax",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe a change in someone's emotional state.",
+              "distinction": "To explode is to become suddenly very angry; to relax is to become calm.",
+              "exampleContrast": {
+                "target": "He exploded with anger.",
+                "other": "He relaxed on the sofa."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Seeing a broken window makes the father's anger burst out."
+              },
+              "blankFillTest": {
+                "sentence": "When he saw the broken window, his father's anger seemed ready to ____.",
+                "correctSpelling": "explode"
+              },
+              "additionalDistractors": [
+                "sleep",
+                "smile"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 12.95,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::a50f4fd33d9fe4132408ac188daff5ea5bc1e869fde41959457a88bf227ac511::oewn-explode__2.30.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 6.475
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: burst violently (bombs), and react with sudden anger. The phonetics sense is technical.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b14"
+    },
+    {
+      "headwordId": "e5527bd9891359d39d3b2e8521007125baa0e2ed6e286ce434872b1d6fbf95f3",
+      "spelling": "colonial",
+      "totalSensesInSource": 13,
+      "coreSenses": [
+        {
+          "senseId": "wn::e5527bd9891359d39d3b2e8521007125baa0e2ed6e286ce434872b1d6fbf95f3::oewn-colonial__3.01.00..",
+          "pos": "adjective",
+          "sourceDefinition": "of or relating to or characteristic of or inhabiting a colony",
+          "coreGlossShort": "relating to a colony or to the time when a country controlled other countries",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; often critical.",
+          "tone": "History and politics.",
+          "nuance": "the colonial era / period / authorities; colonial buildings.",
+          "naturalCollocations": [
+            {
+              "phrase": "colonial era",
+              "source": "corpus"
+            },
+            {
+              "phrase": "colonial authorities",
+              "source": "corpus"
+            },
+            {
+              "phrase": "colonial buildings",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Many French colonial buildings still shape Central Algiers today.",
+              "note": "Shows this sense in use: old buildings.",
+              "source": "corpus"
+            },
+            {
+              "text": "French colonial troops looted countless villages in Algeria.",
+              "note": "troops of a colonial power",
+              "source": "corpus"
+            },
+            {
+              "text": "Algeria inherited that from the colonial era.",
+              "note": "Shows this sense in use: from that era.",
+              "source": "corpus"
+            },
+            {
+              "text": "Many Algerians were expropriated by the French colonial authorities.",
+              "note": "the authorities took land",
+              "source": "corpus"
+            },
+            {
+              "text": "The colony was not adequately supported and quickly fell prey to armed incursions, ending the empire's colonial endeavors in that region.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "To the French, Algeria is just an ex-colonial country.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The Kabyle people don't want to impose anything on anyone, unlike the Algerian colonial state which imposes its Arab-Islamic ideology by weapons and corruption.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "modern",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe periods or styles of buildings.",
+              "distinction": "Colonial refers to the time of colonial rule; modern refers to the present day.",
+              "exampleContrast": {
+                "target": "The city has colonial buildings.",
+                "other": "The city has modern skyscrapers."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Buildings from when Britain ruled the country are colonial."
+              },
+              "blankFillTest": {
+                "sentence": "The old town still has many ____ buildings from the time when the country was ruled by Britain.",
+                "correctSpelling": "colonial"
+              },
+              "additionalDistractors": [
+                "futuristic",
+                "temporary"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 8.14,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::e5527bd9891359d39d3b2e8521007125baa0e2ed6e286ce434872b1d6fbf95f3::oewn-colonial__3.01.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 8.14
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: relating to colonies and colonial rule. The biology senses (colonial animals) are technical.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b14"
+    },
+    {
+      "headwordId": "b6bfcfb762f32990adb6004f2d497fc72b3abaf9a95a61d298f63814f5a38b5a",
+      "spelling": "spray",
+      "totalSensesInSource": 32,
+      "coreSenses": [
+        {
+          "senseId": "wn::b6bfcfb762f32990adb6004f2d497fc72b3abaf9a95a61d298f63814f5a38b5a::oewn-spray__1.27.01..",
+          "pos": "noun",
+          "sourceDefinition": "a pesticide in suspension or solution; intended for spraying",
+          "coreGlossShort": "a liquid that is forced out of a can or bottle in very small drops",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "insect / bug / hair / pepper spray; a can of spray.",
+          "naturalCollocations": [
+            {
+              "phrase": "bug spray",
+              "source": "corpus"
+            },
+            {
+              "phrase": "insect spray",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Anna contemplated using bug spray to kill the cockroach.",
+              "note": "Shows this sense in use: to kill a cockroach.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom drove to the store and bought three cans of insect spray.",
+              "note": "Shows this sense in use: three cans.",
+              "source": "corpus"
+            },
+            {
+              "text": "Do you have insect repellent spray?",
+              "note": "Shows this sense in use: repellent.",
+              "source": "corpus"
+            },
+            {
+              "text": "Bear spray is more effective than a gun at preventing injury in a bear attack.",
+              "note": "Shows this sense in use: against bears.",
+              "source": "corpus"
+            },
+            {
+              "text": "a toxic penetrative spray applied to the surface",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Do you have any insect repellent spray?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "soap",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are household products.",
+              "distinction": "A spray comes out of a can in tiny drops; soap is used with water for washing.",
+              "exampleContrast": {
+                "target": "Use insect spray.",
+                "other": "Wash with soap."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Something in a can that kills mosquitoes is a spray."
+              },
+              "blankFillTest": {
+                "sentence": "She used a can of insect ____ to get rid of the mosquitoes in the bedroom.",
+                "correctSpelling": "spray"
+              },
+              "additionalDistractors": [
+                "glue",
+                "paint"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 8.88,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::b6bfcfb762f32990adb6004f2d497fc72b3abaf9a95a61d298f63814f5a38b5a::oewn-spray__1.27.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 8.88
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a liquid in a can that comes out in tiny drops (insect spray, hair spray). Sea spray, flowers and the verb are close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b14"
+    },
+    {
+      "headwordId": "2d146058626f7af82442712c9651824b4d52bbf0a553e7b0f125fc5e5a5676f3",
+      "spelling": "blend",
+      "totalSensesInSource": 11,
+      "coreSenses": [
+        {
+          "senseId": "wn::2d146058626f7af82442712c9651824b4d52bbf0a553e7b0f125fc5e5a5676f3::oewn-blend__1.11.00..",
+          "pos": "noun",
+          "sourceDefinition": "an occurrence of thorough mixing",
+          "coreGlossShort": "a mixture of different things",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive: harmony: the feeling this sense usually carries.",
+          "tone": "Everyday and descriptive.",
+          "nuance": "a blend of (cultures / flavours / styles).",
+          "naturalCollocations": [
+            {
+              "phrase": "unique blend",
+              "source": "corpus"
+            },
+            {
+              "phrase": "harmonious blend",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Armenian culture is a unique blend of indigenous traditions and influences from neighboring civilizations.",
+              "note": "Shows this sense in use: a mix of traditions.",
+              "source": "corpus"
+            },
+            {
+              "text": "Anna's stunning Russian beauty reflects a harmonious blend of European elegance and Asian grace.",
+              "note": "a mix of elegance and grace",
+              "source": "corpus"
+            },
+            {
+              "text": "In experiments in a semi-arid region of Mali, in West Africa, the bait—in this case a blend of boric acid with guava and honey-melon fragrances—was applied using a hand sprayer on the vegetation near a cluster of man-made ponds.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "separation",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how two things relate.",
+              "distinction": "A blend is a mixture of things; a separation keeps them apart.",
+              "exampleContrast": {
+                "target": "a blend of coffee beans",
+                "other": "the separation of church and state"
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Food mixing two cuisines is a mixture."
+              },
+              "blankFillTest": {
+                "sentence": "The restaurant's food is a delicious ____ of Indian and Mexican cooking.",
+                "correctSpelling": "blend"
+              },
+              "additionalDistractors": [
+                "copy",
+                "rival"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 5.92,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::2d146058626f7af82442712c9651824b4d52bbf0a553e7b0f125fc5e5a5676f3::oewn-blend__1.11.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.96
+          },
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::2d146058626f7af82442712c9651824b4d52bbf0a553e7b0f125fc5e5a5676f3::oewn-blend__2.42.00..",
+          "pos": "verb",
+          "sourceDefinition": "blend or harmonize",
+          "coreGlossShort": "(with 'in') to look or behave like the people or things around you so that you are not noticed",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "blend in (with); opposite: stand out.",
+          "naturalCollocations": [
+            {
+              "phrase": "blend in",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "It's difficult for returnees to blend in with that class.",
+              "note": "returnees fitting in",
+              "source": "corpus"
+            },
+            {
+              "text": "I tried to blend in.",
+              "note": "Shows this sense in use: tried to fit in.",
+              "source": "corpus"
+            },
+            {
+              "text": "Sami tried to blend in with the clique.",
+              "note": "Shows this sense in use: fit in with a group.",
+              "source": "corpus"
+            },
+            {
+              "text": "This flavor will blend with those in your dish",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "stand",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both form phrasal verbs about being noticed.",
+              "distinction": "To blend in is to look like everyone else; to stand out is to be easily noticed.",
+              "exampleContrast": {
+                "target": "He wore grey to blend in.",
+                "other": "Her red dress made her stand out."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Wearing a dark suit to avoid attention means blending in."
+              },
+              "blankFillTest": {
+                "sentence": "He wore a dark suit to ____ in with the other guests and not attract attention.",
+                "correctSpelling": "blend"
+              },
+              "additionalDistractors": [
+                "show",
+                "jump"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 5.92,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::2d146058626f7af82442712c9651824b4d52bbf0a553e7b0f125fc5e5a5676f3::oewn-blend__1.11.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 2.96
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a mixture (noun), and 'blend in' (fit in so you are not noticed). 'Mix food' (blend until smooth) is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b14"
+    },
+    {
+      "headwordId": "8048b7b14eda4681e2e9a297d42ce5d20d11635fdd34b81004f66c7daa106c7d",
+      "spelling": "crystal",
+      "totalSensesInSource": 14,
+      "coreSenses": [
+        {
+          "senseId": "wn::8048b7b14eda4681e2e9a297d42ce5d20d11635fdd34b81004f66c7daa106c7d::oewn-crystal__1.27.00..",
+          "pos": "noun",
+          "sourceDefinition": "a solid formed by the solidification of a chemical and having a highly regular atomic structure",
+          "coreGlossShort": "a small piece of a solid substance with a regular shape and flat sides",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; beautiful: the feeling this sense usually carries.",
+          "tone": "Science and everyday.",
+          "nuance": "ice / salt / quartz crystal; idioms: crystal clear, crystal ball.",
+          "naturalCollocations": [
+            {
+              "phrase": "beautiful crystal",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I found a beautiful crystal on the beach last year.",
+              "note": "Shows this sense in use: found on the beach.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom didn't know the difference between glass and crystal.",
+              "note": "Shows this sense in use: glass vs crystal.",
+              "source": "corpus"
+            },
+            {
+              "text": "The answer is crystal clear.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I sometimes wish I had a crystal ball to glimpse into my future.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I don't have a crystal ball in which to find all of the answers to my questions.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "bubble",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are small natural forms.",
+              "distinction": "A crystal is a solid with flat sides; a bubble is a ball of air or gas.",
+              "exampleContrast": {
+                "target": "Snowflakes are ice crystals.",
+                "other": "Soap makes bubbles."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A six-sided snowflake is a solid ice form."
+              },
+              "blankFillTest": {
+                "sentence": "Under the microscope, each snowflake is a tiny ice ____ with six sides.",
+                "correctSpelling": "crystal"
+              },
+              "additionalDistractors": [
+                "drop",
+                "cloud"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 9.62,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::8048b7b14eda4681e2e9a297d42ce5d20d11635fdd34b81004f66c7daa106c7d::oewn-crystal__1.27.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 9.62
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a solid with a regular shape (salt, ice, quartz) and crystal glass. Idioms: crystal clear, crystal ball. Electronics and watch senses are technical.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b14"
+    },
+    {
+      "headwordId": "4c11b8c6146a7c50f6311a0b595e70f33b43835ca076ad6516349c25e2094d5a",
+      "spelling": "spark",
+      "totalSensesInSource": 23,
+      "coreSenses": [
+        {
+          "senseId": "wn::4c11b8c6146a7c50f6311a0b595e70f33b43835ca076ad6516349c25e2094d5a::oewn-spark__1.17.00..",
+          "pos": "noun",
+          "sourceDefinition": "a small fragment of a burning substance thrown out by burning material or by friction",
+          "coreGlossShort": "a very small burning piece that flies out from a fire, or a small flash of electricity",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; can be dangerous.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "a spark ignites / starts a fire; spark plug.",
+          "naturalCollocations": [
+            {
+              "phrase": "spark ignited",
+              "source": "corpus"
+            },
+            {
+              "phrase": "small spark",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "A spark ignited the gas fumes.",
+              "note": "Shows this sense in use: lit the gas.",
+              "source": "corpus"
+            },
+            {
+              "text": "A small spark often ignites a big flame.",
+              "note": "Shows this sense in use: starts a big flame.",
+              "source": "corpus"
+            },
+            {
+              "text": "A tiny spark may become a great conflagration.",
+              "note": "can become a big fire",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "drop",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are tiny pieces of something.",
+              "distinction": "A spark is a tiny burning piece; a drop is a tiny amount of liquid.",
+              "exampleContrast": {
+                "target": "A spark landed on the carpet.",
+                "other": "A drop of rain fell."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A tiny burning piece from a campfire can start a forest fire."
+              },
+              "blankFillTest": {
+                "sentence": "A single ____ from the campfire landed on the dry grass and started a forest fire.",
+                "correctSpelling": "spark"
+              },
+              "additionalDistractors": [
+                "leaf",
+                "stone"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 14.06,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::4c11b8c6146a7c50f6311a0b595e70f33b43835ca076ad6516349c25e2094d5a::oewn-spark__1.17.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 7.03
+          },
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::4c11b8c6146a7c50f6311a0b595e70f33b43835ca076ad6516349c25e2094d5a::oewn-spark__2.36.00..",
+          "pos": "verb",
+          "sourceDefinition": "put in motion or move to act",
+          "coreGlossShort": "to cause something to start or happen",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in news and everyday contexts.",
+          "nuance": "spark protests / a debate / interest / creativity.",
+          "naturalCollocations": [
+            {
+              "phrase": "spark creativity",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Mixing things up can spark creativity.",
+              "note": "mixing things inspires ideas",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "prevent",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe an effect on whether something happens.",
+              "distinction": "To spark something is to make it start; to prevent it is to stop it from happening.",
+              "exampleContrast": {
+                "target": "The decision sparked protests.",
+                "other": "Police prevented a riot."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Raising bread prices again would cause protests to start."
+              },
+              "blankFillTest": {
+                "sentence": "Raising bread prices again could easily ____ angry protests in the streets.",
+                "correctSpelling": "spark"
+              },
+              "additionalDistractors": [
+                "cancel",
+                "hide"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 14.06,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::4c11b8c6146a7c50f6311a0b595e70f33b43835ca076ad6516349c25e2094d5a::oewn-spark__1.17.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 7.03
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a tiny burning piece or flash, and 'cause something to start' (verb). 'A spark of hope' is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b14"
+    },
+    {
+      "headwordId": "d4653ea31b9592433b1fca896c966e466b1090bac4532df037c5b2e2f67f6878",
+      "spelling": "nut",
+      "totalSensesInSource": 34,
+      "coreSenses": [
+        {
+          "senseId": "wn::d4653ea31b9592433b1fca896c966e466b1090bac4532df037c5b2e2f67f6878::oewn-nut__1.20.00..",
+          "pos": "noun",
+          "sourceDefinition": "usually large hard-shelled seed",
+          "coreGlossShort": "a dry fruit with a hard shell, such as a walnut or almond",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in food and nature contexts.",
+          "nuance": "crack a nut; nut allergy; idiom: a tough nut to crack.",
+          "naturalCollocations": [
+            {
+              "phrase": "nut shell",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "One of many botanical debates regards the question of the pecan — To me, it's a fruit, and not a nut.",
+              "note": "Shows this sense in use: is a pecan one?.",
+              "source": "corpus"
+            },
+            {
+              "text": "Nuts are nutritious.",
+              "note": "Shows this sense in use: they're nutritious.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "leaf",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are parts of a plant.",
+              "distinction": "A nut is a dry fruit with a hard shell; a leaf is the flat green part of a plant.",
+              "exampleContrast": {
+                "target": "A walnut is a nut.",
+                "other": "The leaf turned yellow."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A walnut with a hard shell is a nut."
+              },
+              "blankFillTest": {
+                "sentence": "A walnut is a ____ with a hard shell that you must crack open.",
+                "correctSpelling": "nut"
+              },
+              "additionalDistractors": [
+                "root",
+                "flower"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 14.8,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::d4653ea31b9592433b1fca896c966e466b1090bac4532df037c5b2e2f67f6878::oewn-nut__1.20.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 14.799
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a hard-shelled seed you can eat. Metal nut (nuts and bolts), 'crazy person' (informal) and idioms (a tough nut to crack) are left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b14"
+    },
+    {
+      "headwordId": "0e57ae90f420d845c9bc973dea8fcbab9baa3809be286830eaca40dc94266a2c",
+      "spelling": "configuration",
+      "totalSensesInSource": 9,
+      "coreSenses": [
+        {
+          "senseId": "wn::0e57ae90f420d845c9bc973dea8fcbab9baa3809be286830eaca40dc94266a2c::oewn-configuration__1.09.00..",
+          "pos": "noun",
+          "sourceDefinition": "an arrangement of parts or elements",
+          "coreGlossShort": "the way the parts of something are arranged, or the settings of a computer system",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Computing and technical.",
+          "nuance": "configuration file / settings; network configuration.",
+          "naturalCollocations": [
+            {
+              "phrase": "configuration file",
+              "source": "corpus"
+            },
+            {
+              "phrase": "configuration issue",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The configuration file for your database server is located in this directory.",
+              "note": "Shows this sense in use: a settings file.",
+              "source": "corpus"
+            },
+            {
+              "text": "We were running out of disk space due to a configuration issue.",
+              "note": "Shows this sense in use: a settings problem.",
+              "source": "corpus"
+            },
+            {
+              "text": "This game is basically designed for use with keyboard and gamepad but configuration can only be done by mouse.",
+              "note": "Shows this sense in use: set up with a mouse.",
+              "source": "corpus"
+            },
+            {
+              "text": "the outcome depends on the configuration of influences at the time",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "On some computer boards, the capabilities or configuration was set using a dip switch mounted on the board; today these settings are done in software.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The staff is too precise to express something so conceptual, so it is purely demonstrative in nature that it is written like that, which is just one possible chord configuration.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "the invariance of the configuration under translation",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Let's look at the configuration file.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I've never been able to wrap my brain around the electron configuration for chromium.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "It’s a default configuration.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "decoration",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how something is arranged.",
+              "distinction": "Configuration is the technical setup of parts or settings; decoration is making something look nice.",
+              "exampleContrast": {
+                "target": "Check the network configuration.",
+                "other": "The room has simple decoration."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A printer that stops working because its network setup is wrong has a configuration problem."
+              },
+              "blankFillTest": {
+                "sentence": "After the update, the printer stopped working because its network ____ was wrong.",
+                "correctSpelling": "configuration"
+              },
+              "additionalDistractors": [
+                "colour",
+                "price"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.11,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::0e57ae90f420d845c9bc973dea8fcbab9baa3809be286830eaca40dc94266a2c::oewn-configuration__1.09.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.11
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: the settings or arrangement of a system (computing), and arrangement of parts. The two WordNet senses are close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b14"
+    },
+    {
+      "headwordId": "4c522949265daa3973b2389b594a235b5c6e47c70d2af6e23bd14f8173f56280",
+      "spelling": "bundle",
+      "totalSensesInSource": 27,
+      "coreSenses": [
+        {
+          "senseId": "wn::4c522949265daa3973b2389b594a235b5c6e47c70d2af6e23bd14f8173f56280::oewn-bundle__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "a package of several things tied together for carrying or storing",
+          "coreGlossShort": "a number of things tied or wrapped together",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "a bundle of clothes / sticks / papers; idiom: a bundle of nerves.",
+          "naturalCollocations": [
+            {
+              "phrase": "big bundle",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Make a bundle of these clothes.",
+              "note": "Shows this sense in use: tie these clothes.",
+              "source": "corpus"
+            },
+            {
+              "text": "The peddler carried a big bundle on his back.",
+              "note": "Shows this sense in use: carried on his back.",
+              "source": "corpus"
+            },
+            {
+              "text": "Put the bundle on the donkey.",
+              "note": "put it on the donkey",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "drop",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe an amount of something.",
+              "distinction": "A bundle is several things tied together; a drop is a tiny amount of liquid.",
+              "exampleContrast": {
+                "target": "a bundle of sticks",
+                "other": "a drop of water"
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Firewood tied together with rope is a bundle."
+              },
+              "blankFillTest": {
+                "sentence": "She carried a ____ of firewood tied together with rope.",
+                "correctSpelling": "bundle"
+              },
+              "additionalDistractors": [
+                "slice",
+                "cup"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 20.35,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::4c522949265daa3973b2389b594a235b5c6e47c70d2af6e23bd14f8173f56280::oewn-bundle__1.06.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 20.349
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a number of things tied together. 'A lot of money' (cost a bundle) is informal; 'a bundle of nerves' is idiomatic; verbs are close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b14"
+    },
+    {
+      "headwordId": "bd9bee7507daa175603feb5415e86c094e28d55675fd323de9bf4c1315521c7b",
+      "spelling": "correlate",
+      "totalSensesInSource": 7,
+      "coreSenses": [
+        {
+          "senseId": "wn::bd9bee7507daa175603feb5415e86c094e28d55675fd323de9bf4c1315521c7b::oewn-correlate__2.42.00..",
+          "pos": "verb",
+          "sourceDefinition": "to bear a reciprocal or mutual relation",
+          "coreGlossShort": "to have a connection in which one thing changes when another does",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Academic and statistics.",
+          "nuance": "A correlates with B.",
+          "naturalCollocations": [
+            {
+              "phrase": "correlate with",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Some of the work in the workbook doesn't correlate with the readings in the textbook.",
+              "note": "doesn't match the readings",
+              "source": "corpus"
+            },
+            {
+              "text": "Do these facts correlate?",
+              "note": "are these facts connected?",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "cause",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe a relationship between two things.",
+              "distinction": "Correlate takes 'with' (A correlates with B); cause takes a direct object (A causes B).",
+              "exampleContrast": {
+                "target": "Income correlates with health.",
+                "other": "Smoking causes cancer."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "Before 'with better health' only 'correlate' fits."
+              },
+              "blankFillTest": {
+                "sentence": "Higher income levels tend to ____ with better health.",
+                "correctSpelling": "correlate"
+              },
+              "additionalDistractors": [
+                "produce",
+                "create"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.37,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::bd9bee7507daa175603feb5415e86c094e28d55675fd323de9bf4c1315521c7b::oewn-correlate__2.42.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.37
+          },
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: be connected so that one changes with the other (verb, correlate with). Noun and adjective are technical.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b14"
+    },
+    {
+      "headwordId": "d0d66d4c2599ae932ff24530e76c8f65cea5a61b7a522083e54b95533bfff490",
+      "spelling": "pathway",
+      "totalSensesInSource": 5,
+      "coreSenses": [
+        {
+          "senseId": "wn::d0d66d4c2599ae932ff24530e76c8f65cea5a61b7a522083e54b95533bfff490::oewn-pathway__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "a trodden path",
+          "coreGlossShort": "a narrow way for walking",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "a garden / scenic pathway; figurative: a pathway to success.",
+          "naturalCollocations": [
+            {
+              "phrase": "scenic pathway",
+              "source": "corpus"
+            },
+            {
+              "phrase": "up the pathway",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "He threw the bridle over the fence and strode up the pathway.",
+              "note": "Shows this sense in use: walked up it.",
+              "source": "corpus"
+            },
+            {
+              "text": "Karl walked down a beautiful scenic pathway.",
+              "note": "Shows this sense in use: a beautiful walk.",
+              "source": "corpus"
+            },
+            {
+              "text": "Ziri saw a figure standing in the pathway.",
+              "note": "someone standing on it",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "ceiling",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are parts of a place.",
+              "distinction": "A pathway is a narrow way for walking; a ceiling is the top of a room.",
+              "exampleContrast": {
+                "target": "Walk along the pathway.",
+                "other": "Paint the ceiling."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Something narrow leading through a garden to the door is a pathway."
+              },
+              "blankFillTest": {
+                "sentence": "A narrow ____ led through the garden to the front door.",
+                "correctSpelling": "pathway"
+              },
+              "additionalDistractors": [
+                "chimney",
+                "window"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 4.07,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::d0d66d4c2599ae932ff24530e76c8f65cea5a61b7a522083e54b95533bfff490::oewn-pathway__1.06.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 4.07
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a path. The nerve pathway (biology) and 'a way to achieve something' are close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b14"
+    },
+    {
+      "headwordId": "3516a9ecb3ad0f2d5faafecf24e8b8eb3adac89c21f3ade5afb31d350a827c9a",
+      "spelling": "diminish",
+      "totalSensesInSource": 9,
+      "coreSenses": [
+        {
+          "senseId": "wn::3516a9ecb3ad0f2d5faafecf24e8b8eb3adac89c21f3ade5afb31d350a827c9a::oewn-diminish__2.30.00..",
+          "pos": "verb",
+          "sourceDefinition": "decrease in size, extent, or range",
+          "coreGlossShort": "to become or make something smaller, weaker or less",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in formal contexts.",
+          "nuance": "diminish the risk / pain / importance; diminishing returns.",
+          "naturalCollocations": [
+            {
+              "phrase": "diminish flooding",
+              "source": "corpus"
+            },
+            {
+              "phrase": "diminish her beauty",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Dams built by beavers serve to diminish flooding along those rivers.",
+              "note": "Shows this sense in use: dams reduce floods.",
+              "source": "corpus"
+            },
+            {
+              "text": "The small birthmark didn't diminish her beauty in the least.",
+              "note": "didn't reduce her beauty",
+              "source": "corpus"
+            },
+            {
+              "text": "They would unquestionably diminish his bellicose outbursts.",
+              "note": "would reduce outbursts",
+              "source": "corpus"
+            },
+            {
+              "text": "The road-physician was fairly up to time; but, to the surprise of Jude on striking into his pace, which the pedestrian did not diminish by a single unit of force, the latter seemed hardly to recognize his young companion, though with the lapse of the fortnight the evenings had grown light.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Research has shown that UV radiation increases the likelihood of certain cataracts. Although curable with modern eye surgery, cataracts diminish the eyesight of millions of Americans and cost billions of dollars in medical care each year. Other kinds of eye damage include pterygium (tissue growth that can block vision), skin cancer around the eyes, and degeneration of the macula (the part of the retina where visual perception is most acute). All of these problems can be lessened with proper eye protection. Look for sunglasses, glasses or contact lenses if you wear them, that offer 99 to 100 percent UV protection.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "If he take him another wife; her food, her raiment, and her duty of marriage, shall he not diminish.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "increase",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe a change in amount.",
+              "distinction": "To diminish is to make or become less; to increase is to make or become more.",
+              "exampleContrast": {
+                "target": "The pain diminished.",
+                "other": "The pain increased."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Painkillers make the pain less."
+              },
+              "blankFillTest": {
+                "sentence": "Taking painkillers will ____ the pain, but it will not cure the injury.",
+                "correctSpelling": "diminish"
+              },
+              "additionalDistractors": [
+                "double",
+                "spread"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 7.4,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::3516a9ecb3ad0f2d5faafecf24e8b8eb3adac89c21f3ade5afb31d350a827c9a::oewn-diminish__2.30.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 7.4
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: become or make smaller or less. 'Make someone seem less important' is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b14"
+    },
+    {
+      "headwordId": "3b20bb49f7cca9f63dea99ebe71e4a3fb0edc336392919de891f1200ced04011",
+      "spelling": "vertical",
+      "totalSensesInSource": 19,
+      "coreSenses": [
+        {
+          "senseId": "wn::3b20bb49f7cca9f63dea99ebe71e4a3fb0edc336392919de891f1200ced04011::oewn-vertical__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "at right angles to the plane of the horizon or a base line",
+          "coreGlossShort": "standing or pointing straight up, at an angle of 90 degrees to the ground",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Everyday and technical.",
+          "nuance": "vertical line / stripes / column. Opposite: horizontal.",
+          "naturalCollocations": [
+            {
+              "phrase": "vertical column",
+              "source": "corpus"
+            },
+            {
+              "phrase": "almost vertical",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The chakras are all aligned in a vertical column along one's spine.",
+              "note": "a column along the spine",
+              "source": "corpus"
+            },
+            {
+              "text": "The cliff is almost vertical.",
+              "note": "Shows this sense in use: a steep cliff.",
+              "source": "corpus"
+            },
+            {
+              "text": "\"She was wearing a stripy blouse.\" \"Vertical or horizontal stripes?\"",
+              "note": "Shows this sense in use: up-and-down stripes.",
+              "source": "corpus"
+            },
+            {
+              "text": "the monument consists of two vertical pillars supporting a horizontal slab",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "In the Himalayas, climate change melted glaciers by a vertical foot and half of ice each year from 2000 to 2016.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "horizontal",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe the direction of a line or surface.",
+              "distinction": "Vertical means straight up and down; horizontal means flat, side to side.",
+              "exampleContrast": {
+                "target": "a vertical cliff",
+                "other": "a horizontal line"
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Climbing straight up with ropes means the cliff stands upright."
+              },
+              "blankFillTest": {
+                "sentence": "The cliff was almost ____, so the climbers needed ropes to go straight up.",
+                "correctSpelling": "vertical"
+              },
+              "additionalDistractors": [
+                "flat",
+                "curved"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 4.81,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::3b20bb49f7cca9f63dea99ebe71e4a3fb0edc336392919de891f1200ced04011::oewn-vertical__3.00.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 4.81
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: going straight up and down. Business and hierarchy senses are technical.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b14"
+    },
+    {
+      "headwordId": "8775c4038f79620c28b32f445b33c675ccdf4c68ee78179de3b132d86e68e7e5",
+      "spelling": "defect",
+      "totalSensesInSource": 12,
+      "coreSenses": [
+        {
+          "senseId": "wn::8775c4038f79620c28b32f445b33c675ccdf4c68ee78179de3b132d86e68e7e5::oewn-defect__1.26.01..",
+          "pos": "noun",
+          "sourceDefinition": "an imperfection in a bodily system",
+          "coreGlossShort": "a problem in a part of the body that has been there since birth or from injury",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+          "tone": "Used mainly in medical contexts.",
+          "nuance": "a heart / birth / physical defect.",
+          "naturalCollocations": [
+            {
+              "phrase": "physical defect",
+              "source": "corpus"
+            },
+            {
+              "phrase": "heart defect",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "He has a physical defect.",
+              "note": "Shows this sense in use: a physical problem.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom has a congenital heart defect.",
+              "note": "a heart problem from birth",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "improvement",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe a change or condition of something.",
+              "distinction": "A defect is a fault or problem; an improvement makes something better.",
+              "exampleContrast": {
+                "target": "He was born with a heart defect.",
+                "other": "There's been an improvement in his health."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A baby needing an operation on its heart has a fault in it."
+              },
+              "blankFillTest": {
+                "sentence": "The baby was born with a heart ____ and needed an operation.",
+                "correctSpelling": "defect"
+              },
+              "additionalDistractors": [
+                "shape",
+                "beat"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 7.77,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::8775c4038f79620c28b32f445b33c675ccdf4c68ee78179de3b132d86e68e7e5::oewn-defect__1.26.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 3.885
+          },
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::8775c4038f79620c28b32f445b33c675ccdf4c68ee78179de3b132d86e68e7e5::oewn-defect__1.26.00..",
+          "pos": "noun",
+          "sourceDefinition": "an imperfection in an object or machine",
+          "coreGlossShort": "a fault in a machine or object that stops it working properly",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+          "tone": "Technical and business.",
+          "nuance": "a serious / manufacturing defect.",
+          "naturalCollocations": [
+            {
+              "phrase": "serious defect",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "There must be a defect in the experimental method.",
+              "note": "a flaw in the method",
+              "source": "corpus"
+            },
+            {
+              "text": "We recognize that this is a serious defect.",
+              "note": "Shows this sense in use: a serious problem.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "feature",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are characteristics of a product.",
+              "distinction": "A defect is a fault; a feature is a useful part or quality.",
+              "exampleContrast": {
+                "target": "The cars had a brake defect.",
+                "other": "The car has a new safety feature."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Recalling cars because of brakes means there is a fault."
+              },
+              "blankFillTest": {
+                "sentence": "The company recalled thousands of cars because of a ____ in the brakes.",
+                "correctSpelling": "defect"
+              },
+              "additionalDistractors": [
+                "colour",
+                "price"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 7.77,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::8775c4038f79620c28b32f445b33c675ccdf4c68ee78179de3b132d86e68e7e5::oewn-defect__1.26.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 3.885
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a fault in a body or a machine (noun). The verb 'defect' (leave your country for another) is left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b14"
+    },
+    {
+      "headwordId": "8812e8c3592770f1e4d3db17a943ad262758e00ee2b2a577e5614823a8ffb3b9",
+      "spelling": "touchdown",
+      "totalSensesInSource": 7,
+      "coreSenses": [
+        {
+          "senseId": "wn::8812e8c3592770f1e4d3db17a943ad262758e00ee2b2a577e5614823a8ffb3b9::oewn-touchdown__1.04.00..",
+          "pos": "noun",
+          "sourceDefinition": "a score in American football; being in possession of the ball across the opponents' goal line",
+          "coreGlossShort": "(American football) a score made by carrying the ball over the other team's goal line",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive: suggests something good or admired.",
+          "tone": "Used mainly in sport contexts.",
+          "nuance": "score a touchdown; a touchdown is worth six points.",
+          "naturalCollocations": [
+            {
+              "phrase": "scored a touchdown",
+              "source": "corpus"
+            },
+            {
+              "phrase": "game-winning touchdown",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "In American football, a touchdown scores six points.",
+              "note": "Shows this sense in use: scores six points.",
+              "source": "corpus"
+            },
+            {
+              "text": "A touchdown is worth 6 points.",
+              "note": "Shows this sense in use: worth six points.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom scored a touchdown.",
+              "note": "Shows this sense in use: he scored.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom scored the game-winning touchdown.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "He kicked the extra point after touchdown",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Now that the line of scrimmage has been moved back to the 15-yard line, the extra point after touchdown is no longer a fait accompli.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The crowning of a pawn in chess is more valuable than the touchdown in football.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "To score a touchdown, a player must take the football into the opposite team's end zone.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "the touchdown was nullified because the left tackle was offside",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "penalty",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are events in a game.",
+              "distinction": "A touchdown is a score in American football; a penalty is a punishment for breaking a rule.",
+              "exampleContrast": {
+                "target": "He scored a touchdown.",
+                "other": "The referee gave a penalty."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Carrying the ball into the end zone for six points is a touchdown."
+              },
+              "blankFillTest": {
+                "sentence": "In American football, carrying the ball into the end zone scores a ____ worth six points.",
+                "correctSpelling": "touchdown"
+              },
+              "additionalDistractors": [
+                "foul",
+                "timeout"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::8812e8c3592770f1e4d3db17a943ad262758e00ee2b2a577e5614823a8ffb3b9::oewn-touchdown__1.04.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a score in American football. 'A plane landing' is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b14"
+    },
+    {
+      "headwordId": "792783c2142e0c58c53ca1afae074b75de99c12e26b2c10f24615f9d2cfffb21",
+      "spelling": "trillion",
+      "totalSensesInSource": 9,
+      "coreSenses": [
+        {
+          "senseId": "wn::792783c2142e0c58c53ca1afae074b75de99c12e26b2c10f24615f9d2cfffb21::oewn-trillion__1.23.00..",
+          "pos": "noun",
+          "sourceDefinition": "the number that is represented as a one followed by 12 zeros",
+          "coreGlossShort": "the number 1,000,000,000,000 (a million million)",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Numbers and economics.",
+          "nuance": "a trillion dollars; trillions of (informal: a huge number).",
+          "naturalCollocations": [
+            {
+              "phrase": "one trillion",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "One trillion is a very large number.",
+              "note": "Shows this sense in use: a very large number.",
+              "source": "corpus"
+            },
+            {
+              "text": "In 2004, South Korea's GDP surpassed one trillion dollars.",
+              "note": "Shows this sense in use: South Korea's GDP.",
+              "source": "corpus"
+            },
+            {
+              "text": "in England they call a trillion a billion",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "thousand",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are large round numbers.",
+              "distinction": "A trillion is a million million; a thousand is 1,000.",
+              "exampleContrast": {
+                "target": "The debt is a trillion dollars.",
+                "other": "The car cost ten thousand dollars."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A one followed by twelve zeros is a trillion."
+              },
+              "blankFillTest": {
+                "sentence": "A ____ is a million million: a one followed by twelve zeros.",
+                "correctSpelling": "trillion"
+              },
+              "additionalDistractors": [
+                "billion",
+                "hundred"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::792783c2142e0c58c53ca1afae074b75de99c12e26b2c10f24615f9d2cfffb21::oewn-trillion__1.23.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a million million (1,000,000,000,000). The old British meaning (10^18) is historical.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b14"
+    },
+    {
+      "headwordId": "70b1eda84a2874430eb278291d05a16aee4d4de60f34e1512cf1cc6f9a28467b",
+      "spelling": "radius",
+      "totalSensesInSource": 13,
+      "coreSenses": [
+        {
+          "senseId": "wn::70b1eda84a2874430eb278291d05a16aee4d4de60f34e1512cf1cc6f9a28467b::oewn-radius__1.07.00..",
+          "pos": "noun",
+          "sourceDefinition": "the length of a line segment between the center and circumference of a circle or sphere",
+          "coreGlossShort": "the distance from the centre of a circle to its edge",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Mathematics and everyday.",
+          "nuance": "Plural: radii. within a 10-mile radius (an area around a point).",
+          "naturalCollocations": [
+            {
+              "phrase": "radius of the Earth",
+              "source": "corpus"
+            },
+            {
+              "phrase": "mile radius",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The radius of the Earth is 6400 km.",
+              "note": "Shows this sense in use: Earth's size.",
+              "source": "corpus"
+            },
+            {
+              "text": "Her ceaseless caterwauling alarmed every dog within a 500-foot radius.",
+              "note": "Shows this sense in use: within 500 feet.",
+              "source": "corpus"
+            },
+            {
+              "text": "The area of a circle is a function of its radius.",
+              "note": "Shows this sense in use: area of a circle.",
+              "source": "corpus"
+            },
+            {
+              "text": "They closed every polling station within a 30-mile radius.",
+              "note": "Shows this sense in use: within 30 miles.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "diameter",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are measurements of a circle.",
+              "distinction": "The radius goes from the centre to the edge; the diameter goes all the way across through the centre.",
+              "exampleContrast": {
+                "target": "The radius is 5 cm.",
+                "other": "The diameter is 10 cm."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "From the centre to the edge is the radius."
+              },
+              "blankFillTest": {
+                "sentence": "The ____ of a circle is the distance from its centre to its edge.",
+                "correctSpelling": "radius"
+              },
+              "additionalDistractors": [
+                "area",
+                "angle"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.96,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::70b1eda84a2874430eb278291d05a16aee4d4de60f34e1512cf1cc6f9a28467b::oewn-radius__1.07.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.96
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: the distance from the centre of a circle to its edge; also an area around a place (within a 30-mile radius). The arm bone is technical.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b14"
+    },
+    {
+      "headwordId": "f770b00e1b4f3e5727335f2f3f85d1de55d2ee9f47a62d3a56d42e07606bbd12",
+      "spelling": "bounce",
+      "totalSensesInSource": 52,
+      "coreSenses": [
+        {
+          "senseId": "wn::f770b00e1b4f3e5727335f2f3f85d1de55d2ee9f47a62d3a56d42e07606bbd12::oewn-bounce__2.38.00..",
+          "pos": "verb",
+          "sourceDefinition": "spring back; spring away from an impact",
+          "coreGlossShort": "to spring back after hitting a surface; (bounce back) to recover quickly",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Everyday and business.",
+          "nuance": "a ball bounces; bounce back (from an illness / a loss).",
+          "naturalCollocations": [
+            {
+              "phrase": "bounce back",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Local retailers expect sales to bounce back once construction along the waterfront ends.",
+              "note": "Shows this sense in use: sales will recover.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "roll",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how a ball moves.",
+              "distinction": "A ball bounces up and down off a surface; it rolls along the ground.",
+              "exampleContrast": {
+                "target": "The ball bounced off the wall.",
+                "other": "The ball rolled under the car."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A ball hitting the floor and coming back up bounces."
+              },
+              "blankFillTest": {
+                "sentence": "The tennis ball will ____ higher on a hard court than on grass.",
+                "correctSpelling": "bounce"
+              },
+              "additionalDistractors": [
+                "sink",
+                "float"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 8.51,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::f770b00e1b4f3e5727335f2f3f85d1de55d2ee9f47a62d3a56d42e07606bbd12::oewn-bounce__2.38.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 8.51
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: spring back after hitting a surface; 'bounce back' = recover. Slang 'bounce' (leave) is left out.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b14"
+    }
+  ]
+}

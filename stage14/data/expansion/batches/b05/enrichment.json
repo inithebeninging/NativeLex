@@ -1,0 +1,1938 @@
+{
+ "schemaVersion": "stage14-enrichment-v1",
+ "batchLabel": "expansion_b05",
+ "words": [
+  {
+   "headwordId": "c8abb4e81748c4e6a426ef8e2b63ca439b532017c78304dccd123ff6954fea5a",
+   "spelling": "cooperation",
+   "totalSensesInSource": 5,
+   "coreSenses": [
+    {
+     "senseId": "wn::c8abb4e81748c4e6a426ef8e2b63ca439b532017c78304dccd123ff6954fea5a::oewn-cooperation__1.04.02..",
+     "pos": "noun",
+     "sourceDefinition": "the practice of cooperating",
+     "coreGlossShort": "working together with others to achieve something",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Positive: suggests something good or admired.",
+     "tone": "Formal; international relations, official requests.",
+     "nuance": "mutual / international cooperation; Thank you for your cooperation (polite formal request).",
+     "naturalCollocations": [
+      {
+       "phrase": "mutual cooperation",
+       "source": "corpus"
+      },
+      {
+       "phrase": "international cooperation",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I value cooperation with others.",
+       "note": "working well with others",
+       "source": "corpus"
+      },
+      {
+       "text": "We appreciate your cooperation in this.",
+       "note": "Shows this sense in use: thanks for helping.",
+       "source": "corpus"
+      },
+      {
+       "text": "Thank you in advance for your cooperation.",
+       "note": "polite thanks in advance",
+       "source": "corpus"
+      },
+      {
+       "text": "International cooperation is needed to capture and extradite war criminals.",
+       "note": "countries working together",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "competition",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how people or groups relate to each other.",
+       "distinction": "Cooperation is working together; competition is trying to beat each other.",
+       "exampleContrast": {
+        "target": "The project needs cooperation.",
+        "other": "There is strong competition between the shops."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Building something together across many countries requires working together."
+       },
+       "blankFillTest": {
+        "sentence": "Building the new space station required close ____ between scientists from many countries.",
+        "correctSpelling": "cooperation"
+       },
+       "additionalDistractors": [
+        "rivalry",
+        "silence"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: working together. The two WordNet senses share one meaning. British also 'co-operation'.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b05"
+  },
+  {
+   "headwordId": "35ca87267044e3950297736d0cdef8ca49ab2f494e56f796164269bde1fd5ab4",
+   "spelling": "consent",
+   "totalSensesInSource": 9,
+   "coreSenses": [
+    {
+     "senseId": "wn::35ca87267044e3950297736d0cdef8ca49ab2f494e56f796164269bde1fd5ab4::oewn-consent__1.10.00..",
+     "pos": "noun",
+     "sourceDefinition": "permission for something to happen",
+     "coreGlossShort": "permission or agreement for something to happen",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral; important in law and medicine.",
+     "tone": "Legal, medical and formal.",
+     "nuance": "without someone's consent; give consent; informed consent.",
+     "naturalCollocations": [
+      {
+       "phrase": "without your consent",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "We won't begin without your consent.",
+       "note": "need your permission",
+       "source": "corpus"
+      },
+      {
+       "text": "It's not consent unless it can be revoked at any time.",
+       "note": "permission that can be withdrawn",
+       "source": "corpus"
+      },
+      {
+       "text": "Consent is not mandatory.",
+       "note": "permission is not required",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "refusal",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are answers to a request.",
+       "distinction": "Consent is saying yes; refusal is saying no.",
+       "exampleContrast": {
+        "target": "She gave her consent.",
+        "other": "He met with a refusal."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "An operation needs the patient's permission first."
+       },
+       "blankFillTest": {
+        "sentence": "Doctors cannot operate on a patient without the patient's ____.",
+        "correctSpelling": "consent"
+       },
+       "additionalDistractors": [
+        "complaint",
+        "illness"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::35ca87267044e3950297736d0cdef8ca49ab2f494e56f796164269bde1fd5ab4::oewn-consent__2.32.00..",
+     "pos": "verb",
+     "sourceDefinition": "give an affirmative reply to; respond favorably to",
+     "coreGlossShort": "to give permission or agree to something",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in formal contexts.",
+     "nuance": "consent to + noun / to + verb.",
+     "naturalCollocations": [
+      {
+       "phrase": "consent to",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I will consent to the divorce.",
+       "note": "agree to the divorce",
+       "source": "corpus"
+      },
+      {
+       "text": "Marie won't consent to undergoing therapy unless she's under a certain level of stress.",
+       "note": "Shows this sense in use: agree to therapy.",
+       "source": "corpus"
+      },
+      {
+       "text": "I was wondering if you might consent to an interview for my paper.",
+       "note": "agree to an interview",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "accept",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean say yes to something.",
+       "distinction": "Consent is followed by 'to' (consent to the plan); accept takes a direct object (accept the plan).",
+       "exampleContrast": {
+        "target": "She consented to the interview.",
+        "other": "She accepted the offer."
+       },
+       "answerSafety": {
+        "basis": "grammatical_constraint",
+        "isSingleAnswerSafe": true,
+        "rationale": "Before 'to such an early marriage' only 'consent' fits; 'accept to' is ungrammatical."
+       },
+       "blankFillTest": {
+        "sentence": "Her parents would never ____ to such an early marriage.",
+        "correctSpelling": "consent"
+       },
+       "additionalDistractors": [
+        "allow",
+        "approve"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: permission (noun) and give permission (verb, consent to).",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b05"
+  },
+  {
+   "headwordId": "d4b83e3ed822658942bbe40d2364da070ca7f0eaa463b1900c9bd52941943ef2",
+   "spelling": "assembly",
+   "totalSensesInSource": 12,
+   "coreSenses": [
+    {
+     "senseId": "wn::d4b83e3ed822658942bbe40d2364da070ca7f0eaa463b1900c9bd52941943ef2::oewn-assembly__1.14.00..",
+     "pos": "noun",
+     "sourceDefinition": "a group of persons who are gathered together for a common purpose",
+     "coreGlossShort": "a group of people gathered for a purpose; an elected parliament",
+     "register": [
+      "formal",
+      "official"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in politics and law contexts.",
+     "nuance": "National Assembly; general assembly; freedom of assembly.",
+     "naturalCollocations": [
+      {
+       "phrase": "general assembly",
+       "source": "corpus"
+      },
+      {
+       "phrase": "National Assembly",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The government is in control of the assembly.",
+       "note": "control of parliament",
+       "source": "corpus"
+      },
+      {
+       "text": "Algeria's lower house of the parliament is officially known as the People's National Assembly.",
+       "note": "the parliament's name",
+       "source": "corpus"
+      },
+      {
+       "text": "Due to the lack of attendees, we have to postpone the general assembly.",
+       "note": "Shows this sense in use: a meeting postponed.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "stadium",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are places or bodies where many people gather.",
+       "distinction": "An assembly is a group of people meeting to decide things, like a parliament; a stadium is a sports ground.",
+       "exampleContrast": {
+        "target": "The National Assembly passed the law.",
+        "other": "The stadium was full for the match."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Members who vote on laws belong to a parliament."
+       },
+       "blankFillTest": {
+        "sentence": "Members of the National ____ voted to pass the new law.",
+        "correctSpelling": "assembly"
+       },
+       "additionalDistractors": [
+        "museum",
+        "library"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::d4b83e3ed822658942bbe40d2364da070ca7f0eaa463b1900c9bd52941943ef2::oewn-assembly__1.04.01..",
+     "pos": "noun",
+     "sourceDefinition": "the act of constructing something (as a piece of machinery)",
+     "coreGlossShort": "(assembly line) the process of putting together the parts of something in a factory",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in industry contexts.",
+     "nuance": "assembly line; assembly instructions.",
+     "naturalCollocations": [
+      {
+       "phrase": "assembly line",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The improvements we've made on the assembly line could eventually lower prices.",
+       "note": "factory production line",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "phone",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both can come before 'line'.",
+       "distinction": "An assembly line is a factory system where a product moves past workers; a phone line carries calls.",
+       "exampleContrast": {
+        "target": "Cars move along the assembly line.",
+        "other": "The phone line was busy."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Workers fitting parts to each car as it moves past work on an assembly line."
+       },
+       "blankFillTest": {
+        "sentence": "Workers on the ____ line fit the same part to each car as it moves past.",
+        "correctSpelling": "assembly"
+       },
+       "additionalDistractors": [
+        "finish",
+        "fishing"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a group gathered for a purpose / a parliament, and the factory assembly line. Machine-part senses are technical.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b05"
+  },
+  {
+   "headwordId": "795d69ea01d8c49d4c517722bc6759af143e3b5412f6510316e5a7e50dbaa143",
+   "spelling": "hint",
+   "totalSensesInSource": 17,
+   "coreSenses": [
+    {
+     "senseId": "wn::795d69ea01d8c49d4c517722bc6759af143e3b5412f6510316e5a7e50dbaa143::oewn-hint__1.10.00..",
+     "pos": "noun",
+     "sourceDefinition": "an indirect suggestion",
+     "coreGlossShort": "something said indirectly to help someone guess or understand",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "give someone a hint; get/take the hint.",
+     "naturalCollocations": [
+      {
+       "phrase": "got the hint",
+       "source": "corpus"
+      },
+      {
+       "phrase": "give you a hint",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "He already got the hint.",
+       "note": "understood the indirect message",
+       "source": "corpus"
+      },
+      {
+       "text": "I'll give you a hint.",
+       "note": "Shows this sense in use: help with a clue.",
+       "source": "corpus"
+      },
+      {
+       "text": "I wonder whether Tom got the hint.",
+       "note": "Shows this sense in use: did he understand?.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "order",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are ways of telling someone what to do or think.",
+       "distinction": "A hint suggests something indirectly; an order tells you directly.",
+       "exampleContrast": {
+        "target": "She gave me a hint.",
+        "other": "The officer gave an order."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Help that doesn't tell the answer directly is a hint."
+       },
+       "blankFillTest": {
+        "sentence": "I don't know the answer. Can you give me a small ____ without telling me directly?",
+        "correctSpelling": "hint"
+       },
+       "additionalDistractors": [
+        "command",
+        "lecture"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::795d69ea01d8c49d4c517722bc6759af143e3b5412f6510316e5a7e50dbaa143::oewn-hint__1.23.01..",
+     "pos": "noun",
+     "sourceDefinition": "a just detectable amount",
+     "coreGlossShort": "a very small amount of something",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Food and description.",
+     "nuance": "a hint of (flavour/colour/emotion).",
+     "naturalCollocations": [
+      {
+       "phrase": "hint of ginger",
+       "source": "corpus"
+      },
+      {
+       "phrase": "hint of cinnamon",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I detect a hint of ginger in this lemon marmalade.",
+       "note": "a little ginger taste",
+       "source": "corpus"
+      },
+      {
+       "text": "The room smelled distinctly of old oil and burnt semiconductors, with just a hint of cinnamon.",
+       "note": "a little cinnamon smell",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "lot",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe an amount.",
+       "distinction": "A hint is a tiny amount; a lot is a large amount.",
+       "exampleContrast": {
+        "target": "There's a hint of garlic.",
+        "other": "There's a lot of garlic."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Something you can hardly taste is a tiny amount."
+       },
+       "blankFillTest": {
+        "sentence": "The soup has just a ____ of garlic, so you can hardly taste it.",
+        "correctSpelling": "hint"
+       },
+       "additionalDistractors": [
+        "bowl",
+        "pile"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: an indirect suggestion, and a small amount (a hint of ginger). The verb is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b05"
+  },
+  {
+   "headwordId": "5824ef86e4cb0126279599db4e10a85a63816f4328619bc9230699195f2ff1bb",
+   "spelling": "leap",
+   "totalSensesInSource": 25,
+   "coreSenses": [
+    {
+     "senseId": "wn::5824ef86e4cb0126279599db4e10a85a63816f4328619bc9230699195f2ff1bb::oewn-leap__1.11.00..",
+     "pos": "noun",
+     "sourceDefinition": "an abrupt transition",
+     "coreGlossShort": "a big, sudden change or step forward",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral; often brave or risky.",
+     "tone": "Used mainly in everyday and news contexts.",
+     "nuance": "a leap of faith; a major/huge leap; a leap forward.",
+     "naturalCollocations": [
+      {
+       "phrase": "leap of faith",
+       "source": "corpus"
+      },
+      {
+       "phrase": "major leap",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I mean starting my tailoring business in January was a major leap for me and then we're struck with the fuel scarcity, no power supply.",
+       "note": "a big step for a business",
+       "source": "corpus"
+      },
+      {
+       "text": "They took a leap of faith.",
+       "note": "trusted without proof",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "pause",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe a moment in a process of change.",
+       "distinction": "A leap is a big sudden step forward; a pause is a short stop.",
+       "exampleContrast": {
+        "target": "It was a huge leap forward.",
+        "other": "There was a pause in the talks."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Moving abroad without a job is a big risky step taken on trust."
+       },
+       "blankFillTest": {
+        "sentence": "Moving to a new country without a job was a huge ____ of faith.",
+        "correctSpelling": "leap"
+       },
+       "additionalDistractors": [
+        "drop",
+        "loss"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a big sudden step or change (noun), including 'leap of faith'. The literal jump (verb) is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b05"
+  },
+  {
+   "headwordId": "73473d2159beb5bcb8917122749ee83a3497831373b65c776b274f1bf099a844",
+   "spelling": "hook",
+   "totalSensesInSource": 78,
+   "coreSenses": [
+    {
+     "senseId": "wn::73473d2159beb5bcb8917122749ee83a3497831373b65c776b274f1bf099a844::oewn-hook__1.06.00..",
+     "pos": "noun",
+     "sourceDefinition": "a curved or bent implement for suspending or pulling something",
+     "coreGlossShort": "a curved piece of metal or plastic for hanging things on or catching fish",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "on the hook; fishing hook; idiom: off the hook (out of trouble).",
+     "naturalCollocations": [
+      {
+       "phrase": "on the hook",
+       "source": "corpus"
+      },
+      {
+       "phrase": "fishing hook",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The thin hook gave under the weight of the picture and ended up twisted.",
+       "note": "Shows this sense in use: a thin hook bent.",
+       "source": "corpus"
+      },
+      {
+       "text": "A towel is hanging on the hook.",
+       "note": "Shows this sense in use: a towel hangs.",
+       "source": "corpus"
+      },
+      {
+       "text": "She snagged a bloated dead fish with her fishing hook and had to hold her breath while she removed it.",
+       "note": "Shows this sense in use: caught a fish.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "shelf",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are things in a room that hold objects.",
+       "distinction": "You hang things on a hook; you put things on a shelf.",
+       "exampleContrast": {
+        "target": "Hang your coat on the hook.",
+        "other": "Put the books on the shelf."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A coat is hung on something behind the door."
+       },
+       "blankFillTest": {
+        "sentence": "Hang your coat on the ____ behind the door.",
+        "correctSpelling": "hook"
+       },
+       "additionalDistractors": [
+        "drawer",
+        "carpet"
+       ]
+      }
+     ],
+     "collocationDiscriminations": [
+      {
+       "correctPhrase": "on the hook",
+       "wrongPhrase": "in the hook",
+       "whyWrong": "Things hang 'on' a hook."
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a curved piece of metal for hanging or catching things. Boxing, golf and 'enticement' senses are left for later; idiom 'off the hook'.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b05"
+  },
+  {
+   "headwordId": "b56b247ca8b9ae2a62aa3626317add32d291ba6ab58c790969dbe42d749d81f5",
+   "spelling": "nerve",
+   "totalSensesInSource": 19,
+   "coreSenses": [
+    {
+     "senseId": "wn::b56b247ca8b9ae2a62aa3626317add32d291ba6ab58c790969dbe42d749d81f5::oewn-nerve__1.07.00..",
+     "pos": "noun",
+     "sourceDefinition": "the courage to carry on",
+     "coreGlossShort": "the courage to do something difficult or frightening",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "have / lose the nerve to do something.",
+     "naturalCollocations": [
+      {
+       "phrase": "have the nerve to",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Tom said he didn't have the nerve to do that again.",
+       "note": "not brave enough to repeat it",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom didn't have the nerve to do it again.",
+       "note": "Shows this sense in use: lacked courage.",
+       "source": "corpus"
+      },
+      {
+       "text": "I don't have the nerve to do that again.",
+       "note": "Shows this sense in use: can't do it again.",
+       "source": "corpus"
+      },
+      {
+       "text": "I didn't have the nerve to do that.",
+       "note": "Shows this sense in use: wasn't brave enough.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "fear",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are feelings about doing something difficult.",
+       "distinction": "Nerve is the courage to do it; fear is what stops you.",
+       "exampleContrast": {
+        "target": "She had the nerve to speak up.",
+        "other": "Fear stopped her."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Not crossing the room means he lacked courage."
+       },
+       "blankFillTest": {
+        "sentence": "He wanted to ask her to dance but didn't have the ____ to walk across the room.",
+        "correctSpelling": "nerve"
+       },
+       "additionalDistractors": [
+        "doubt",
+        "worry"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: courage (have the nerve to). The body nerve and 'rude boldness' (He's got some nerve!) are close and left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b05"
+  },
+  {
+   "headwordId": "ca827b5231b577d4cf0d96711cee3df41ca412e26972493d1186d04c3fc3539b",
+   "spelling": "exhaust",
+   "totalSensesInSource": 21,
+   "coreSenses": [
+    {
+     "senseId": "wn::ca827b5231b577d4cf0d96711cee3df41ca412e26972493d1186d04c3fc3539b::oewn-exhaust__1.27.00..",
+     "pos": "noun",
+     "sourceDefinition": "gases ejected from an engine as waste products",
+     "coreGlossShort": "the waste gas that comes out of an engine",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Negative (pollution).",
+     "tone": "Cars and environment.",
+     "nuance": "exhaust fumes / gases; exhaust pipe; diesel exhaust.",
+     "naturalCollocations": [
+      {
+       "phrase": "diesel exhaust",
+       "source": "corpus"
+      },
+      {
+       "phrase": "car exhaust",
+       "source": "corpus"
+      },
+      {
+       "phrase": "exhaust pipe",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The car had a broken exhaust.",
+       "note": "Shows this sense in use: a broken pipe.",
+       "source": "corpus"
+      },
+      {
+       "text": "Inhaling diesel exhaust is bad for our health.",
+       "note": "Shows this sense in use: harmful gas.",
+       "source": "corpus"
+      },
+      {
+       "text": "We could smell the exhaust.",
+       "note": "Shows this sense in use: smelled the fumes.",
+       "source": "corpus"
+      },
+      {
+       "text": "There were a lot of fumes coming out of the car exhaust.",
+       "note": "Shows this sense in use: fumes from the car.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "fuel",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are connected with a car's engine.",
+       "distinction": "Fuel goes into an engine; exhaust is the waste gas that comes out.",
+       "exampleContrast": {
+        "target": "Fill up with fuel.",
+        "other": "Black smoke came from the exhaust."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Smoke comes out of the exhaust pipe."
+       },
+       "blankFillTest": {
+        "sentence": "Thick black smoke was coming out of the car's ____ pipe.",
+        "correctSpelling": "exhaust"
+       },
+       "additionalDistractors": [
+        "water",
+        "brake"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: waste gas from an engine (noun). The verbs (exhaust = tire out, use up) are close and left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b05"
+  },
+  {
+   "headwordId": "e9c4fa55fe861ae5dab0da91339265721f79ff19c31b1795459f213501865035",
+   "spelling": "grain",
+   "totalSensesInSource": 53,
+   "coreSenses": [
+    {
+     "senseId": "wn::e9c4fa55fe861ae5dab0da91339265721f79ff19c31b1795459f213501865035::oewn-grain__1.20.00..",
+     "pos": "noun",
+     "sourceDefinition": "dry seed-like fruit produced by the cereal grasses: e.g. wheat, barley, Indian corn",
+     "coreGlossShort": "the seeds of plants like wheat and rice, used as food",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in farming and food contexts.",
+     "nuance": "Usually uncountable: grain is stored, sacks of grain.",
+     "naturalCollocations": [
+      {
+       "phrase": "harvested grain",
+       "source": "corpus"
+      },
+      {
+       "phrase": "sacks of grain",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The farmer siloed the harvested grain for the winter.",
+       "note": "Shows this sense in use: stored for winter.",
+       "source": "corpus"
+      },
+      {
+       "text": "Corn is a versatile grain.",
+       "note": "Shows this sense in use: corn is one.",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom deals in grain.",
+       "note": "Shows this sense in use: trades in it.",
+       "source": "corpus"
+      },
+      {
+       "text": "The idea of sustainability became a cornerstone for Seylou, which gets all of its grain fresh from local farmers.",
+       "note": "Shows this sense in use: fresh from farmers.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "meat",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are kinds of food from farms.",
+       "distinction": "Grain is seeds like wheat and rice; meat comes from animals.",
+       "exampleContrast": {
+        "target": "Bread is made from grain.",
+        "other": "Beef is a type of meat."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "What is ground into flour is grain."
+       },
+       "blankFillTest": {
+        "sentence": "Farmers store the ____ in large silos until it is ground into flour.",
+        "correctSpelling": "grain"
+       },
+       "additionalDistractors": [
+        "milk",
+        "wool"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::e9c4fa55fe861ae5dab0da91339265721f79ff19c31b1795459f213501865035::oewn-grain__1.17.00..",
+     "pos": "noun",
+     "sourceDefinition": "a relatively small granular particle of a substance",
+     "coreGlossShort": "a single very small piece of something",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "a grain of rice/sand/salt; a grain of truth (a small amount).",
+     "naturalCollocations": [
+      {
+       "phrase": "grain of rice",
+       "source": "corpus"
+      },
+      {
+       "phrase": "grain of truth",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Don't waste a single grain of rice!",
+       "note": "a single piece of rice",
+       "source": "corpus"
+      },
+      {
+       "text": "There's a grain of truth in every joke.",
+       "note": "Shows this sense in use: a little truth.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "slice",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both name a piece of food.",
+       "distinction": "A grain is one tiny seed or particle; a slice is a thin flat piece cut from something.",
+       "exampleContrast": {
+        "target": "a grain of rice",
+        "other": "a slice of bread"
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Rice spills as tiny pieces, each a grain."
+       },
+       "blankFillTest": {
+        "sentence": "The bag split open and every single ____ of rice spilled across the floor.",
+        "correctSpelling": "grain"
+       },
+       "additionalDistractors": [
+        "loaf",
+        "bar"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: cereal seeds (wheat, rice) and a tiny piece (a grain of rice/sand/truth). Weight units and wood grain are left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b05"
+  },
+  {
+   "headwordId": "29b6680bb0077dd230750b8c2f9f10de421ecdcfef7f3f42a60186dc6a62eb2c",
+   "spelling": "outlet",
+   "totalSensesInSource": 9,
+   "coreSenses": [
+    {
+     "senseId": "wn::29b6680bb0077dd230750b8c2f9f10de421ecdcfef7f3f42a60186dc6a62eb2c::oewn-outlet__1.06.02..",
+     "pos": "noun",
+     "sourceDefinition": "receptacle providing a place in a wiring system where current can be taken to run electrical devices",
+     "coreGlossShort": "a place in a wall where you plug in electrical equipment",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Everyday (American; British 'socket').",
+     "nuance": "electrical outlet; plug something into an outlet.",
+     "naturalCollocations": [
+      {
+       "phrase": "electrical outlet",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I need an electrical outlet.",
+       "note": "Shows this sense in use: need power.",
+       "source": "corpus"
+      },
+      {
+       "text": "Check that there is no dust or lint on the power plug before inserting into an electrical outlet.",
+       "note": "Shows this sense in use: plug in safely.",
+       "source": "corpus"
+      },
+      {
+       "text": "This travel adapter doesn't fit in the outlet.",
+       "note": "the adapter doesn't fit",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "switch",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are electrical fittings on a wall.",
+       "distinction": "You plug things into an outlet; a switch turns a light or machine on or off.",
+       "exampleContrast": {
+        "target": "Plug it into the outlet.",
+        "other": "Flip the switch."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A place to plug in a phone charger is an outlet."
+       },
+       "blankFillTest": {
+        "sentence": "I need to charge my phone. Is there an electrical ____ near the bed where I can plug it in?",
+        "correctSpelling": "outlet"
+       },
+       "additionalDistractors": [
+        "cable",
+        "bulb"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::29b6680bb0077dd230750b8c2f9f10de421ecdcfef7f3f42a60186dc6a62eb2c::oewn-outlet__1.04.00..",
+     "pos": "noun",
+     "sourceDefinition": "activity that frees or expresses creative energy or emotion",
+     "coreGlossShort": "a way of expressing or releasing strong feelings or energy",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Positive: healthy release.",
+     "tone": "Everyday and psychology.",
+     "nuance": "an outlet for (emotions/stress/creativity); a creative outlet.",
+     "naturalCollocations": [
+      {
+       "phrase": "creative outlet",
+       "source": "corpus"
+      },
+      {
+       "phrase": "outlet for your emotions",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "My creativity finds an outlet through learning modern languages.",
+       "note": "creativity finds expression",
+       "source": "corpus"
+      },
+      {
+       "text": "Find a more productive outlet for your emotions instead of continuously following me with your underhanded remarks.",
+       "note": "a better way to express feelings",
+       "source": "corpus"
+      },
+      {
+       "text": "Just because he's uncreative doesn't mean he doesn't need a creative outlet.",
+       "note": "Shows this sense in use: needs to create.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "obstacle",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe something connected with your feelings or energy.",
+       "distinction": "An outlet lets feelings out; an obstacle blocks you.",
+       "exampleContrast": {
+        "target": "Sport is an outlet for stress.",
+        "other": "Fear is an obstacle to success."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Painting helps release stress, so it is an outlet."
+       },
+       "blankFillTest": {
+        "sentence": "Painting gives her an ____ for the stress of her job.",
+        "correctSpelling": "outlet"
+       },
+       "additionalDistractors": [
+        "excuse",
+        "order"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: an electrical socket, and a way to release emotions or energy. The retail outlet is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b05"
+  },
+  {
+   "headwordId": "2840b2e8f1c8f2d894e172b939021def01e2189996c3f2334b816fa2f9553c35",
+   "spelling": "streak",
+   "totalSensesInSource": 25,
+   "coreSenses": [
+    {
+     "senseId": "wn::2840b2e8f1c8f2d894e172b939021def01e2189996c3f2334b816fa2f9553c35::oewn-streak__1.14.00..",
+     "pos": "noun",
+     "sourceDefinition": "an unbroken series of events",
+     "coreGlossShort": "a series of successes or failures one after another",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in sport and games contexts.",
+     "nuance": "a winning / losing streak; a streak ends.",
+     "naturalCollocations": [
+      {
+       "phrase": "losing streak",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "We had a three-game losing streak in October.",
+       "note": "lost three games in a row",
+       "source": "corpus"
+      },
+      {
+       "text": "Amodio's streak ended Monday when he answered a clue incorrectly in Final Jeopardy.",
+       "note": "Shows this sense in use: a run of wins ended.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "trophy",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are connected with winning in sport.",
+       "distinction": "A streak is a series of wins or losses in a row; a trophy is a prize object.",
+       "exampleContrast": {
+        "target": "They are on a winning streak.",
+        "other": "They lifted the trophy."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Seven wins in a row is a winning streak."
+       },
+       "blankFillTest": {
+        "sentence": "The team has won seven games in a row, its best winning ____ in years.",
+        "correctSpelling": "streak"
+       },
+       "additionalDistractors": [
+        "goal",
+        "coach"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a series of wins or losses. 'A trait' (a mean streak), a line of colour and the verbs are left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b05"
+  },
+  {
+   "headwordId": "a9b1b9d35efd37c58b80d0e75f514d44c4cdfcfdc49bae36930c47ddfc5e28e4",
+   "spelling": "fossil",
+   "totalSensesInSource": 9,
+   "coreSenses": [
+    {
+     "senseId": "wn::a9b1b9d35efd37c58b80d0e75f514d44c4cdfcfdc49bae36930c47ddfc5e28e4::oewn-fossil__1.17.00..",
+     "pos": "noun",
+     "sourceDefinition": "the remains (or an impression) of a plant or animal that existed in a past geological age and that has been excavated from the soil",
+     "coreGlossShort": "the remains or shape of an ancient plant or animal preserved in rock",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in science contexts.",
+     "nuance": "a fossil of (an animal); dinosaur fossils.",
+     "naturalCollocations": [
+      {
+       "phrase": "fossil egg",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I suspect this fossil would be around a hundred grand.",
+       "note": "Shows this sense in use: a valuable find.",
+       "source": "corpus"
+      },
+      {
+       "text": "The researchers determined the fossil egg was soft-shelled, unlike dinosaur eggs.",
+       "note": "Shows this sense in use: an ancient egg.",
+       "source": "corpus"
+      },
+      {
+       "text": "Scientists worked to reconstitute the ancient DNA extracted from the fossil.",
+       "note": "Shows this sense in use: ancient DNA from it.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "statue",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both can show the shape of an animal.",
+       "distinction": "A fossil is the real remains of an ancient living thing in rock; a statue is made by an artist.",
+       "exampleContrast": {
+        "target": "They found a dinosaur fossil.",
+        "other": "There's a bronze statue of a lion."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Ancient remains found in very old rock are a fossil."
+       },
+       "blankFillTest": {
+        "sentence": "Scientists found the ____ of an ancient fish in a rock that is millions of years old.",
+        "correctSpelling": "fossil"
+       },
+       "additionalDistractors": [
+        "photo",
+        "recording"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::a9b1b9d35efd37c58b80d0e75f514d44c4cdfcfdc49bae36930c47ddfc5e28e4::oewn-fossil__3.01.00..",
+     "pos": "adjective",
+     "sourceDefinition": "characteristic of a fossil",
+     "coreGlossShort": "(with 'fuel') coal, oil or gas formed from the remains of ancient plants and animals",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral; often negative (pollution).",
+     "tone": "Environment and energy.",
+     "nuance": "Mostly in the fixed phrase fossil fuels (coal, oil, gas).",
+     "naturalCollocations": [
+      {
+       "phrase": "fossil fuels",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Fossil fuels are being depleted.",
+       "note": "Shows this sense in use: running out.",
+       "source": "corpus"
+      },
+      {
+       "text": "Nuclear fusion could wean the global economy off fossil fuels.",
+       "note": "moving away from them",
+       "source": "corpus"
+      },
+      {
+       "text": "As a result of some factories using fossil fuels, chemical emissions have already caused serious environmental problems.",
+       "note": "Shows this sense in use: causing pollution.",
+       "source": "corpus"
+      },
+      {
+       "text": "Fossil fuels are abundant in that vast continent.",
+       "note": "Shows this sense in use: plentiful there.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "renewable",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe types of energy.",
+       "distinction": "Fossil fuels (coal, oil, gas) formed long ago and run out; renewable energy (sun, wind) does not run out.",
+       "exampleContrast": {
+        "target": "Fossil fuels cause pollution.",
+        "other": "Wind is a renewable energy source."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Fuels formed from ancient plants and animals are fossil fuels."
+       },
+       "blankFillTest": {
+        "sentence": "Coal, oil and gas are ____ fuels, formed from plants and animals that died millions of years ago.",
+        "correctSpelling": "fossil"
+       },
+       "additionalDistractors": [
+        "solar",
+        "nuclear"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the remains of an ancient plant or animal in rock, and 'fossil fuels'. 'An old-fashioned person' is informal.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b05"
+  },
+  {
+   "headwordId": "2910d0401b0737b91a25ebbbad7f61aae0779469c97df0c9677d38f2296b5e33",
+   "spelling": "predator",
+   "totalSensesInSource": 5,
+   "coreSenses": [
+    {
+     "senseId": "wn::2910d0401b0737b91a25ebbbad7f61aae0779469c97df0c9677d38f2296b5e33::oewn-predator__1.05.00..",
+     "pos": "noun",
+     "sourceDefinition": "any animal that lives by preying on other animals",
+     "coreGlossShort": "an animal that kills and eats other animals",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in nature contexts.",
+     "nuance": "a large/natural predator; predator and prey.",
+     "naturalCollocations": [
+      {
+       "phrase": "large predator",
+       "source": "corpus"
+      },
+      {
+       "phrase": "prehistoric predator",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "A giraffe can see a predator that's approaching from a long distance away.",
+       "note": "a giraffe sees it coming",
+       "source": "corpus"
+      },
+      {
+       "text": "Predators always prey on unsuspecting victims.",
+       "note": "attack unsuspecting victims",
+       "source": "corpus"
+      },
+      {
+       "text": "A large predator was prowling the area.",
+       "note": "Shows this sense in use: prowling nearby.",
+       "source": "corpus"
+      },
+      {
+       "text": "Predators like baboon and hyena are deterred by the lake's high salinity.",
+       "note": "Shows this sense in use: baboons and hyenas.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "prey",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are animals in a hunt.",
+       "distinction": "A predator hunts; prey is hunted.",
+       "exampleContrast": {
+        "target": "Sharks are predators.",
+        "other": "Fish are their prey."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "An animal that hunts fish and seals is a predator."
+       },
+       "blankFillTest": {
+        "sentence": "The shark is a fierce ____ that hunts fish, seals and even other sharks.",
+        "correctSpelling": "predator"
+       },
+       "additionalDistractors": [
+        "victim",
+        "pet"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: an animal that hunts other animals. 'A person who exploits others' (online predator) is close and left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b05"
+  },
+  {
+   "headwordId": "6ceb63cb853759d28994cb4d8b1aa9c938d1a16f7151f327267e2682c9391bab",
+   "spelling": "ignorance",
+   "totalSensesInSource": 4,
+   "coreSenses": [
+    {
+     "senseId": "wn::6ceb63cb853759d28994cb4d8b1aa9c938d1a16f7151f327267e2682c9391bab::oewn-ignorance__1.09.00..",
+     "pos": "noun",
+     "sourceDefinition": "the lack of knowledge or education",
+     "coreGlossShort": "lack of knowledge or information about something",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+     "tone": "Used mainly in formal contexts.",
+     "nuance": "ignorance of (a fact, the law); admit your ignorance.",
+     "naturalCollocations": [
+      {
+       "phrase": "admit his ignorance",
+       "source": "corpus"
+      },
+      {
+       "phrase": "ignorance of the law",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Tom did not want to admit his own ignorance.",
+       "note": "wouldn't admit not knowing",
+       "source": "corpus"
+      },
+      {
+       "text": "His complete ignorance of the accident surprised me.",
+       "note": "knew nothing of the accident",
+       "source": "corpus"
+      },
+      {
+       "text": "Crimes sometimes result from ignorance of the law.",
+       "note": "Shows this sense in use: not knowing the law.",
+       "source": "corpus"
+      },
+      {
+       "text": "The more we learn, the better we realize our ignorance.",
+       "note": "learning shows how little we know",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "knowledge",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how much someone knows.",
+       "distinction": "Knowledge is knowing things; ignorance is not knowing.",
+       "exampleContrast": {
+        "target": "Her knowledge of history is great.",
+        "other": "His ignorance of history is shocking."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Not knowing who the first president was shows lack of knowledge."
+       },
+       "blankFillTest": {
+        "sentence": "His ____ of basic history surprised everyone: he didn't know who the first president was.",
+        "correctSpelling": "ignorance"
+       },
+       "additionalDistractors": [
+        "memory",
+        "love"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b05"
+  },
+  {
+   "headwordId": "f66ab9323564942157c358fa5caee94868c1433e5c3e672e8456f747813b9a59",
+   "spelling": "rotate",
+   "totalSensesInSource": 14,
+   "coreSenses": [
+    {
+     "senseId": "wn::f66ab9323564942157c358fa5caee94868c1433e5c3e672e8456f747813b9a59::oewn-rotate__2.38.01..",
+     "pos": "verb",
+     "sourceDefinition": "turn on or around an axis or a center",
+     "coreGlossShort": "to turn around a central point",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Technical and scientific.",
+     "nuance": "rotate clockwise / on its axis.",
+     "naturalCollocations": [
+      {
+       "phrase": "rotate your food",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Always stir or rotate your food halfway through microwaving for even heating.",
+       "note": "turn food in a microwave",
+       "source": "corpus"
+      },
+      {
+       "text": "The heavens rotate and encompass the earth, which stands in the middle.",
+       "note": "Shows this sense in use: the heavens turn.",
+       "source": "corpus"
+      },
+      {
+       "text": "Rotating it clockwise will tighten it, while rotating it counterclockwise will loosen it.",
+       "note": "Shows this sense in use: turn clockwise.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "shrink",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe movement or change of an object.",
+       "distinction": "To rotate is to turn around a centre; to shrink is to become smaller.",
+       "exampleContrast": {
+        "target": "The Earth rotates on its axis.",
+        "other": "Wool shrinks in hot water."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Turning once on its axis every day is rotating."
+       },
+       "blankFillTest": {
+        "sentence": "The Earth takes twenty-four hours to ____ once on its axis.",
+        "correctSpelling": "rotate"
+       },
+       "additionalDistractors": [
+        "melt",
+        "freeze"
+       ]
+      },
+      {
+       "otherSpelling": "turn",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean move around a centre.",
+       "distinction": "Rotate is formal and scientific; turn is everyday.",
+       "exampleContrast": {
+        "target": "The planet rotates every 10 hours.",
+        "other": "Turn the key."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "A science textbook uses the scientific verb."
+       },
+       "registerChoice": {
+        "scenarioDescription": "A science textbook explains that the Earth spins on its axis once a day.",
+        "correctSpelling": "rotate",
+        "whyCorrect": "'Rotate' is the scientific word; 'turn' is everyday."
+       },
+       "additionalDistractors": [
+        "shrink"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: turn around a centre. 'Take turns' (rotate jobs) and crop rotation are left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b05"
+  },
+  {
+   "headwordId": "ff8c7775f7fe15452505272a4c9a780cd2efcac8ea88d57e2aa20f46ccd684b8",
+   "spelling": "peel",
+   "totalSensesInSource": 23,
+   "coreSenses": [
+    {
+     "senseId": "wn::ff8c7775f7fe15452505272a4c9a780cd2efcac8ea88d57e2aa20f46ccd684b8::oewn-peel__2.35.00..",
+     "pos": "verb",
+     "sourceDefinition": "remove the skin from",
+     "coreGlossShort": "to remove the skin from fruit or vegetables",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in cooking contexts.",
+     "nuance": "peel potatoes / an apple; peel off a sticker.",
+     "naturalCollocations": [
+      {
+       "phrase": "peel the potatoes",
+       "source": "corpus"
+      },
+      {
+       "phrase": "peel off",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Peel a pear for me.",
+       "note": "Shows this sense in use: a pear.",
+       "source": "corpus"
+      },
+      {
+       "text": "Peel the potatoes and I'll cook them.",
+       "note": "Shows this sense in use: potatoes to cook.",
+       "source": "corpus"
+      },
+      {
+       "text": "Peel the lemon.",
+       "note": "Shows this sense in use: a lemon.",
+       "source": "corpus"
+      },
+      {
+       "text": "Peel the apple.",
+       "note": "Shows this sense in use: an apple.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "boil",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are things you do to food when cooking.",
+       "distinction": "To peel is to take the skin off; to boil is to cook in hot water.",
+       "exampleContrast": {
+        "target": "Peel the carrots.",
+        "other": "Boil the carrots."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "You take the skin off a banana before eating it."
+       },
+       "blankFillTest": {
+        "sentence": "Before you eat a banana, you have to ____ it.",
+        "correctSpelling": "peel"
+       },
+       "additionalDistractors": [
+        "fry",
+        "grill"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: remove the skin of fruit or vegetables; peel off (a sticker). The noun (orange peel) is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b05"
+  },
+  {
+   "headwordId": "bc7aada8b6fd7d1d7e05c6ee6368f44fcfcccb2ab1f53c4a6e703cd42633e850",
+   "spelling": "makeup",
+   "totalSensesInSource": 8,
+   "coreSenses": [
+    {
+     "senseId": "wn::bc7aada8b6fd7d1d7e05c6ee6368f44fcfcccb2ab1f53c4a6e703cd42633e850::oewn-makeup__1.06.00..",
+     "pos": "noun",
+     "sourceDefinition": "cosmetics applied to the face to improve or change your appearance",
+     "coreGlossShort": "substances like lipstick and powder put on the face to change how it looks",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "Uncountable: wear / put on / do your makeup.",
+     "naturalCollocations": [
+      {
+       "phrase": "wearing makeup",
+       "source": "corpus"
+      },
+      {
+       "phrase": "much makeup",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Layla doesn't want that much makeup.",
+       "note": "Shows this sense in use: doesn't want much.",
+       "source": "corpus"
+      },
+      {
+       "text": "Why do you wear so much makeup?",
+       "note": "Shows this sense in use: wears a lot.",
+       "source": "corpus"
+      },
+      {
+       "text": "I did my makeup in the dark.",
+       "note": "Shows this sense in use: did it in the dark.",
+       "source": "corpus"
+      },
+      {
+       "text": "Mary isn't wearing any makeup.",
+       "note": "Shows this sense in use: has none on.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "jewellery",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are things people put on to look nice.",
+       "distinction": "Makeup is put on the skin of the face; jewellery is rings, necklaces and earrings.",
+       "exampleContrast": {
+        "target": "She put on some makeup.",
+        "other": "She wore gold jewellery."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Lipstick and mascara are makeup."
+       },
+       "blankFillTest": {
+        "sentence": "She put on some ____ before the party: a little lipstick and some mascara.",
+        "correctSpelling": "makeup"
+       },
+       "additionalDistractors": [
+        "perfume",
+        "clothes"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: cosmetics. 'The parts that form something' (psychological makeup) and the make-up exam are left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b05"
+  },
+  {
+   "headwordId": "73d62c574674b47723795c25010721d0eaae5b9c062d497603f4da7ff4ca7849",
+   "spelling": "marijuana",
+   "totalSensesInSource": 4,
+   "coreSenses": [
+    {
+     "senseId": "wn::73d62c574674b47723795c25010721d0eaae5b9c062d497603f4da7ff4ca7849::oewn-marijuana__1.06.00..",
+     "pos": "noun",
+     "sourceDefinition": "the most commonly used illicit drug; considered a soft drug, it consists of the dried leaves of the hemp plant; smoked or chewed for euphoric effect",
+     "coreGlossShort": "a drug made from the dried leaves of the cannabis plant",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral; legal status varies.",
+     "tone": "News, law and health.",
+     "nuance": "medical marijuana; under the influence of marijuana.",
+     "naturalCollocations": [
+      {
+       "phrase": "medical marijuana",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The police found boxes that contained marijuana and other drugs inside the trunk of the car.",
+       "note": "Shows this sense in use: found by police.",
+       "source": "corpus"
+      },
+      {
+       "text": "The governments know that marijuana is not like beer.",
+       "note": "Shows this sense in use: different from beer.",
+       "source": "corpus"
+      },
+      {
+       "text": "Medical marijuana is legal in this state.",
+       "note": "legal for medical use",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "alcohol",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are substances that affect the mind.",
+       "distinction": "Marijuana comes from the cannabis plant; alcohol is in drinks like beer and wine.",
+       "exampleContrast": {
+        "target": "Medical marijuana is legal here.",
+        "other": "Beer contains alcohol."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A plant that some doctors prescribe for pain is medical marijuana."
+       },
+       "blankFillTest": {
+        "sentence": "Medical ____ comes from a plant, and some doctors prescribe it to reduce pain.",
+        "correctSpelling": "marijuana"
+       },
+       "additionalDistractors": [
+        "caffeine",
+        "aspirin"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the drug from the cannabis plant. The two WordNet senses share one meaning.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b05"
+  },
+  {
+   "headwordId": "6bf59eb791c4463e4178f29743ed0e82e18c13bec49dc5052fac605504dcad31",
+   "spelling": "dilute",
+   "totalSensesInSource": 11,
+   "coreSenses": [
+    {
+     "senseId": "wn::6bf59eb791c4463e4178f29743ed0e82e18c13bec49dc5052fac605504dcad31::oewn-dilute__2.30.00..",
+     "pos": "verb",
+     "sourceDefinition": "lessen the strength or flavor of a solution or mixture",
+     "coreGlossShort": "to make a liquid weaker by adding water or another liquid",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in cooking, chemistry contexts.",
+     "nuance": "dilute something with water.",
+     "naturalCollocations": [
+      {
+       "phrase": "dilute it with water",
+       "source": "corpus"
+      },
+      {
+       "phrase": "dilute the acid",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "How many liters of water did you use to dilute the acid in the test tube?",
+       "note": "mixing water into acid",
+       "source": "corpus"
+      },
+      {
+       "text": "You have to dilute it with water.",
+       "note": "Shows this sense in use: add water.",
+       "source": "corpus"
+      },
+      {
+       "text": "Diluting the mixture, he screwed on the atomizer and sprayed it on his wrist.",
+       "note": "made the mixture weaker",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "strengthen",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both change how strong something is.",
+       "distinction": "To dilute is to make weaker by adding liquid; to strengthen is to make stronger.",
+       "exampleContrast": {
+        "target": "Dilute the juice with water.",
+        "other": "Steel strengthens the bridge."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Juice that is too strong for children needs water added."
+       },
+       "blankFillTest": {
+        "sentence": "This juice is very strong, so ____ it with water before giving it to children.",
+        "correctSpelling": "dilute"
+       },
+       "additionalDistractors": [
+        "heat",
+        "freeze"
+       ]
+      }
+     ],
+     "collocationDiscriminations": [
+      {
+       "correctPhrase": "dilute it with water",
+       "wrongPhrase": "dilute it by water",
+       "whyWrong": "You dilute something 'with' water."
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: make a liquid weaker by adding water. 'Weaken' (dilute a policy) is close; the adjective is rare.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b05"
+  },
+  {
+   "headwordId": "e6e0b70ab75641088a343ce07045ec40c0413fa8d0a0b6f50b10d2f55e02f349",
+   "spelling": "harassment",
+   "totalSensesInSource": 5,
+   "coreSenses": [
+    {
+     "senseId": "wn::e6e0b70ab75641088a343ce07045ec40c0413fa8d0a0b6f50b10d2f55e02f349::oewn-harassment__1.04.00..",
+     "pos": "noun",
+     "sourceDefinition": "the act of tormenting by continued persistent attacks and criticism",
+     "coreGlossShort": "repeated behaviour that upsets, threatens or annoys someone",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+     "tone": "Workplace, legal and news.",
+     "nuance": "sexual harassment; harassment at work / online.",
+     "naturalCollocations": [
+      {
+       "phrase": "sexual harassment",
+       "source": "corpus"
+      },
+      {
+       "phrase": "bullying and harassment",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Sexual harassment is absolutely not permitted here.",
+       "note": "Shows this sense in use: not permitted here.",
+       "source": "corpus"
+      },
+      {
+       "text": "Mary was subjected to persistent bullying and harassment at work.",
+       "note": "Shows this sense in use: at work.",
+       "source": "corpus"
+      },
+      {
+       "text": "Miroslav recognized the importance of reporting the troll's relentless harassment and promptly alerted the authorities.",
+       "note": "Shows this sense in use: reported it.",
+       "source": "corpus"
+      },
+      {
+       "text": "Sexual harassment can be a serious problem in the workplace.",
+       "note": "Shows this sense in use: a workplace problem.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "support",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how people treat someone.",
+       "distinction": "Harassment is repeated unwanted, upsetting behaviour; support is help and encouragement.",
+       "exampleContrast": {
+        "target": "She reported the harassment.",
+        "other": "Thanks for your support."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Insulting messages and threats are harassment."
+       },
+       "blankFillTest": {
+        "sentence": "She reported her boss for constant ____: insulting messages, unwanted comments and threats.",
+        "correctSpelling": "harassment"
+       },
+       "additionalDistractors": [
+        "praise",
+        "kindness"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: repeated unwanted, threatening behaviour. The 'annoyance' sense is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b05"
+  }
+ ]
+}

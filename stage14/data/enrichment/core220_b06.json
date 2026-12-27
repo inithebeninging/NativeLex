@@ -1,0 +1,2581 @@
+{
+  "schemaVersion": "stage14-enrichment-v1",
+  "batchLabel": "core220_extension_b06",
+  "words": [
+    {
+      "headwordId": "bf29b51ab1d94a503fe36ca5b0d5deb3431cbfae108b3f493dc97290e591cf81",
+      "spelling": "loath",
+      "totalSensesInSource": 5,
+      "coreSenses": [
+        {
+          "senseId": "wn::bf29b51ab1d94a503fe36ca5b0d5deb3431cbfae108b3f493dc97290e591cf81::oewn-loath__5.00.00.unwilling.00",
+          "pos": "adjective",
+          "sourceDefinition": "unwillingness to do something contrary to your custom",
+          "coreGlossShort": "unwilling to do something (loath to do)",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral to mildly negative.",
+          "tone": "Formal and written contexts.",
+          "nuance": "Loath is an adjective used as 'be loath to do something'. Loathe (with -e) is a verb meaning hate.",
+          "naturalCollocations": [
+            {
+              "phrase": "loath to take",
+              "source": "corpus"
+            },
+            {
+              "phrase": "loath to share",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom and Mary are loath to share any details of their private life.",
+              "note": "being loath to share private details",
+              "source": "corpus"
+            },
+            {
+              "text": "Now, imposing such tariffs or trade barriers and restrictions of any kind are steps that I am loath to take. And in a moment I'll mention the sound economic reasons for this: that over the long run such trade barriers hurt every American worker and consumer. But the Japanese semiconductors were a special case.",
+              "note": "steps that someone is loath to take",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "loathe",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words differ by one letter.",
+              "distinction": "Loathe is a verb meaning hate (I loathe spiders); loath is an adjective meaning unwilling, used after 'be'.",
+              "exampleContrast": {
+                "target": "She was loath to leave the party.",
+                "other": "She loathes parties."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "After 'was' and before 'to + verb', an adjective is needed; 'loathe' is a verb."
+              },
+              "blankFillTest": {
+                "sentence": "She was ____ to lend him money again after he failed to pay it back.",
+                "correctSpelling": "loath"
+              },
+              "additionalDistractors": [
+                "lonely",
+                "lovely"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.22,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::bf29b51ab1d94a503fe36ca5b0d5deb3431cbfae108b3f493dc97290e591cf81::oewn-loath__5.00.00.unwilling.00",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.628
+          },
+          "tier": "C2_2"
+        }
+      ],
+      "excludedSenseRationale": "loath has two close WordNet senses (unwilling / strongly opposed); both mean 'unwilling' and are kept as one.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "d46b07714fdee13dcf082e516fceb4a82dd09f0c1ad80a56f9272478e7cc77bd",
+      "spelling": "loathe",
+      "totalSensesInSource": 3,
+      "coreSenses": [
+        {
+          "senseId": "wn::d46b07714fdee13dcf082e516fceb4a82dd09f0c1ad80a56f9272478e7cc77bd::oewn-loathe__2.37.00..",
+          "pos": "verb",
+          "sourceDefinition": "find repugnant",
+          "coreGlossShort": "to hate something or someone very much",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Strongly negative; it presents the situation or person in an unfavourable light.",
+          "tone": "Everyday and written; stronger than 'hate'.",
+          "nuance": "Loathe is a verb (I loathe mosquitoes); loath is an adjective (loath to do).",
+          "naturalCollocations": [
+            {
+              "phrase": "loathe mosquitoes",
+              "source": "corpus"
+            },
+            {
+              "phrase": "loathe ignorance",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I loathe ignorance.",
+              "note": "'I loathe ignorance.'",
+              "source": "corpus"
+            },
+            {
+              "text": "I loathe mosquitoes with a passion.",
+              "note": "loathing mosquitoes with a passion",
+              "source": "corpus"
+            },
+            {
+              "text": "I loathe these times like bitumen.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I loathe you.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "My neighbors loathe me.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "\"Loathed have I lived and useless, since the day / when man's great monarch and the God's dread sire / breathed his avenging blast and scathed me with his fire.\"",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "loath",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words differ by one letter.",
+              "distinction": "Loath is an adjective meaning unwilling; loathe is the verb meaning hate. After 'I' a verb is needed.",
+              "exampleContrast": {
+                "target": "I loathe cold weather.",
+                "other": "I am loath to go out in the cold."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "After the subject 'I' a verb is needed; 'loath' is an adjective."
+              },
+              "blankFillTest": {
+                "sentence": "I ____ getting up early on cold winter mornings.",
+                "correctSpelling": "loathe"
+              },
+              "additionalDistractors": [
+                "lonely",
+                "lovely"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 3.7,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::d46b07714fdee13dcf082e516fceb4a82dd09f0c1ad80a56f9272478e7cc77bd::oewn-loathe__2.37.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 3.7
+          },
+          "tier": "C2_1"
+        }
+      ],
+      "excludedSenseRationale": "loathe has one WordNet sense, kept.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "1eb8483710f54a1cb9b8882b6f18da99c39032eb52cba0ce9911e5e59bae134b",
+      "spelling": "loose",
+      "totalSensesInSource": 44,
+      "coreSenses": [
+        {
+          "senseId": "wn::1eb8483710f54a1cb9b8882b6f18da99c39032eb52cba0ce9911e5e59bae134b::oewn-loose__3.00.01..",
+          "pos": "adjective",
+          "sourceDefinition": "not tight; not closely constrained or constricted or constricting",
+          "coreGlossShort": "(of clothes) not fitting tightly",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; can be comfortable.",
+          "tone": "Used in everyday speech and writing.",
+          "nuance": "Loose (rhymes with 'goose') = not tight. Lose (rhymes with 'shoes') = no longer have.",
+          "naturalCollocations": [
+            {
+              "phrase": "a loose dress",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a loose cloak",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "A nugging-dress is an exotic dress, especially a loose dress worn by and characteristic of harlots. Brothels were called \"nugging houses\".",
+              "note": "Shows this sense in context: a loose dress",
+              "source": "corpus"
+            },
+            {
+              "text": "A shooting-dress of dark cloth intimated the rank of the wearer, though concealed in part by a large and loose cloak of a dark brown colour.",
+              "note": "a large and loose cloak",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "lose",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words look almost the same.",
+              "distinction": "Lose is a verb meaning no longer have; loose is an adjective meaning not tight.",
+              "exampleContrast": {
+                "target": "These trousers are too loose.",
+                "other": "Don't lose your keys."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "After 'too' an adjective is needed; 'lose' is a verb."
+              },
+              "blankFillTest": {
+                "sentence": "These jeans are too ____; I need a belt to keep them up.",
+                "correctSpelling": "loose"
+              },
+              "additionalDistractors": [
+                "lost",
+                "lazy"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 42.92,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::1eb8483710f54a1cb9b8882b6f18da99c39032eb52cba0ce9911e5e59bae134b::oewn-loose__5.00.00.unchaste.00",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 1.262
+          },
+          "tier": "C1_2"
+        },
+        {
+          "senseId": "wn::1eb8483710f54a1cb9b8882b6f18da99c39032eb52cba0ce9911e5e59bae134b::oewn-loose__3.00.04..",
+          "pos": "adjective",
+          "sourceDefinition": "not affixed",
+          "coreGlossShort": "not firmly fixed in place",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral, sometimes a problem to fix.",
+          "tone": "Used in everyday speech and writing.",
+          "nuance": "A loose tooth, a loose screw, a loose pipe; 'have a screw loose' = be a little crazy.",
+          "naturalCollocations": [
+            {
+              "phrase": "a loose tooth",
+              "source": "editorial"
+            },
+            {
+              "phrase": "loose glass",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a screw loose",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I keep wiggling the loose tooth with my tongue.",
+              "note": "wiggling a loose tooth",
+              "source": "corpus"
+            },
+            {
+              "text": "The drainpipe connected to her kitchen sink was loose, causing water to leak onto the floor.",
+              "note": "a loose drainpipe causing a leak",
+              "source": "corpus"
+            },
+            {
+              "text": "Yanni used the safety razor to pick out any loose glass in the bullseye.",
+              "note": "picking out loose glass",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "tight",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how firmly something is fixed.",
+              "distinction": "Tight means firmly fixed; loose means it moves because it is not fixed well.",
+              "exampleContrast": {
+                "target": "My front tooth is loose.",
+                "other": "Make sure the lid is tight."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A pipe that leaks because it moves is not firmly fixed, which contradicts 'tight'."
+              },
+              "blankFillTest": {
+                "sentence": "Water leaked onto the floor because a pipe under the sink was ____.",
+                "correctSpelling": "loose"
+              },
+              "additionalDistractors": [
+                "purple",
+                "hungry"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 42.92,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::1eb8483710f54a1cb9b8882b6f18da99c39032eb52cba0ce9911e5e59bae134b::oewn-loose__5.00.00.unchaste.00",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 1.262
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "loose has many adjective senses (not dense, a loose ball, not literal, not officially controlled). Kept: 'not tight' (clothes) and 'not firmly fixed' (a loose tooth, a loose screw).",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "670dce85f3822b314ce7f06faf79f0048f5b918bc7628bfe498c87c743a5639b",
+      "spelling": "moral",
+      "totalSensesInSource": 16,
+      "coreSenses": [
+        {
+          "senseId": "wn::670dce85f3822b314ce7f06faf79f0048f5b918bc7628bfe498c87c743a5639b::oewn-moral__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "concerned with principles of right and wrong or conforming to standards of behavior and character based on those principles",
+          "coreGlossShort": "relating to right and wrong behaviour",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral to positive.",
+          "tone": "Everyday and academic.",
+          "nuance": "Moral (stress MOR-al) is about right and wrong; morale (mo-RAL) is a group's confidence.",
+          "naturalCollocations": [
+            {
+              "phrase": "a moral life",
+              "source": "corpus"
+            },
+            {
+              "phrase": "moral decay",
+              "source": "corpus"
+            },
+            {
+              "phrase": "moral values",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "He lived a moral life.",
+              "note": "Shows this sense in context: living a moral life",
+              "source": "corpus"
+            },
+            {
+              "text": "in truth, moral decay hastened the decline of the Roman Empire",
+              "note": "moral decay and the Roman Empire",
+              "source": "corpus"
+            },
+            {
+              "text": "A good person is a moral person.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Moral values are important in society.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "There are universal moral laws.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "There's no such thing as moral or immoral books. Books are either well-written or badly written. Nothing more.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "morale",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words look and sound similar.",
+              "distinction": "Morale is the confidence and spirit of a group; moral is about right and wrong.",
+              "exampleContrast": {
+                "target": "Lying is a moral issue.",
+                "other": "Team morale is high."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Whether stealing is wrong is a question of right and wrong (moral), not of team spirit."
+              },
+              "blankFillTest": {
+                "sentence": "Is it ever a ____ choice to steal food to feed your family?",
+                "correctSpelling": "moral"
+              },
+              "additionalDistractors": [
+                "mortal",
+                "modern"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 48.47,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::670dce85f3822b314ce7f06faf79f0048f5b918bc7628bfe498c87c743a5639b::oewn-moral__3.00.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 42.16
+          },
+          "tier": "B2_1"
+        },
+        {
+          "senseId": "wn::670dce85f3822b314ce7f06faf79f0048f5b918bc7628bfe498c87c743a5639b::oewn-moral__1.10.00..",
+          "pos": "noun",
+          "sourceDefinition": "the significance of a story or event",
+          "coreGlossShort": "the lesson that a story teaches",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Everyday and literary: 'the moral of the story'.",
+          "nuance": "Fixed phrase: the moral of the story is...",
+          "naturalCollocations": [
+            {
+              "phrase": "the moral of the story",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The moral of the story is that honesty pays.",
+              "note": "the fixed phrase in a typical use",
+              "source": "editorial"
+            },
+            {
+              "text": "Every fable by Aesop ends with a moral.",
+              "note": "shows the noun as a story's lesson",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "morale",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words look and sound similar.",
+              "distinction": "Morale is a group's spirit; the moral of a story is its lesson.",
+              "exampleContrast": {
+                "target": "The moral of the story is clear.",
+                "other": "The soldiers' morale was low."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A story teaches a lesson; a story does not have 'team spirit'."
+              },
+              "blankFillTest": {
+                "sentence": "The ____ of the story is that slow and steady wins the race.",
+                "correctSpelling": "moral"
+              },
+              "additionalDistractors": [
+                "mortal",
+                "menu"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 0 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 48.47,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::670dce85f3822b314ce7f06faf79f0048f5b918bc7628bfe498c87c743a5639b::oewn-moral__3.00.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.996
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "moral also means 'psychological rather than physical' (moral support); kept are the adjective 'about right and wrong' and the noun 'the lesson of a story'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "3f3012cca7efc9502fe59b53bd0d32e6a70263e857935e9d5be7fd379ccbbdcb",
+      "spelling": "morale",
+      "totalSensesInSource": 3,
+      "coreSenses": [
+        {
+          "senseId": "wn::3f3012cca7efc9502fe59b53bd0d32e6a70263e857935e9d5be7fd379ccbbdcb::oewn-morale__1.07.00..",
+          "pos": "noun",
+          "sourceDefinition": "the spirit of a group that makes the members want the group to succeed",
+          "coreGlossShort": "the confidence and enthusiasm of a person or group",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; high or low morale.",
+          "tone": "Workplace, military and sports language.",
+          "nuance": "Morale (mo-RAL) is high or low; it can be boosted or damaged. Moral = about right and wrong.",
+          "naturalCollocations": [
+            {
+              "phrase": "morale was excellent",
+              "source": "editorial"
+            },
+            {
+              "phrase": "boost morale",
+              "source": "corpus"
+            },
+            {
+              "phrase": "low morale",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The morale of those men was excellent.",
+              "note": "the excellent morale of men",
+              "source": "corpus"
+            },
+            {
+              "text": "the new leader had a galvanic effect on morale",
+              "note": "a new leader's effect on morale",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "moral",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words look and sound similar.",
+              "distinction": "Moral means about right and wrong, or a story's lesson; morale is a group's spirit.",
+              "exampleContrast": {
+                "target": "The win boosted the team's morale.",
+                "other": "It's a moral question."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Losing games affects the team's spirit (morale), not its sense of right and wrong."
+              },
+              "blankFillTest": {
+                "sentence": "After five losses in a row, team ____ was very low.",
+                "correctSpelling": "morale"
+              },
+              "additionalDistractors": [
+                "mortal",
+                "motor"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 0.74,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::3f3012cca7efc9502fe59b53bd0d32e6a70263e857935e9d5be7fd379ccbbdcb::oewn-morale__1.07.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.74
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "morale has two close senses (individual / group confidence); they are kept as one.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "72312d587423e4d5f515ac74fc8573734f9e3c8bc2a32edc46c1fbed9512e0cc",
+      "spelling": "personal",
+      "totalSensesInSource": 18,
+      "coreSenses": [
+        {
+          "senseId": "wn::72312d587423e4d5f515ac74fc8573734f9e3c8bc2a32edc46c1fbed9512e0cc::oewn-personal__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "concerning or affecting a particular person or his or her private life and personality",
+          "coreGlossShort": "belonging to or concerning one particular person and their private life",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; 'too personal' suggests intrusive.",
+          "tone": "Used in everyday speech and writing.",
+          "nuance": "Personal (PER-son-al) = private, about one person. Personnel (per-son-NEL) = staff.",
+          "naturalCollocations": [
+            {
+              "phrase": "personal questions",
+              "source": "corpus"
+            },
+            {
+              "phrase": "personal hygiene",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a personal connection",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Leonid didn't ask any more personal questions.",
+              "note": "not asking more personal questions",
+              "source": "corpus"
+            },
+            {
+              "text": "Personal hygiene is very important.",
+              "note": "Shows this sense in context: personal hygiene",
+              "source": "corpus"
+            },
+            {
+              "text": "Each person felt a personal connection to the tragedy that had befallen them.",
+              "note": "a personal connection to a tragedy",
+              "source": "corpus"
+            },
+            {
+              "text": "I went to the desk and the clerk asked me for my personal details.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I have some personal business to take care of.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "she edited the letters of the politician so as to omit the most personal passages",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "We all make decisions based on our personal experiences.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Do you have an appointment with your personal doctor?",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "That's my personal favourite.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "What’s a personal goal you’re currently working on?",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "personnel",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words look very similar.",
+              "distinction": "Personnel is a noun meaning the staff of an organization; personal is an adjective meaning private.",
+              "exampleContrast": {
+                "target": "Please don't ask personal questions.",
+                "other": "All personnel must wear ID badges."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "Before 'questions' an adjective is needed; 'personnel' is a noun meaning staff."
+              },
+              "blankFillTest": {
+                "sentence": "She refused to answer any ____ questions about her family.",
+                "correctSpelling": "personal"
+              },
+              "additionalDistractors": [
+                "permanent",
+                "perfect"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 83.25,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::72312d587423e4d5f515ac74fc8573734f9e3c8bc2a32edc46c1fbed9512e0cc::oewn-personal__3.00.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 79.347
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "personal also has grammar ('personal pronoun') and newspaper 'personals' senses; kept is 'belonging to or about one particular person and their private life'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "2e8e278aec3baad9aa880f3bbb89617dfcbbff93c99ee9c532a97340ea4fd747",
+      "spelling": "personnel",
+      "totalSensesInSource": 5,
+      "coreSenses": [
+        {
+          "senseId": "wn::2e8e278aec3baad9aa880f3bbb89617dfcbbff93c99ee9c532a97340ea4fd747::oewn-personnel__1.14.00..",
+          "pos": "noun",
+          "sourceDefinition": "group of people willing to obey orders",
+          "coreGlossShort": "the people who work for an organization; its staff",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral, official; the word itself carries no strong positive or negative feeling.",
+          "tone": "Formal, military and business language.",
+          "nuance": "Personnel is a plural-sense noun (personnel are...). 'Personnel department' = HR.",
+          "naturalCollocations": [
+            {
+              "phrase": "security personnel",
+              "source": "corpus"
+            },
+            {
+              "phrase": "personnel department",
+              "source": "corpus"
+            },
+            {
+              "phrase": "enlisted personnel",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "that area is restricted to security personnel only",
+              "note": "an area restricted to security personnel",
+              "source": "corpus"
+            },
+            {
+              "text": "Enclose your resume in this envelope and submit it to the personnel department.",
+              "note": "submitting a resume to the personnel department",
+              "source": "corpus"
+            },
+            {
+              "text": "The airman is the entry-level rank for enlisted personnel in the Air and Space Force.",
+              "note": "Shows this sense in context: enlisted personnel",
+              "source": "corpus"
+            },
+            {
+              "text": "Documents presented to court state that the security personnel were armed with deadly weapons and brandished them “with gusto” as they stormed into the offices and made the arrests.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "But there were not enough personnel, stationery or cameras to cope with the hastily arranged conference.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "No unauthorised personnel.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "They plan to evacuate all nonessential personnel from the embassy.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "personal",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words look very similar.",
+              "distinction": "Personal is an adjective meaning private; personnel is a noun meaning staff.",
+              "exampleContrast": {
+                "target": "Only authorized personnel may enter.",
+                "other": "This is my personal opinion."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "After 'authorized' a noun is needed for 'may enter'; 'personal' is an adjective."
+              },
+              "blankFillTest": {
+                "sentence": "This area is for authorized ____ only.",
+                "correctSpelling": "personnel"
+              },
+              "additionalDistractors": [
+                "personality",
+                "personally"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.22,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::2e8e278aec3baad9aa880f3bbb89617dfcbbff93c99ee9c532a97340ea4fd747::oewn-personnel__1.14.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.519
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "personnel's two senses (staff / the human-resources department) are both kept as one.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "4794525e40a17840fff82b801264641720e263cbf2f58ec633c7c79ac840dcf4",
+      "spelling": "precede",
+      "totalSensesInSource": 9,
+      "coreSenses": [
+        {
+          "senseId": "wn::4794525e40a17840fff82b801264641720e263cbf2f58ec633c7c79ac840dcf4::oewn-precede__2.42.01..",
+          "pos": "verb",
+          "sourceDefinition": "come before",
+          "coreGlossShort": "to come before something in time, order or position",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Formal and academic.",
+          "nuance": "Precede = come before; proceed = continue or go forward. Adjectives precede nouns in English.",
+          "naturalCollocations": [
+            {
+              "phrase": "precede the noun",
+              "source": "corpus"
+            },
+            {
+              "phrase": "precede a headache",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Most English adjectives precede the noun they modify",
+              "note": "adjectives preceding the noun they modify",
+              "source": "corpus"
+            },
+            {
+              "text": "various aural effects that precede a migraine headache",
+              "note": "effects that precede a migraine",
+              "source": "corpus"
+            },
+            {
+              "text": "In Asia men usually precede women when walking.",
+              "note": "men preceding women when walking",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "proceed",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words look and sound similar.",
+              "distinction": "Proceed means continue or go forward; precede means come before something.",
+              "exampleContrast": {
+                "target": "Lightning precedes thunder.",
+                "other": "Please proceed to gate 5."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Adjectives come before nouns; 'proceed the noun' is meaningless (proceed does not take an object)."
+              },
+              "blankFillTest": {
+                "sentence": "In English, adjectives usually ____ the noun they describe.",
+                "correctSpelling": "precede"
+              },
+              "additionalDistractors": [
+                "prefer",
+                "pretend"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 11.1,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::4794525e40a17840fff82b801264641720e263cbf2f58ec633c7c79ac840dcf4::oewn-precede__2.42.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 4.757
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "precede's five WordNet senses all mean 'come before'; the core one is kept.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "3ef254769a7e06332e4ec7b9d6ab61fc4995f324777974a7600f0b8a21b0e153",
+      "spelling": "prescribe",
+      "totalSensesInSource": 7,
+      "coreSenses": [
+        {
+          "senseId": "wn::3ef254769a7e06332e4ec7b9d6ab61fc4995f324777974a7600f0b8a21b0e153::oewn-prescribe__2.32.01..",
+          "pos": "verb",
+          "sourceDefinition": "(medicine) order the use of (a treatment, medicine, etc.), usually by written prescription",
+          "coreGlossShort": "(of a doctor) to say officially what medicine a patient should take",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Medical and everyday.",
+          "nuance": "A doctor prescribes medicine; the paper is a 'prescription'. Proscribe (rare) means forbid.",
+          "naturalCollocations": [
+            {
+              "phrase": "prescribe medication",
+              "source": "editorial"
+            },
+            {
+              "phrase": "prescribe you anything",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Did the doctor prescribe you anything?",
+              "note": "'Did the doctor prescribe you anything?'",
+              "source": "corpus"
+            },
+            {
+              "text": "Can you prescribe me these medications?",
+              "note": "asking for medications to be prescribed",
+              "source": "corpus"
+            },
+            {
+              "text": "Prescribe the boy some medication!",
+              "note": "prescribing a boy some medication",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "describe",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words look similar.",
+              "distinction": "Describe means say what something is like; prescribe means order a medicine.",
+              "exampleContrast": {
+                "target": "The doctor prescribed antibiotics.",
+                "other": "Can you describe the pain?"
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A doctor orders antibiotics for an infection; 'described some antibiotics' does not mean giving them to the patient."
+              },
+              "blankFillTest": {
+                "sentence": "The doctor ____d antibiotics for my ear infection.",
+                "correctSpelling": "prescribe"
+              },
+              "additionalDistractors": [
+                "subscribe",
+                "pretend"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.96,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::3ef254769a7e06332e4ec7b9d6ab61fc4995f324777974a7600f0b8a21b0e153::oewn-prescribe__2.32.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.592
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "prescribe's 'issue orders' and 'recommend' senses are less common; kept is the medical 'order a medicine or treatment'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "18becd6894a16635a725541cc898893f584baa05698f521b36fcf96b855ca006",
+      "spelling": "conscious",
+      "totalSensesInSource": 10,
+      "coreSenses": [
+        {
+          "senseId": "wn::18becd6894a16635a725541cc898893f584baa05698f521b36fcf96b855ca006::oewn-conscious__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "knowing and perceiving; having awareness of surroundings and sensations and thoughts",
+          "coreGlossShort": "awake and able to understand what is happening around you",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Everyday and medical.",
+          "nuance": "Conscious (adjective) = awake / aware; conscience (noun) = your sense of right and wrong.",
+          "naturalCollocations": [
+            {
+              "phrase": "fully conscious",
+              "source": "editorial"
+            },
+            {
+              "phrase": "conscious of",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "became conscious that he was being followed",
+              "note": "becoming conscious that he was being followed",
+              "source": "corpus"
+            },
+            {
+              "text": "few voters seem conscious of the issue's importance",
+              "note": "few voters conscious of an issue's importance",
+              "source": "corpus"
+            },
+            {
+              "text": "After the accident, the driver was still conscious and could speak.",
+              "note": "the 'awake' medical sense",
+              "source": "editorial"
+            },
+            {
+              "text": "According to Eugene Wigner, a Nobel laureate in Physics, human conscious awareness might actually \"reach out\" – in some unexplained way – and change the physical state of a system.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "In general the physical and mental form of conscious beings is an expression of the character of the planet on which they live. On certain very large and aqueous planets, for instance, we found that civilization had been achieved by marine organisms. On these huge globes no land-dwellers as large as a man could possibly thrive, for gravitation would have nailed them to the ground. But in the water there was no such limitation to bulk. One peculiarity of these big worlds was that, owing to the crushing action of gravitation, there were seldom any great elevations and depressions in their surface. Thus they were usually covered by a shallow ocean, broken here and there by archipelagos of small, low islands.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The inconvenient improbability that we exist as self-conscious beings raises the ontological questions of where, when, and how did it all come into being.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "\"To answer the latter question, one possibility is that all conscious beings are the single journeys of neurotransmitters in the existential crisis of an omnipotent entity attempting introspection.\" \"I really, really like that hypothesis, and I never found it better formulated than how you did it here.\"",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The whole struck her as so ridiculous that, despite every effort to the contrary, she burst into a fit of incontrollable laughter, in which she was joined by her father, though with more moderation, and finally by the Master of Ravenswood himself, though conscious that the jest was at his own expense.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "conscience",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words look and sound similar.",
+              "distinction": "Conscience is a noun (your inner sense of right and wrong); conscious is an adjective meaning awake or aware.",
+              "exampleContrast": {
+                "target": "He was conscious after the fall.",
+                "other": "He has a guilty conscience."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "After 'was still' an adjective is needed; 'conscience' is a noun."
+              },
+              "blankFillTest": {
+                "sentence": "After the accident, the driver was still ____ and could answer questions.",
+                "correctSpelling": "conscious"
+              },
+              "additionalDistractors": [
+                "generous",
+                "famous"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 66.6,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::18becd6894a16635a725541cc898893f584baa05698f521b36fcf96b855ca006::oewn-conscious__3.00.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 38.332
+          },
+          "tier": "B2_1"
+        },
+        {
+          "senseId": "wn::18becd6894a16635a725541cc898893f584baa05698f521b36fcf96b855ca006::oewn-conscious__5.00.00.intended.00",
+          "pos": "adjective",
+          "sourceDefinition": "intentionally conceived",
+          "coreGlossShort": "done deliberately, with awareness",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Everyday and formal.",
+          "nuance": "A conscious decision / effort / choice = deliberate.",
+          "naturalCollocations": [
+            {
+              "phrase": "a conscious decision",
+              "source": "corpus"
+            },
+            {
+              "phrase": "the conscious aim",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Is this a conscious decision?",
+              "note": "'Is this a conscious decision?'",
+              "source": "corpus"
+            },
+            {
+              "text": "it was created with the conscious aim of answering immediate needs",
+              "note": "the conscious aim of answering needs",
+              "source": "corpus"
+            },
+            {
+              "text": "I'm very self-conscious.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The English teacher's remarks make foreign learners feel inferior and self-conscious.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "accidental",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe whether something was intended.",
+              "distinction": "Accidental means not planned; conscious means deliberate.",
+              "exampleContrast": {
+                "target": "She made a conscious effort to listen.",
+                "other": "The fire was accidental."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "An effort you make on purpose is deliberate, which contradicts 'accidental'."
+              },
+              "blankFillTest": {
+                "sentence": "She made a ____ effort to speak more slowly so everyone could follow.",
+                "correctSpelling": "conscious"
+              },
+              "additionalDistractors": [
+                "purple",
+                "frozen"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 66.6,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::18becd6894a16635a725541cc898893f584baa05698f521b36fcf96b855ca006::oewn-conscious__3.00.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 26.716
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "conscious has three senses (deliberate, awake, aware of); kept are 'awake and aware' and 'deliberate' (a conscious decision).",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "270c43ead39a9051869162a13a94eb56eab1da879fdc44169e05d24e2ca36ea9",
+      "spelling": "conscience",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::270c43ead39a9051869162a13a94eb56eab1da879fdc44169e05d24e2ca36ea9::oewn-conscience__1.16.00..",
+          "pos": "noun",
+          "sourceDefinition": "motivation deriving logically from ethical or moral principles that govern a person's thoughts and actions",
+          "coreGlossShort": "the inner sense that tells you what is right and wrong",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; 'guilty conscience' is negative, 'clear conscience' positive.",
+          "tone": "Everyday and literary.",
+          "nuance": "A guilty / clear conscience; 'have no conscience' = feel no guilt. Pronounced CON-shuns.",
+          "naturalCollocations": [
+            {
+              "phrase": "a guilty conscience",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a clear conscience",
+              "source": "corpus"
+            },
+            {
+              "phrase": "no conscience",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I feel a guilty conscience when I think only of myself.",
+              "note": "feeling a guilty conscience",
+              "source": "corpus"
+            },
+            {
+              "text": "A clear conscience is an extraordinarily soft pillow.",
+              "note": "a clear conscience as a soft pillow",
+              "source": "corpus"
+            },
+            {
+              "text": "A sociopathic person has no conscience.",
+              "note": "a sociopath having no conscience",
+              "source": "corpus"
+            },
+            {
+              "text": "I'd always prefer to fool myself into thinking that life isn't as hard as it seems to make my personal conscience feel lighter.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "conscious",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words look and sound similar.",
+              "distinction": "Conscious is an adjective meaning awake or aware; conscience is a noun for your sense of right and wrong.",
+              "exampleContrast": {
+                "target": "My conscience told me to return the wallet.",
+                "other": "He was conscious of the risk."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "After 'guilty' a noun is needed; 'conscious' is an adjective."
+              },
+              "blankFillTest": {
+                "sentence": "He couldn't sleep because of his guilty ____ after lying to his mother.",
+                "correctSpelling": "conscience"
+              },
+              "additionalDistractors": [
+                "science",
+                "courage"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 25.16,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::270c43ead39a9051869162a13a94eb56eab1da879fdc44169e05d24e2ca36ea9::oewn-conscience__1.12.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.997
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "conscience's three senses (moral principles, conformity to them, guilty feeling) are closely related and kept as one.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "6c39e5c63970f54d97e3bea93ec0183c4da235c216de8e7138ace4228bb5b8a5",
+      "spelling": "continual",
+      "totalSensesInSource": 5,
+      "coreSenses": [
+        {
+          "senseId": "wn::6c39e5c63970f54d97e3bea93ec0183c4da235c216de8e7138ace4228bb5b8a5::oewn-continual__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "recurring regularly or frequently in a prolonged and closely spaced series",
+          "coreGlossShort": "happening again and again, often annoyingly",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Often negative (continual complaints, interruptions).",
+          "tone": "Formal and written contexts.",
+          "nuance": "Careful usage: continual = repeated with breaks; continuous = without any break.",
+          "naturalCollocations": [
+            {
+              "phrase": "continual improvement",
+              "source": "corpus"
+            },
+            {
+              "phrase": "continual interruptions",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Continual improvement of the organization's overall performance should be a permanent objective of the organization.",
+              "note": "continual improvement of performance",
+              "source": "corpus"
+            },
+            {
+              "text": "I'm tired of your continual complaints.",
+              "note": "the 'repeated, annoying' sense typical of continual",
+              "source": "editorial"
+            },
+            {
+              "text": "From the diagram, we can infer a continual increase in revenue over the past several months.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Today is the fifth day of continual stock price decline.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "As wind blows across the surface of the ocean or a lake, the continual disturbance creates a wave crest.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "continuous",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe things that continue.",
+              "distinction": "Continuous means without any break at all; continual means repeated again and again with breaks.",
+              "exampleContrast": {
+                "target": "The phone's continual ringing drove me mad.",
+                "other": "The brain needs a continuous supply of blood."
+              },
+              "answerSafety": {
+                "basis": "speaker_intent_or_impression",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both words are used for repeated events in everyday English, so a blank could accept both; the careful distinction is about whether there are gaps."
+              },
+              "impressionChoice": {
+                "impressionDescription": "The speaker wants to stress that the interruptions kept happening again and again, with short pauses between them.",
+                "correctSpelling": "continual",
+                "whyCorrect": "In careful usage 'continual' means repeated with breaks; 'continuous' means with no break at all."
+              },
+              "additionalDistractors": [
+                "careful",
+                "colourful"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.85,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::6c39e5c63970f54d97e3bea93ec0183c4da235c216de8e7138ace4228bb5b8a5::oewn-continual__3.00.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.439
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "continual's two senses ('repeated often' and 'without interruption') overlap; kept is the careful-usage meaning 'happening again and again', which is what distinguishes it from 'continuous'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "f2a58fc77b9faf860e5b80828d4e08ba829c6fce5497b934799a4c9b9d11bfac",
+      "spelling": "continuous",
+      "totalSensesInSource": 8,
+      "coreSenses": [
+        {
+          "senseId": "wn::f2a58fc77b9faf860e5b80828d4e08ba829c6fce5497b934799a4c9b9d11bfac::oewn-continuous__3.00.01..",
+          "pos": "adjective",
+          "sourceDefinition": "continuing in time or space without interruption",
+          "coreGlossShort": "continuing without any break or pause",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Everyday, scientific and technical.",
+          "nuance": "Continuous supply / flow / process; continual means repeated with breaks.",
+          "naturalCollocations": [
+            {
+              "phrase": "a continuous supply",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a continuous process",
+              "source": "corpus"
+            },
+            {
+              "phrase": "continuous coverage",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The brain needs a continuous supply of blood.",
+              "note": "the brain needing a continuous supply of blood",
+              "source": "corpus"
+            },
+            {
+              "text": "Sperm production is a continuous process throughout a man's life.",
+              "note": "a continuous process throughout life",
+              "source": "corpus"
+            },
+            {
+              "text": "a public desensitized by continuous television coverage of atrocities",
+              "note": "continuous television coverage",
+              "source": "corpus"
+            },
+            {
+              "text": "We use dashed lines for the model, and continuous lines for the reality.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "This conception of matter, as infinitely divisible and continuous, was taught by Anaxagoras more than four centuries before the Christian era, and in the philosophy of Aristotle the same ideas are found.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The consumerist society contributes to a continuous increase in the amount of household waste.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The cerebellum requires continuous blood supply.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Continuous practice allows for the retention of grammar rules, sentence structures, and idiomatic expressions.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I have been in a continuous, unending, hopeless pursuit to prove myself.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The healing was gradual but continuous.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "occasional",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how often something happens.",
+              "distinction": "Occasional means happening sometimes; continuous means without any break.",
+              "exampleContrast": {
+                "target": "The brain needs a continuous supply of oxygen.",
+                "other": "There will be occasional showers."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A supply 'every second of the day' has no breaks, which contradicts 'occasional'."
+              },
+              "blankFillTest": {
+                "sentence": "The brain needs a ____ supply of oxygen every second of the day.",
+                "correctSpelling": "continuous"
+              },
+              "additionalDistractors": [
+                "curious",
+                "courteous"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 8.88,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::f2a58fc77b9faf860e5b80828d4e08ba829c6fce5497b934799a4c9b9d11bfac::oewn-continuous__3.00.01..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 8.528
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "continuous also has a mathematical sense (a continuous function); kept is the general 'without any break'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "8512bae9a908953efc9aad6fdbf9f218f485d5e97ad4ee9a3f9439054996dbad",
+      "spelling": "economic",
+      "totalSensesInSource": 12,
+      "coreSenses": [
+        {
+          "senseId": "wn::8512bae9a908953efc9aad6fdbf9f218f485d5e97ad4ee9a3f9439054996dbad::oewn-economic__3.01.01..",
+          "pos": "adjective",
+          "sourceDefinition": "of or relating to an economy, the system of production and management of material wealth",
+          "coreGlossShort": "relating to the economy, trade and money of a country",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "News, politics and academic.",
+          "nuance": "Economic growth / crisis / reform. Economical = cheap to use, saving money.",
+          "naturalCollocations": [
+            {
+              "phrase": "economic growth",
+              "source": "corpus"
+            },
+            {
+              "phrase": "economic crisis",
+              "source": "corpus"
+            },
+            {
+              "phrase": "economic reforms",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Algeria needs to achieve economic growth.",
+              "note": "needing economic growth",
+              "source": "corpus"
+            },
+            {
+              "text": "Falling oil prices since 2014 have aggravated Venezuela's economic crisis.",
+              "note": "an economic crisis made worse by oil prices",
+              "source": "corpus"
+            },
+            {
+              "text": "Algeria is undertaking large-scale economic reforms.",
+              "note": "large-scale economic reforms",
+              "source": "corpus"
+            },
+            {
+              "text": "Much economic activity still occurs in the informal sector and is not reflected in GDP data.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Experts addressing the World Economic Forum in New York are divided about the meaning of recent data showing a possible upturn in world economic growth.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "China adopted a hardcore capitalistic economic.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "According to this magazine, the economic situation in Japan is getting worse year by year.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "economical",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both come from 'economy'.",
+              "distinction": "Economical means using little money or fuel (an economical car); economic means relating to a country's economy.",
+              "exampleContrast": {
+                "target": "The country faces an economic crisis.",
+                "other": "This car is very economical."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A national crisis of jobs and prices is about the economy; 'economical crisis' would wrongly mean a cheap crisis."
+              },
+              "blankFillTest": {
+                "sentence": "The country is facing a serious ____ crisis, with rising prices and job losses.",
+                "correctSpelling": "economic"
+              },
+              "additionalDistractors": [
+                "ecological",
+                "electric"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 54.76,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::8512bae9a908953efc9aad6fdbf9f218f485d5e97ad4ee9a3f9439054996dbad::oewn-economic__3.01.01..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 47.148
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "economic also has senses overlapping 'economical' (cheap to run) and 'financially rewarding'; kept is the main 'relating to the economy'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "dfde6cd05f714eb1674f8339b5097e466c7d861ae3d7982d756cb687f2cadf31",
+      "spelling": "economical",
+      "totalSensesInSource": 7,
+      "coreSenses": [
+        {
+          "senseId": "wn::dfde6cd05f714eb1674f8339b5097e466c7d861ae3d7982d756cb687f2cadf31::oewn-economical__5.00.00.efficient.00",
+          "pos": "adjective",
+          "sourceDefinition": "using the minimum of time or resources necessary for effectiveness",
+          "coreGlossShort": "using little money, fuel or resources",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive; it presents the person or thing in a favourable light.",
+          "tone": "Everyday and consumer language.",
+          "nuance": "An economical car uses little fuel; economic means relating to the economy.",
+          "naturalCollocations": [
+            {
+              "phrase": "economical on petrol",
+              "source": "corpus"
+            },
+            {
+              "phrase": "economical food",
+              "source": "corpus"
+            },
+            {
+              "phrase": "more economical",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "This car is very economical on petrol.",
+              "note": "a car very economical on petrol",
+              "source": "corpus"
+            },
+            {
+              "text": "Bread with oil is a very healthy and economical food.",
+              "note": "a healthy and economical food",
+              "source": "corpus"
+            },
+            {
+              "text": "We're replacing the lights in the house with more economical ones.",
+              "note": "replacing lights with more economical ones",
+              "source": "corpus"
+            },
+            {
+              "text": "The economical lamp of Philips needs just 18 watts to produce the same amount of light as a regular 75 watt light bulb.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "This problem bristles with difficulties both psychological and economical.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "economic",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both come from 'economy'.",
+              "distinction": "Economic means relating to the economy; economical means cheap to run or use.",
+              "exampleContrast": {
+                "target": "LED lights are more economical.",
+                "other": "The government's economic policy changed."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A car that uses little fuel saves money; 'economic' (relating to the national economy) does not describe a car."
+              },
+              "blankFillTest": {
+                "sentence": "This small car is very ____; it uses very little fuel.",
+                "correctSpelling": "economical"
+              },
+              "additionalDistractors": [
+                "electrical",
+                "emotional"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.59,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::dfde6cd05f714eb1674f8339b5097e466c7d861ae3d7982d756cb687f2cadf31::oewn-economical__5.00.00.efficient.00",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.045
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "economical's WordNet sense 'relating to an economy' reflects an older usage now handled by 'economic'; kept is 'saving money, fuel or resources'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "00c275ea7f578e8a071b2419b9faa8a5b0302e2e12d8c0e3e36ffb2d6dfdaeac",
+      "spelling": "historic",
+      "totalSensesInSource": 8,
+      "coreSenses": [
+        {
+          "senseId": "wn::00c275ea7f578e8a071b2419b9faa8a5b0302e2e12d8c0e3e36ffb2d6dfdaeac::oewn-historic__5.00.00.important.00",
+          "pos": "adjective",
+          "sourceDefinition": "important in history",
+          "coreGlossShort": "so important that it will be remembered in history",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive, grand; it presents the person or thing in a favourable light.",
+          "tone": "News and formal contexts.",
+          "nuance": "Historic = important, famous (a historic moment). Historical = about the past or history as a subject.",
+          "naturalCollocations": [
+            {
+              "phrase": "a historic moment",
+              "source": "editorial"
+            },
+            {
+              "phrase": "historic voyage",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "This is an historic moment.",
+              "note": "Shows this sense in context: an historic moment",
+              "source": "corpus"
+            },
+            {
+              "text": "He set out on his historic voyage.",
+              "note": "setting out on a historic voyage",
+              "source": "corpus"
+            },
+            {
+              "text": "the historic first voyage to outer space",
+              "note": "the historic first voyage to outer space",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "historical",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both come from 'history'.",
+              "distinction": "Historical means relating to the past or the study of history (historical records); historic means very important.",
+              "exampleContrast": {
+                "target": "Landing on the moon was a historic event.",
+                "other": "She studies historical documents."
+              },
+              "answerSafety": {
+                "basis": "speaker_intent_or_impression",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both words can describe past events and many speakers use them interchangeably; the careful difference is whether the speaker stresses importance (historic) or simply 'of the past' (historical)."
+              },
+              "impressionChoice": {
+                "impressionDescription": "A news reporter wants to stress that tonight's peace agreement is a hugely important event that will be remembered for centuries.",
+                "correctSpelling": "historic",
+                "whyCorrect": "'Historic' stresses importance; 'historical' only means 'relating to the past'."
+              },
+              "additionalDistractors": [
+                "hysterical",
+                "heroic"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 5.92,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::00c275ea7f578e8a071b2419b9faa8a5b0302e2e12d8c0e3e36ffb2d6dfdaeac::oewn-historic__5.00.00.past.00",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.348
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "historic has two close senses; the kept one is 'important in history'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "1e573cd09004872234c556146aab838ddb563a9476581b94921aae207b306203",
+      "spelling": "historical",
+      "totalSensesInSource": 16,
+      "coreSenses": [
+        {
+          "senseId": "wn::1e573cd09004872234c556146aab838ddb563a9476581b94921aae207b306203::oewn-historical__3.01.00..",
+          "pos": "adjective",
+          "sourceDefinition": "of or relating to the study of history",
+          "coreGlossShort": "relating to history or the past",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Everyday and academic.",
+          "nuance": "Historical figure, historical novel, historical buildings; historic = very important.",
+          "naturalCollocations": [
+            {
+              "phrase": "a historical figure",
+              "source": "editorial"
+            },
+            {
+              "phrase": "historical buildings",
+              "source": "corpus"
+            },
+            {
+              "phrase": "historical details",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Genghiz Khan is a famous historical figure.",
+              "note": "a famous historical figure",
+              "source": "corpus"
+            },
+            {
+              "text": "Many historical buildings were damaged in the earthquake.",
+              "note": "historical buildings damaged in an earthquake",
+              "source": "corpus"
+            },
+            {
+              "text": "He has a great storehouse of knowledge about historical details but I seriously doubt that's of any use in life.",
+              "note": "knowledge of historical details",
+              "source": "corpus"
+            },
+            {
+              "text": "she got a job in the historical section of the Treasury",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "This postcard shows a historical view of London.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Western civilization is a recent historical construct.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "We believe that all statements other than statements of historical facts included in this report, including certain statements under \"Business\" and \"Management's Discussion and Analysis of Financial Condition and Results of Operations,\" may constitute forward-looking statements.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "An interest in history and a love of historical reading will be most readily acquired by those children who approach this rich field of literature through the medium of stories of the great figures of the past.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I like reading historical novels.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The Armenian Genocide is a historical fact.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "historic",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both come from 'history'.",
+              "distinction": "Historic stresses great importance; historical simply means about the past or history as a subject.",
+              "exampleContrast": {
+                "target": "She writes historical novels.",
+                "other": "It was a historic victory."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A novel set in the past is a 'historical novel', a fixed term; 'historic novel' would mean a novel that is itself extremely important."
+              },
+              "blankFillTest": {
+                "sentence": "She loves reading ____ novels set in ancient Rome.",
+                "correctSpelling": "historical"
+              },
+              "additionalDistractors": [
+                "hysterical",
+                "horrible"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 16.28,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::1e573cd09004872234c556146aab838ddb563a9476581b94921aae207b306203::oewn-historical__3.01.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 13.675
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "historical has four senses; kept is 'relating to the past or the study of history' (historical figure, historical buildings).",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "b637a159c441c1041174e2978bc44d996c7d3a89fde7863cc83ee5b9dcd07d20",
+      "spelling": "respectively",
+      "totalSensesInSource": 2,
+      "coreSenses": [
+        {
+          "senseId": "wn::b637a159c441c1041174e2978bc44d996c7d3a89fde7863cc83ee5b9dcd07d20::oewn-respectively__4.02.00..",
+          "pos": "adverb",
+          "sourceDefinition": "in the order given",
+          "coreGlossShort": "in the same order as the things you have just mentioned",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Formal and academic writing.",
+          "nuance": "'Tom and Ann are 10 and 12, respectively' = Tom is 10, Ann is 12. Not related to respect.",
+          "naturalCollocations": [
+            {
+              "phrase": "respectively",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "the brothers were called Felix and Max, respectively",
+              "note": "brothers called Felix and Max, respectively",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom and Ann are ten and twelve years old, respectively.",
+              "note": "shows how the order maps names to ages",
+              "source": "editorial"
+            },
+            {
+              "text": "By studying the gravitational wave signal, the team discerned this ripple in the cosmic fabric was likely created by the merger or collision of two black holes, about 85 and 66 times the mass of the sun, respectively.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I noticed with delight that the film credits showed the names of Tom and Mary as producer and director, respectively.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I started conlanging as a prepubescent with words like \"múninghay,\" \"brábintai,\" and \"numnumbúbit,\" which respectively related to the full moon, dragonflies, and drinking vitamins.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "In 2014, SpaceX and Boeing received contracts for $2.6 billion and $4.2 billion, respectively, to develop space capsules that can ferry astronauts to and from the space station.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "In Buddhist cosmology, there are several heavens and several hellworlds. I am thinking that our Earth could possibly be just one of the hellworlds. Baptist Protestantism is similar to Pure Land Buddhism or Amidism, because they both require only faith on a superperson, either Jesus or Amitābha Buddha, respectively. Of course, both Buddhism and Christianity have other different sects. Other sects of Buddhism do not really require faith on a superperson.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "As there were supposed to be four elements, fire, air, water, and earth, so there were supposed to be four classes of elementals or spirits of the elements, namely, Salamanders, Sylphs, Undines, and Gnomes, inhabiting these elements respectively, and deriving their characters therefrom.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The centre of gravity of any triangle is at the intersection of the lines drawn from any two angles to the middle points of the opposite sides respectively.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Several schools with study-abroad programs in China and South Korea, where the coronavirus has infected nearly 79,000 and nearly 1,800, respectively, have already shuttered those programs.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "respectfully",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words look very similar.",
+              "distinction": "Respectfully means in a polite, respectful way; respectively means in the order given.",
+              "exampleContrast": {
+                "target": "Paris and Rome are in France and Italy, respectively.",
+                "other": "He spoke respectfully to the judge."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "The sentence maps each city to a country in order; it has nothing to do with politeness."
+              },
+              "blankFillTest": {
+                "sentence": "Paris and Rome are the capitals of France and Italy, ____.",
+                "correctSpelling": "respectively"
+              },
+              "additionalDistractors": [
+                "recently",
+                "really"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.74,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::b637a159c441c1041174e2978bc44d996c7d3a89fde7863cc83ee5b9dcd07d20::oewn-respectively__4.02.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.74
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "respectively has one WordNet sense, kept.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "6379ff52f067c34e95abfefe94a008f7e6dc64c8ff662c8890ccd6f662dc6e67",
+      "spelling": "respectfully",
+      "totalSensesInSource": 2,
+      "coreSenses": [
+        {
+          "senseId": "wn::6379ff52f067c34e95abfefe94a008f7e6dc64c8ff662c8890ccd6f662dc6e67::oewn-respectfully__4.02.00..",
+          "pos": "adverb",
+          "sourceDefinition": "in a respectful manner",
+          "coreGlossShort": "in a polite way that shows respect",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Positive, polite; it presents the person or thing in a favourable light.",
+          "tone": "Formal speech and letters.",
+          "nuance": "Respectfully decline, respectfully suggest; also 'Respectfully yours' in letters.",
+          "naturalCollocations": [
+            {
+              "phrase": "respectfully declined",
+              "source": "corpus"
+            },
+            {
+              "phrase": "respectfully suggest",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tobias respectfully declined the invitation.",
+              "note": "respectfully declining an invitation",
+              "source": "corpus"
+            },
+            {
+              "text": "might I respectfully suggest to the Town Council that they should adopt a policy of masterly inactivity?",
+              "note": "respectfully suggesting a policy",
+              "source": "corpus"
+            },
+            {
+              "text": "I must respectfully disagree.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I grieve with you for your loss and suffering; and humbly and respectfully ask for your forgiveness.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Express your opinions respectfully.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Learn to express yourself respectfully.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom bowed respectfully to the old lady.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I have heard that nothing gives an author so great pleasure, as to find his works respectfully quoted by others.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "No one respectfully bowed towards him.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "He behaves respectfully toward his superiors.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "respectively",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words look very similar.",
+              "distinction": "Respectively means in the order given; respectfully means politely.",
+              "exampleContrast": {
+                "target": "She respectfully disagreed with her boss.",
+                "other": "They are 5 and 7, respectively."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Declining an invitation is done in a polite manner; 'respectively' (in the order given) makes no sense with one action."
+              },
+              "blankFillTest": {
+                "sentence": "He ____ declined the invitation and thanked them for thinking of him.",
+                "correctSpelling": "respectfully"
+              },
+              "additionalDistractors": [
+                "rapidly",
+                "rarely"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 4.81,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::6379ff52f067c34e95abfefe94a008f7e6dc64c8ff662c8890ccd6f662dc6e67::oewn-respectfully__4.02.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 4.81
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "respectfully has one WordNet sense, kept.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "86042e4418bf72bb31574d1625f5f96d701126403328fab2b7042329913777a6",
+      "spelling": "averse",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::86042e4418bf72bb31574d1625f5f96d701126403328fab2b7042329913777a6::oewn-averse__5.00.00.disinclined.00",
+          "pos": "adjective",
+          "sourceDefinition": "(usually followed by ‘to’) strongly opposed",
+          "coreGlossShort": "strongly disliking or opposed to something (averse to)",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Negative, but often used in 'not averse to' = quite happy to.",
+          "tone": "Formal; 'risk-averse' is common in business.",
+          "nuance": "Averse describes a person's feelings (averse to risk); adverse describes conditions (adverse weather).",
+          "naturalCollocations": [
+            {
+              "phrase": "averse to",
+              "source": "corpus"
+            },
+            {
+              "phrase": "risk-averse",
+              "source": "corpus"
+            },
+            {
+              "phrase": "not averse to",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I'm not averse to a good night out.",
+              "note": "'I'm not averse to a good night out.'",
+              "source": "corpus"
+            },
+            {
+              "text": "Many investors are averse to risk.",
+              "note": "the 'opposed to' sense with the typical 'to'",
+              "source": "editorial"
+            },
+            {
+              "text": "Some of my friends are strongly averse to AI.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I'm not averse to meeting Tom.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I am constitutionally averse to getting carried away with feelings.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "This investment is not for the risk-averse.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "To say that a cat is instinctively averse to water means that it is the cat's natural reaction towards it.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "He believed the superstition that Christians were averse to learning.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "In fact, almost every kind of winter sport was to be indulged in, with the exception of skating, for the king was averse to that amusement, and never included it in his entertainments.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "adverse",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words look and sound similar.",
+              "distinction": "Adverse means harmful or unfavourable (adverse effects); averse describes a person who dislikes something.",
+              "exampleContrast": {
+                "target": "She is averse to taking risks.",
+                "other": "The drug has adverse effects."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A person's attitude to risk is 'averse'; 'adverse to risk' wrongly describes the person as harmful."
+              },
+              "blankFillTest": {
+                "sentence": "My grandfather is ____ to taking risks with his savings.",
+                "correctSpelling": "averse"
+              },
+              "additionalDistractors": [
+                "average",
+                "awake"
+              ]
+            }
+          ],
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "averse to",
+              "wrongPhrase": "averse of",
+              "whyWrong": "'Averse' is followed by 'to'; 'averse of' is not used."
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.59,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::86042e4418bf72bb31574d1625f5f96d701126403328fab2b7042329913777a6::oewn-averse__5.00.00.disinclined.00",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.59
+          },
+          "tier": "C2_2"
+        }
+      ],
+      "excludedSenseRationale": "averse has one WordNet sense, kept.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "b363971f6c252a55371eabb95c5df008cf9c5d2f98d4b79c700f20827b984a44",
+      "spelling": "adverse",
+      "totalSensesInSource": 5,
+      "coreSenses": [
+        {
+          "senseId": "wn::b363971f6c252a55371eabb95c5df008cf9c5d2f98d4b79c700f20827b984a44::oewn-adverse__5.00.00.unfavorable.02",
+          "pos": "adjective",
+          "sourceDefinition": "contrary to your interests or welfare",
+          "coreGlossShort": "harmful or unfavourable",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Negative; it presents the situation or person in an unfavourable light.",
+          "tone": "Formal, medical and news language.",
+          "nuance": "Adverse effects / weather / conditions; averse = a person disliking something.",
+          "naturalCollocations": [
+            {
+              "phrase": "adverse effects",
+              "source": "corpus"
+            },
+            {
+              "phrase": "adverse weather",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Some of the adverse effects of testosterone treatment may be popping up now.",
+              "note": "adverse effects of a treatment",
+              "source": "corpus"
+            },
+            {
+              "text": "magic signs that protect against adverse influence",
+              "note": "protection against adverse influence",
+              "source": "corpus"
+            },
+            {
+              "text": "\"Then, but for folly or Fate's adverse power, / his word had made us with our trusty glaive / lay bare the Argive ambush, and this hour / should Ilion stand, and thou, O Priam's lofty tower!\"",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "If you wouldn't like a person of a different race, would you be adverse to a friendly alien?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "On Saturday, World Cities Day, U.N. agencies urged governments to make cities more resilient and better able to bounce back from the adverse impact of COVID-19-induced health, environmental and other disasters.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Many intelligent people are not adverse to sex.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Let's begin with capitalism, a word that has gone largely out of fashion. The approved reference now is to the market system. This shift minimizes — indeed, deletes — the role of wealth in the economic and social system. And it sheds the adverse connotation going back to Marx. Instead of the owners of capital or their attendants in control, we have the admirably impersonal role of market forces. It would be hard to think of a change in terminology more in the interest of those to whom money accords power.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Boiler suits are vital in the machinery and equipment industry as they protect employees from accident risks and adverse effects on health.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "It has been shown in most studies on this subject that intervention of the legislature had adverse effects.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "He is truly a man who will not permit himself to be unduly elated when fortune's breeze is favorable, or cast down when it is adverse.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "averse",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words look and sound similar.",
+              "distinction": "Averse describes a person who dislikes something; adverse describes harmful things or conditions.",
+              "exampleContrast": {
+                "target": "The flight was cancelled due to adverse weather.",
+                "other": "He is averse to flying."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Weather can be harmful (adverse); weather cannot dislike anything (averse)."
+              },
+              "blankFillTest": {
+                "sentence": "All flights were cancelled because of ____ weather conditions.",
+                "correctSpelling": "adverse"
+              },
+              "additionalDistractors": [
+                "advanced",
+                "ancient"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.74,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::b363971f6c252a55371eabb95c5df008cf9c5d2f98d4b79c700f20827b984a44::oewn-adverse__5.00.00.unfavorable.02",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.74
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "adverse's 'in an opposing direction' sense is technical; kept is 'harmful or unfavourable'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "9347abd7f3c8a4c1169d81560115a1f18b3eac320647474da33262dc479988f5",
+      "spelling": "immoral",
+      "totalSensesInSource": 3,
+      "coreSenses": [
+        {
+          "senseId": "wn::9347abd7f3c8a4c1169d81560115a1f18b3eac320647474da33262dc479988f5::oewn-immoral__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "deliberately violating accepted principles of right and wrong",
+          "coreGlossShort": "morally wrong; against accepted standards of right behaviour",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Strongly negative judgement.",
+          "tone": "Everyday and formal.",
+          "nuance": "Immoral = wrong (knowing right from wrong); amoral = with no sense of right and wrong at all.",
+          "naturalCollocations": [
+            {
+              "phrase": "immoral behaviour",
+              "source": "editorial"
+            },
+            {
+              "phrase": "moral or immoral",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The immoral cannot be made moral through the use of secret law.",
+              "note": "the immoral not made moral by secret law",
+              "source": "corpus"
+            },
+            {
+              "text": "There's no such thing as moral or immoral books. Books are either well-written or badly written. Nothing more.",
+              "note": "no such thing as moral or immoral books",
+              "source": "corpus"
+            },
+            {
+              "text": "Nobody wants to translate sentences that are banal, offensive, rude or immoral.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I refuse to choreograph such a hideous and immoral production.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The move comes 10 days after state regulator Pakistan Telecom Authority (PTA) temporarily blocked access to the popular platform on the grounds of “indecent/immoral content” and its “negative effects on society.”",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "It seems as if anything I like is illegal, immoral or fattening.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "immortal",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words look similar.",
+              "distinction": "Immortal means living forever; immoral means morally wrong.",
+              "exampleContrast": {
+                "target": "Cheating on a test is immoral.",
+                "other": "The gods were immortal."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Lying to steal money is morally wrong; 'immortal' (living forever) does not describe an action."
+              },
+              "blankFillTest": {
+                "sentence": "Most people think it is ____ to lie to old people to steal their money.",
+                "correctSpelling": "immoral"
+              },
+              "additionalDistractors": [
+                "immobile",
+                "imported"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 3.7,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::9347abd7f3c8a4c1169d81560115a1f18b3eac320647474da33262dc479988f5::oewn-immoral__5.00.00.wrong.01",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.403
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "immoral's two close senses are kept as one.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "pool": {
+    "ids": ["pilot50", "beta600"],
+    "chapterSize": {
+      "pilot50": 10,
+      "beta600": 50,
+      "note": "챕터는 pool의 고정 크기 슬라이스. Beta600 50단어/챕터 = 12챕터, Pilot50 10단어/챕터 = 5챕터."
+    }
+  },
+  "wave": {
+    "targetNewWordCountMin": 5,
+    "targetNewWordCountMax": 15,
+    "targetNewWordCountDefault": 10,
+    "candidateMultiplierMin": 2,
+    "candidateMultiplierMax": 3,
+    "candidateMultiplierDefault": 2.5,
+    "completion": {
+      "mode": "either",
+      "minReadinessForConfirmed": "usage_ready",
+      "maxLessonsPerWaveSoftCap": 40,
+      "note": "mode='either': confirmed 단어 수가 target에 도달하거나 소프트캡 레슨 수를 넘기면 종료 -- 고정 반복 횟수 강제 없음. maxLessonsPerWaveSoftCap은 하드 제한이 아니라 리포트용 기준치이며, 실제 waveIsComplete()는 confirmed 도달만으로도 그 전에 끝날 수 있다."
+    }
+  },
+  "lesson": {
+    "questionsPerLesson": 10,
+    "targetMinutesMin": 2,
+    "targetMinutesMax": 4,
+    "secondsPerQuestionEstimate": 18
+  },
+  "daily": {
+    "lessonsPerDayDefault": 2,
+    "lessonsPerDayConfigurable": true,
+    "forceCarryUnmetGoal": false
+  },
+  "newIntakeThrottle": {
+    "note": "Stage11 reviewQueue.ts의 reduceNewIntakeWhenBacklogOver/dailyNewWordCap을 그대로 재사용 -- 여기서 별도 정의하지 않음.",
+    "waveNewIntakeTaperStartRatio": 0.6,
+    "waveNewIntakeTaperNote": "웨이브 진행률(confirmed/target)이 이 비율을 넘으면 그 웨이브의 candidatePool 중 아직 도입 안 된 단어의 신규 도입 확률을 줄인다 (레슨 예산을 복습/확인 쪽으로 돌림)."
+  },
+  "chapterCompletion": {
+    "requireAllWavesCompleted": true
+  },
+  "timeAttack": {
+    "unlockOnWaveComplete": true,
+    "scoreGatesProgress": false,
+    "questionCount": 10,
+    "timeLimitSeconds": 60
+  },
+  "review": {
+    "note": "Review 경로는 Stage11 reviewQueue.ts의 overdue/due_today 그룹을 챕터/웨이브 구분 없이 전체 학습 이력에 대해 그대로 사용한다."
+  }
+}

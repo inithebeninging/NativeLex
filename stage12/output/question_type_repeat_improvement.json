@@ -1,0 +1,15 @@
+{
+  "draws": 2000,
+  "before": {
+    "sameTypeRate": 0.5382691345672836,
+    "description": "Stage11 ability_weighted_only 재현 (연속 캡 없음, recentTypeCounts 피드백 없음)"
+  },
+  "after": {
+    "sameTypeRate": 0,
+    "description": "Stage12 consecutiveSameTypeCap=1 + 실제 최근유형 피드백 적용"
+  },
+  "stage11_measured_regression": {
+    "stage10_baseline": 0.234,
+    "ability_weighted_only": 0.426
+  }
+}

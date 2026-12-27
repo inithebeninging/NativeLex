@@ -1,0 +1,472 @@
+{
+  "schemaVersion": "stage14-enrichment-v1",
+  "batchLabel": "pilot50_expansion_batch_a1_5words",
+  "words": [
+    {
+      "headwordId": "2faed1418d56b08b21a2d29fdac2030e7e87272342c23a144a4d52554c23a182",
+      "spelling": "accept",
+      "totalSensesInSource": 11,
+      "coreSenses": [
+        {
+          "senseId": "wn::2faed1418d56b08b21a2d29fdac2030e7e87272342c23a144a4d52554c23a182::oewn-accept__2.32.00..",
+          "pos": "verb",
+          "sourceDefinition": "give an affirmative reply to; respond favorably to",
+          "coreGlossShort": "to agree to or approve of something offered or proposed",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral-to-warm: accepting something is framed as a positive, deliberate choice, not a grudging concession.",
+          "tone": "Formal enough for official contexts (accepting a job offer, an award, an invitation) but equally natural in everyday speech.",
+          "nuance": "Accept always implies an active, willing choice to take or agree to something that was offered -- it is never used for something that merely happens to you without your assent (that is 'affect' or 'receive', not 'accept').",
+          "naturalCollocations": [
+            {
+              "phrase": "accept an offer",
+              "source": "corpus"
+            },
+            {
+              "phrase": "accept an invitation",
+              "source": "corpus"
+            },
+            {
+              "phrase": "accept an apology",
+              "source": "corpus"
+            },
+            {
+              "phrase": "accept a gift",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "You must accept that along with others.",
+              "note": "shows accept taking a whole situation/condition as its object, not just a physical item",
+              "source": "corpus"
+            },
+            {
+              "text": "She accepted the promotion on the spot, without asking for time to think.",
+              "note": "shows the willing, decisive quality of accept -- contrasts with a reluctant or passive uptake",
+              "source": "editorial"
+            },
+            {
+              "text": "I have a lot to do; otherwise I would accept your invitation.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "receive",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe getting something that is given or offered to you.",
+              "distinction": "'Receive' is neutral about willingness -- you can receive something you never agreed to or even wanted (a receive bill, a receive insult). 'Accept' always implies agreement or approval; it cannot be used for something forced on you against your will.",
+              "exampleContrast": {
+                "target": "She accepted the apology.",
+                "other": "She received the letter."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Receive a defeat/an apology/a compliment' as an abstract outcome someone AGREES to is semantically off -- receive only works for the neutral physical/informational arrival, never for signaling agreement; only 'accept' can mean 'agree to.'"
+              },
+              "blankFillTest": {
+                "sentence": "He is too proud to ____ defeat so easily.",
+                "correctSpelling": "accept"
+              },
+              "additionalDistractors": [
+                "elicit",
+                "substantiate"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the real Stage10 bundle; distinction grounded in the real corpus example 'You must accept that along with others' (willing agreement to a whole situation) contrasted against receive's neutral physical-arrival sense.",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 113.95,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::2faed1418d56b08b21a2d29fdac2030e7e87272342c23a144a4d52554c23a182::oewn-accept__2.31.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 29.195
+          },
+          "level": "B2",
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "accept has 11 Wordnet verb senses; the technical/narrow ones (admit into a group, be designed to hold/take, receive a report officially, be sexually responsive to in animals) are rare specialist or biological usages a general learner will not need distinguished from the core 'agree to/approve of' sense, which covers the vast majority of real usage including the most common confusable (accept vs. receive).",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "662ca000782ef64364425e8cbb5c8d5248cc44cc5c9c1ebfe3fae5fbbc522659",
+      "spelling": "address",
+      "totalSensesInSource": 17,
+      "coreSenses": [
+        {
+          "senseId": "wn::662ca000782ef64364425e8cbb5c8d5248cc44cc5c9c1ebfe3fae5fbbc522659::oewn-address__2.34.00..",
+          "pos": "verb",
+          "sourceDefinition": "address or apply oneself to something, direct one's efforts towards something, such as a question",
+          "coreGlossShort": "to deal with or tackle an issue, problem, or topic directly",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Businesslike and purposeful: addressing a problem signals that you are taking it seriously and doing something about it, not just discussing it.",
+          "tone": "Common in professional, political, and academic registers -- a manager 'addresses concerns,' a report 'addresses a gap in the literature.'",
+          "nuance": "This is the abstract, figurative sense built on the literal 'speak to/direct words at' meaning -- you are metaphorically 'speaking to' a problem by dealing with it, not literally delivering a speech about it (that is the separate 'give a speech to' sense).",
+          "naturalCollocations": [
+            {
+              "phrase": "address the issue",
+              "source": "editorial"
+            },
+            {
+              "phrase": "address a concern",
+              "source": "editorial"
+            },
+            {
+              "phrase": "address the elephant in the room",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Let's address the elephant in the room.",
+              "note": "shows address meaning 'confront/deal with' a difficult topic directly, not literally speaking to a room",
+              "source": "corpus"
+            },
+            {
+              "text": "The new policy addresses several gaps in the old safety procedure.",
+              "note": "shows a non-human subject (a policy) 'addressing' a problem -- confirms this sense is about tackling an issue, not speaking aloud",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "discuss",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both involve engaging with a topic or problem in some way.",
+              "distinction": "'Discuss' just means to talk/write about something, with no guarantee anything gets resolved. 'Address' implies actually taking action toward a solution, not merely talking about it -- a report can 'discuss' a problem at length while never 'addressing' it.",
+              "exampleContrast": {
+                "target": "The committee finally addressed the budget shortfall by cutting three programs.",
+                "other": "The committee discussed the budget shortfall for an hour."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Discuss' is compatible with pure talk and no resolution; 'address' specifically implies engaging with the problem toward handling it, so a sentence built around an actual resolving action (cutting programs) is incompatible with the weaker 'discuss'."
+              },
+              "blankFillTest": {
+                "sentence": "The company ____ the customer's complaint by issuing a full refund within 24 hours.",
+                "correctSpelling": "address"
+              },
+              "additionalDistractors": [
+                "proceed",
+                "elicit"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; the figurative 'apply oneself to a problem' sense was deliberately chosen over the literal 'put an address on an envelope' or 'give a speech' senses per the advanced/figurative-sense selection rule for common polysemous words.",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 141.33,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::662ca000782ef64364425e8cbb5c8d5248cc44cc5c9c1ebfe3fae5fbbc522659::oewn-address__2.32.00..",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 2.174
+          },
+          "level": "C1",
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "address has 17 senses spanning noun (street address, speech, golf stance) and verb (speak to, label an envelope, locate by address) meanings. The computer-science 'memory address' noun sense and the golf-specific 'address the ball' sense are narrow technical usages excluded as not generally useful; the chosen 'apply oneself to a problem' verb sense was prioritized as the advanced/figurative core meaning per the methodology for common words, over the more obvious 'street address' noun.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "eed614d6f788f2ac96fe89f3bbc9f955133de55655b190a19d95b8311c58869e",
+      "spelling": "affect",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::eed614d6f788f2ac96fe89f3bbc9f955133de55655b190a19d95b8311c58869e::oewn-affect__2.37.00..",
+          "pos": "verb",
+          "sourceDefinition": "have an emotional or cognitive impact upon",
+          "coreGlossShort": "to influence or change something or someone, often emotionally",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral-to-serious: affect is often used for impacts that matter -- health, emotions, outcomes -- rather than trivial changes.",
+          "tone": "Common in both everyday and clinical/scientific registers ('how smoking affects the lungs'), always a verb, never a noun in this sense.",
+          "nuance": "Affect (verb, stress on 2nd syllable) is the single most confused English word pair with 'effect' (usually a noun). Affect is the ACTION of influencing something; effect is the RESULT of that action. 'The rain affected the game' (verb, action) vs. 'the effect of the rain on the game' (noun, result).",
+          "naturalCollocations": [
+            {
+              "phrase": "affect your mood",
+              "source": "editorial"
+            },
+            {
+              "phrase": "directly affect",
+              "source": "editorial"
+            },
+            {
+              "phrase": "affect the outcome",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "How will this affect you?",
+              "note": "a plain, common use of affect as a verb asking about impact",
+              "source": "corpus"
+            },
+            {
+              "text": "The new tax directly affects small business owners more than large corporations.",
+              "note": "shows affect as a verb taking a person/group as its object, distinguishing it from the noun 'effect'",
+              "source": "editorial"
+            },
+            {
+              "text": "An exclusively behavioral approach to psychology ignores family problems, school situations, and a host of other issues that can adversely affect a child's emotional and psychological growth.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "effect",
+              "otherHeadwordId": "9a5e13f69efc348b5cb6292b127326a7726463d80b3e19e4395bfba72db2e4a1",
+              "sharedMeaning": "Both relate to one thing causing a change in another.",
+              "distinction": "'Affect' is (almost always) a VERB describing the act of influencing. 'Effect' is (almost always) a NOUN describing the result of that influence. They are not interchangeable by meaning -- they are different parts of speech describing the two sides of the same causal relationship.",
+              "exampleContrast": {
+                "target": "The medication affected her sleep.",
+                "other": "The medication had an effect on her sleep."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "After a determiner like 'an'/'the' and before a verb like 'had', only the noun 'effect' is grammatical; 'affect' is a verb and cannot fill a noun slot, which is a hard grammatical fact, not a matter of preference."
+              },
+              "blankFillTest": {
+                "sentence": "The medication had a noticeable ____ on her sleep.",
+                "correctSpelling": "effect"
+              },
+              "additionalDistractors": [
+                "bolt",
+                "spring"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; affect/effect is independently confirmed as a real confusable pair since 'effect' is itself a Pilot50 headword with its own enrichment entry.",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 52.91,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::eed614d6f788f2ac96fe89f3bbc9f955133de55655b190a19d95b8311c58869e::oewn-affect__2.30.00..",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 6.452
+          },
+          "level": "C1",
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "affect has 6 senses: the common 'have an effect upon' verb sense (chosen), a near-duplicate 'act physically on' verb sense, 'connect closely and often incriminatingly' (legal/narrow), 'make believe with the intent to deceive' (a separate, rarer 'affect' meaning 'to put on/feign', e.g. 'he affected an air of indifference'), and the noun sense 'the conscious subjective aspect of feeling' (a clinical-psychology term, pronounced differently, too narrow for general learners). Only the dominant 'influence' verb sense was kept as core.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "951a61449ba2cf661f1efebaf5a71ef838059cb5fec57eaf862e4701a5a60955",
+      "spelling": "ambiguous",
+      "totalSensesInSource": 2,
+      "coreSenses": [
+        {
+          "senseId": "wn::951a61449ba2cf661f1efebaf5a71ef838059cb5fec57eaf862e4701a5a60955::oewn-ambiguous__3.00.04..",
+          "pos": "adjective",
+          "sourceDefinition": "open to two or more interpretations; or of uncertain nature or significance; or (often) intended to mislead",
+          "coreGlossShort": "capable of being understood in more than one way",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Usually mildly critical when applied to writing or speech that SHOULD have been clear (an ambiguous contract clause is a problem), but neutral or even positive when describing art or literature that is deliberately open to interpretation.",
+          "tone": "Common in academic, legal, and everyday registers alike.",
+          "nuance": "Ambiguous describes the TEXT/STATEMENT/SITUATION itself as genuinely supporting more than one reading -- it is not about the listener's confusion (that would be 'confusing' or 'unclear' to the listener specifically) but about the actual structural openness to multiple interpretations.",
+          "naturalCollocations": [
+            {
+              "phrase": "ambiguous sentence",
+              "source": "editorial"
+            },
+            {
+              "phrase": "deliberately ambiguous",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Let's add ambiguous sentences more often.",
+              "note": "shows ambiguous describing a sentence structure itself, not a person's understanding of it",
+              "source": "corpus"
+            },
+            {
+              "text": "The contract's wording on delivery dates was ambiguous enough that both sides read it differently.",
+              "note": "shows the real-world consequence of structural ambiguity -- two readers genuinely reach different interpretations",
+              "source": "editorial"
+            },
+            {
+              "text": "the import of his announcement was ambiguous",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "vague",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe language that lacks full clarity.",
+              "distinction": "'Ambiguous' means the text supports two OR MORE distinct, specific interpretations at once. 'Vague' means the text is simply imprecise or lacks enough detail to support any sharp interpretation at all -- it is not that two clear meanings compete, but that no meaning is sharply defined.",
+              "exampleContrast": {
+                "target": "The pronoun 'it' was ambiguous -- it could refer to either the car or the garage.",
+                "other": "His plans for next year are still vague."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Ambiguity requires at least two distinct, nameable readings to be in genuine competition; a vague statement like 'his plans are still vague' has no such competing pair of specific readings, so 'ambiguous' would misdescribe it as supporting two clear options when it supports none."
+              },
+              "blankFillTest": {
+                "sentence": "The pronoun 'it' was ____ -- it could refer to either the car or the garage.",
+                "correctSpelling": "ambiguous"
+              },
+              "additionalDistractors": [
+                "ephemeral",
+                "reticent"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim; the second, near-identical bundle sense ('having more than one possible meaning') was treated as a duplicate of this one rather than a separate core sense.",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.59,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::951a61449ba2cf661f1efebaf5a71ef838059cb5fec57eaf862e4701a5a60955::oewn-ambiguous__5.00.00.unstructured.00",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.585
+          },
+          "level": "C2",
+          "tier": "C2_2"
+        }
+      ],
+      "excludedSenseRationale": "ambiguous has 2 Wordnet senses that are near-duplicates of each other (open to multiple interpretations / having more than one possible meaning) plus an 'unstructured' sense (having no intrinsic or objective meaning at all) that is a rarer, more technical usage (e.g. describing noise or data) excluded here; the two near-duplicate core senses were merged into one entry since no genuine distinction exists between them.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "de9ba23db86a0168c4db9c5d74db3bb74217607f51b98ed40360255216a44839",
+      "spelling": "appreciate",
+      "totalSensesInSource": 5,
+      "coreSenses": [
+        {
+          "senseId": "wn::de9ba23db86a0168c4db9c5d74db3bb74217607f51b98ed40360255216a44839::oewn-appreciate__2.31.00..",
+          "pos": "verb",
+          "sourceDefinition": "be fully aware of; realize fully",
+          "coreGlossShort": "to understand the full importance, difficulty, or significance of something",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Slightly formal-leaning but common in everyday speech too ('I appreciate how hard this is for you') -- carries a tone of thoughtful, earned understanding rather than quick/easy realization.",
+          "tone": "Common in both spoken and written English, often following 'I' in a softening or empathetic remark.",
+          "nuance": "This sense is about UNDERSTANDING the significance/difficulty of something -- distinct from the more common 'be grateful for' sense (appreciate a gift) and from the financial 'gain in value' sense (the house appreciated). Context (an abstract difficulty/situation as the object, not a thing given to you) signals this sense.",
+          "naturalCollocations": [
+            {
+              "phrase": "appreciate the difficulty",
+              "source": "editorial"
+            },
+            {
+              "phrase": "fully appreciate",
+              "source": "editorial"
+            },
+            {
+              "phrase": "appreciate how",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I fear that this generation will never appreciate those moments where we can physically spend time together.",
+              "note": "shows appreciate meaning 'realize the value/significance of', not simply 'say thank you for'",
+              "source": "corpus"
+            },
+            {
+              "text": "Only after moving abroad did she truly appreciate how supportive her family had been.",
+              "note": "shows the delayed, realization-based sense -- understanding something's value only becomes clear over time or distance",
+              "source": "editorial"
+            },
+            {
+              "text": "Do you appreciate the full meaning of this letter?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "You can't appreciate the poem until you've read it many times.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Ziri didn't appreciate that.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "realize",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both involve coming to a clear understanding of something.",
+              "distinction": "'Realize' is a plain, neutral cognitive event -- you can realize something trivial or even unpleasant in an instant. 'Appreciate' (in this sense) specifically implies understanding the VALUE, DIFFICULTY, or SIGNIFICANCE of something, carrying a warmer, more considered tone -- you don't 'appreciate' a trivial or purely factual realization.",
+              "exampleContrast": {
+                "target": "She appreciated how much effort had gone into the surprise party.",
+                "other": "She realized the party was a surprise."
+              },
+              "answerSafety": {
+                "basis": "speaker_intent_or_impression",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both words can grammatically and semantically fit many of the same sentences here -- the real difference is the warmer, value-laden impression 'appreciate' conveys versus the neutral, fact-only impression 'realize' conveys, which is a matter of speaker intent rather than a hard grammatical or semantic fact."
+              },
+              "impressionChoice": {
+                "impressionDescription": "The speaker wants to convey genuine, warm recognition of how much effort and care went into something, not just a neutral statement that a fact became known to them.",
+                "correctSpelling": "appreciate",
+                "whyCorrect": "'Appreciate' carries the warmth and value-recognition the speaker wants; 'realize' would flatten the sentence into a neutral statement of fact with no particular warmth."
+              },
+              "additionalDistractors": [
+                "substantiate",
+                "elicit"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; appreciate/realize distinction grounded in corpus example showing appreciate applied to an abstract situation (time together) rather than a concrete gift.",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 69.56,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::de9ba23db86a0168c4db9c5d74db3bb74217607f51b98ed40360255216a44839::oewn-appreciate__2.37.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 27.091
+          },
+          "level": "C1",
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "appreciate has 5 senses: 'recognize with gratitude' (thank-you sense), 'be fully aware of/realize fully' (chosen as core -- the more advanced, less obvious sense), 'hold dear', and two near-duplicate financial senses ('gain in value'/'increase the value of', merged conceptually and excluded as a narrower financial-specific usage). The realization sense was prioritized over the more obvious 'thank you' sense per the figurative/advanced-sense selection rule, since 'appreciate = thank you' is already widely known to learners.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    }
+  ]
+}

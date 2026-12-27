@@ -1,0 +1,53 @@
+{
+  "built_at": "2026-12-14T15:53:31.880085+00:00",
+  "layer1": {
+    "headwords": 101715,
+    "lexical_units": 133430,
+    "observations": 179875,
+    "provenance": 179875,
+    "form_links": 29048,
+    "definition_candidates": 3530,
+    "document_pages": 351
+  },
+  "layer2": {
+    "frequency_summary_rows": 147140,
+    "frequency_summary_skipped_by_dataset": {
+      "COCA-top5000-subgenres": 5050,
+      "COCA-top5000-form-links": 11460,
+      "COCA-sample-subgenres": 6100,
+      "COCA-sample-form-links": 10125
+    },
+    "frequency_summary_parse_failures": 1,
+    "frequency_summary_total_observations_considered": 179875,
+    "inflection_candidates_source_records": 11223,
+    "inflection_candidates_insert_attempts": 18241,
+    "inflection_candidates_rows": 11308,
+    "inflection_candidates_deduplicated_by_pk": 6933,
+    "inflection_candidates_missing_lemma_refs": 0
+  },
+  "layer3": {
+    "idioms": 789,
+    "phrase_list": 506,
+    "phave": 150,
+    "phave_senses": 288,
+    "dialogue_turns": 620
+  },
+  "layer4": {
+    "sources": 7,
+    "dataset_source_map_rows": 36,
+    "dataset_source_map_unmapped": [],
+    "unmapped_literal_values_found_in_data": {}
+  },
+  "filtering": {
+    "category_counts": [
+      [
+        "판정 불확실",
+        90492
+      ],
+      [
+        "활용형",
+        11223
+      ]
+    ]
+  }
+}

@@ -1,0 +1,990 @@
+{
+  "schemaVersion": "stage14-enrichment-v1",
+  "batchLabel": "pilot50_expansion_batch_a2_10words",
+  "words": [
+    {
+      "headwordId": "4ef45e2ec1fe05e310087cb5165dfb3e2b17a9b95ceeb9b84f27e21bcab63bd1",
+      "spelling": "bear",
+      "totalSensesInSource": 16,
+      "coreSenses": [
+        {
+          "senseId": "wn::4ef45e2ec1fe05e310087cb5165dfb3e2b17a9b95ceeb9b84f27e21bcab63bd1::oewn-bear__2.31.00..",
+          "pos": "verb",
+          "sourceDefinition": "put up with something or somebody unpleasant",
+          "coreGlossShort": "to endure or tolerate something difficult or unpleasant",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Carries a sense of quiet endurance -- bearing something is active, dignified tolerance, not passive helplessness.",
+          "tone": "Slightly formal/literary in the plain affirmative ('I can bear it'), but very common in the negative ('I can't bear...') in everyday speech.",
+          "nuance": "This figurative sense (endure) grows out of the literal 'carry a weight' sense -- you are metaphorically 'carrying' a hardship. It is almost always used with 'can/can't' or 'could/couldn't', rarely as a simple past-tense statement of fact.",
+          "naturalCollocations": [
+            {
+              "phrase": "can't bear",
+              "source": "editorial"
+            },
+            {
+              "phrase": "bear the pain",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Algerians in general don't bear resentment towards France for the consequences of the war.",
+              "note": "shows bear with an abstract negative-emotion object (resentment), confirming the figurative 'carry/hold' sense, not literal carrying",
+              "source": "corpus"
+            },
+            {
+              "text": "I couldn't bear to watch the rest of the film after that scene.",
+              "note": "shows the extremely common 'can't bear to' construction expressing an emotional limit",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "tolerate",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe putting up with something unpleasant.",
+              "distinction": "'Tolerate' is a more neutral, almost clinical verb (you tolerate noise, a medication, an allergy) often used for ongoing low-level irritants. 'Bear' leans more emotional/dramatic and pairs naturally with 'can't' to express a real limit being reached -- 'I can't tolerate this' sounds like a policy decision, while 'I can't bear this' sounds like an emotional breaking point.",
+              "exampleContrast": {
+                "target": "I can't bear to see her so unhappy.",
+                "other": "The device can tolerate temperatures up to 80 degrees."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both words are grammatically and semantically fine describing endurance of something unpleasant; the real difference is the more clinical/technical register of 'tolerate' versus the more emotional, personal register of 'bear', not a hard fact ruling either out."
+              },
+              "registerChoice": {
+                "scenarioDescription": "Describing a piece of equipment's maximum operating temperature in a technical specification sheet.",
+                "correctSpelling": "tolerate",
+                "whyCorrect": "'Tolerate' is the standard, neutral register for describing a system's technical limits; 'bear' would sound oddly emotional or literary applied to a machine's specifications."
+              },
+              "additionalDistractors": [
+                "spring",
+                "bolt"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; the endurance sense was prioritized over the literal animal-noun sense and the 'give birth to' sense per the figurative-sense-first methodology for common polysemous words.",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 293.03,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::4ef45e2ec1fe05e310087cb5165dfb3e2b17a9b95ceeb9b84f27e21bcab63bd1::oewn-bear__2.37.01..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 24.132
+          },
+          "level": "C1",
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "bear has 16 senses across noun (the animal, a pessimistic investor) and verb (carry, endure, give birth, have a right/title, behave). The literal animal noun and the extensive family of near-duplicate 'carry/convey' verb senses were excluded as either too basic (animal) or redundant with each other; the figurative 'endure' sense was kept as the single most broadly useful advanced sense for a learner, consistent with the common-word methodology.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "aca3910ada7c4348512cbf9ee0d52e77eb83c8ab6f30dc655342371eda7abc16",
+      "spelling": "bolt",
+      "totalSensesInSource": 15,
+      "coreSenses": [
+        {
+          "senseId": "wn::aca3910ada7c4348512cbf9ee0d52e77eb83c8ab6f30dc655342371eda7abc16::oewn-bolt__2.38.00..",
+          "pos": "verb",
+          "sourceDefinition": "move or jump suddenly",
+          "coreGlossShort": "to run or move away suddenly and quickly, often out of fear or panic",
+          "register": [
+            "informal"
+          ],
+          "connotation": "Carries urgency and often a hint of panic or alarm -- a person or animal that bolts is reacting instinctively, not making a calm decision to leave.",
+          "tone": "Common, vivid, everyday verb -- frequently used for both animals (a startled horse) and people (a child bolting from a room).",
+          "nuance": "This figurative 'sudden flight' sense is the advanced, idiomatic core of 'bolt' as a verb -- distinct from the 'bolt' noun (the metal fastener) and from 'bolt upright' (the fixed adverbial chunk meaning 'suddenly rigid/straight', not movement away).",
+          "naturalCollocations": [
+            {
+              "phrase": "bolt for the door",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The horse bolted the moment the firework went off.",
+              "note": "shows the classic animal-panic use of bolt as sudden flight",
+              "source": "editorial"
+            },
+            {
+              "text": "He sat bolt upright in bed, certain he had heard a noise downstairs.",
+              "note": "shows the fixed chunk 'bolt upright' (rigid posture), a related but distinct idiomatic use worth knowing alongside the main verb sense",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "flee",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe running away quickly, often from danger or fear.",
+              "distinction": "'Flee' is a general, slightly formal verb for escaping danger over any distance or duration -- you can flee a country over weeks. 'Bolt' specifically describes one sudden, short, explosive burst of movement, almost always starting from a standstill -- you cannot 'bolt' a country over weeks, only in one sudden dash.",
+              "exampleContrast": {
+                "target": "The rabbit bolted the second the dog barked.",
+                "other": "Thousands of refugees fled the war-torn region over the following months."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Flee' comfortably describes a gradual, extended departure over months, which 'bolt' cannot describe at all -- bolt requires a single sudden burst, so a sentence built on an extended timeframe is incompatible with it."
+              },
+              "blankFillTest": {
+                "sentence": "Startled by the sudden noise, the horse ____ a few feet and then went straight back to grazing.",
+                "correctSpelling": "bolt"
+              },
+              "additionalDistractors": [
+                "pound",
+                "lead"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; figurative movement sense chosen over the literal fastener-noun senses per the common-word methodology, and cross-checked against the real corpus chunk list which independently surfaces 'bolt upright' as a genuine fixed phrase.",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 24.42,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::aca3910ada7c4348512cbf9ee0d52e77eb83c8ab6f30dc655342371eda7abc16::oewn-bolt__2.38.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 8.791
+          },
+          "level": "B2",
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "bolt has 15 senses spanning noun (lightning, firearm part, lock part, fabric roll, fastener screw) and verb (secure with a bolt, swallow hastily, flee, abandon a party). The hardware/fastener senses and the eating-related 'swallow hastily' sense were excluded as either too literal/basic or too narrow; the sudden-movement verb sense was kept as the advanced figurative core per the methodology.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "98290b146886a4135026e88b8c19a6308e36645355c1d1468cad4c7033f1386d",
+      "spelling": "capital",
+      "totalSensesInSource": 9,
+      "coreSenses": [
+        {
+          "senseId": "wn::98290b146886a4135026e88b8c19a6308e36645355c1d1468cad4c7033f1386d::oewn-capital__1.21.00..",
+          "pos": "noun",
+          "sourceDefinition": "wealth in the form of money or property owned by a person or business and human resources of economic value",
+          "coreGlossShort": "money or assets used to start or grow a business or investment",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral-to-positive in business contexts -- having capital is a sign of resources and opportunity, not a problem.",
+          "tone": "Standard business/financial/economics register -- 'raise capital', 'capital investment', 'venture capital' are all common collocations.",
+          "nuance": "This financial sense is entirely distinct from the far more commonly-known 'capital city' and 'capital letter' senses -- a learner who only knows those two meanings will misread any business-news sentence using this sense. Always a mass noun here (no plural 'capitals' in this meaning).",
+          "naturalCollocations": [
+            {
+              "phrase": "raise capital",
+              "source": "editorial"
+            },
+            {
+              "phrase": "venture capital",
+              "source": "editorial"
+            },
+            {
+              "phrase": "capital investment",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The startup needed more capital before it could expand into new markets.",
+              "note": "shows capital as business funding, not a city or letter",
+              "source": "editorial"
+            },
+            {
+              "text": "Without outside capital, the company would have had to grow much more slowly.",
+              "note": "shows capital as the resource that enables growth -- a common financial-news framing",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "funds",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both refer to money available for use.",
+              "distinction": "'Funds' is a general, neutral word for money set aside for any purpose (funds for a trip, emergency funds). 'Capital' specifically means money or assets invested or available to GENERATE further wealth or production -- it has a productive, investment-oriented meaning that plain 'funds' does not carry.",
+              "exampleContrast": {
+                "target": "The company raised capital to build a new factory.",
+                "other": "The charity raised funds to cover the children's hospital bills."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both words are grammatically and semantically acceptable describing money raised for a purpose; the real difference is that 'capital' signals an investment/production framing while 'funds' is the more general, frequent everyday word -- a register/connotation distinction, not a hard rule."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A business news article specifically discussing money raised to invest in building a new factory and expanding production.",
+                "correctSpelling": "capital",
+                "whyCorrect": "'Capital' is the standard financial-press term for investment money tied to production and growth; 'funds' would undersell the specifically productive, investment nature of the money in this context."
+              },
+              "additionalDistractors": [
+                "resistant",
+                "ephemeral"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; the financial-asset sense was deliberately chosen over the far more obvious 'capital city' sense per the advanced-sense-first methodology for common polysemous words.",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 64.75,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::98290b146886a4135026e88b8c19a6308e36645355c1d1468cad4c7033f1386d::oewn-capital__1.15.01..",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 1.439
+          },
+          "level": "C1",
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "capital has 9 senses across adjective (first-rate, primary, uppercase) and noun (money/assets, seat of government, uppercase letter, column's top part, a center of some activity). The city/government and uppercase-letter senses -- the two senses most learners already know -- were deliberately excluded as core in favor of the less obvious financial-asset sense, per the methodology; the architectural 'top of a column' sense was excluded as a narrow, rarely-needed technical term.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "41e2b3466cea8fd47da61f68d3108b34f270dcfb41b251e4be47912a41471f69",
+      "spelling": "caveat",
+      "totalSensesInSource": 2,
+      "coreSenses": [
+        {
+          "senseId": "wn::41e2b3466cea8fd47da61f68d3108b34f270dcfb41b251e4be47912a41471f69::oewn-caveat__1.10.01..",
+          "pos": "noun",
+          "sourceDefinition": "a warning against certain acts",
+          "coreGlossShort": "a warning or qualification attached to a statement, limiting how fully it should be trusted",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral-to-cautious: a caveat signals responsible honesty (the speaker is flagging a limitation themselves) rather than criticism of anyone.",
+          "tone": "Common in academic, journalistic, and professional writing -- 'with one important caveat', 'the biggest caveat here is...'.",
+          "nuance": "A caveat is attached to a claim that is otherwise being made in good faith -- it narrows or qualifies the claim, it does not retract it. This distinguishes caveat from a flat denial or correction.",
+          "naturalCollocations": [
+            {
+              "phrase": "one caveat",
+              "source": "corpus"
+            },
+            {
+              "phrase": "important caveat",
+              "source": "editorial"
+            },
+            {
+              "phrase": "with the caveat that",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The biggest caveat of using social media is reduced privacy.",
+              "note": "shows caveat introducing a genuine limitation attached to an otherwise positive claim (social media's usefulness)",
+              "source": "corpus"
+            },
+            {
+              "text": "The study found the drug effective, with the caveat that the sample size was small.",
+              "note": "shows the classic academic-writing pattern: a real finding, honestly qualified",
+              "source": "editorial"
+            },
+            {
+              "text": "One caveat is that the levels of CFC in the planet's atmosphere would have to be 10 times higher than here on Earth.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "There is one caveat: the treatment does not always work.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The major caveat that is preventing me from travelling more is increased travel expenses.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The caveat was buried in the fine print.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "When you tell someone your birthdate, do you feel the need to attach a caveat to it of \"I may have been lied to my entire life, but this is my birthdate as far as I know\"?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "His proposal was very well received, but it had one big caveat.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "disclaimer",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both attach a limiting qualification to a statement or product.",
+              "distinction": "A 'disclaimer' is typically a formal, often legal statement meant to limit liability or responsibility (a disclaimer on a product label). A 'caveat' is a more intellectually honest qualification about the LIMITS of a claim's accuracy or applicability, common in research and argument, not primarily about legal liability.",
+              "exampleContrast": {
+                "target": "The report's main caveat was that the data only covered urban areas.",
+                "other": "The bottle carries a legal disclaimer about possible side effects."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both words name a limiting qualification attached to a claim; the real difference is that 'disclaimer' leans toward formal legal/liability contexts while 'caveat' leans toward intellectual/argumentative honesty about a claim's scope -- a register distinction, not a hard incompatibility."
+              },
+              "registerChoice": {
+                "scenarioDescription": "An academic report honestly noting that its interesting finding only applies to the specific population it studied, not a legal notice about liability.",
+                "correctSpelling": "caveat",
+                "whyCorrect": "'Caveat' is the standard word among researchers and writers for flagging a limitation in a claim's scope; 'disclaimer' would wrongly suggest a legal liability notice rather than an honest scholarly qualification."
+              },
+              "additionalDistractors": [
+                "paradigm",
+                "discrepancy"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; the general 'warning/qualification' sense was kept as core.",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::41e2b3466cea8fd47da61f68d3108b34f270dcfb41b251e4be47912a41471f69::oewn-caveat__1.10.01..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "level": "C2",
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "caveat has 2 Wordnet senses: the general 'warning against certain acts' (chosen as core, by far the more common everyday/academic usage) and a narrow legal-procedure sense ('a formal notice filed with a court to suspend a proceeding'), which is a specialist legal term excluded as too narrow for general learners.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "e80d2d1cbabf92929fe1ea49c265c1889ec364f7b87b296075209c2065ff020b",
+      "spelling": "coin",
+      "totalSensesInSource": 3,
+      "coreSenses": [
+        {
+          "senseId": "wn::e80d2d1cbabf92929fe1ea49c265c1889ec364f7b87b296075209c2065ff020b::oewn-coin__2.36.01..",
+          "pos": "verb",
+          "sourceDefinition": "make up a word or phrase",
+          "coreGlossShort": "to invent a new word, phrase, or expression that becomes used by others",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Mildly admiring: coining a phrase is usually credited as a small act of creativity or insight, not neutral invention.",
+          "tone": "Common in writing about language, media, and culture -- 'the term was coined by...'.",
+          "nuance": "This figurative sense (inventing language) is built on the literal 'stamp metal into money' sense -- you are metaphorically 'minting' a brand-new word the way a mint strikes a brand-new coin. Nearly always used in the passive ('the term was coined') or with a named inventor as subject.",
+          "naturalCollocations": [
+            {
+              "phrase": "coin a phrase",
+              "source": "editorial"
+            },
+            {
+              "phrase": "coin a term",
+              "source": "editorial"
+            },
+            {
+              "phrase": "newly coined",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The word 'robot' was coined by the playwright Karel Čapek in 1920.",
+              "note": "shows the classic passive pattern crediting a specific person with inventing a word",
+              "source": "editorial"
+            },
+            {
+              "text": "Marketers are always trying to coin a catchy new term for the same old product.",
+              "note": "shows coin used for a deliberate, often commercial act of inventing new vocabulary",
+              "source": "editorial"
+            },
+            {
+              "text": "I count not riches as doth the common sort, / nor do I prize the English tongue above all. / For though the isle of Albion vaunt her speech, / and Nippon dreameth of wedlock with the West, / I hold my treasure in a wider store. / The songs of Spain, of France, of Portugal, / of Catalan, Italia, Chabacano, / with Esperanto and Lojban twain, / do weave a garland fair of southern fire. / Yet turn I also eastward, where the dawn / in Orient tongues doth clothe the soul with light— / Japanese, Korean, Chinese, Cantonese, Thai, / and Vietnam's sweet flowing words of jade. / But richest still the tongues that earth forgot, / the songs of elder tribes, Aboriginal, / Amerindian, whose breath is spirit's root, / more precious far than gold of any crown. / Thus is my wealth not coin nor empty fame, / but in the rainbow'd speech of humankind, / where East and West together find their peace, / and every voice is kin unto mine own.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I count not riches as doth the common sort, / nor do I prize the English tongue above all. / For though the isle of Albion vaunt her speech, / and Nippon dreameth of wedlock with the West, / I hold my treasure in a wider store. / The songs of Spain, of France, of Portugal, / of Catalan, Italia, Chabacano, / with Esperanto and Lojban twain, / do weave a garland fair of southern fire. / Yet turn I also eastward, where the dawn / in Orient tongues doth clothe the soul with light— / Japanese, Korean, Chinese, Thai, / and Vietnam's sweet flowing words of jade. / But richest still the tongues that earth forgot, / the songs of elder tribes, Aboriginal, / Amerindian, whose breath is spirit's root, / more precious far than gold of any crown. / Thus is my wealth not coin nor empty fame, / but in the rainbow'd speech of humankind, / where East and West together find their peace, / and every voice is kin unto mine own.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The verb \"to downdate\" does not exist in the English lexicon, but let's go ahead and coin it anyway.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "invent",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe creating something new that did not exist before.",
+              "distinction": "'Invent' is the general verb for creating anything new -- a machine, a story, a word. 'Coin' is specifically and only used for creating a new WORD or PHRASE -- you cannot 'coin' a machine or a plan, only a piece of language.",
+              "exampleContrast": {
+                "target": "She coined the term 'doomscrolling' during the pandemic.",
+                "other": "Edison invented the practical incandescent light bulb."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Coin' only applies to language (words/phrases); using it for a physical invention like a light bulb would be a genuine category error, not just a less common choice -- only 'invent' correctly covers non-linguistic creations."
+              },
+              "blankFillTest": {
+                "sentence": "Edison is widely credited with efforts to ____ the practical incandescent light bulb.",
+                "correctSpelling": "invent"
+              },
+              "additionalDistractors": [
+                "qualify",
+                "proceed"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; figurative 'invent a word' sense prioritized over the literal 'metal disc used as money' noun sense per the common-word methodology.",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 21.09,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::e80d2d1cbabf92929fe1ea49c265c1889ec364f7b87b296075209c2065ff020b::oewn-coin__1.21.02..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 3.281
+          },
+          "level": "C1",
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "coin has 3 Wordnet senses: the literal noun (a metal disc used as money, the most basic/obvious sense, excluded as core per the figurative-first methodology), the figurative 'make up a word or phrase' verb (chosen), and 'form by stamping, punching, or printing' (the literal minting-process verb, excluded as a narrower technical/manufacturing usage that mainly matters as the metaphor behind the chosen figurative sense).",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "e34cd515546ce1eb4569d3c71db1e2e345288abfab13153315c01d3348bb27ea",
+      "spelling": "complement",
+      "totalSensesInSource": 7,
+      "coreSenses": [
+        {
+          "senseId": "wn::e34cd515546ce1eb4569d3c71db1e2e345288abfab13153315c01d3348bb27ea::oewn-complement__1.07.00..",
+          "pos": "noun",
+          "sourceDefinition": "something added to complete or embellish or make perfect",
+          "coreGlossShort": "something that completes or pairs well with something else, making a fuller whole",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive: calling something a complement to another thing is a compliment to the pairing -- it implies the two work well together.",
+          "tone": "Common in everyday and professional writing alike -- describing food/wine pairings, skill sets on a team, or design choices.",
+          "nuance": "Complement is about COMPLETING or PAIRING WELL WITH something else -- it is not praise directed at a person (that is 'compliment', its classic homophone/near-spelling confusable). See the compliment/complement contrast captured in the existing 'compliment' entry; here the focus is complement's own positive-pairing meaning.",
+          "naturalCollocations": [
+            {
+              "phrase": "perfect complement",
+              "source": "editorial"
+            },
+            {
+              "phrase": "complement to",
+              "source": "corpus"
+            },
+            {
+              "phrase": "complement each other",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "a fine wine is a perfect complement to the dinner",
+              "note": "shows the classic food/wine pairing use of complement",
+              "source": "corpus"
+            },
+            {
+              "text": "Her calm, methodical style complements his more spontaneous approach -- together they make a strong team.",
+              "note": "shows complement describing two different strengths that combine into a fuller whole",
+              "source": "editorial"
+            },
+            {
+              "text": "Mark's centerpiece was the perfect complement to the elegant decor.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "compliment",
+              "otherHeadwordId": "b9e63bbcde8aa153516092de509bdcfddcfdfe64258ec8e26726c54422842622",
+              "sharedMeaning": "None in meaning -- these are near-homophones that are often confused in spelling, not true synonyms.",
+              "distinction": "'Complement' (this word) means something that completes or pairs well with something else. 'Compliment' is spoken or written praise directed at a person. They differ only at the 6th letter (e vs i) and are otherwise unrelated in meaning.",
+              "exampleContrast": {
+                "target": "The scarf complements her outfit nicely.",
+                "other": "He paid her a lovely compliment on the outfit."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Compliment' cannot describe one object pairing well with another object (you cannot 'compliment' a scarf with an outfit) -- only 'complement' fits a frame about two things combining into a harmonious whole."
+              },
+              "blankFillTest": {
+                "sentence": "A soft grey scarf would ____ her outfit perfectly.",
+                "correctSpelling": "complement"
+              },
+              "additionalDistractors": [
+                "substantiate",
+                "qualify"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; this entry deliberately focuses on complement's OWN positive-pairing meaning, cross-referencing the existing compliment entry's spelling-confusable discrimination rather than duplicating it.",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "average",
+            "corpusPerMillion": 0.74,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::e34cd515546ce1eb4569d3c71db1e2e345288abfab13153315c01d3348bb27ea::oewn-complement__2.30.02..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.176
+          },
+          "level": "C1",
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "complement has 7 Wordnet senses, several highly technical (immunology's complement proteins, grammar's sentence complement, a ship's full crew, a geometry/color-theory complementary pair). The general 'something that completes/pairs well' sense was kept as the single broadly useful core meaning for general learners.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "4bce4784720f82d9acd509e13dfd1182f3d7807db292193a4c1432201e9f136e",
+      "spelling": "desert",
+      "totalSensesInSource": 5,
+      "coreSenses": [
+        {
+          "senseId": "wn::4bce4784720f82d9acd509e13dfd1182f3d7807db292193a4c1432201e9f136e::oewn-desert__2.31.00..",
+          "pos": "verb",
+          "sourceDefinition": "leave someone who needs or counts on you; leave in the lurch",
+          "coreGlossShort": "to abandon a person, duty, or cause, especially when they are depending on you",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Strongly negative/critical: deserting someone is a moral failure, a betrayal of trust or duty, never a neutral description of simply leaving.",
+          "tone": "Common in both everyday speech (a friend who 'deserted' you) and formal/military contexts (a soldier who 'deserts' their post, a legal/military offense).",
+          "nuance": "Note the stress shift from the noun 'desert' (arid land, stress on first syllable, DEZ-ert) to this verb (stress on second syllable, de-ZERT) -- same spelling, unrelated meaning, different pronunciation. This verb sense specifically requires a dependent party (someone relying on you) as its object.",
+          "naturalCollocations": [
+            {
+              "phrase": "desert a friend",
+              "source": "editorial"
+            },
+            {
+              "phrase": "desert one's post",
+              "source": "editorial"
+            },
+            {
+              "phrase": "never desert",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "He deserted his family when they needed him most.",
+              "note": "shows the core sense -- abandoning someone who depends on you, with a clear moral charge",
+              "source": "editorial"
+            },
+            {
+              "text": "Several soldiers deserted during the harsh winter campaign.",
+              "note": "shows the formal military sense, a serious punishable offense in that context",
+              "source": "editorial"
+            },
+            {
+              "text": "Here is a red spider, not so big as a pin's head. Can you imagine an elephant being interested in him—caring whether he is happy or isn't, or whether he is wealthy or poor, or whether his sweetheart returns his love or not, or whether his mother is sick or well, or whether he is looked up to in society or not, or whether his enemies will smite him or his friends desert him, or whether his hopes will suffer blight or his political ambitions fail, or whether he shall die in the bosom of his family or neglected and despised in a foreign land?",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "abandon",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean to leave something or someone behind, giving up responsibility for them.",
+              "distinction": "'Abandon' is the broader, more general word -- you can abandon a plan, a car, a building, or a person. 'Desert' is reserved specifically for leaving a PERSON, DUTY, or CAUSE that depended on you, and carries a sharper moral charge of betrayal; it sounds distinctly odd applied to an inanimate object like a car or a plan.",
+              "exampleContrast": {
+                "target": "He deserted his post without warning.",
+                "other": "They had to abandon the car in the flood."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Desert' cannot naturally apply to an inanimate object like a stranded car -- it specifically requires a dependent person, duty, or cause as its object, which a car is not; only 'abandon' fits that frame."
+              },
+              "blankFillTest": {
+                "sentence": "After months of work, the engineers had no choice but to ____ the flawed design and start over.",
+                "correctSpelling": "abandon"
+              },
+              "additionalDistractors": [
+                "mitigate",
+                "qualify"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; the betrayal/abandonment verb sense was chosen as core precisely because it is the LESS obvious of desert's two unrelated meanings (vs. the arid-land noun), per the figurative/advanced-sense methodology, and because the pronunciation-shift nuance is genuinely useful for learners.",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 66.97,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::4bce4784720f82d9acd509e13dfd1182f3d7807db292193a4c1432201e9f136e::oewn-desert__1.15.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 1.018
+          },
+          "level": "C1",
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "desert has 5 senses: the arid-land noun (excluded as the obvious, already-known meaning), the 'deservingness of reward or punishment' noun (a rare, mostly-plural usage as in 'just deserts', excluded as too narrow), the chosen abandonment verb, a near-duplicate 'desert a cause/country/army' verb (merged conceptually into the chosen sense), and 'leave behind' (a weaker, more general near-duplicate also merged in).",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "97a7210fdad04c3bba324bca844e2323a9d72e95e89efda9220bf317f2e6f334",
+      "spelling": "discrepancy",
+      "totalSensesInSource": 2,
+      "coreSenses": [
+        {
+          "senseId": "wn::97a7210fdad04c3bba324bca844e2323a9d72e95e89efda9220bf317f2e6f334::oewn-discrepancy__1.07.00..",
+          "pos": "noun",
+          "sourceDefinition": "a difference between conflicting facts or claims or opinions",
+          "coreGlossShort": "a difference between two things that should match but don't, often raising a question about which is correct",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral-to-concerned: pointing out a discrepancy flags something that needs explaining, without yet assigning blame.",
+          "tone": "Common in financial, legal, journalistic, and academic writing -- 'a discrepancy in the accounts', 'a discrepancy between the two reports'.",
+          "nuance": "A discrepancy specifically implies two things that are EXPECTED to match (two accounts of the same event, two sets of figures that should total the same) but don't -- it is not just any difference, but a mismatch between things that should agree.",
+          "naturalCollocations": [
+            {
+              "phrase": "discrepancy between",
+              "source": "corpus"
+            },
+            {
+              "phrase": "notice a discrepancy",
+              "source": "editorial"
+            },
+            {
+              "phrase": "explain the discrepancy",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The discrepancy between the stories of the two parties involved in the accident was so great that the authorities had a hard time deciding which side was telling the truth.",
+              "note": "shows discrepancy describing two accounts of the SAME event that should match but conflict",
+              "source": "corpus"
+            },
+            {
+              "text": "Auditors flagged a small discrepancy between the invoice total and the amount actually paid.",
+              "note": "shows the classic financial-auditing use -- two figures expected to be identical",
+              "source": "editorial"
+            },
+            {
+              "text": "There is a discrepancy of 145 dollars in my June credit card statement.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The discrepancy between the high moral cost of inflicting pain on these creatures and the insignificant benefit of improving one's appearance is such that the latter cannot be said to outweigh the former.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Please report discrepancy in data.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I can't think of an explanation for the discrepancy.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "A smart news consumer is always aware of this discrepancy between traditional media and social media.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The president, however, has been arguing otherwise and hurling his “fake news” invective at media pointing out the discrepancy.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "gap",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both can describe a difference between two things.",
+              "distinction": "'Gap' is a broad, neutral word for any kind of difference or missing space (a skills gap, a gap in the schedule) and does not require the two things to have been expected to match. 'Discrepancy' specifically implies an unexplained MISMATCH between things that should agree -- it carries an implicit question of 'which one is wrong?' that 'gap' does not.",
+              "exampleContrast": {
+                "target": "There was a troubling discrepancy between what she said and what the records showed.",
+                "other": "There's a growing gap between what students learn in school and what employers actually need."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Gap' describes an open-ended difference in degree or extent (a growing gap), while 'discrepancy' specifically flags two accounts that should match but conflict -- a sentence built around a widening degree of difference over time is a gap, not a discrepancy, since nothing there was ever expected to match exactly."
+              },
+              "blankFillTest": {
+                "sentence": "There's a three-hour ____ in his schedule between the morning meeting and the afternoon call.",
+                "correctSpelling": "gap"
+              },
+              "additionalDistractors": [
+                "caveat",
+                "paradigm"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle.",
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "discrepancy between",
+              "wrongPhrase": "discrepancy at",
+              "whyWrong": "\"discrepancy\" takes \"between\" (or \"in\") when comparing two things (\"a discrepancy between the two reports\"); \"discrepancy at\" is not a grammatical pattern for this noun."
+            }
+          ],
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.37,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::97a7210fdad04c3bba324bca844e2323a9d72e95e89efda9220bf317f2e6f334::oewn-discrepancy__1.07.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.37
+          },
+          "level": "C1",
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "discrepancy has 2 Wordnet senses: the chosen 'difference between conflicting facts/claims' (by far the dominant, most useful meaning) and 'an event that departs from expectations' (a rarer, more abstract usage closer to 'anomaly', excluded as narrower and less commonly needed).",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "9a5e13f69efc348b5cb6292b127326a7726463d80b3e19e4395bfba72db2e4a1",
+      "spelling": "effect",
+      "totalSensesInSource": 8,
+      "coreSenses": [
+        {
+          "senseId": "wn::9a5e13f69efc348b5cb6292b127326a7726463d80b3e19e4395bfba72db2e4a1::oewn-effect__1.19.00..",
+          "pos": "noun",
+          "sourceDefinition": "a phenomenon that follows and is caused by some previous phenomenon",
+          "coreGlossShort": "a result or outcome produced by a cause",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral and analytical -- effect is the standard word for describing causal outcomes in both scientific and everyday contexts.",
+          "tone": "Extremely common across all registers, from casual speech ('side effects') to formal scientific writing ('the effect of temperature on reaction rate').",
+          "nuance": "Effect (noun, stress on 1st syllable) is the RESULT of a cause -- paired with its verb counterpart 'affect' (the ACT of causing that result). This is the single most common spelling/word-class confusion in English; see the dedicated discrimination below.",
+          "naturalCollocations": [
+            {
+              "phrase": "side effect",
+              "source": "corpus"
+            },
+            {
+              "phrase": "cause and effect",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Volunteer work may have an important effect on students' knowledge of the world and future life choices.",
+              "note": "shows effect as a noun describing the RESULT of an action, not the action itself",
+              "source": "corpus"
+            },
+            {
+              "text": "The new law takes effect on the first of January.",
+              "note": "shows the fixed idiomatic chunk 'take effect', meaning to become legally/practically active",
+              "source": "editorial"
+            },
+            {
+              "text": "James, while John had had \"had\", had had \"had had\"; \"had had\" had had a better effect on the teacher.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "affect",
+              "otherHeadwordId": "eed614d6f788f2ac96fe89f3bbc9f955133de55655b190a19d95b8311c58869e",
+              "sharedMeaning": "Both relate to one thing causing a change in another.",
+              "distinction": "'Effect' is (almost always) a NOUN describing the result of an influence. 'Affect' is (almost always) a VERB describing the act of influencing. They are different parts of speech describing the two sides of one causal relationship, not interchangeable synonyms.",
+              "exampleContrast": {
+                "target": "The new policy had a dramatic effect on morale.",
+                "other": "The new policy dramatically affected morale."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "After the determiner 'a' and the adjective 'dramatic', only the noun 'effect' is grammatical; 'affect' is a verb and cannot fill a noun slot, which is a hard grammatical fact."
+              },
+              "blankFillTest": {
+                "sentence": "The new policy had a dramatic ____ on morale.",
+                "correctSpelling": "effect"
+              },
+              "additionalDistractors": [
+                "spring",
+                "bolt"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; affect/effect cross-linked in both directions since both are independent Pilot50 headwords.",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 96.2,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::9a5e13f69efc348b5cb6292b127326a7726463d80b3e19e4395bfba72db2e4a1::oewn-effect__1.19.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 43.989
+          },
+          "level": "B2",
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "effect has 8 senses: the core causal-result noun (chosen), 'an outward appearance', 'an impression (especially artificial/contrived)', 'the central meaning/theme of a work', '(of a law) having legal validity', and 'a symptom caused by illness or drug' -- several near-duplicates of the core causal sense were merged into it; the legal-validity and theme/meaning senses were excluded as narrower specialist usages.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "467e33245c0c94d09ab7d1ea207590d0c4e310cc80b620c719fa4a8ffbe0e874",
+      "spelling": "elicit",
+      "totalSensesInSource": 3,
+      "coreSenses": [
+        {
+          "senseId": "wn::467e33245c0c94d09ab7d1ea207590d0c4e310cc80b620c719fa4a8ffbe0e874::oewn-elicit__2.37.00..",
+          "pos": "verb",
+          "sourceDefinition": "call forth (emotions, feelings, and responses)",
+          "coreGlossShort": "to draw out or provoke a response, reaction, or piece of information from someone",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral-to-analytical: eliciting a response is often discussed clinically or academically (a researcher elicits data), without praising or blaming anyone.",
+          "tone": "Common in academic, clinical, and journalistic writing -- 'the survey was designed to elicit honest responses'; less common in casual speech, where 'get' or 'provoke' would be used instead.",
+          "nuance": "Elicit implies skillfully or deliberately drawing out something that already exists but is not freely given -- a hidden opinion, an instinctive reaction, latent information -- rather than creating something from nothing.",
+          "naturalCollocations": [
+            {
+              "phrase": "elicit a response",
+              "source": "corpus"
+            },
+            {
+              "phrase": "try to elicit",
+              "source": "corpus"
+            },
+            {
+              "phrase": "elicit information",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Demonstrations typically elicit a strong response from authorities.",
+              "note": "shows elicit drawing out a reaction that was latent, waiting to be provoked",
+              "source": "corpus"
+            },
+            {
+              "text": "The researcher used open-ended questions to elicit more detailed answers than a simple yes/no survey would.",
+              "note": "shows the deliberate, skillful quality of eliciting information in a research context",
+              "source": "editorial"
+            },
+            {
+              "text": "That's sure to elicit a smile.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Demonstrations typically elicit a strong response that has in the past included the use of tear gas, pepper spray, rubber bullets, and live ammunition against participants, and occasionally have devolved into looting, vandalism and acts of arson.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "It seems like they resorted to a strategy meant to elicit sympathy.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom tried to elicit a response from Mary.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "He tried to elicit a response from her.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Narcissists often play the victim card to elicit sympathy and manipulate others into feeling sorry for them.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "illicit",
+              "otherHeadwordId": "6bdc3c5f070b416fb1191f937d3a8b6a40648da4c9f7aa9a217a9c59647da845",
+              "sharedMeaning": "None in meaning -- these are a classic near-homophone spelling-confusable pair, not synonyms at all.",
+              "distinction": "'Elicit' (this word) is a verb meaning to draw out a response. 'Illicit' is an adjective meaning illegal or forbidden. They sound alike and are frequently misspelled for each other, but share no meaning.",
+              "exampleContrast": {
+                "target": "The interview was designed to elicit her honest opinion.",
+                "other": "He was arrested for illicit trading."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Illicit' is an adjective and cannot take a direct object the way the verb slot here requires ('designed to ____ her honest opinion' needs a verb); only 'elicit' is grammatically possible in that position."
+              },
+              "blankFillTest": {
+                "sentence": "The interview was designed to ____ her honest opinion on the merger.",
+                "correctSpelling": "elicit"
+              },
+              "additionalDistractors": [
+                "substantiate",
+                "mitigate"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition verbatim from the real bundle; elicit/illicit spelling-confusable pair cross-linked to the real illicit headword.",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.22,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::467e33245c0c94d09ab7d1ea207590d0c4e310cc80b620c719fa4a8ffbe0e874::oewn-elicit__2.37.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.959
+          },
+          "level": "C2",
+          "tier": "C2_2"
+        }
+      ],
+      "excludedSenseRationale": "elicit has 3 Wordnet senses, two of which are closely related ('call forth emotions/responses', chosen as core, and 'derive by reason', a narrower logical-reasoning usage) and one near-duplicate ('deduce a principle or construe a meaning'); the two more abstract reasoning-related senses were merged conceptually into the core sense as a secondary nuance rather than kept as fully separate entries, since general learners most need the core 'draw out a response' meaning.",
+      "enrichedAtUtc": "2026-12-19T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    }
+  ]
+}

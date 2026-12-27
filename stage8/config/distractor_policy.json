@@ -1,0 +1,78 @@
+{
+  "_note": "Stage8 철자/발음/문법 혼동 및 오답후보 검증 정책.",
+
+  "spelling_confusion": {
+    "length_bucket_delta": 2,
+    "ngram_size": 2,
+    "candidate_prefilter": "length bucket (±2) + 2-gram overlap index -- O(N^2) 전수비교 금지",
+    "max_normalized_edit_distance_for_candidate": 0.4,
+    "normalization": "edit_distance / max(len(a), len(b))",
+    "algorithms": ["levenshtein", "damerau_levenshtein", "char_2gram_jaccard", "common_prefix_suffix_length"],
+    "min_length_for_confusion_candidate": 3,
+    "representative_test_pairs": [
+      ["complement", "compliment"], ["stationary", "stationery"], ["elicit", "illicit"],
+      ["accept", "except"], ["precede", "proceed"], ["discrete", "discreet"],
+      ["adverse", "averse"], ["principal", "principle"], ["personal", "personnel"]
+    ],
+    "exclude_pure_inflection_pairs": true,
+    "exclude_pure_inflection_note": "a/b가 서로 활용형 관계(base_headword_id 동일)면 '철자 혼동 후보'가 아니라 그냥 같은 단어의 변형이므로 제외",
+    "forbid_registering_nonexistent_spelling_as_vocabulary": true
+  },
+
+  "pronunciation_confusion": {
+    "source": "stage5b cmudict_entries/headword_cmudict_matches (재사용, 재다운로드 없음)",
+    "phoneme_edit_distance_max": 2,
+    "stress_pattern_must_be_comparable": "음절 수가 다르면 강세패턴 직접 비교 대신 음소 편집거리만 사용",
+    "identical_pronunciation_threshold": 0,
+    "similar_pronunciation_threshold": 2,
+    "preserve_multiple_pronunciations": true,
+    "no_pronunciation_data_policy": "추측하지 않음 - pronunciation_confusion 테이블에서 제외하고 coverage 보고서에 '발음정보없음'으로 명시",
+    "no_pronunciation_correction_feature": true
+  },
+
+  "grammar_collocation_compare": {
+    "representative_test_pairs": [
+      ["rise", "raise"], ["lie", "lay"], ["imply", "infer"], ["borrow", "lend"],
+      ["affect", "effect"], ["persuade", "convince"]
+    ],
+    "compared_features": ["transitive_intransitive", "primary_pos", "preposition_collocation",
+                            "object_type", "gerund_infinitive_pattern", "representative_collocation",
+                            "register_tag"],
+    "unobserved_in_corpus_is_not_proof_of_impossibility": true,
+    "corpus_absence_label": "코퍼스_미관측 (문법적으로 불가능하다는 뜻 아님)"
+  },
+
+  "distractor_states": ["related_word", "confusion_candidate", "distractor_candidate",
+                          "validated_distractor", "ambiguous_answer", "rejected_distractor"],
+
+  "distractor_validation_checks": ["pos_match", "inflection_match", "grammatical_fitness",
+                                      "semantic_fitness", "collocation_fitness", "multiple_answer_risk"],
+
+  "distractor_validation_rule": {
+    "synonym_alone_not_auto_rejected_as_distractor": true,
+    "spelling_similarity_alone_not_auto_validated": true,
+    "requires_all_checks_pass_for": "validated_distractor",
+    "any_check_uncertain_or_fails": "review_required 상태 유지, 자동으로 validated_distractor 승격 금지",
+    "independent_human_review_required_for_final_validation": true
+  },
+
+  "question_types": {
+    "A": "철자_혼동_문제", "B": "발음_혼동_및_듣기_문제", "C": "유의어_의미_구별",
+    "D": "반의어_선택", "E": "문맥상_단어_선택", "F": "올바른_콜로케이션_선택",
+    "G": "문법적_결합_패턴_선택", "H": "활용형_구별", "I": "정의에서_단어_찾기",
+    "J": "단어에서_정의_찾기"
+  },
+
+  "ai_enrichment_categories": [
+    "유의어_뉘앙스_차이", "사용상황별_의미차이", "자연스러운_오답_설명",
+    "일반의미_심화의미_학습가치_구분", "복수정답_여부_판정", "사전간_충돌_불명확관계"
+  ],
+
+  "stage7b_residual_issues": {
+    "note": "Stage7B 원본 분류는 변경하지 않는다. 여기서는 Beta600 검토용 경고만 추가한다.",
+    "overweighted_inflection_warning_words": ["got", "going"],
+    "overweighted_reason": "일반빈도(20점)+문서다양성(10점) 가중치가 커서 초고빈도 활용형이 상급어휘보다 과대평가됨 - priority_score_v2 값 자체는 변경하지 않고 경고 플래그만 추가",
+    "article_preposition_expression_blanket_removal_forbidden": true,
+    "article_preposition_examples_not_to_remove": ["take a seat", "at the table", "in effect", "at table"]
+  }
+}

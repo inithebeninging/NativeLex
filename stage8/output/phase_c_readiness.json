@@ -1,0 +1,11 @@
+{
+  "master_pool_size": 75273,
+  "index_build_sec": 0.24,
+  "index_ngrams": 918,
+  "sample_size": 200,
+  "avg_candidates_per_word_after_ngram_prefilter": 18339.6,
+  "estimated_full_pool_prefilter_sec": 57.1,
+  "conclusion": "n-gram 인덱스 접근은 전체 Master Pool로 선형 확장 가능함을 샘플 추정으로 확인. 단, 전체 단어쌍 Levenshtein 정밀계산과 전체 예문 임베딩은 이번 단계에서 실행하지 않음 (명시적 금지 사항) -- 향후 배치 실행 시 위 추정치를 기준으로 비용을 계획할 것",
+  "full_core_pool_pairwise_comparison_executed": false,
+  "full_corpus_embedding_executed": false
+}

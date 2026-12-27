@@ -1,0 +1,2455 @@
+{
+  "schemaVersion": "stage14-enrichment-v1",
+  "batchLabel": "expansion_b16",
+  "words": [
+    {
+      "headwordId": "3fcfe71c199e24d6c42a446390c40d7e2e2825bf4253fde431d6ec9a6ee3a217",
+      "spelling": "skip",
+      "totalSensesInSource": 42,
+      "coreSenses": [
+        {
+          "senseId": "wn::3fcfe71c199e24d6c42a446390c40d7e2e2825bf4253fde431d6ec9a6ee3a217::oewn-skip__2.42.00..",
+          "pos": "verb",
+          "sourceDefinition": "intentionally fail to attend",
+          "coreGlossShort": "to not go to or not do something you would usually do",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; can sound casual.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "skip a class / meal / breakfast / school.",
+          "naturalCollocations": [
+            {
+              "phrase": "skip this class",
+              "source": "corpus"
+            },
+            {
+              "phrase": "skip the trip",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Ziri wants to skip the trip to the grocery store.",
+              "note": "Shows this sense in use: not go shopping.",
+              "source": "corpus"
+            },
+            {
+              "text": "I think I'll skip this class.",
+              "note": "Shows this sense in use: miss a lesson.",
+              "source": "corpus"
+            },
+            {
+              "text": "Do you want to skip class?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I used to skip classes a lot.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "attend",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe what you do about a class or meeting.",
+              "distinction": "To skip a class is to not go; to attend is to go.",
+              "exampleContrast": {
+                "target": "He skipped the meeting.",
+                "other": "He attended the meeting."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Being late and missing breakfast means not having it."
+              },
+              "blankFillTest": {
+                "sentence": "I was late, so I had to ____ breakfast and run to the bus stop.",
+                "correctSpelling": "skip"
+              },
+              "additionalDistractors": [
+                "cook",
+                "order"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 17.76,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::3fcfe71c199e24d6c42a446390c40d7e2e2825bf4253fde431d6ec9a6ee3a217::oewn-skip__2.42.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 8.88
+          },
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::3fcfe71c199e24d6c42a446390c40d7e2e2825bf4253fde431d6ec9a6ee3a217::oewn-skip__2.31.01..",
+          "pos": "verb",
+          "sourceDefinition": "bypass",
+          "coreGlossShort": "to pass over part of something and go to the next part",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in everyday and media contexts.",
+          "nuance": "skip ads / a chapter / a question; skip to (the end).",
+          "naturalCollocations": [
+            {
+              "phrase": "skip ads",
+              "source": "corpus"
+            },
+            {
+              "phrase": "skip this",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Let's skip this for now.",
+              "note": "Shows this sense in use: leave it for now.",
+              "source": "corpus"
+            },
+            {
+              "text": "I skip ads on videos whenever I can.",
+              "note": "Shows this sense in use: pass ads on videos.",
+              "source": "corpus"
+            },
+            {
+              "text": "Can we just skip that?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Let's skip to the last paragraph.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I wish this game would let me skip the dialog boxes more quickly.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "repeat",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe what you do with part of a task.",
+              "distinction": "To skip a part is to pass over it; to repeat it is to do it again.",
+              "exampleContrast": {
+                "target": "Skip question 5.",
+                "other": "Repeat question 5."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Leaving a difficult question to come back later means passing over it."
+              },
+              "blankFillTest": {
+                "sentence": "If a question is too difficult, ____ it and come back to it at the end.",
+                "correctSpelling": "skip"
+              },
+              "additionalDistractors": [
+                "copy",
+                "write"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 17.76,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::3fcfe71c199e24d6c42a446390c40d7e2e2825bf4253fde431d6ec9a6ee3a217::oewn-skip__2.42.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 8.88
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: not do something (skip a class / meal), and pass over part of something (skip ads). 'Jump lightly' is close; 'skip town' is informal; the British 'skip' (big bin) is left out.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b16"
+    },
+    {
+      "headwordId": "8c037edf149b66989b995be77aeb9cae40393558c11c9a8e1f94dc2eb35b335f",
+      "spelling": "lawn",
+      "totalSensesInSource": 8,
+      "coreSenses": [
+        {
+          "senseId": "wn::8c037edf149b66989b995be77aeb9cae40393558c11c9a8e1f94dc2eb35b335f::oewn-lawn__1.15.00..",
+          "pos": "noun",
+          "sourceDefinition": "a field of cultivated and mowed grass",
+          "coreGlossShort": "an area of short grass around a house or in a park",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in home and garden contexts.",
+          "nuance": "mow the lawn; the front / back lawn.",
+          "naturalCollocations": [
+            {
+              "phrase": "mow the lawn",
+              "source": "corpus"
+            },
+            {
+              "phrase": "green lawn",
+              "source": "corpus"
+            },
+            {
+              "phrase": "crossed our lawn",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "We'll sit down on the green lawn to watch the spring concert.",
+              "note": "Shows this sense in use: sit on the grass.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom is in the front yard, mowing the lawn.",
+              "note": "Shows this sense in use: cutting the grass.",
+              "source": "corpus"
+            },
+            {
+              "text": "I had to hold my dog back when a cat crossed our lawn.",
+              "note": "Shows this sense in use: a cat crossed it.",
+              "source": "corpus"
+            },
+            {
+              "text": "Although it seemed like a lot of money to spend just because I was too lazy to cut my own lawn, I turned the whole thing over to him.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "from the house they watched the washout of their newly seeded lawn by the water",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Go mow the lawn.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "We need to get someone to mow our lawn.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I think it's time for me to mow the lawn.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Which would you rather do, help me clean the garage or mow the lawn?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "It began to rain, so he did not have to water the lawn.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "pavement",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are surfaces outside a house.",
+              "distinction": "A lawn is an area of grass; a pavement is a hard path for walking.",
+              "exampleContrast": {
+                "target": "The kids played on the lawn.",
+                "other": "Walk on the pavement."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Grass that needs cutting every week is a lawn."
+              },
+              "blankFillTest": {
+                "sentence": "In summer, Dad has to mow the ____ every weekend because the grass grows so fast.",
+                "correctSpelling": "lawn"
+              },
+              "additionalDistractors": [
+                "roof",
+                "carpet"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 33.67,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::8c037edf149b66989b995be77aeb9cae40393558c11c9a8e1f94dc2eb35b335f::oewn-lawn__1.15.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 33.668
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Single WordNet sense.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b16"
+    },
+    {
+      "headwordId": "8f9176cca5fa6d893a534255f23dee3efebe10c5119148601fcc84fa5552a76b",
+      "spelling": "hammer",
+      "totalSensesInSource": 34,
+      "coreSenses": [
+        {
+          "senseId": "wn::8f9176cca5fa6d893a534255f23dee3efebe10c5119148601fcc84fa5552a76b::oewn-hammer__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "a hand tool with a heavy rigid head and a handle; used to deliver an impulsive force by striking",
+          "coreGlossShort": "a tool with a heavy metal head and a handle, used for hitting nails",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in everyday and diy contexts.",
+          "nuance": "a hammer and nails; hit something with a hammer.",
+          "naturalCollocations": [
+            {
+              "phrase": "hand me the hammer",
+              "source": "corpus"
+            },
+            {
+              "phrase": "needs a hammer",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Why does Tom need a hammer?",
+              "note": "why does he need one?",
+              "source": "corpus"
+            },
+            {
+              "text": "Kid! Can't you hear? Hand him the hammer and hold the nail!",
+              "note": "Shows this sense in use: hold the nail.",
+              "source": "corpus"
+            },
+            {
+              "text": "Hand me the hammer.",
+              "note": "Shows this sense in use: pass me the tool.",
+              "source": "corpus"
+            },
+            {
+              "text": "he grabbed the hammer by the handle",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The blacksmith took the hammer in his callused hand.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "screwdriver",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are hand tools.",
+              "distinction": "A hammer hits nails; a screwdriver turns screws.",
+              "exampleContrast": {
+                "target": "Use a hammer for the nail.",
+                "other": "Use a screwdriver for the screw."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Hitting a nail into the wall needs a hammer."
+              },
+              "blankFillTest": {
+                "sentence": "I need a ____ to knock this nail into the wall for the picture.",
+                "correctSpelling": "hammer"
+              },
+              "additionalDistractors": [
+                "brush",
+                "ladder"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 25.16,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::8f9176cca5fa6d893a534255f23dee3efebe10c5119148601fcc84fa5552a76b::oewn-hammer__1.06.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 25.159
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: the tool. The gun, ear-bone, piano and sport senses are technical; the verb (hammer a nail) is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b16"
+    },
+    {
+      "headwordId": "1d50aad50953c937ef565ca65835ee5204f7881c69d76774c51c5da9d08dbd59",
+      "spelling": "offend",
+      "totalSensesInSource": 11,
+      "coreSenses": [
+        {
+          "senseId": "wn::1d50aad50953c937ef565ca65835ee5204f7881c69d76774c51c5da9d08dbd59::oewn-offend__2.37.00..",
+          "pos": "verb",
+          "sourceDefinition": "hurt the feelings of",
+          "coreGlossShort": "to make someone upset or angry by doing or saying something rude or insensitive",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "offend someone; be offended (by); I didn't mean to offend you.",
+          "naturalCollocations": [
+            {
+              "phrase": "offend you",
+              "source": "corpus"
+            },
+            {
+              "phrase": "offend my family",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I can never allow you to offend my family like this.",
+              "note": "Shows this sense in use: insult my family.",
+              "source": "corpus"
+            },
+            {
+              "text": "What could I possibly have done to offend Tom?",
+              "note": "Shows this sense in use: what did I do?.",
+              "source": "corpus"
+            },
+            {
+              "text": "You know that I don't want to offend you.",
+              "note": "don't want to upset you",
+              "source": "corpus"
+            },
+            {
+              "text": "Did Tom offend you?",
+              "note": "Shows this sense in use: did he upset you?.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "please",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how you make someone feel.",
+              "distinction": "To offend someone is to upset them; to please them is to make them happy.",
+              "exampleContrast": {
+                "target": "His joke offended her.",
+                "other": "The gift pleased her."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Not wanting to upset someone, you choose your words carefully."
+              },
+              "blankFillTest": {
+                "sentence": "I chose my words carefully because I didn't want to ____ anyone at the meeting.",
+                "correctSpelling": "offend"
+              },
+              "additionalDistractors": [
+                "invite",
+                "help"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 27.01,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::1d50aad50953c937ef565ca65835ee5204f7881c69d76774c51c5da9d08dbd59::oewn-offend__2.37.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 27.009
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: upset someone by being rude or insensitive. 'Break the law' (offender) is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b16"
+    },
+    {
+      "headwordId": "f7b700228c5ecf0e40f6ab8d4dfaf87bced4cc4cad34a413525513940cb98382",
+      "spelling": "instinct",
+      "totalSensesInSource": 5,
+      "coreSenses": [
+        {
+          "senseId": "wn::f7b700228c5ecf0e40f6ab8d4dfaf87bced4cc4cad34a413525513940cb98382::oewn-instinct__1.09.00..",
+          "pos": "noun",
+          "sourceDefinition": "inborn pattern of behavior often responsive to specific stimuli",
+          "coreGlossShort": "a natural way of behaving or feeling that you are born with, not learned",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Everyday and science.",
+          "nuance": "survival / maternal instinct; first instinct; by instinct; trust your instincts.",
+          "naturalCollocations": [
+            {
+              "phrase": "survival instinct",
+              "source": "corpus"
+            },
+            {
+              "phrase": "first instinct",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "We all have a survival instinct, you know?",
+              "note": "Shows this sense in use: we all have it.",
+              "source": "corpus"
+            },
+            {
+              "text": "Vladimir's first instinct was to save Anna.",
+              "note": "Shows this sense in use: his first reaction.",
+              "source": "corpus"
+            },
+            {
+              "text": "Laughter is a human instinct, and when it comes to instinct, cultural barriers don't exist.",
+              "note": "Shows this sense in use: laughter is natural.",
+              "source": "corpus"
+            },
+            {
+              "text": "It cannot plausibly be argued that behaviour of such complexity derives entirely from instinct.",
+              "note": "not all from instinct",
+              "source": "corpus"
+            },
+            {
+              "text": "Nature never appeals to intelligence until habit and instinct are useless.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Skura's mom instinct kicked in.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The instinct for survival is innate.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Birds have a homing instinct.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The natural instinct of travellers at their journey's end is to seek for rest and change of attire.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "But instinct is something which transcends knowledge. We have, undoubtedly, certain finer fibers that enable us to perceive truths when logical deduction, or any other willful effort of the brain, is futile.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "habit",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both explain why people or animals act in a certain way.",
+              "distinction": "An instinct is something you are born with; a habit is something you learn by doing it often.",
+              "exampleContrast": {
+                "target": "Birds build nests by instinct.",
+                "other": "Biting your nails is a bad habit."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Baby turtles moving to the sea without being taught is natural behaviour."
+              },
+              "blankFillTest": {
+                "sentence": "Nobody teaches baby turtles to move towards the sea; they do it by ____.",
+                "correctSpelling": "instinct"
+              },
+              "additionalDistractors": [
+                "accident",
+                "practice"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 38.11,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::f7b700228c5ecf0e40f6ab8d4dfaf87bced4cc4cad34a413525513940cb98382::oewn-instinct__1.09.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 38.108
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a natural feeling or behaviour you are born with. The rare adjective sense is left out.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b16"
+    },
+    {
+      "headwordId": "4c44f19aa3cdda958ed5f92858925396f8fb3b5c25b939304b4e7202fa89eb92",
+      "spelling": "rocket",
+      "totalSensesInSource": 25,
+      "coreSenses": [
+        {
+          "senseId": "wn::4c44f19aa3cdda958ed5f92858925396f8fb3b5c25b939304b4e7202fa89eb92::oewn-rocket__1.06.01..",
+          "pos": "noun",
+          "sourceDefinition": "any vehicle self-propelled by a rocket engine",
+          "coreGlossShort": "a vehicle that flies into space, pushed by burning fuel",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in science and news contexts.",
+          "nuance": "launch a rocket; rocket launch / engine / science.",
+          "naturalCollocations": [
+            {
+              "phrase": "rocket launch",
+              "source": "corpus"
+            },
+            {
+              "phrase": "rocket blows up",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Damiano wanted to see the rocket launch.",
+              "note": "Shows this sense in use: wanted to watch.",
+              "source": "corpus"
+            },
+            {
+              "text": "Elon has his fanboys trained to congratulate him even when his rocket blows up.",
+              "note": "even when it exploded",
+              "source": "corpus"
+            },
+            {
+              "text": "The rocket could fly from Algiers to Beijing in twenty-four minutes.",
+              "note": "Shows this sense in use: a very fast flight.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "submarine",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are vehicles, so they are easy to confuse.",
+              "distinction": "A rocket flies into space; a submarine travels under the sea.",
+              "exampleContrast": {
+                "target": "The rocket went into space.",
+                "other": "The submarine went under the ice."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A vehicle that carries astronauts into space is a rocket."
+              },
+              "blankFillTest": {
+                "sentence": "The ____ carried three astronauts into space.",
+                "correctSpelling": "rocket"
+              },
+              "additionalDistractors": [
+                "tractor",
+                "ferry"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 5.18,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::4c44f19aa3cdda958ed5f92858925396f8fb3b5c25b939304b4e7202fa89eb92::oewn-rocket__1.06.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 5.18
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a vehicle or engine that flies into space; 'rocket' (verb) = rise very fast is close. The salad plant and fireworks are left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b16"
+    },
+    {
+      "headwordId": "cd0ef7b5e4be10b5af10c91dd4e1414bb59596de3499f00dd83602acf46b4823",
+      "spelling": "donate",
+      "totalSensesInSource": 2,
+      "coreSenses": [
+        {
+          "senseId": "wn::cd0ef7b5e4be10b5af10c91dd4e1414bb59596de3499f00dd83602acf46b4823::oewn-donate__2.40.00..",
+          "pos": "verb",
+          "sourceDefinition": "give to a charity or good cause",
+          "coreGlossShort": "to give money, goods, blood etc. to help people",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive: suggests something good or admired.",
+          "tone": "Used mainly in charity contexts.",
+          "nuance": "donate (money) to a charity; donate blood.",
+          "naturalCollocations": [
+            {
+              "phrase": "donate some money",
+              "source": "corpus"
+            },
+            {
+              "phrase": "donate your old toys",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "You can donate your old toys to children in need.",
+              "note": "give toys to children",
+              "source": "corpus"
+            },
+            {
+              "text": "I've managed to persuade Tom to donate some money.",
+              "note": "persuaded to give money",
+              "source": "corpus"
+            },
+            {
+              "text": "I do my research whenever I donate to a charity.",
+              "note": "research the charity",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom twisted Mary's arm and she agreed to donate some money to our charity.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "You never donate anything to anybody.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Donate what you're willing to donate.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom told me it would be easy to persuade Mary to donate some money.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "\"You can't donate a brain and live.\" \"Tell that to my friend who joined a cult.\"",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Is this your first time to donate blood?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Would you like to donate money to those in need?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "borrow",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe moving money or things between people.",
+              "distinction": "To donate is to give for free to help others; to borrow is to take something you will give back.",
+              "exampleContrast": {
+                "target": "She donated $100.",
+                "other": "She borrowed $100."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Giving clothes to a charity shop is donating."
+              },
+              "blankFillTest": {
+                "sentence": "Every year we ____ our old clothes to a charity shop.",
+                "correctSpelling": "donate"
+              },
+              "additionalDistractors": [
+                "steal",
+                "rent"
+              ]
+            },
+            {
+              "otherSpelling": "give",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean let someone have something.",
+              "distinction": "Donate is used for charities and good causes; give is general.",
+              "exampleContrast": {
+                "target": "He donated his savings to the hospital.",
+                "other": "He gave me a pen."
+              },
+              "answerSafety": {
+                "basis": "speaker_intent_or_impression",
+                "isSingleAnswerSafe": false,
+                "rationale": "Giving money to a hospital fund is a donation."
+              },
+              "impressionChoice": {
+                "impressionDescription": "A businessman gives one million dollars to a children's hospital to build a new ward.",
+                "correctSpelling": "donate",
+                "whyCorrect": "'Donate' is used for giving to a charity or good cause."
+              },
+              "additionalDistractors": [
+                "borrow"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 5.92,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::cd0ef7b5e4be10b5af10c91dd4e1414bb59596de3499f00dd83602acf46b4823::oewn-donate__2.40.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 5.92
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "Single WordNet sense. Also: donate blood / organs.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b16"
+    },
+    {
+      "headwordId": "e56e483d3fbabffc86d65a5e09e8fc45641d4e72ffa4b6d6925e50a7c7ffbcb0",
+      "spelling": "blade",
+      "totalSensesInSource": 40,
+      "coreSenses": [
+        {
+          "senseId": "wn::e56e483d3fbabffc86d65a5e09e8fc45641d4e72ffa4b6d6925e50a7c7ffbcb0::oewn-blade__1.06.01..",
+          "pos": "noun",
+          "sourceDefinition": "a cutting or thrusting weapon that has a long metal blade and a hilt with a hand guard",
+          "coreGlossShort": "the flat sharp part of a knife, sword or tool that cuts",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; can be dangerous.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "a sharp blade; razor blade; also: a blade of grass, shoulder blade.",
+          "naturalCollocations": [
+            {
+              "phrase": "sharp blade",
+              "source": "corpus"
+            },
+            {
+              "phrase": "razor blade",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "This knife has a very sharp blade.",
+              "note": "Shows this sense in use: a very sharp knife.",
+              "source": "corpus"
+            },
+            {
+              "text": "The guards found a hacksaw blade in the prisoner's pocket.",
+              "note": "Shows this sense in use: a saw part.",
+              "source": "corpus"
+            },
+            {
+              "text": "The blade of my knife is very sharp.",
+              "note": "Shows this sense in use: my knife is sharp.",
+              "source": "corpus"
+            },
+            {
+              "text": "Gabriel hurt his hand with a razor blade.",
+              "note": "Shows this sense in use: hurt his hand.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "handle",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are parts of a knife.",
+              "distinction": "The blade is the sharp part that cuts; the handle is the part you hold.",
+              "exampleContrast": {
+                "target": "Don't touch the blade.",
+                "other": "Hold the knife by the handle."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "The part that cuts must not be touched."
+              },
+              "blankFillTest": {
+                "sentence": "Be careful: the ____ of this new kitchen knife is very sharp.",
+                "correctSpelling": "blade"
+              },
+              "additionalDistractors": [
+                "box",
+                "label"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 21.46,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::e56e483d3fbabffc86d65a5e09e8fc45641d4e72ffa4b6d6925e50a7c7ffbcb0::oewn-blade__1.06.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 21.459
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: the sharp cutting part of a knife or tool; also a blade of grass and the shoulder blade. Other senses are rare.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b16"
+    },
+    {
+      "headwordId": "e924de68b1cd1c566c5d9bf8d147717288ed6a90ff0be97329d2ecb3e283e00e",
+      "spelling": "stance",
+      "totalSensesInSource": 10,
+      "coreSenses": [
+        {
+          "senseId": "wn::e924de68b1cd1c566c5d9bf8d147717288ed6a90ff0be97329d2ecb3e283e00e::oewn-stance__1.09.00..",
+          "pos": "noun",
+          "sourceDefinition": "a rationalized mental attitude",
+          "coreGlossShort": "an attitude or opinion that someone states publicly",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in politics and news contexts.",
+          "nuance": "take a stance (on / against); a political / tough stance.",
+          "naturalCollocations": [
+            {
+              "phrase": "proactive stance",
+              "source": "corpus"
+            },
+            {
+              "phrase": "political stance",
+              "source": "corpus"
+            },
+            {
+              "phrase": "collective stance",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "School busing and taking a proactive stance against discrimination were hotly debated topics.",
+              "note": "against discrimination",
+              "source": "corpus"
+            },
+            {
+              "text": "One speech, one particular stance, one wrong statement can change everything all of a sudden.",
+              "note": "one opinion can change everything",
+              "source": "corpus"
+            },
+            {
+              "text": "Our collective stance against racism and dehumanization is unwavering.",
+              "note": "Shows this sense in use: against racism.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "rumour",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both relate to what people say about an issue.",
+              "distinction": "A stance is someone's stated position on an issue; a rumour is an unconfirmed story.",
+              "exampleContrast": {
+                "target": "What is the party's stance on taxes?",
+                "other": "There's a rumour he's leaving."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "The minister stating a firm position on immigration takes a stance."
+              },
+              "blankFillTest": {
+                "sentence": "The new minister has taken a tough ____ on illegal immigration.",
+                "correctSpelling": "stance"
+              },
+              "additionalDistractors": [
+                "holiday",
+                "salary"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.74,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::e924de68b1cd1c566c5d9bf8d147717288ed6a90ff0be97329d2ecb3e283e00e::oewn-stance__1.09.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.37
+          },
+          "tier": "C1_3"
+        },
+        {
+          "senseId": "wn::e924de68b1cd1c566c5d9bf8d147717288ed6a90ff0be97329d2ecb3e283e00e::oewn-stance__1.07.00..",
+          "pos": "noun",
+          "sourceDefinition": "standing posture",
+          "coreGlossShort": "the way someone stands, especially in sport or fighting",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in sport contexts.",
+          "nuance": "a fighting / batting stance; widen your stance.",
+          "naturalCollocations": [
+            {
+              "phrase": "fighting stance",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom assumed a fighting stance.",
+              "note": "Shows this sense in use: ready to fight.",
+              "source": "corpus"
+            },
+            {
+              "text": "Other unusual characteristics of a seahorse are its upright stance, with its prehensile tail — which allows it to hold on to coral and other sea objects. Their tiny size, usually less than 15 centimeters, gives them a \"jewel-like\" appearance. And seahorses don't have the scales of typical fish; instead they have a dark, exo-skeleton of bony plates for protection and camouflage.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "She adjusted her stance before gripping the bat.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "It's OK to raise your voice and make your stance.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "speech",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both can be the start of a boxing match.",
+              "distinction": "A stance is the way you stand; a speech is a talk to an audience.",
+              "exampleContrast": {
+                "target": "He took a wide stance.",
+                "other": "He gave a long speech."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Feet apart and knees bent describe the way he stands."
+              },
+              "blankFillTest": {
+                "sentence": "The boxer took a wide ____ with his feet apart and knees bent.",
+                "correctSpelling": "stance"
+              },
+              "additionalDistractors": [
+                "prize",
+                "ticket"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.74,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::e924de68b1cd1c566c5d9bf8d147717288ed6a90ff0be97329d2ecb3e283e00e::oewn-stance__1.09.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.37
+          },
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: an opinion or attitude publicly stated (political stance), and the way someone stands (fighting stance).",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b16"
+    },
+    {
+      "headwordId": "5528d44b1a96d3bd5a73d01b9b67cfb80cc5e835a486090585ff2c9cd1dae43f",
+      "spelling": "commodity",
+      "totalSensesInSource": 8,
+      "coreSenses": [
+        {
+          "senseId": "wn::5528d44b1a96d3bd5a73d01b9b67cfb80cc5e835a486090585ff2c9cd1dae43f::oewn-commodity__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "a raw material that is sold in large quantities, usually to other businesses for manufacturing or production purposes",
+          "coreGlossShort": "a product or raw material that can be bought and sold, such as oil, grain or metal; something valuable",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Economics and business.",
+          "nuance": "commodity prices / market; a precious / rare commodity.",
+          "naturalCollocations": [
+            {
+              "phrase": "precious commodity",
+              "source": "corpus"
+            },
+            {
+              "phrase": "commodity market",
+              "source": "corpus"
+            },
+            {
+              "phrase": "costly commodity",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The commodity market sets grain prices.",
+              "note": "Shows this sense in use: grain prices.",
+              "source": "corpus"
+            },
+            {
+              "text": "Salt was a rare and costly commodity in ancient times.",
+              "note": "salt in ancient times",
+              "source": "corpus"
+            },
+            {
+              "text": "Sometimes water becomes a precious commodity.",
+              "note": "water can be valuable",
+              "source": "corpus"
+            },
+            {
+              "text": "Freedom of speech is a precious commodity.",
+              "note": "Shows this sense in use: free speech.",
+              "source": "corpus"
+            },
+            {
+              "text": "of the top 50 commodity chemicals, 30 are created directly by catalysis and another 6 are made from raw materials that are catalytically produced",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Electricity is still a luxury commodity in Morocco.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The slogan \"housing is a right - not a commodity\" doesn't at all mean that everyone must have ownership of a property.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Dissent has become a commodity.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Commodity futures markets have become highly speculative.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Algeria's economy will be affected by commodity-price fluctuations.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "service",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are things a business can sell.",
+              "distinction": "A commodity is a physical product or raw material; a service is work done for someone.",
+              "exampleContrast": {
+                "target": "Oil is a commodity.",
+                "other": "Cleaning is a service."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Coffee bought and sold on world markets is a raw product."
+              },
+              "blankFillTest": {
+                "sentence": "Coffee is one of the most traded ____ products in the world, after oil.",
+                "correctSpelling": "commodity"
+              },
+              "additionalDistractors": [
+                "holiday",
+                "hobby"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.22,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::5528d44b1a96d3bd5a73d01b9b67cfb80cc5e835a486090585ff2c9cd1dae43f::oewn-commodity__1.06.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.22
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Single WordNet sense. Figurative: a precious commodity (something valuable).",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b16"
+    },
+    {
+      "headwordId": "5f7eef80684b02f96292069b38db00678d33b62bccf6f99af2dcc22b0482e0a9",
+      "spelling": "mandate",
+      "totalSensesInSource": 15,
+      "coreSenses": [
+        {
+          "senseId": "wn::5f7eef80684b02f96292069b38db00678d33b62bccf6f99af2dcc22b0482e0a9::oewn-mandate__2.32.02..",
+          "pos": "verb",
+          "sourceDefinition": "make mandatory",
+          "coreGlossShort": "to officially order or require something",
+          "register": [
+            "official"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in law and policy contexts.",
+          "nuance": "mandate that...; mandated by law.",
+          "naturalCollocations": [
+            {
+              "phrase": "regulations mandate",
+              "source": "corpus"
+            },
+            {
+              "phrase": "mandate a lockdown",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Unlike other Scandinavian and European nations, Sweden did not mandate a lockdown.",
+              "note": "Sweden didn't order one",
+              "source": "corpus"
+            },
+            {
+              "text": "Company regulations mandate that workers use protective eyewear.",
+              "note": "workers must wear eyewear",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "forbid",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are things a law can do.",
+              "distinction": "To mandate something is to require it; to forbid it is to not allow it.",
+              "exampleContrast": {
+                "target": "The law mandates seat belts.",
+                "other": "The law forbids smoking here."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A law that requires helmets for all riders mandates them."
+              },
+              "blankFillTest": {
+                "sentence": "The new law will ____ that all motorcycle riders wear helmets.",
+                "correctSpelling": "mandate"
+              },
+              "additionalDistractors": [
+                "suggest",
+                "doubt"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.48,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::5f7eef80684b02f96292069b38db00678d33b62bccf6f99af2dcc22b0482e0a9::oewn-mandate__2.32.02..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.74
+          },
+          "tier": "C2_2"
+        },
+        {
+          "senseId": "wn::5f7eef80684b02f96292069b38db00678d33b62bccf6f99af2dcc22b0482e0a9::oewn-mandate__1.04.00..",
+          "pos": "noun",
+          "sourceDefinition": "the commission that is given to a government and its policies through an electoral victory",
+          "coreGlossShort": "the authority given to a government or leader by the people who voted for them",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in politics contexts.",
+          "nuance": "a mandate to (do something); a clear / strong mandate; a fifth mandate (term of office).",
+          "naturalCollocations": [
+            {
+              "phrase": "fifth mandate",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The church does not have the mandate to change the world. But if it fulfills its mission, it will change the world.",
+              "note": "the church's authority",
+              "source": "corpus"
+            },
+            {
+              "text": "For running for a fifth mandate, Bouteflika damaged his own credibility.",
+              "note": "Shows this sense in use: a fifth term.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "defeat",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both can be the result of an election.",
+              "distinction": "A mandate is authority won from voters; a defeat is losing.",
+              "exampleContrast": {
+                "target": "The win gave him a strong mandate.",
+                "other": "It was a heavy defeat."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Winning by a big margin gives authority to make changes."
+              },
+              "blankFillTest": {
+                "sentence": "After winning seventy percent of the vote, the president said he had a clear ____ for change.",
+                "correctSpelling": "mandate"
+              },
+              "additionalDistractors": [
+                "doubt",
+                "debt"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.48,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::5f7eef80684b02f96292069b38db00678d33b62bccf6f99af2dcc22b0482e0a9::oewn-mandate__2.32.02..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.74
+          },
+          "tier": "C2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: officially require (verb), and the authority given to a government by voters (noun). Historical territory sense is left out.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b16"
+    },
+    {
+      "headwordId": "fb218c16a4de2259815ee81e76f60448622d26a787b048e5d3f6d024db4f157d",
+      "spelling": "specimen",
+      "totalSensesInSource": 8,
+      "coreSenses": [
+        {
+          "senseId": "wn::fb218c16a4de2259815ee81e76f60448622d26a787b048e5d3f6d024db4f157d::oewn-specimen__1.08.00..",
+          "pos": "noun",
+          "sourceDefinition": "a bit of tissue or blood or urine that is taken for diagnostic purposes",
+          "coreGlossShort": "a small amount of blood, urine or tissue taken for medical testing",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in medical contexts.",
+          "nuance": "a blood / urine specimen; take / obtain a specimen.",
+          "naturalCollocations": [
+            {
+              "phrase": "obtain a specimen",
+              "source": "corpus"
+            },
+            {
+              "phrase": "biopsy specimen",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Flavio got a specimen from the lab.",
+              "note": "Shows this sense in use: from the lab.",
+              "source": "corpus"
+            },
+            {
+              "text": "The nurse sanitized the needle before using it to obtain a specimen of the patient's blood.",
+              "note": "Shows this sense in use: blood sample.",
+              "source": "corpus"
+            },
+            {
+              "text": "A biopsy specimen was obtained and sent to Pathology where it was sectioned and stained with hematoxylin and eosin.",
+              "note": "Shows this sense in use: sent to pathology.",
+              "source": "corpus"
+            },
+            {
+              "text": "they collected a urine specimen for urinalysis",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "prescription",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are things in a medical visit.",
+              "distinction": "A specimen is a sample taken for testing; a prescription is a doctor's note for medicine.",
+              "exampleContrast": {
+                "target": "The nurse took a blood specimen.",
+                "other": "The doctor wrote a prescription."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A small amount of blood sent to a lab is a specimen."
+              },
+              "blankFillTest": {
+                "sentence": "The nurse took a small blood ____ and sent it to the laboratory for testing.",
+                "correctSpelling": "specimen"
+              },
+              "additionalDistractors": [
+                "bandage",
+                "bill"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 10.36,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::fb218c16a4de2259815ee81e76f60448622d26a787b048e5d3f6d024db4f157d::oewn-specimen__1.08.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 5.18
+          },
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::fb218c16a4de2259815ee81e76f60448622d26a787b048e5d3f6d024db4f157d::oewn-specimen__1.09.00..",
+          "pos": "noun",
+          "sourceDefinition": "an example regarded as typical of its class",
+          "coreGlossShort": "a single plant, animal or object used as an example of its type for study",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Science and museums.",
+          "nuance": "a rare / fine specimen; museum specimens.",
+          "naturalCollocations": [
+            {
+              "phrase": "specimen of the bug",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The specimen was caught in a pitfall trap sunk in the ground.",
+              "note": "Shows this sense in use: caught in a trap.",
+              "source": "corpus"
+            },
+            {
+              "text": "The entomologist could not find a specimen of the bug.",
+              "note": "Shows this sense in use: couldn't find one.",
+              "source": "corpus"
+            },
+            {
+              "text": "The scholar's monograph on ancient coins detailed the obverse and reverse of each specimen.",
+              "note": "Shows this sense in use: each coin.",
+              "source": "corpus"
+            },
+            {
+              "text": "It is not undeservedly that the Pyrenean guides have acquired the reputation they enjoy for intelligence and civility; and Charlet, of the Hôtel de France, is certainly a most favourable specimen: frugal in his habits, modest in his demeanour, and of great activity of body, he forms the beau ideal of a mountain cicerone.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "species",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are used in biology.",
+              "distinction": "A specimen is one individual example; a species is a whole type of living thing.",
+              "exampleContrast": {
+                "target": "The museum has a specimen of the beetle.",
+                "other": "There are thousands of beetle species."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "One preserved butterfly in a museum is a single example."
+              },
+              "blankFillTest": {
+                "sentence": "The museum displays a perfect ____ of a rare butterfly in a glass case.",
+                "correctSpelling": "specimen"
+              },
+              "additionalDistractors": [
+                "habitat",
+                "fossil fuel"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 10.36,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::fb218c16a4de2259815ee81e76f60448622d26a787b048e5d3f6d024db4f157d::oewn-specimen__1.08.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 5.18
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a sample taken for testing (blood specimen), and an example of a plant or animal for study.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b16"
+    },
+    {
+      "headwordId": "71ef8ff45aa914fd9a11dade054a40a4009c6419d1a8c17c147a3f246cd1e3b8",
+      "spelling": "optimal",
+      "totalSensesInSource": 3,
+      "coreSenses": [
+        {
+          "senseId": "wn::71ef8ff45aa914fd9a11dade054a40a4009c6419d1a8c17c147a3f246cd1e3b8::oewn-optimal__5.00.00.best.00",
+          "pos": "adjective",
+          "sourceDefinition": "most desirable possible under a restriction expressed or implied",
+          "coreGlossShort": "the best or most effective possible",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Positive: suggests something good or admired.",
+          "tone": "Technical and academic.",
+          "nuance": "optimal results / level / solution / conditions.",
+          "naturalCollocations": [
+            {
+              "phrase": "optimal solution",
+              "source": "corpus"
+            },
+            {
+              "phrase": "optimal results",
+              "source": "corpus"
+            },
+            {
+              "phrase": "optimal level",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Finding an optimal solution isn't trivial.",
+              "note": "Shows this sense in use: not easy to find.",
+              "source": "corpus"
+            },
+            {
+              "text": "We highly recommend using one of three preset modes to achieve optimal results.",
+              "note": "Shows this sense in use: recommended modes.",
+              "source": "corpus"
+            },
+            {
+              "text": "You need sleep and relaxation for your brain to function at an optimal level.",
+              "note": "Shows this sense in use: sleep for the brain.",
+              "source": "corpus"
+            },
+            {
+              "text": "For optimal strength, this part is made from billet aluminum, machined into shape by a CNC mill.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "optimal conditions for culturing stem cell lines",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "A life that is not spent to the fullest doesn't qualify as an optimal life, quite simply.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Finding an optimal solution will take some time.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The question of how to establish the optimal formula is still open.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Globasa's design, reminiscent of the world's creole languages, is the result of the following guiding principles: optimal simplicity, balance, and internationality.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "A black announcer at CNN said, \"Your body's not poor\" or \"You don't have a poor body.\" Indeed, if we think about our physicality, we wonder if it's optimal. Are we the right size, the right colour, the right age, the right whatever, etc.?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "minimal",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe levels or amounts.",
+              "distinction": "Optimal means the best possible; minimal means the smallest possible.",
+              "exampleContrast": {
+                "target": "optimal performance",
+                "other": "minimal damage"
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "The best temperature for plants to grow is the optimal one."
+              },
+              "blankFillTest": {
+                "sentence": "Tomatoes grow best at an ____ temperature of about 25 degrees.",
+                "correctSpelling": "optimal"
+              },
+              "additionalDistractors": [
+                "cold",
+                "average"
+              ]
+            },
+            {
+              "otherSpelling": "best",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean the most effective.",
+              "distinction": "Optimal is technical and formal; best is everyday.",
+              "exampleContrast": {
+                "target": "optimal performance conditions",
+                "other": "the best pizza in town"
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "An engineering report uses the formal word."
+              },
+              "registerChoice": {
+                "scenarioDescription": "An engineering report describes the best possible speed for a machine to run without overheating.",
+                "correctSpelling": "optimal",
+                "whyCorrect": "'Optimal' is the technical, formal word; 'best' is everyday."
+              },
+              "additionalDistractors": [
+                "minimal"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::71ef8ff45aa914fd9a11dade054a40a4009c6419d1a8c17c147a3f246cd1e3b8::oewn-optimal__5.00.00.best.00",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Single WordNet sense.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b16"
+    },
+    {
+      "headwordId": "0ff17346e8fdaa10d989297da12c7a324dcf5720b043ba3fbd64726b47f74bb8",
+      "spelling": "obscure",
+      "totalSensesInSource": 19,
+      "coreSenses": [
+        {
+          "senseId": "wn::0ff17346e8fdaa10d989297da12c7a324dcf5720b043ba3fbd64726b47f74bb8::oewn-obscure__5.00.00.inglorious.00",
+          "pos": "adjective",
+          "sourceDefinition": "not famous or acclaimed",
+          "coreGlossShort": "not well known to most people",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Culture and academic.",
+          "nuance": "an obscure poet / band / village.",
+          "naturalCollocations": [
+            {
+              "phrase": "obscure poet",
+              "source": "corpus"
+            },
+            {
+              "phrase": "obscure Bedouin tribes",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Among all the world's races, some obscure Bedouin tribes possibly apart, Americans are the most prone to misinformation.",
+              "note": "Shows this sense in use: little-known tribes.",
+              "source": "corpus"
+            },
+            {
+              "text": "The academician spent years studying a single obscure poet from the 14th century.",
+              "note": "Shows this sense in use: a little-known poet.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "famous",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how well known someone is.",
+              "distinction": "Obscure means few people know it; famous means many people know it.",
+              "exampleContrast": {
+                "target": "an obscure singer",
+                "other": "a famous singer"
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A band almost nobody has heard of is little known."
+              },
+              "blankFillTest": {
+                "sentence": "They played songs by an ____ band from the 1970s that almost nobody had heard of.",
+                "correctSpelling": "obscure"
+              },
+              "additionalDistractors": [
+                "popular",
+                "loud"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 19.98,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::0ff17346e8fdaa10d989297da12c7a324dcf5720b043ba3fbd64726b47f74bb8::oewn-obscure__5.00.00.inglorious.00",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 9.99
+          },
+          "tier": "C1_1"
+        },
+        {
+          "senseId": "wn::0ff17346e8fdaa10d989297da12c7a324dcf5720b043ba3fbd64726b47f74bb8::oewn-obscure__5.00.00.unclear.00",
+          "pos": "adjective",
+          "sourceDefinition": "not clearly expressed or understood",
+          "coreGlossShort": "not clear and hard to understand",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+          "tone": "Used mainly in formal contexts.",
+          "nuance": "of obscure origin; obscure language / terminology.",
+          "naturalCollocations": [
+            {
+              "phrase": "obscure origin",
+              "source": "corpus"
+            },
+            {
+              "phrase": "obscure terminology",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Much legal language is obscure to a layman.",
+              "note": "Shows this sense in use: legal language.",
+              "source": "corpus"
+            },
+            {
+              "text": "Some political jargon used in the U.S. can be pretty obscure and hard to figure out.",
+              "note": "Shows this sense in use: political jargon.",
+              "source": "corpus"
+            },
+            {
+              "text": "The real purpose of the law was enshrouded in layers of obscure terminology.",
+              "note": "Shows this sense in use: hidden purpose.",
+              "source": "corpus"
+            },
+            {
+              "text": "an impulse to go off and fight certain obscure battles of his own spirit",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "obvious",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how easy something is to understand.",
+              "distinction": "Obscure means unclear; obvious means very easy to see or understand.",
+              "exampleContrast": {
+                "target": "The meaning is obscure.",
+                "other": "The answer is obvious."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Ordinary people can't understand the words of a contract, so they are unclear."
+              },
+              "blankFillTest": {
+                "sentence": "The contract was written in such ____ legal language that ordinary people couldn't understand it.",
+                "correctSpelling": "obscure"
+              },
+              "additionalDistractors": [
+                "simple",
+                "polite"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 19.98,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::0ff17346e8fdaa10d989297da12c7a324dcf5720b043ba3fbd64726b47f74bb8::oewn-obscure__5.00.00.inglorious.00",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 9.99
+          },
+          "tier": "C2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: not well known, and hard to understand. The verb 'obscure' (hide from view) is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b16"
+    },
+    {
+      "headwordId": "47f6192830ceae4c6f83ba822c4027c091f58ad75129439e8a1edb6778c4bca4",
+      "spelling": "auction",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::47f6192830ceae4c6f83ba822c4027c091f58ad75129439e8a1edb6778c4bca4::oewn-auction__1.04.00..",
+          "pos": "noun",
+          "sourceDefinition": "the public sale of something to the highest bidder",
+          "coreGlossShort": "a public sale where things are sold to the person who offers the most money",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Business and everyday.",
+          "nuance": "sold at auction; an online auction; auction off (verb).",
+          "naturalCollocations": [
+            {
+              "phrase": "at auction",
+              "source": "corpus"
+            },
+            {
+              "phrase": "at an auction",
+              "source": "corpus"
+            },
+            {
+              "phrase": "lost the auction",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The book was sold at auction for five hundred and eighty krona.",
+              "note": "Shows this sense in use: sold for 580 krona.",
+              "source": "corpus"
+            },
+            {
+              "text": "Ziri lost the auction to a higher bidder.",
+              "note": "Shows this sense in use: a higher bidder.",
+              "source": "corpus"
+            },
+            {
+              "text": "The furniture was bought at an auction.",
+              "note": "Shows this sense in use: bought furniture.",
+              "source": "corpus"
+            },
+            {
+              "text": "Ziri discovered a rare book at the auction.",
+              "note": "Shows this sense in use: found a rare book.",
+              "source": "corpus"
+            },
+            {
+              "text": "It was the star lot of Sotheby's jewelry auction at its annual spring sales in Hong Kong: a flawless, pear-shaped, 72-carat diamond, as big as a walnut.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "discount",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both relate to prices when buying.",
+              "distinction": "An auction is a sale where buyers compete with offers; a discount is a lower price.",
+              "exampleContrast": {
+                "target": "The painting sold at auction.",
+                "other": "I got a 10% discount."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A painting going to the person who offers most is sold at auction."
+              },
+              "blankFillTest": {
+                "sentence": "The painting was sold at ____ to the highest bidder for two million dollars.",
+                "correctSpelling": "auction"
+              },
+              "additionalDistractors": [
+                "random",
+                "rent"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 3.7,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::47f6192830ceae4c6f83ba822c4027c091f58ad75129439e8a1edb6778c4bca4::oewn-auction__1.04.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 3.7
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a public sale to the highest bidder (noun); verb 'auction (off)' is close. The bridge game is left out.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b16"
+    },
+    {
+      "headwordId": "81724e03b245c47470e56afc224e790b50db7bab3621288a3d908b2b9d8663be",
+      "spelling": "equate",
+      "totalSensesInSource": 7,
+      "coreSenses": [
+        {
+          "senseId": "wn::81724e03b245c47470e56afc224e790b50db7bab3621288a3d908b2b9d8663be::oewn-equate__2.31.00..",
+          "pos": "verb",
+          "sourceDefinition": "consider or describe as similar, equal, or analogous",
+          "coreGlossShort": "to think that one thing is the same as or closely connected to another",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Often used negatively (you can't equate...).",
+          "tone": "Formal and academic.",
+          "nuance": "equate A with B; A doesn't equate to B.",
+          "naturalCollocations": [
+            {
+              "phrase": "equate nationalism",
+              "source": "corpus"
+            },
+            {
+              "phrase": "equate religion",
+              "source": "corpus"
+            },
+            {
+              "phrase": "equate to happiness",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Material possessions don't equate to happiness.",
+              "note": "things don't mean happiness",
+              "source": "corpus"
+            },
+            {
+              "text": "You can't equate nationalism with fascism.",
+              "note": "Shows this sense in use: not the same thing.",
+              "source": "corpus"
+            },
+            {
+              "text": "They equate religion with church-going.",
+              "note": "Shows this sense in use: religion and church.",
+              "source": "corpus"
+            },
+            {
+              "text": "You cannot equate success in financial matters with greed",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Some people of your religious persuasion equate the relationship of a human to God as a dog to a human master. This is not a good spiritual analogy.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "My culture does not equate sexuality with dumbness.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "distinguish",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how you think about two things.",
+              "distinction": "To equate A with B is to treat them as the same; to distinguish is to see the difference.",
+              "exampleContrast": {
+                "target": "Don't equate wealth with success.",
+                "other": "Distinguish between fact and opinion."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Thinking money means happiness treats them as the same."
+              },
+              "blankFillTest": {
+                "sentence": "Many people ____ money with happiness, but rich people are not always happy.",
+                "correctSpelling": "equate"
+              },
+              "additionalDistractors": [
+                "separate",
+                "replace"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::81724e03b245c47470e56afc224e790b50db7bab3621288a3d908b2b9d8663be::oewn-equate__2.31.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: consider two things the same (equate A with B). The math senses are close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b16"
+    },
+    {
+      "headwordId": "f24233fcc623f2b78f577b156896e1271fdd02951744fa086342ae107844d26d",
+      "spelling": "erase",
+      "totalSensesInSource": 11,
+      "coreSenses": [
+        {
+          "senseId": "wn::f24233fcc623f2b78f577b156896e1271fdd02951744fa086342ae107844d26d::oewn-erase__2.35.00..",
+          "pos": "verb",
+          "sourceDefinition": "remove by or as if by rubbing or erasing",
+          "coreGlossShort": "to remove writing or marks by rubbing, or to delete recorded data",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "School and computing.",
+          "nuance": "erase the board / a file / a recording; dry-erase marker.",
+          "naturalCollocations": [
+            {
+              "phrase": "erase the formula",
+              "source": "corpus"
+            },
+            {
+              "phrase": "erase a sentence",
+              "source": "corpus"
+            },
+            {
+              "phrase": "erase your name",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "You forgot to erase your name.",
+              "note": "forgot to remove the name",
+              "source": "corpus"
+            },
+            {
+              "text": "How do I erase a sentence?",
+              "note": "Shows this sense in use: delete a sentence.",
+              "source": "corpus"
+            },
+            {
+              "text": "Please erase the formula on the blackboard — it is wrong!",
+              "note": "Shows this sense in use: wipe the board.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "underline",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are things you do to words you've written.",
+              "distinction": "To erase is to remove writing; to underline is to draw a line under it.",
+              "exampleContrast": {
+                "target": "Erase the wrong answer.",
+                "other": "Underline the key words."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A wrong answer in pencil should be removed."
+              },
+              "blankFillTest": {
+                "sentence": "If you make a mistake, ____ the wrong answer completely before writing the new one.",
+                "correctSpelling": "erase"
+              },
+              "additionalDistractors": [
+                "copy",
+                "print"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 2.59,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::f24233fcc623f2b78f577b156896e1271fdd02951744fa086342ae107844d26d::oewn-erase__2.35.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.59
+          },
+          "tier": "C2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: remove writing or recorded data, and remove from memory. The WordNet senses share this idea.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b16"
+    },
+    {
+      "headwordId": "eddc0382779283aa273c9c2db94b9898698f958e4327e5923abb8bd9e64f5833",
+      "spelling": "whip",
+      "totalSensesInSource": 44,
+      "coreSenses": [
+        {
+          "senseId": "wn::eddc0382779283aa273c9c2db94b9898698f958e4327e5923abb8bd9e64f5833::oewn-whip__1.18.00..",
+          "pos": "noun",
+          "sourceDefinition": "a legislator appointed by the party to enforce discipline",
+          "coreGlossShort": "an official in a political party who makes sure members vote as the party wants",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in politics contexts.",
+          "nuance": "the party whip; chief whip; defy the whip.",
+          "naturalCollocations": [
+            {
+              "phrase": "party whip",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Several lawmakers threatened to defy the party whip over the proposed welfare reforms.",
+              "note": "defy over welfare reform",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "speaker",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are officials in a parliament.",
+              "distinction": "A whip makes members of one party vote together; the speaker controls debates for the whole parliament.",
+              "exampleContrast": {
+                "target": "The party whip warned rebel MPs.",
+                "other": "The speaker called for order."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "The official telling party members how to vote is the whip."
+              },
+              "blankFillTest": {
+                "sentence": "The party ____ told all members to vote for the new budget.",
+                "correctSpelling": "whip"
+              },
+              "additionalDistractors": [
+                "judge",
+                "voter"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 34.41,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::eddc0382779283aa273c9c2db94b9898698f958e4327e5923abb8bd9e64f5833::oewn-whip__1.18.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 34.408
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a party official who makes sure members vote with the party (party whip), and the riding tool. Violent verb senses are left out.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b16"
+    },
+    {
+      "headwordId": "44ff6d437cbeb18eafa7d8ea4a407a8e71d95cc065ac865d054373dfacc75e37",
+      "spelling": "intimate",
+      "totalSensesInSource": 21,
+      "coreSenses": [
+        {
+          "senseId": "wn::44ff6d437cbeb18eafa7d8ea4a407a8e71d95cc065ac865d054373dfacc75e37::oewn-intimate__5.00.00.close.02",
+          "pos": "adjective",
+          "sourceDefinition": "marked by close acquaintance, association, or familiarity",
+          "coreGlossShort": "very close and personal; (of knowledge) very detailed",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Formal and literary.",
+          "nuance": "intimate knowledge (of); an intimate friend; an intimate atmosphere / restaurant.",
+          "naturalCollocations": [
+            {
+              "phrase": "intimate knowledge",
+              "source": "corpus"
+            },
+            {
+              "phrase": "intimate friend",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "His letters reveal an intimate knowledge of the customs of remote fishing communities.",
+              "note": "letters about fishing towns",
+              "source": "corpus"
+            },
+            {
+              "text": "My name is Sherlock Holmes. This is my intimate friend and associate, Dr. Watson.",
+              "note": "Shows this sense in use: Holmes and Watson.",
+              "source": "corpus"
+            },
+            {
+              "text": "The pianist played the piece piano to create a delicate and intimate atmosphere.",
+              "note": "Shows this sense in use: a warm atmosphere.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "superficial",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how deep someone's knowledge is.",
+              "distinction": "Intimate knowledge is very detailed; superficial knowledge is only on the surface.",
+              "exampleContrast": {
+                "target": "He has an intimate knowledge of the city.",
+                "other": "My knowledge of physics is superficial."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Having lived there 40 years, the guide knows every street in detail."
+              },
+              "blankFillTest": {
+                "sentence": "Having lived there for forty years, the guide had an ____ knowledge of every street in the old town.",
+                "correctSpelling": "intimate"
+              },
+              "additionalDistractors": [
+                "basic",
+                "foreign"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 20.35,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::44ff6d437cbeb18eafa7d8ea4a407a8e71d95cc065ac865d054373dfacc75e37::oewn-intimate__5.00.00.close.02",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 20.349
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: detailed and close (intimate knowledge / friend) and warm and private (an intimate atmosphere). Sexual and body senses are left out.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b16"
+    },
+    {
+      "headwordId": "a8f2b314899139c67e822fefc626e1d8c369856621895c42f602a5e8f8dc5424",
+      "spelling": "scroll",
+      "totalSensesInSource": 20,
+      "coreSenses": [
+        {
+          "senseId": "wn::a8f2b314899139c67e822fefc626e1d8c369856621895c42f602a5e8f8dc5424::oewn-scroll__2.30.00..",
+          "pos": "verb",
+          "sourceDefinition": "move through text or graphics in order to display parts that do not fit on the screen",
+          "coreGlossShort": "to move text or images up or down on a screen",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Computing and phones.",
+          "nuance": "scroll down / up / through / past.",
+          "naturalCollocations": [
+            {
+              "phrase": "scroll past",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "It's surprisingly easy to scroll past a correction buried beneath hundreds of angry comments.",
+              "note": "missing a correction",
+              "source": "corpus"
+            },
+            {
+              "text": "Scroll down to see the entire text",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "type",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are things you do on a phone or computer.",
+              "distinction": "To scroll is to move up or down the screen; to type is to write with keys.",
+              "exampleContrast": {
+                "target": "Scroll down to see more.",
+                "other": "Type your password."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "To see the comments at the bottom, you move the page down."
+              },
+              "blankFillTest": {
+                "sentence": "____ down to the bottom of the page to read the comments.",
+                "correctSpelling": "scroll"
+              },
+              "additionalDistractors": [
+                "print",
+                "copy"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.85,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::a8f2b314899139c67e822fefc626e1d8c369856621895c42f602a5e8f8dc5424::oewn-scroll__2.30.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.85
+          },
+          "tier": "C2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: move text up or down on a screen (verb); also an old rolled document (noun).",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b16"
+    }
+  ]
+}

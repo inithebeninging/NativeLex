@@ -1,0 +1,2341 @@
+{
+  "schemaVersion": "stage14-enrichment-v1",
+  "batchLabel": "expansion_b12",
+  "words": [
+    {
+      "headwordId": "a043f372242d06670de2ffa131000f1167c4e776d53b55131c5a69a932963b87",
+      "spelling": "blast",
+      "totalSensesInSource": 51,
+      "coreSenses": [
+        {
+          "senseId": "wn::a043f372242d06670de2ffa131000f1167c4e776d53b55131c5a69a932963b87::oewn-blast__1.19.00..",
+          "pos": "noun",
+          "sourceDefinition": "a strong current of air",
+          "coreGlossShort": "a sudden strong rush of air or wind",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; forceful: the feeling this sense usually carries.",
+          "tone": "Used mainly in descriptive contexts.",
+          "nuance": "a blast of cold air / wind.",
+          "naturalCollocations": [
+            {
+              "phrase": "blast of cold air",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "A blast of cold air swept through the house.",
+              "note": "swept through the house",
+              "source": "corpus"
+            },
+            {
+              "text": "A blast of cold air came through the door.",
+              "note": "came through the door",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "breeze",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are movements of air.",
+              "distinction": "A blast is a sudden, very strong rush of air; a breeze is a gentle wind.",
+              "exampleContrast": {
+                "target": "A blast of icy air hit us.",
+                "other": "A cool breeze blew from the sea."
+              },
+              "answerSafety": {
+                "basis": "speaker_intent_or_impression",
+                "isSingleAnswerSafe": false,
+                "rationale": "A sudden, very strong rush of icy air is a blast, not a gentle breeze."
+              },
+              "impressionChoice": {
+                "impressionDescription": "When the door opens in winter, a sudden, very strong rush of icy air hits everyone in the room.",
+                "correctSpelling": "blast",
+                "whyCorrect": "'Blast' is sudden and strong; 'breeze' is gentle."
+              },
+              "additionalDistractors": [
+                "drop"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 13.69,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::a043f372242d06670de2ffa131000f1167c4e776d53b55131c5a69a932963b87::oewn-blast__1.19.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 6.845
+          },
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::a043f372242d06670de2ffa131000f1167c4e776d53b55131c5a69a932963b87::oewn-blast__1.11.02..",
+          "pos": "noun",
+          "sourceDefinition": "a highly pleasurable or exciting experience",
+          "coreGlossShort": "(have a blast) a very enjoyable time",
+          "register": [
+            "informal"
+          ],
+          "connotation": "Positive: suggests something good or admired.",
+          "tone": "Used mainly in informal speech contexts.",
+          "nuance": "have a blast; It was a blast!",
+          "naturalCollocations": [
+            {
+              "phrase": "have a blast",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "They'll have a blast.",
+              "note": "Shows this sense in use: they'll enjoy it.",
+              "source": "corpus"
+            },
+            {
+              "text": "Carlos's birthday party was a blast.",
+              "note": "Shows this sense in use: a great party.",
+              "source": "corpus"
+            },
+            {
+              "text": "I've been having a blast.",
+              "note": "Shows this sense in use: enjoying myself.",
+              "source": "corpus"
+            },
+            {
+              "text": "celebrating after the game was a blast",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "nightmare",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how an experience felt.",
+              "distinction": "Having a blast is having great fun; a nightmare is a terrible experience.",
+              "exampleContrast": {
+                "target": "We had a blast at the beach.",
+                "other": "The trip was a nightmare."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Kids who don't want to go home had great fun."
+              },
+              "blankFillTest": {
+                "sentence": "The kids had a ____ at the water park and didn't want to go home.",
+                "correctSpelling": "blast"
+              },
+              "additionalDistractors": [
+                "fight",
+                "fever"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 13.69,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::a043f372242d06670de2ffa131000f1167c4e776d53b55131c5a69a932963b87::oewn-blast__1.19.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 6.845
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a strong sudden rush of air, and 'have a blast' (great fun, informal). Explosion and loud-noise senses are close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b12"
+    },
+    {
+      "headwordId": "93bb3d64c66ddafcb69816f82424784bf8cd50f73bd680fb2d9f16f5ad0da0dc",
+      "spelling": "descend",
+      "totalSensesInSource": 29,
+      "coreSenses": [
+        {
+          "senseId": "wn::93bb3d64c66ddafcb69816f82424784bf8cd50f73bd680fb2d9f16f5ad0da0dc::oewn-descend__2.38.00..",
+          "pos": "verb",
+          "sourceDefinition": "move downward and lower, but not necessarily all the way",
+          "coreGlossShort": "to move down from a higher place",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Formal; travel and aviation.",
+          "nuance": "descend the stairs / a mountain; descend into (chaos).",
+          "naturalCollocations": [
+            {
+              "phrase": "descend the slope",
+              "source": "corpus"
+            },
+            {
+              "phrase": "descend into",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Let's descend the slope.",
+              "note": "Shows this sense in use: go down the slope.",
+              "source": "corpus"
+            },
+            {
+              "text": "Algeria won't descend into anarchy.",
+              "note": "Shows this sense in use: fall into anarchy.",
+              "source": "corpus"
+            },
+            {
+              "text": "tourists descend in busloads … so the whole place is rather touristy",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "climb",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe moving on a mountain or stairs.",
+              "distinction": "To descend is to go down; to climb is to go up.",
+              "exampleContrast": {
+                "target": "We descended the mountain.",
+                "other": "We climbed the mountain."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "After reaching the top, hikers go down."
+              },
+              "blankFillTest": {
+                "sentence": "After reaching the top, the hikers began to ____ the mountain slowly.",
+                "correctSpelling": "descend"
+              },
+              "additionalDistractors": [
+                "cross",
+                "measure"
+              ]
+            },
+            {
+              "otherSpelling": "go down",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean move lower.",
+              "distinction": "Descend is formal (announcements, writing); go down is everyday.",
+              "exampleContrast": {
+                "target": "We are now beginning to descend.",
+                "other": "Let's go down to the beach."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "A pilot's formal announcement uses the formal verb."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A pilot formally announces that the plane will now begin moving down toward the airport.",
+                "correctSpelling": "descend",
+                "whyCorrect": "'Descend' is formal; 'go down' is everyday."
+              },
+              "additionalDistractors": [
+                "climb"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 33.3,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::93bb3d64c66ddafcb69816f82424784bf8cd50f73bd680fb2d9f16f5ad0da0dc::oewn-descend__2.38.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 33.298
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: go down (formal); 'descend from' (come from an ancestor) is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b12"
+    },
+    {
+      "headwordId": "6d6650b1c3b63ffa530be94cad935ca73ccecb2df3829a421157aa7a1fec9e69",
+      "spelling": "nest",
+      "totalSensesInSource": 31,
+      "coreSenses": [
+        {
+          "senseId": "wn::6d6650b1c3b63ffa530be94cad935ca73ccecb2df3829a421157aa7a1fec9e69::oewn-nest__1.17.00..",
+          "pos": "noun",
+          "sourceDefinition": "a structure in which animals lay eggs or give birth to their young",
+          "coreGlossShort": "a place built by a bird or animal to lay eggs or keep its young",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; cosy: the feeling this sense usually carries.",
+          "tone": "Used mainly in nature contexts.",
+          "nuance": "build / make a nest; a bird's nest.",
+          "naturalCollocations": [
+            {
+              "phrase": "made a nest",
+              "source": "corpus"
+            },
+            {
+              "phrase": "builds a nest",
+              "source": "corpus"
+            },
+            {
+              "phrase": "hornet's nest",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The squirrel made a nest in the wood pile.",
+              "note": "Shows this sense in use: a squirrel's home.",
+              "source": "corpus"
+            },
+            {
+              "text": "They saw a nest on the branch.",
+              "note": "Shows this sense in use: on a branch.",
+              "source": "corpus"
+            },
+            {
+              "text": "Every bird builds a nest.",
+              "note": "Shows this sense in use: every bird does it.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "cage",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are places where birds can live.",
+              "distinction": "A nest is built by a bird itself for its eggs; a cage is made by people to keep a bird in.",
+              "exampleContrast": {
+                "target": "The bird built a nest.",
+                "other": "The parrot lives in a cage."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Twigs and grass collected for eggs form a nest."
+              },
+              "blankFillTest": {
+                "sentence": "The bird collected twigs and grass to build a ____ for its eggs.",
+                "correctSpelling": "nest"
+              },
+              "additionalDistractors": [
+                "fence",
+                "shelf"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 21.46,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::6d6650b1c3b63ffa530be94cad935ca73ccecb2df3829a421157aa7a1fec9e69::oewn-nest__1.17.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 21.459
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a bird's or animal's home for eggs and young. Idiom: stir up a hornet's nest; leave the nest (leave home).",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b12"
+    },
+    {
+      "headwordId": "009967ee239cf1d0a214984da3f31a92700836af7bce3705eba0868e2b28f1cd",
+      "spelling": "punch",
+      "totalSensesInSource": 31,
+      "coreSenses": [
+        {
+          "senseId": "wn::009967ee239cf1d0a214984da3f31a92700836af7bce3705eba0868e2b28f1cd::oewn-punch__2.35.00..",
+          "pos": "verb",
+          "sourceDefinition": "deliver a quick blow to",
+          "coreGlossShort": "to hit someone hard with your closed hand",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Negative: violence: the feeling this sense usually carries.",
+          "tone": "Used mainly in everyday and sport contexts.",
+          "nuance": "punch someone (in the face / on the arm).",
+          "naturalCollocations": [
+            {
+              "phrase": "punch you",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I ought to punch you for saying that.",
+              "note": "hit you for saying that",
+              "source": "corpus"
+            },
+            {
+              "text": "The gist of the Nuremberg trials is that if you don't punch Nazis, you're as bad as they are.",
+              "note": "Shows this sense in use: hit Nazis.",
+              "source": "corpus"
+            },
+            {
+              "text": "Why didn't you just punch him?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Sami used to punch Layla even when she was several months pregnant.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Punch her.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "All we had was chips and punch.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "hug",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are things you do to someone with your arms.",
+              "distinction": "To punch is to hit with your fist; to hug is to hold someone with affection.",
+              "exampleContrast": {
+                "target": "He punched the wall.",
+                "other": "She hugged her friend."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A boxer tries to hit his opponent."
+              },
+              "blankFillTest": {
+                "sentence": "The boxer tried to ____ his opponent in the face, but he ducked.",
+                "correctSpelling": "punch"
+              },
+              "additionalDistractors": [
+                "kiss",
+                "tickle"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 16.65,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::009967ee239cf1d0a214984da3f31a92700836af7bce3705eba0868e2b28f1cd::oewn-punch__2.35.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 8.325
+          },
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::009967ee239cf1d0a214984da3f31a92700836af7bce3705eba0868e2b28f1cd::oewn-punch__1.13.00..",
+          "pos": "noun",
+          "sourceDefinition": "an iced mixed drink usually containing alcohol and prepared for multiple servings; normally served in a punch bowl",
+          "coreGlossShort": "a drink made by mixing fruit juices, often with alcohol, served from a large bowl",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; festive: the feeling this sense usually carries.",
+          "tone": "Used mainly in parties contexts.",
+          "nuance": "fruit / wine punch; a bowl of punch.",
+          "naturalCollocations": [
+            {
+              "phrase": "wine punch",
+              "source": "corpus"
+            },
+            {
+              "phrase": "drink of punch",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I'm drinking hot wine punch.",
+              "note": "Shows this sense in use: hot wine drink.",
+              "source": "corpus"
+            },
+            {
+              "text": "Would you care for a drink of punch?",
+              "note": "Shows this sense in use: offered a drink.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "soup",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both can be served from a big bowl.",
+              "distinction": "Punch is a cold or hot mixed drink; soup is food eaten with a spoon.",
+              "exampleContrast": {
+                "target": "Have some fruit punch.",
+                "other": "Have some tomato soup."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Something in a bowl at a party for guests to drink is punch."
+              },
+              "blankFillTest": {
+                "sentence": "At the party, there was a big bowl of fruit ____ for the guests to drink.",
+                "correctSpelling": "punch"
+              },
+              "additionalDistractors": [
+                "salad",
+                "cake"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 16.65,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::009967ee239cf1d0a214984da3f31a92700836af7bce3705eba0868e2b28f1cd::oewn-punch__2.35.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 8.325
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: hit with a closed fist (verb), and a mixed fruit drink (noun). The hole-making tool and other verbs are left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b12"
+    },
+    {
+      "headwordId": "14081889711fc201188d9c7b948ee87ff80bbc1fbfd1218938377fea1dd57b20",
+      "spelling": "chronic",
+      "totalSensesInSource": 13,
+      "coreSenses": [
+        {
+          "senseId": "wn::14081889711fc201188d9c7b948ee87ff80bbc1fbfd1218938377fea1dd57b20::oewn-chronic__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "being long-lasting and recurrent or characterized by long suffering",
+          "coreGlossShort": "lasting for a long time or happening again and again",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+          "tone": "Used mainly in medical and news contexts.",
+          "nuance": "chronic pain / disease / problem. Opposite in medicine: acute (sudden, short).",
+          "naturalCollocations": [
+            {
+              "phrase": "chronic diseases",
+              "source": "corpus"
+            },
+            {
+              "phrase": "chronic back pain",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Many countries allow people with chronic diseases to choose to die a merciful death.",
+              "note": "Shows this sense in use: long-term illness.",
+              "source": "corpus"
+            },
+            {
+              "text": "My first appointment was at 9:00 AM with a woman who had chronic back pain.",
+              "note": "long-lasting back pain",
+              "source": "corpus"
+            },
+            {
+              "text": "My conjunctivitis is chronic.",
+              "note": "Shows this sense in use: keeps coming back.",
+              "source": "corpus"
+            },
+            {
+              "text": "I'm suffering from chronic constipation.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "There is a chronic oversupply of rice in Japan.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Genomics or gene-related medicine has advanced rapidly over the last decade. According to a new study, the field is shifting from testing rare genetic disorders to the diagnosis of more common chronic diseases like heart disease, diabetes, stroke, osteoporosis and cancer.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Although exercise could improve some chronic medical conditions, such as diabetes, obesity and congestive heart failure, those patients often lack the stamina to work out.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Many countries in the world allow people with chronic diseases to choose euthanasia.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Chronic problems include a shortage of skilled labor and a deficient infrastructure.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Everyone in the family has stopped eating gluten, wheat, and grains. Now all our chronic maladies have disappeared.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "acute",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe types of illness.",
+              "distinction": "Chronic means lasting a long time; acute means sudden and short.",
+              "exampleContrast": {
+                "target": "She has chronic back pain.",
+                "other": "He had acute appendicitis."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Pain lasting over ten years is long-term."
+              },
+              "blankFillTest": {
+                "sentence": "She has suffered from ____ back pain for over ten years.",
+                "correctSpelling": "chronic"
+              },
+              "additionalDistractors": [
+                "sudden",
+                "brief"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 4.07,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::14081889711fc201188d9c7b948ee87ff80bbc1fbfd1218938377fea1dd57b20::oewn-chronic__3.00.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 4.07
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: lasting a long time (illness, problems). 'Habitual' (a chronic liar) is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b12"
+    },
+    {
+      "headwordId": "9f224366f49aea95f771c551b380a302374b05af9e3b38a6c5ead994802cf5d5",
+      "spelling": "plead",
+      "totalSensesInSource": 8,
+      "coreSenses": [
+        {
+          "senseId": "wn::9f224366f49aea95f771c551b380a302374b05af9e3b38a6c5ead994802cf5d5::oewn-plead__2.32.01..",
+          "pos": "verb",
+          "sourceDefinition": "enter a plea, as in courts of law",
+          "coreGlossShort": "to say officially in court whether you are guilty or not",
+          "register": [
+            "official"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in legal contexts.",
+          "nuance": "plead guilty / not guilty (to a charge).",
+          "naturalCollocations": [
+            {
+              "phrase": "plead guilty",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I won't plead guilty.",
+              "note": "Shows this sense in use: won't admit guilt.",
+              "source": "corpus"
+            },
+            {
+              "text": "My client wants to plead guilty.",
+              "note": "the client admits guilt",
+              "source": "corpus"
+            },
+            {
+              "text": "Sami decided to plead guilty.",
+              "note": "Shows this sense in use: decided to admit it.",
+              "source": "corpus"
+            },
+            {
+              "text": "A Hollywood actress and her fashion-designer husband have agreed to plead guilty in a university admissions scandal in which their daughters were falsely portrayed as a sports champion.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "deny",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are responses to an accusation.",
+              "distinction": "Plead takes an adjective (plead guilty); deny takes an object (deny the charge).",
+              "exampleContrast": {
+                "target": "He pleaded guilty.",
+                "other": "He denied the charge."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "Before 'guilty' only 'plead' fits."
+              },
+              "blankFillTest": {
+                "sentence": "In court, the man decided to ____ guilty and apologise to the victim's family.",
+                "correctSpelling": "plead"
+              },
+              "additionalDistractors": [
+                "argue",
+                "confess"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 30.34,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::9f224366f49aea95f771c551b380a302374b05af9e3b38a6c5ead994802cf5d5::oewn-plead__2.32.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 30.339
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: answer a charge in court (plead guilty / not guilty). 'Beg' (plead with someone) and 'give as an excuse' are close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b12"
+    },
+    {
+      "headwordId": "d31d6bb023397bc288214ca1a4c660d1b07b489f85089bdf9d6cc76508227b2f",
+      "spelling": "medication",
+      "totalSensesInSource": 4,
+      "coreSenses": [
+        {
+          "senseId": "wn::d31d6bb023397bc288214ca1a4c660d1b07b489f85089bdf9d6cc76508227b2f::oewn-medication__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "(medicine) something that treats or prevents or alleviates the symptoms of disease",
+          "coreGlossShort": "a medicine or drug that you take for an illness",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in medical contexts.",
+          "nuance": "take / prescribe / skip medication; on medication.",
+          "naturalCollocations": [
+            {
+              "phrase": "new medication",
+              "source": "corpus"
+            },
+            {
+              "phrase": "taking an anti-anxiety medication",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Mennad is taking an anti-anxiety medication.",
+              "note": "Shows this sense in use: for anxiety.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom came out in a rash after changing to a new medication.",
+              "note": "a reaction to a new one",
+              "source": "corpus"
+            },
+            {
+              "text": "Did you skip your medication?",
+              "note": "Shows this sense in use: missed a dose.",
+              "source": "corpus"
+            },
+            {
+              "text": "I don't need medication.",
+              "note": "Shows this sense in use: not needed.",
+              "source": "corpus"
+            },
+            {
+              "text": "This old lady can only afford either medication or food.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "surgery",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are medical treatments.",
+              "distinction": "Medication is a medicine you take; surgery is an operation.",
+              "exampleContrast": {
+                "target": "She takes medication for her heart.",
+                "other": "He needs surgery on his knee."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Something taken twice a day with meals is a medicine."
+              },
+              "blankFillTest": {
+                "sentence": "The doctor prescribed a new ____ to take twice a day with meals.",
+                "correctSpelling": "medication"
+              },
+              "additionalDistractors": [
+                "diet",
+                "bandage"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 13.69,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::d31d6bb023397bc288214ca1a4c660d1b07b489f85089bdf9d6cc76508227b2f::oewn-medication__1.06.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 13.689
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: medicine that a person takes. The two WordNet senses are close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b12"
+    },
+    {
+      "headwordId": "119cf409dd60a030b1aea777ffd85ca22532de05e5f4e6d55d47fbb60e05cf22",
+      "spelling": "vendor",
+      "totalSensesInSource": 5,
+      "coreSenses": [
+        {
+          "senseId": "wn::119cf409dd60a030b1aea777ffd85ca22532de05e5f4e6d55d47fbb60e05cf22::oewn-vendor__1.18.00..",
+          "pos": "noun",
+          "sourceDefinition": "someone who promotes or exchanges goods or services for money",
+          "coreGlossShort": "a person or company that sells something, especially in the street",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Everyday and business.",
+          "nuance": "street vendor; tea / food vendor; software vendor (business).",
+          "naturalCollocations": [
+            {
+              "phrase": "tea vendor",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Vendors wrapped items in banana leaves and water hyacinth strings.",
+              "note": "wrapped goods in leaves",
+              "source": "corpus"
+            },
+            {
+              "text": "Ali's grandfather is a tea vendor.",
+              "note": "Shows this sense in use: sells tea.",
+              "source": "corpus"
+            },
+            {
+              "text": "Luckily for Neo, there is a bubble tea vendor near the bathhouse.",
+              "note": "Shows this sense in use: sells bubble tea.",
+              "source": "corpus"
+            },
+            {
+              "text": "the sales contract contains several representations by the vendor",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Happy Zamenhof Day! Today is the birthday of Dr. L.L. Zamenhof, the Jew who invented Esperanto in 1887 in Russian-occupied Poland. I am an Esperantist. It is a sunny blue-sky morning. I walked to Yummy Slice pizzeria. Rose the Filipina vendor was there. I was drinking a red-can Coca-Cola Zero Sugar. (I ought to mention that I ate a slice of green pesto pizza. And I was exercising with my hand grip strengthener at my table.) A Japanese likens my situation to a vast deserted café in Chiangmai, Thailand. But here on Lulu Island, homebound, I stopped by Kin's Farm fruteria. Leo, the Cantonese vendor who speaks also Mandarin, exclaimed, \"Dà míng!\" There were longans, kumquats, and jujubes in plastic bags at the front. Today is the 15th of December of 2024.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I went to Bali for temple-gazing, as I was an aspiring amateur archeologist. Also, I had an interest in indigenous languages like Indonesian and Balinese. I looked there for Balinese linguistics books, but to no avail. There were craftsmen, though, who sold Balinese calligraphy written on bamboo or paper. I knew that the carvings and objects in the temples had esoteric meanings, but only experts knew. I enjoyed eating exotic tropical fruits in Bali, as I first tried the \"salak\" snake fruit. Bali was a Hindu oasis in the largely Muslim country of Indonesia. In a souvenir shop, I met a lady vendor who had an interest in Buddhism. I befriended a hotel worker named Made Budi Artawan, and I had an avocado shake with him in a cafe near my hotel.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "In the cloudy, yet sunny, afternoon was my third walk of the day, here on Lulu Island. I was at Yummy Slice pizzeria to drink a grey-can Diet Coke. I exercised with my hand grip strengthener at my table. Sachet the Gujarati and Navjot the Punjabi were the vendors. There were throngs of parents with their Eurasian kids, eating or ordering pizza. I visited Kin's Farm Market. The radio was playing Xmas songs. Leo, the Cantonese vendor who speaks also Mandarin, exclaimed, \"Viktor, bā bái!\" The fragrance of baked Japanese sweet potato, \"yaki-imo\" in Japanese, \"rostita batato\" in Esperanto, was tempting. There was a metallic rectangular oven with heated stones inside. The colourful fruits enthralled me. The durian was still so dear! Today is the 9th of December of 2024.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "On the 10th of March of 2015, it is a walking day to a doctor's appointment. In the morning, I visit the local Roman Catholic worship centre. It is a brown mid-20th-century building. I gaze at a Mexican Santa María painting in the hallway. There are words in Spanish. The banners in the high-ceiling main chamber are purple, signifying support for Lojban and things Lojbanic, perhaps. By lunchtime, I am at the Richmond Public Market. I take the stairs up. First, I drink a plastic glass full of Sour Plum Bubble Iced Green Tea from a bubble tea vendor called Peanuts. Second, from the food vendor Captain Wa at a corner, I eat Noodles with Lemon Chicken, Tofu, Lotus Root Slices, as well as complimentary Hot Tea. Third, I drink a Starfruit Bubble Iced Green Tea from Peanuts, again. Fourth, having taken the escalator down, I buy a strange sinographic dictionary of a strange Asian Mainland tonal language. Fifth, having gone up the escalator, I drink a Mint Iced Tea from a bubble tea vendor called QQ Bubble Tea & Coffee. (The Q maybe is support for my Xoqolat.) The cold mint drink reminds me of my drinking mint at a café in Versailles in France, years ago. The Richmond Public Market is like a big garden atrium, as if in the middle of a tropical jungle. It is full of Kanjifolk.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "\"16\" reminds me of the 16 Basic Rules of Esperanto Grammar, as today is the 16th of April of 2025. Esperanto is more popular in places like Brazil, China, Indonesia, Korea, Congo-Kinshasa, and others. Around 6 in the morning, I brought my lime green sack with a green lizard illustrated thereon. Therein, I usually carry my Esperanto book, Tra Lando de Indianoj, by Tibor Sekelj, about life in Native Indian territory in the Brazilian Amazon jungle. I read it in the cafés. Firstly, I was at Tim Hortons café here on Lulu Island to drink Earl Grey tea with oat milk and eat a sausage English muffin. Gurpreet the Punjabi woman was my vendor. Then I walked to Starbucks café to drink steamed oat milk in a white ceramic mug. Jam the Filipino was my barista, and Jessica the petite Vietnamese was my vendor. For early lunch at home, I ate chicken and fried spring rolls with noodles and drank hot lime water on my sunny verandah. Later, after 11 in the morning, it was my second walk of the day. I was then at Tim Hortons café to drink another Earl Grey with oat milk. Rajvinder the Punjabi lady who has a similar profile to my cousin Myra in the Philippines was my vendor. Gary the Cantonese fan of Vietnam was in the hall. It was sunny outside, with blue sky, but with a bit of chilly wind.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Today is the 14th of January of 2025. It was night at Time Hortons café. I ate Sea Salt Potato Wedges with Wildberry Hibiscus Lemonade Quencher. Joban the South Asian was my vendor. In the morning, I had a couple or more cups of Green Tea with Oat Milk, which, someone expressed, \"tastes like ice cream.\" It was night at Starbucks café. I ate two Belgian Liège Waffles. The Brown Sugar Oat Cortado interestingly tasted like jackfruit. I was going to tell the Japanese-Anglo hybrid Chris the barista or Jess the Anglo barista. Money is just an inhibitor, sometimes. Money is poverty, sometimes. Life should always be sensual, a sensory wonderland. Life is ephemeral, full of fleeting experiences. Do I believe in the Akashic Records, the memory compendium about everything? The following day of the 15th, I saw Hans the Netherlander in his motorized wheelchair at Tim Hortons. We sat near the sun-drenched bay window, as we chatted and ate Sea Salt Potato Wedges. I was drinking Orange Pekoe tea with Oat Milk for a change.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "customer",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both take part in buying and selling.",
+              "distinction": "A vendor sells; a customer buys.",
+              "exampleContrast": {
+                "target": "The vendor sold me a hot dog.",
+                "other": "The customer paid in cash."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Someone selling hot corn outside a station is a vendor."
+              },
+              "blankFillTest": {
+                "sentence": "A street ____ was selling hot corn and peanuts outside the station.",
+                "correctSpelling": "vendor"
+              },
+              "additionalDistractors": [
+                "tourist",
+                "driver"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::119cf409dd60a030b1aea777ffd85ca22532de05e5f4e6d55d47fbb60e05cf22::oewn-vendor__1.18.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Single WordNet sense.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b12"
+    },
+    {
+      "headwordId": "845b5e55c434639ca06caa261512b7194f7de9d7398a10a53a90e49828699a3a",
+      "spelling": "yell",
+      "totalSensesInSource": 10,
+      "coreSenses": [
+        {
+          "senseId": "wn::845b5e55c434639ca06caa261512b7194f7de9d7398a10a53a90e49828699a3a::oewn-yell__2.32.01..",
+          "pos": "verb",
+          "sourceDefinition": "utter a sudden loud cry",
+          "coreGlossShort": "to shout something very loudly, often because you are angry or afraid",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Negative (anger) or urgent.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "yell at someone; yell for help.",
+          "naturalCollocations": [
+            {
+              "phrase": "yell at",
+              "source": "corpus"
+            },
+            {
+              "phrase": "yell for help",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Sami would never yell at Layla again.",
+              "note": "Shows this sense in use: never shout at her.",
+              "source": "corpus"
+            },
+            {
+              "text": "Even if you yell for help, nobody will hear you.",
+              "note": "Shows this sense in use: nobody will hear.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom says if you do that, Mary will probably yell at you.",
+              "note": "Shows this sense in use: she'll shout at you.",
+              "source": "corpus"
+            },
+            {
+              "text": "Michael wants to yell at Linda again.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "whisper",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are ways of speaking.",
+              "distinction": "To yell is to shout very loudly; to whisper is to speak very quietly.",
+              "exampleContrast": {
+                "target": "Don't yell at me!",
+                "other": "She whispered a secret."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Someone standing right next to you doesn't need shouting."
+              },
+              "blankFillTest": {
+                "sentence": "Please don't ____ at me; I'm standing right next to you!",
+                "correctSpelling": "yell"
+              },
+              "additionalDistractors": [
+                "sigh",
+                "nod"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 55.87,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::845b5e55c434639ca06caa261512b7194f7de9d7398a10a53a90e49828699a3a::oewn-yell__2.32.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 55.867
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: shout loudly (verb). The noun is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b12"
+    },
+    {
+      "headwordId": "56ffb4c9d8ff89c723ce07745a1396d6c90554ce0ab21a22d0a6f896402cc665",
+      "spelling": "thread",
+      "totalSensesInSource": 34,
+      "coreSenses": [
+        {
+          "senseId": "wn::56ffb4c9d8ff89c723ce07745a1396d6c90554ce0ab21a22d0a6f896402cc665::oewn-thread__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "a fine cord of twisted fibers (of cotton or silk or wool or nylon etc.) used in sewing and weaving",
+          "coreGlossShort": "a very thin string of cotton, silk etc. used for sewing",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "a needle and thread; a spool of thread.",
+          "naturalCollocations": [
+            {
+              "phrase": "black thread",
+              "source": "corpus"
+            },
+            {
+              "phrase": "spinning a thread",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Where is the other end of this thread?",
+              "note": "Shows this sense in use: find the other end.",
+              "source": "corpus"
+            },
+            {
+              "text": "The silkworm is spinning a thread.",
+              "note": "Shows this sense in use: a silkworm makes it.",
+              "source": "corpus"
+            },
+            {
+              "text": "I bought three spools of black thread and one spool of white.",
+              "note": "Shows this sense in use: bought spools.",
+              "source": "corpus"
+            },
+            {
+              "text": "The caterpillar of the weaving moth spins a silk thread to form a cocoon.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Grandma gave me a sewing box with a needle, a pincushion, scissors, a ribbon, a zipper, a spool of thread, Velcro, and a tape measure.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "rope",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are long and thin, made of twisted fibres.",
+              "distinction": "Thread is very thin and used for sewing; rope is thick and strong.",
+              "exampleContrast": {
+                "target": "Sew it with black thread.",
+                "other": "Tie the boat with a rope."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Sewing a button needs a needle and thread."
+              },
+              "blankFillTest": {
+                "sentence": "She needed a needle and some ____ to sew the button back on.",
+                "correctSpelling": "thread"
+              },
+              "additionalDistractors": [
+                "glue",
+                "tape"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 19.61,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::56ffb4c9d8ff89c723ce07745a1396d6c90554ce0ab21a22d0a6f896402cc665::oewn-thread__1.06.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 19.609
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: thin string for sewing. 'Line of an argument' (follow the thread), online threads and screw threads are left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b12"
+    },
+    {
+      "headwordId": "80a716a528b9c21041b8ac9da9631702620564063f31c9f417612329e5058554",
+      "spelling": "administer",
+      "totalSensesInSource": 12,
+      "coreSenses": [
+        {
+          "senseId": "wn::80a716a528b9c21041b8ac9da9631702620564063f31c9f417612329e5058554::oewn-administer__2.29.00..",
+          "pos": "verb",
+          "sourceDefinition": "give or apply (medications)",
+          "coreGlossShort": "to give someone a medicine or treatment",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Medical and official.",
+          "nuance": "administer a drug / vaccine / injection (to someone).",
+          "naturalCollocations": [
+            {
+              "phrase": "administer vaccines",
+              "source": "corpus"
+            },
+            {
+              "phrase": "administer insulin",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "There is a dearth of available medical personnel to administer vaccines.",
+              "note": "staff to give vaccines",
+              "source": "corpus"
+            },
+            {
+              "text": "The syringe is the instrument most commonly used to administer insulin.",
+              "note": "a syringe gives insulin",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "refuse",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe what happens with a treatment.",
+              "distinction": "To administer a treatment is to give it; to refuse it is to say no.",
+              "exampleContrast": {
+                "target": "The nurse administered the vaccine.",
+                "other": "He refused the vaccine."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Trained nurses give vaccines to patients."
+              },
+              "blankFillTest": {
+                "sentence": "Only trained nurses are allowed to ____ the vaccine to patients.",
+                "correctSpelling": "administer"
+              },
+              "additionalDistractors": [
+                "sell",
+                "store"
+              ]
+            },
+            {
+              "otherSpelling": "give",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean provide a medicine to someone.",
+              "distinction": "Administer is formal and medical; give is everyday.",
+              "exampleContrast": {
+                "target": "The drug is administered by injection.",
+                "other": "Give him two tablets."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "A hospital procedure uses the formal medical verb."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A hospital procedure document says nurses must provide the drug by injection every six hours.",
+                "correctSpelling": "administer",
+                "whyCorrect": "'Administer' is the formal medical word; 'give' is everyday."
+              },
+              "additionalDistractors": [
+                "refuse"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 12.95,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::80a716a528b9c21041b8ac9da9631702620564063f31c9f417612329e5058554::oewn-administer__2.29.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 12.949
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: give a medicine or vaccine. 'Manage' (administer a company) is close; church sense is specialised.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b12"
+    },
+    {
+      "headwordId": "b87c03ab74274bebf95e9512d52293d211bd10dd14e7ca2cb3ea20c173cb0abf",
+      "spelling": "sole",
+      "totalSensesInSource": 28,
+      "coreSenses": [
+        {
+          "senseId": "wn::b87c03ab74274bebf95e9512d52293d211bd10dd14e7ca2cb3ea20c173cb0abf::oewn-sole__5.00.00.single.05",
+          "pos": "adjective",
+          "sourceDefinition": "being the only one; single and isolated from others",
+          "coreGlossShort": "only; being the one and only",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in formal; legal contexts.",
+          "nuance": "the sole owner / heir / survivor / purpose.",
+          "naturalCollocations": [
+            {
+              "phrase": "sole heir",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Being an only child, he was the sole heir.",
+              "note": "Shows this sense in use: the only inheritor.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom named his sister as the sole heir in his testament.",
+              "note": "named as the only heir",
+              "source": "corpus"
+            },
+            {
+              "text": "The yellow-eyed penguin is the sole extant species in the genus Megadyptes.",
+              "note": "the only living species",
+              "source": "corpus"
+            },
+            {
+              "text": "Being an only child, he was the sole inheritor.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Sami made his children sole beneficiaries of his life insurance policy.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "joint",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how many people own something.",
+              "distinction": "Sole means only one person; joint means shared by two or more.",
+              "exampleContrast": {
+                "target": "She is the sole owner.",
+                "other": "They are joint owners."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Nobody else has a share, so she is the only owner."
+              },
+              "blankFillTest": {
+                "sentence": "After her parents died, she was the ____ owner of the family house: nobody else had any share.",
+                "correctSpelling": "sole"
+              },
+              "additionalDistractors": [
+                "shared",
+                "former"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 15.91,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::b87c03ab74274bebf95e9512d52293d211bd10dd14e7ca2cb3ea20c173cb0abf::oewn-sole__5.00.00.single.05",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 7.955
+          },
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::b87c03ab74274bebf95e9512d52293d211bd10dd14e7ca2cb3ea20c173cb0abf::oewn-sole__1.08.00..",
+          "pos": "noun",
+          "sourceDefinition": "the underside of the foot",
+          "coreGlossShort": "the bottom surface of your foot or of a shoe",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "the sole of your foot / shoe; rubber-soled shoes.",
+          "naturalCollocations": [
+            {
+              "phrase": "sole of",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Some chewing gum was stuck to the sole of Tom's shoe.",
+              "note": "Shows this sense in use: gum on a shoe.",
+              "source": "corpus"
+            },
+            {
+              "text": "I have a callus on the sole of my foot.",
+              "note": "a callus on the foot",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "palm",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are flat inner surfaces of the body.",
+              "distinction": "The sole is the bottom of the foot; the palm is the inside of the hand.",
+              "exampleContrast": {
+                "target": "The sole of my foot hurts.",
+                "other": "Read my palm."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Stepping on a nail hurts the bottom of the foot."
+              },
+              "blankFillTest": {
+                "sentence": "I stepped on a nail and it went into the ____ of my foot.",
+                "correctSpelling": "sole"
+              },
+              "additionalDistractors": [
+                "elbow",
+                "wrist"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 15.91,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::b87c03ab74274bebf95e9512d52293d211bd10dd14e7ca2cb3ea20c173cb0abf::oewn-sole__5.00.00.single.05",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 7.955
+          },
+          "tier": "C2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: only (sole heir), and the bottom of the foot or shoe. The fish is left for later.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b12"
+    },
+    {
+      "headwordId": "5efd6880e80f653c58ad0dad02a844c454ae6aa06c3c847db94059aa9cd3efd3",
+      "spelling": "depict",
+      "totalSensesInSource": 5,
+      "coreSenses": [
+        {
+          "senseId": "wn::5efd6880e80f653c58ad0dad02a844c454ae6aa06c3c847db94059aa9cd3efd3::oewn-depict__2.36.00..",
+          "pos": "verb",
+          "sourceDefinition": "show in, or as in, a picture",
+          "coreGlossShort": "to show or describe someone or something in a picture, story or film",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in art and media contexts.",
+          "nuance": "depict a scene / someone as (something).",
+          "naturalCollocations": [
+            {
+              "phrase": "depict scenes",
+              "source": "corpus"
+            },
+            {
+              "phrase": "depict human figures",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The tapestries depict scenes from mythological tales about gods and goddesses.",
+              "note": "tapestries show myths",
+              "source": "corpus"
+            },
+            {
+              "text": "The artist uses cold colours to depict his hard time in prison.",
+              "note": "colours show hard times",
+              "source": "corpus"
+            },
+            {
+              "text": "Yanni doesn't depict human figures in his paintings.",
+              "note": "doesn't paint people",
+              "source": "corpus"
+            },
+            {
+              "text": "Budai statues depict a fat and happy incarnation of Buddha.",
+              "note": "Shows this sense in use: statues show Buddha.",
+              "source": "corpus"
+            },
+            {
+              "text": "Meanwhile, we depict aliens doing really weird stuff.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "A common Western misconception is that \"fat Buddha\" statues depict Gautama Buddha.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Western media and popular culture often depict Western lifestyles and ideals as the epitome of success and desirability.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The eye-catching posters depict some of the universe's most mysterious astronomical phenomena with artistic flair.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "As a human cannot really howl like a wolf or chirp like a bird, if there were aliens, it would be unlikely that a human could speak the alien language, as the organ for speech or communication would be different, as a bird's beak is to a human mouth. There are science fiction shows that depict different alien humanoid races from different worlds, and they could interbreed, because maybe these shows assume that there was a common ancient humanoid colonization that resulted in different evolutions on different worlds. Possibly then, in such a scenario, different humanoids could speak one another's language.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "hide",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe what a picture does with its subject.",
+              "distinction": "To depict something is to show it; to hide it is to keep it out of sight.",
+              "exampleContrast": {
+                "target": "The painting depicts a battle.",
+                "other": "The curtain hides the window."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Wall paintings show hunters and animals."
+              },
+              "blankFillTest": {
+                "sentence": "The old wall paintings ____ hunters chasing deer and wild horses.",
+                "correctSpelling": "depict"
+              },
+              "additionalDistractors": [
+                "erase",
+                "sell"
+              ]
+            },
+            {
+              "otherSpelling": "show",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean present something to be seen.",
+              "distinction": "Depict is formal, used for art and media; show is everyday.",
+              "exampleContrast": {
+                "target": "The fresco depicts the Last Supper.",
+                "other": "Show me the photo."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "An art history book uses the formal verb."
+              },
+              "registerChoice": {
+                "scenarioDescription": "An art history book explains what scene a famous painting shows.",
+                "correctSpelling": "depict",
+                "whyCorrect": "'Depict' is formal and used for art; 'show' is everyday."
+              },
+              "additionalDistractors": [
+                "hide"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.48,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::5efd6880e80f653c58ad0dad02a844c454ae6aa06c3c847db94059aa9cd3efd3::oewn-depict__2.36.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.48
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: show or describe something in a picture, film or text. The three WordNet senses share this idea.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b12"
+    },
+    {
+      "headwordId": "d013c4447344bb9a4a374b367506c499685b2ca2047b1da3b094a33f14d6fcdc",
+      "spelling": "elaborate",
+      "totalSensesInSource": 10,
+      "coreSenses": [
+        {
+          "senseId": "wn::d013c4447344bb9a4a374b367506c499685b2ca2047b1da3b094a33f14d6fcdc::oewn-elaborate__5.00.00.fancy.00",
+          "pos": "adjective",
+          "sourceDefinition": "marked by complexity and richness of detail",
+          "coreGlossShort": "very detailed and complicated",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; can suggest effort or excess.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "an elaborate plan / design / costume / meal. Pronounced /ɪˈlæbərət/.",
+          "naturalCollocations": [
+            {
+              "phrase": "elaborate prank",
+              "source": "corpus"
+            },
+            {
+              "phrase": "elaborate plan",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Sami played an incredibly elaborate prank on Layla.",
+              "note": "Shows this sense in use: a complicated prank.",
+              "source": "corpus"
+            },
+            {
+              "text": "Martino already has an elaborate plan to get rid of the aliens.",
+              "note": "Shows this sense in use: a detailed plan.",
+              "source": "corpus"
+            },
+            {
+              "text": "Globasa is the product of an elaborate thought experiment.",
+              "note": "a detailed experiment",
+              "source": "corpus"
+            },
+            {
+              "text": "They argued with him that it would be quite impossible for him to stand unanaesthetized the elaborate cutting and dissection necessary to complete an operation of this kind in a most important part of the body, where large nerves and arteries would have to be cut through and where the slightest disturbance on the part of the patient might easily lead to serious or even fatal results.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "simple",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how complicated something is.",
+              "distinction": "Elaborate means very detailed and complicated; simple means plain and easy.",
+              "exampleContrast": {
+                "target": "She wore an elaborate dress.",
+                "other": "She wore a simple dress."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Five layers and hundreds of sugar flowers make the cake very detailed."
+              },
+              "blankFillTest": {
+                "sentence": "The wedding cake was very ____, with five layers and hundreds of sugar flowers.",
+                "correctSpelling": "elaborate"
+              },
+              "additionalDistractors": [
+                "plain",
+                "small"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 10.73,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::d013c4447344bb9a4a374b367506c499685b2ca2047b1da3b094a33f14d6fcdc::oewn-elaborate__5.00.00.fancy.00",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 5.365
+          },
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::d013c4447344bb9a4a374b367506c499685b2ca2047b1da3b094a33f14d6fcdc::oewn-elaborate__2.32.00..",
+          "pos": "verb",
+          "sourceDefinition": "add details, as to an account or idea; clarify the meaning of and discourse in a learned way, usually in writing",
+          "coreGlossShort": "to give more details or explain more",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in formal speech contexts.",
+          "nuance": "elaborate (on something). Pronounced /ɪˈlæbəreɪt/.",
+          "naturalCollocations": [
+            {
+              "phrase": "couldn't elaborate",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom said he couldn't elaborate.",
+              "note": "gave no more details",
+              "source": "corpus"
+            },
+            {
+              "text": "They said that they couldn't elaborate.",
+              "note": "Shows this sense in use: they said no more.",
+              "source": "corpus"
+            },
+            {
+              "text": "She didn't want to elaborate.",
+              "note": "didn't want to explain more",
+              "source": "corpus"
+            },
+            {
+              "text": "Mary said that she couldn't elaborate.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "He said he couldn't elaborate.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "summarise",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how much detail you give.",
+              "distinction": "To elaborate is to give more detail; to summarise is to give only the main points.",
+              "exampleContrast": {
+                "target": "Could you elaborate on that?",
+                "other": "Could you summarise the report?"
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Refusing to give more detail about her reasons is refusing to elaborate."
+              },
+              "blankFillTest": {
+                "sentence": "The minister refused to ____ on her reasons, saying only that she was leaving for personal reasons.",
+                "correctSpelling": "elaborate"
+              },
+              "additionalDistractors": [
+                "shorten",
+                "forget"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 10.73,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::d013c4447344bb9a4a374b367506c499685b2ca2047b1da3b094a33f14d6fcdc::oewn-elaborate__5.00.00.fancy.00",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 5.365
+          },
+          "tier": "C2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: detailed and complicated (adjective), and give more details (verb, elaborate on).",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b12"
+    },
+    {
+      "headwordId": "54e0f1e8d94ee5272d95bd12cd2d143f499106538c1dff3062e9659dedb0efc7",
+      "spelling": "allocate",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::54e0f1e8d94ee5272d95bd12cd2d143f499106538c1dff3062e9659dedb0efc7::oewn-allocate__2.40.00..",
+          "pos": "verb",
+          "sourceDefinition": "distribute according to a plan or set apart for a special purpose",
+          "coreGlossShort": "to officially give money, time or resources for a particular purpose",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Business and government.",
+          "nuance": "allocate money / funds / time to (or for) something.",
+          "naturalCollocations": [
+            {
+              "phrase": "allocate the money",
+              "source": "corpus"
+            },
+            {
+              "phrase": "allocate resources",
+              "source": "corpus"
+            },
+            {
+              "phrase": "allocate time",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Try to allocate time well.",
+              "note": "Shows this sense in use: use time well.",
+              "source": "corpus"
+            },
+            {
+              "text": "A committee of experts determines how to allocate the money.",
+              "note": "decide where money goes",
+              "source": "corpus"
+            },
+            {
+              "text": "They refuse to allocate enough funds to buy new ventilators.",
+              "note": "refuse to give funds",
+              "source": "corpus"
+            },
+            {
+              "text": "Algeria needs to allocate resources to industry and agriculture.",
+              "note": "Shows this sense in use: give resources.",
+              "source": "corpus"
+            },
+            {
+              "text": "Algeria needs to allocate resources to improve and expand water infrastructure, including water treatment plants, distribution networks, and storage facilities.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The Algerian government should allocate more funds to support the construction of affordable housing for low-income families.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "If the government is serious about making inroads into the backlog of asylum applications, they should allocate additional funding.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "waste",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe what happens to money or time.",
+              "distinction": "To allocate money is to give it for a purpose; to waste it is to use it badly.",
+              "exampleContrast": {
+                "target": "They allocated funds to schools.",
+                "other": "They wasted the money."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Planning to put half the budget into computers is allocating it."
+              },
+              "blankFillTest": {
+                "sentence": "The school will ____ half of the new budget to buying computers.",
+                "correctSpelling": "allocate"
+              },
+              "additionalDistractors": [
+                "borrow",
+                "lose"
+              ]
+            },
+            {
+              "otherSpelling": "give",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean provide something.",
+              "distinction": "Allocate is formal and means officially dividing resources for purposes; give is everyday.",
+              "exampleContrast": {
+                "target": "Funds were allocated to each region.",
+                "other": "Give me some money."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "A government report uses the formal verb."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A government report explains how the health budget will be divided among the country's hospitals.",
+                "correctSpelling": "allocate",
+                "whyCorrect": "'Allocate' is formal; 'give' is everyday."
+              },
+              "additionalDistractors": [
+                "waste"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::54e0f1e8d94ee5272d95bd12cd2d143f499106538c1dff3062e9659dedb0efc7::oewn-allocate__2.40.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "Single WordNet sense.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b12"
+    },
+    {
+      "headwordId": "7f905976cc6c0f394185b94b3ae0e5ebee664b526aebc81e9cb8b366694b654c",
+      "spelling": "believer",
+      "totalSensesInSource": 3,
+      "coreSenses": [
+        {
+          "senseId": "wn::7f905976cc6c0f394185b94b3ae0e5ebee664b526aebc81e9cb8b366694b654c::oewn-believer__1.18.01..",
+          "pos": "noun",
+          "sourceDefinition": "a supporter who accepts something as true",
+          "coreGlossShort": "someone who believes that something is true, good or important",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "a (great / firm) believer in something.",
+          "naturalCollocations": [
+            {
+              "phrase": "great believer in",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I'm a great believer in luck, and I find the harder I work, the more I have of it.",
+              "note": "Shows this sense in use: believes in luck.",
+              "source": "corpus"
+            },
+            {
+              "text": "Ziri is a believer in the supernatural.",
+              "note": "believes in the supernatural",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom is a danger to society: he's a fanatical media believer.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I am an ardent believer in pacifism.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Are you a strong believer in Maoism?",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom is a fanatical media believer.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "sceptic",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe a person's attitude to an idea.",
+              "distinction": "A believer thinks something is true; a sceptic doubts it.",
+              "exampleContrast": {
+                "target": "She's a believer in herbal medicine.",
+                "other": "He's a sceptic about herbal medicine."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "'A firm ____ in' something describes someone who believes in it."
+              },
+              "blankFillTest": {
+                "sentence": "My grandmother is a firm ____ in the healing power of herbal tea.",
+                "correctSpelling": "believer"
+              },
+              "additionalDistractors": [
+                "critic",
+                "seller"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 4.44,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::7f905976cc6c0f394185b94b3ae0e5ebee664b526aebc81e9cb8b366694b654c::oewn-believer__1.18.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 4.44
+          },
+          "tier": "C2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: someone who believes in something (a great believer in). The religious sense is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b12"
+    },
+    {
+      "headwordId": "8e968eefcaad7530c535d54d2788acbe4068c92048e5425cc94b37727452992e",
+      "spelling": "emit",
+      "totalSensesInSource": 7,
+      "coreSenses": [
+        {
+          "senseId": "wn::8e968eefcaad7530c535d54d2788acbe4068c92048e5425cc94b37727452992e::oewn-emit__2.43.00..",
+          "pos": "verb",
+          "sourceDefinition": "give off, send forth, or discharge; as of light, heat, or radiation, vapor, etc.",
+          "coreGlossShort": "to send out light, heat, gas, sound or radiation",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Science and environment.",
+          "nuance": "emit light / gases / radiation / pollution.",
+          "naturalCollocations": [
+            {
+              "phrase": "emit light",
+              "source": "corpus"
+            },
+            {
+              "phrase": "emit pollution",
+              "source": "corpus"
+            },
+            {
+              "phrase": "emit radiation",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Bicycles are a form of transportation that provides exercise and does not emit pollution.",
+              "note": "bicycles don't pollute",
+              "source": "corpus"
+            },
+            {
+              "text": "Carbon arc lamps emit a spectrum similar to sunlight.",
+              "note": "lamps give off light",
+              "source": "corpus"
+            },
+            {
+              "text": "Hydropower doesn't emit greenhouse gases.",
+              "note": "Shows this sense in use: no greenhouse gases.",
+              "source": "corpus"
+            },
+            {
+              "text": "Dr. Hawking predicted that black holes emit radiation in the X-ray to gamma-ray range of the spectrum.",
+              "note": "black holes give off radiation",
+              "source": "corpus"
+            },
+            {
+              "text": "Why doesn't it emit any light?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Planets don't emit light by themselves.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Pulsars are dense remnants of dead stars that regularly emit beams of radio waves, which is why some call them \"cosmic lighthouses.\"",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Some cruise ships emit as much particulate matter as 1m cars.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "absorb",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe energy or substances moving in or out.",
+              "distinction": "To emit is to send out; to absorb is to take in.",
+              "exampleContrast": {
+                "target": "Cars emit carbon dioxide.",
+                "other": "Trees absorb carbon dioxide."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Electric cars don't send out gases from an exhaust."
+              },
+              "blankFillTest": {
+                "sentence": "Cars that run on electricity do not ____ harmful gases from an exhaust pipe.",
+                "correctSpelling": "emit"
+              },
+              "additionalDistractors": [
+                "collect",
+                "store"
+              ]
+            },
+            {
+              "otherSpelling": "give off",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean send out light, heat or gas.",
+              "distinction": "Emit is formal and scientific; give off is everyday.",
+              "exampleContrast": {
+                "target": "The star emits X-rays.",
+                "other": "The fire gave off a lot of smoke."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "A scientific article uses the formal verb."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A scientific article reports that a distant star sends out strong X-rays.",
+                "correctSpelling": "emit",
+                "whyCorrect": "'Emit' is formal and scientific; 'give off' is everyday."
+              },
+              "additionalDistractors": [
+                "absorb"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 3.33,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::8e968eefcaad7530c535d54d2788acbe4068c92048e5425cc94b37727452992e::oewn-emit__2.43.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 3.33
+          },
+          "tier": "C2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: send out light, heat, gas or sound. The three WordNet senses share this idea.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b12"
+    },
+    {
+      "headwordId": "77dda2e606d6d8a367f8c5b59311c1622f0ea0977bf027d7c8d82a5d5b7a1476",
+      "spelling": "adaptive",
+      "totalSensesInSource": 5,
+      "coreSenses": [
+        {
+          "senseId": "wn::77dda2e606d6d8a367f8c5b59311c1622f0ea0977bf027d7c8d82a5d5b7a1476::oewn-adaptive__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "having a capacity for adaptation",
+          "coreGlossShort": "able to change to suit new conditions",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Positive: suggests something good or admired.",
+          "tone": "Technical and formal.",
+          "nuance": "an adaptive system / design; adaptive to challenges.",
+          "naturalCollocations": [
+            {
+              "phrase": "is adaptive",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Become more adaptive in life.",
+              "note": "Shows this sense in use: be more flexible.",
+              "source": "corpus"
+            },
+            {
+              "text": "The system is adaptive.",
+              "note": "Shows this sense in use: the system adjusts.",
+              "source": "corpus"
+            },
+            {
+              "text": "They're adaptive to challenges.",
+              "note": "Shows this sense in use: handle challenges.",
+              "source": "corpus"
+            },
+            {
+              "text": "Stay adaptive to survive.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The car's design is adaptive.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "African American religion has an eclectic and adaptive history.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Climate change impacts will increase the total costs to the Nation’s transportation systems and their users, but these impacts can be reduced through rerouting, mode change, and a wide range of adaptive actions.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "It's an adaptive process.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "His style is adaptive.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Sturm calls working with adaptive athletes one of the most rewarding parts of what he does.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "rigid",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how a system responds to change.",
+              "distinction": "Adaptive means able to change to fit new conditions; rigid means unable to change.",
+              "exampleContrast": {
+                "target": "The software is adaptive.",
+                "other": "The rules are too rigid."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Software that learns and changes its settings is able to adapt."
+              },
+              "blankFillTest": {
+                "sentence": "The new software is highly ____: it learns from each user and changes its settings automatically.",
+                "correctSpelling": "adaptive"
+              },
+              "additionalDistractors": [
+                "fixed",
+                "broken"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::77dda2e606d6d8a367f8c5b59311c1622f0ea0977bf027d7c8d82a5d5b7a1476::oewn-adaptive__3.00.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Single WordNet sense.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b12"
+    },
+    {
+      "headwordId": "592a6f70521bf3154a06a6b96c18a8d358156d2e32e620d2a9886003fc693882",
+      "spelling": "respondent",
+      "totalSensesInSource": 7,
+      "coreSenses": [
+        {
+          "senseId": "wn::592a6f70521bf3154a06a6b96c18a8d358156d2e32e620d2a9886003fc693882::oewn-respondent__1.18.00..",
+          "pos": "noun",
+          "sourceDefinition": "someone who responds",
+          "coreGlossShort": "a person who answers a survey or a set of questions",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Research and statistics.",
+          "nuance": "survey respondents; 60% of respondents said...",
+          "naturalCollocations": [
+            {
+              "phrase": "survey respondent",
+              "source": "corpus"
+            },
+            {
+              "phrase": "first respondent",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Each survey respondent received a unique code to protect their identity during follow-up interviews.",
+              "note": "Shows this sense in use: a unique code.",
+              "source": "corpus"
+            },
+            {
+              "text": "The first respondent failed to fill out the entire questionnaire.",
+              "note": "Shows this sense in use: didn't finish.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "interviewer",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are people taking part in a survey.",
+              "distinction": "A respondent answers the questions; an interviewer asks them.",
+              "exampleContrast": {
+                "target": "Most respondents agreed.",
+                "other": "The interviewer read the questions."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "People who answered the questions are respondents."
+              },
+              "blankFillTest": {
+                "sentence": "Sixty percent of ____s in the survey said they would vote for the new party.",
+                "correctSpelling": "respondent"
+              },
+              "additionalDistractors": [
+                "author",
+                "sponsor"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::592a6f70521bf3154a06a6b96c18a8d358156d2e32e620d2a9886003fc693882::oewn-respondent__1.18.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: someone who answers a survey or questions. The legal sense (the person defending a case) is technical.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b12"
+    }
+  ]
+}

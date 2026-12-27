@@ -1,0 +1,11 @@
+{
+  "wordsProcessed": 50,
+  "sensesProcessed": 1051,
+  "fieldAccounting": {
+    "auto": 7357,
+    "aiConfirm": 1051,
+    "aiCompose": 5255
+  },
+  "autoPlusConfirmShareOfFields": 0.615,
+  "note": "autoPlusConfirmShareOfFields counts TOP-LEVEL fields auto-filled or reduced to a confirm-only pick; it does NOT count synonymDiscriminations' internal sub-fields (distinction/exampleContrast/blankFillTest/answerSafety etc, all still AI-composed), so it is a conservative floor on the real authoring-effort reduction, not a ceiling."
+}

@@ -1,0 +1,409 @@
+[
+  {
+    "file": "raw/academic_idioms_source.html",
+    "bytes": 114470,
+    "sha256": "6c45efc9927215e0a52a175502a834292ffef68af834464ad2564c04800896d5",
+    "url": null,
+    "format": ".html",
+    "processing": "reference_only"
+  },
+  {
+    "file": "raw/coca_00.pdf",
+    "bytes": 427899,
+    "sha256": "d1e1ec542c43f8af1d785cd91e4d5ed8bc943eb7065b62c8c07f89eef825f1c4",
+    "url": "https://www.wordfrequency.info/freqTxtToExcel.pdf",
+    "format": ".pdf",
+    "processing": "page_text_saved; phrase_and_sense_segmentation_pending",
+    "pages": 2
+  },
+  {
+    "file": "raw/coca_01.txt",
+    "bytes": 691032,
+    "sha256": "6c93ebe005381cb810a2dcb4c4c667ecca334596908074701f98a4aebb982f20",
+    "url": "https://www.wordfrequency.info/samples/lemmas_60k.txt",
+    "format": ".txt",
+    "processing": "reference_only",
+    "encoding": "utf-8-sig"
+  },
+  {
+    "file": "raw/coca_02.xlsx",
+    "bytes": 874619,
+    "sha256": "fd5ef24258beea6cc0ac16209ae86cdcd3768e1003b12c6e275e0c836792ab6e",
+    "url": "https://www.wordfrequency.info/samples/lemmas_60k.xlsx",
+    "format": ".xlsx",
+    "processing": "lexical_rows_imported",
+    "sheets": [
+      {
+        "name": "Sheet1",
+        "rows_including_blanks": 6101,
+        "columns": 25
+      }
+    ]
+  },
+  {
+    "file": "raw/coca_03.xlsx",
+    "bytes": 8520431,
+    "sha256": "a7420c6c2739e94eee1ed1867d611978631d7cd18acbe412d86e1adc277b17df",
+    "url": "https://www.wordfrequency.info/samples/wordFrequency.xlsx",
+    "format": ".xlsx",
+    "processing": "lexical_rows_imported",
+    "sheets": [
+      {
+        "name": "intro",
+        "rows_including_blanks": 9,
+        "columns": 2
+      },
+      {
+        "name": "1 lemmas",
+        "rows_including_blanks": 5051,
+        "columns": 25
+      },
+      {
+        "name": "2 subgenres",
+        "rows_including_blanks": 5051,
+        "columns": 195
+      },
+      {
+        "name": "3 wordForms",
+        "rows_including_blanks": 11461,
+        "columns": 6
+      },
+      {
+        "name": "4 forms (219k)",
+        "rows_including_blanks": 5051,
+        "columns": 21
+      }
+    ]
+  },
+  {
+    "file": "raw/coca_04.txt",
+    "bytes": 2912,
+    "sha256": "ce735f46e62793a0b5482bec0f8731e060396ea64646e2d4afd85a2659a31a94",
+    "url": "https://www.wordfrequency.info/sub_categories.txt",
+    "format": ".txt",
+    "processing": "reference_only",
+    "encoding": "utf-8-sig"
+  },
+  {
+    "file": "raw/coca_05.txt",
+    "bytes": 4456455,
+    "sha256": "55f1da96ecb8ac7b067910ecd3bd403ad0fcefb6580c24756518ab8fc801c351",
+    "url": "https://www.wordfrequency.info/samples/lemmas_60k_subgenres.txt",
+    "format": ".txt",
+    "processing": "reference_only",
+    "encoding": "utf-8-sig"
+  },
+  {
+    "file": "raw/coca_06.xlsx",
+    "bytes": 5382644,
+    "sha256": "b0c5cd284cdf043083fe944f486670f0931f5883ac160a9c3f0d0484e6a78527",
+    "url": "https://www.wordfrequency.info/samples/lemmas_60k_subgenres.xlsx",
+    "format": ".xlsx",
+    "processing": "lexical_rows_imported",
+    "sheets": [
+      {
+        "name": "lemmas_60k_subgenres",
+        "rows_including_blanks": 6101,
+        "columns": 195
+      },
+      {
+        "name": "sub-categories",
+        "rows_including_blanks": 97,
+        "columns": 2
+      }
+    ]
+  },
+  {
+    "file": "raw/coca_07.txt",
+    "bytes": 364254,
+    "sha256": "d9565c57d6a2f1271c3e88e2f6227495d1e445d61696d17f7ca717ca8f9a2fde",
+    "url": "https://www.wordfrequency.info/samples/lemmas_60k_words.txt",
+    "format": ".txt",
+    "processing": "reference_only",
+    "encoding": "utf-8-sig"
+  },
+  {
+    "file": "raw/coca_08.xlsx",
+    "bytes": 419343,
+    "sha256": "b379e7b21dae4f21b0e1c8280833dfc1d0ecaa4e11274bc8268298175e7ebbfb",
+    "url": "https://www.wordfrequency.info/samples/lemmas_60k_words.xlsx",
+    "format": ".xlsx",
+    "processing": "lexical_rows_imported",
+    "sheets": [
+      {
+        "name": "lemmas_60k_words",
+        "rows_including_blanks": 10126,
+        "columns": 6
+      }
+    ]
+  },
+  {
+    "file": "raw/coca_09.txt",
+    "bytes": 1966834,
+    "sha256": "812819f72b9566053cf6f79d84c6e7c116c9d0aa673d3d5c27ee5e0b5d92fa94",
+    "url": "https://www.wordfrequency.info/samples/words_219k.txt",
+    "format": ".txt",
+    "processing": "reference_only",
+    "encoding": "cp1252"
+  },
+  {
+    "file": "raw/coca_10.xlsx",
+    "bytes": 2501554,
+    "sha256": "23b441841f6cc683a12ea2474ddac7fe9d0e8f8c267c3790cefd3be6ea459529",
+    "url": "https://www.wordfrequency.info/samples/words_219k.xlsx",
+    "format": ".xlsx",
+    "processing": "lexical_rows_imported",
+    "sheets": [
+      {
+        "name": "words_219k",
+        "rows_including_blanks": 21885,
+        "columns": 21
+      }
+    ]
+  },
+  {
+    "file": "raw/coca_source.html",
+    "bytes": 15846,
+    "sha256": "0025f6e185f87ffc87ea9f46e59f0ba85e211c999d997610b36d2dbd94d9f917",
+    "url": null,
+    "format": ".html",
+    "processing": "reference_only"
+  },
+  {
+    "file": "raw/ngsl_00.csv",
+    "bytes": 62566,
+    "sha256": "2098bab8955a120a9766c6282a51d7d578c6cb0a7d946600d2ffb73ba25a0b44",
+    "url": "https://www.newgeneralservicelist.com/s/NGSL_12_stats.csv",
+    "format": ".csv",
+    "processing": "lexical_rows_imported",
+    "encoding": "utf-8-sig"
+  },
+  {
+    "file": "raw/ngsl_01.txt",
+    "bytes": 24546,
+    "sha256": "8056a5252576ddc5a3c2e96b1422eb2bc7991bdc527ecb2e00181fadff51d9dc",
+    "url": "https://www.newgeneralservicelist.com/s/NGSL_12_alphabetized_description.txt",
+    "format": ".txt",
+    "processing": "reference_only",
+    "encoding": "utf-8-sig"
+  },
+  {
+    "file": "raw/ngsl_02.csv",
+    "bytes": 73146,
+    "sha256": "b54e297244988237457e04f823aa8dca68e3d646938dc76d383e099f04cb7666",
+    "url": "https://www.newgeneralservicelist.com/s/NGSL_12_lemmatized_for_teaching.csv",
+    "format": ".csv",
+    "processing": "candidate_form_links_imported",
+    "encoding": "utf-8-sig"
+  },
+  {
+    "file": "raw/ngsl_03.csv",
+    "bytes": 89485,
+    "sha256": "d814f2a0a3c61479a2c5ad037661719a0cc6e7dbcde31f181b54f12d0f1e11a4",
+    "url": "https://www.newgeneralservicelist.com/s/NGSL_12_lemmatized_for_research.csv",
+    "format": ".csv",
+    "processing": "reference_only",
+    "encoding": "utf-8-sig"
+  },
+  {
+    "file": "raw/ngsl_04.xlsx",
+    "bytes": 121077,
+    "sha256": "27f8bb4e0948719ffef01a42de0f9e01089b78a12bd576b480d5f14df5e3341c",
+    "url": "https://www.newgeneralservicelist.com/s/NGSL_12_with_English_definitions.xlsx",
+    "format": ".xlsx",
+    "processing": "definition_candidates_imported",
+    "sheets": [
+      {
+        "name": "Sheet1",
+        "rows_including_blanks": 2810,
+        "columns": 2
+      }
+    ]
+  },
+  {
+    "file": "raw/ngsl_05.xlsx",
+    "bytes": 3607018,
+    "sha256": "6d0da411fb88ee5577d11e72a368c717b9bce088590f6ae34e2d8d148afe6bf3",
+    "url": "https://www.newgeneralservicelist.com/s/NGSLwithSFI-31K.xlsx",
+    "format": ".xlsx",
+    "processing": "lexical_rows_imported",
+    "sheets": [
+      {
+        "name": "SFI adj",
+        "rows_including_blanks": 80830,
+        "columns": 12
+      }
+    ]
+  },
+  {
+    "file": "raw/ngsl_06.csv",
+    "bytes": 1631,
+    "sha256": "7bb4c76cbe43ae87240be4ac7ada370b9e1a0d9d631d8c4430138646965d03f6",
+    "url": "https://www.newgeneralservicelist.com/s/SUP_lemmatized.csv",
+    "format": ".csv",
+    "processing": "candidate_form_links_imported",
+    "encoding": "utf-8-sig"
+  },
+  {
+    "file": "raw/ngsl_source.html",
+    "bytes": 907859,
+    "sha256": "456abdc6ac28850bb8fad74352a4153546a712e0ab5682bdbfc762353e9bd235",
+    "url": null,
+    "format": ".html",
+    "processing": "reference_only"
+  },
+  {
+    "file": "raw/ngsl_spoken_00.txt",
+    "bytes": 5495,
+    "sha256": "56fc8be5a830c15cb18db7a14444c28ee39f7d15530532f2c01387d5a99d160f",
+    "url": "https://www.newgeneralservicelist.com/s/NGSL-Spoken_12_alphabetized_description.txt",
+    "format": ".txt",
+    "processing": "reference_only",
+    "encoding": "utf-8-sig"
+  },
+  {
+    "file": "raw/ngsl_spoken_01.csv",
+    "bytes": 17754,
+    "sha256": "91736c7a99b85b3df78b186ff43e227c945e6f46cd8a04ae1e6fa2462c2d17f4",
+    "url": "https://www.newgeneralservicelist.com/s/NGSL-Spoken_12_lemmatized_for_teaching.csv",
+    "format": ".csv",
+    "processing": "candidate_form_links_imported",
+    "encoding": "utf-8-sig"
+  },
+  {
+    "file": "raw/ngsl_spoken_02.csv",
+    "bytes": 27742,
+    "sha256": "1fcf504b7d37fd29dd8d9d1b317b668ef2bdc76010d39c3ecc36d4b574e43877",
+    "url": "https://www.newgeneralservicelist.com/s/NGSL-Spoken_12_lemmatized_for_research.csv",
+    "format": ".csv",
+    "processing": "reference_only",
+    "encoding": "utf-8-sig"
+  },
+  {
+    "file": "raw/ngsl_spoken_03.csv",
+    "bytes": 17394,
+    "sha256": "07708940c50a07cac4f507fd1e87bdd50081d7b87713a66a99beb3c8c4d11ac8",
+    "url": "https://www.newgeneralservicelist.com/s/NGSL-Spoken_12_stats.csv",
+    "format": ".csv",
+    "processing": "lexical_rows_imported",
+    "encoding": "utf-8-sig"
+  },
+  {
+    "file": "raw/ngsl_spoken_04.csv",
+    "bytes": 37630,
+    "sha256": "0a14606829c67f51a779b98966a47851f8bf4eab5769fe7d017a56bd0d3c1c39",
+    "url": "https://www.newgeneralservicelist.com/s/NGSL-Spoken_12_with_en_definitions.csv",
+    "format": ".csv",
+    "processing": "definition_candidates_imported",
+    "encoding": "cp1252"
+  },
+  {
+    "file": "raw/ngsl_spoken_source.html",
+    "bytes": 153099,
+    "sha256": "734a81e5b3396832c95cb8292d5d303ba93ad7ebc288ae9a6dcd085b8e02dd37",
+    "url": null,
+    "format": ".html",
+    "processing": "reference_only"
+  },
+  {
+    "file": "raw/schmitt_00.pdf",
+    "bytes": 394771,
+    "sha256": "0a223fc092533bd83fe9921b40748444661aba9c53072be98c1f4a3bcf4c0fac",
+    "url": "https://www.norbertschmitt.co.uk/_files/ugd/5f2482_fb2f15be0d104d08802d9ffd722e5782.pdf",
+    "format": ".pdf",
+    "processing": "page_text_saved; phrase_and_sense_segmentation_pending",
+    "pages": 38
+  },
+  {
+    "file": "raw/schmitt_01.doc",
+    "bytes": 801280,
+    "sha256": "0123fb30ca03ef334744d66f972d47c8694bf252958ac4d170110a9e6a236239",
+    "url": "https://www.norbertschmitt.co.uk/_files/ugd/5f2482_63c555de9e3f4c09af4170ba051b3bbe.doc?dn=AL%20Martinez%20and%20Schmitt%20-%20PHRASE%20List.doc",
+    "format": ".doc",
+    "processing": "legacy_doc_conversion_pending; original_preserved"
+  },
+  {
+    "file": "raw/schmitt_02.doc",
+    "bytes": 33792,
+    "sha256": "83b5ed3ef600a9caf0812cf3967858a42c7edf163e6e70b511afda2054890923",
+    "url": "https://www.norbertschmitt.co.uk/_files/ugd/5f2482_6f9fe868fe7c46b38dac881fcef4148f.doc?dn=AL%20Martinez%20and%20Schmitt%20-%20PHRASE%20List%20User's%20Guide.doc",
+    "format": ".doc",
+    "processing": "legacy_doc_conversion_pending; original_preserved"
+  },
+  {
+    "file": "raw/schmitt_source.html",
+    "bytes": 445022,
+    "sha256": "3e3d3e4eca470f9f377b6a68293bc16fcba7aba1c5ba15f4ac9d9043e0e02fdd",
+    "url": null,
+    "format": ".html",
+    "processing": "reference_only"
+  },
+  {
+    "file": "raw/state_dialogs_full.pdf",
+    "bytes": 2364975,
+    "sha256": "0b200efdddf7190e232e62b2bb1e55559c3a1ab2ecac8012794bc8604299b899",
+    "url": "https://www.americanenglish.org/file-download/download/public/140",
+    "format": ".pdf",
+    "processing": "page_text_saved; phrase_and_sense_segmentation_pending",
+    "pages": 61
+  },
+  {
+    "file": "raw/state_everyday_full.pdf",
+    "bytes": 20559895,
+    "sha256": "1840e19f2e7566a3513164208407eb52043133875513444859edbffc89c34f46",
+    "url": "https://www.americanenglish.org/file-download/download/public/1102",
+    "format": ".pdf",
+    "processing": "page_text_saved; phrase_and_sense_segmentation_pending",
+    "pages": 72
+  },
+  {
+    "file": "raw/state_loop_full.pdf",
+    "bytes": 2260334,
+    "sha256": "2ebfc0b49b29a31720c8714724df2b07d355b449fee35819f1d349428b76dfbc",
+    "url": "https://www.americanenglish.org/file-download/download/public/1799",
+    "format": ".pdf",
+    "processing": "page_text_saved; phrase_and_sense_segmentation_pending",
+    "pages": 134
+  },
+  {
+    "file": "raw/state_loop_source.html",
+    "bytes": 68765,
+    "sha256": "df1fbdc18a78240778cf5eb1e789ece6936497cd3282cb80a43f669ee805a112",
+    "url": null,
+    "format": ".html",
+    "processing": "reference_only"
+  },
+  {
+    "file": "raw/state_more_full.pdf",
+    "bytes": 1626272,
+    "sha256": "1ebbfe72de166b3a5747da4ba8d2ecba13c1165f89dd042b51a9d9fc6fd6beca",
+    "url": "https://www.americanenglish.org/file-download/download/public/1819",
+    "format": ".pdf",
+    "processing": "page_text_saved; phrase_and_sense_segmentation_pending",
+    "pages": 44
+  },
+  {
+    "file": "raw/state_more_source.html",
+    "bytes": 60519,
+    "sha256": "5ac8e0819a78711451a8f1ccfa253448c9d958edb9e310676f81830c2d65303b",
+    "url": null,
+    "format": ".html",
+    "processing": "reference_only"
+  },
+  {
+    "file": "raw/subtlex_00.zip",
+    "bytes": 682780,
+    "sha256": "67e595da1b399d2a21e25a1466a8d9f242f21a219c6bbbd3e089c4779ad83856",
+    "url": "https://www.ugent.be/pp/experimentele-psychologie/en/research/documents/subtlexus/subtlexus2.zip",
+    "format": ".zip",
+    "processing": "lexical_rows_imported"
+  },
+  {
+    "file": "raw/subtlex_source.html",
+    "bytes": 31252,
+    "sha256": "ddfecbaac5bbf1fed03ac70afa4ba66a424203952959f816d93e1c029d196cca",
+    "url": null,
+    "format": ".html",
+    "processing": "reference_only"
+  }
+]

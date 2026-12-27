@@ -1,0 +1,1593 @@
+{
+ "schemaVersion": "stage14-enrichment-v1",
+ "batchLabel": "expansion_b15",
+ "words": [
+  {
+   "headwordId": "897b6de88cf8cdd92d8ebb828f4d7380eb5595734c09116bc54f0481eaead44a",
+   "spelling": "vanish",
+   "totalSensesInSource": 11,
+   "coreSenses": [
+    {
+     "senseId": "wn::897b6de88cf8cdd92d8ebb828f4d7380eb5595734c09116bc54f0481eaead44a::oewn-vanish__2.39.00..",
+     "pos": "verb",
+     "sourceDefinition": "become invisible or unnoticeable",
+     "coreGlossShort": "to disappear suddenly or completely",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral; often mysterious.",
+     "tone": "Everyday and stories.",
+     "nuance": "vanish into thin air; vanish without a trace.",
+     "naturalCollocations": [
+      {
+       "phrase": "mysteriously vanish",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "We should try to be philosophical about life; wealth gained could also vanish.",
+       "note": "wealth can disappear",
+       "source": "corpus"
+      },
+      {
+       "text": "Trust seems to vanish when jealousy takes hold.",
+       "note": "Shows this sense in use: trust disappears.",
+       "source": "corpus"
+      },
+      {
+       "text": "People in this village began to mysteriously vanish about three weeks ago.",
+       "note": "Shows this sense in use: people disappeared.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "appear",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe something coming into or going out of view.",
+       "distinction": "To vanish is to disappear; to appear is to come into view.",
+       "exampleContrast": {
+        "target": "The rabbit vanished.",
+        "other": "A rabbit appeared."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Going 'into thin air' means disappearing."
+       },
+       "blankFillTest": {
+        "sentence": "The magician waved his hand and the rabbit seemed to ____ into thin air.",
+        "correctSpelling": "vanish"
+       },
+       "additionalDistractors": [
+        "jump",
+        "grow"
+       ]
+      },
+      {
+       "otherSpelling": "disappear",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean go out of sight.",
+       "distinction": "Vanish sounds sudden, complete and mysterious; disappear is the neutral word.",
+       "exampleContrast": {
+        "target": "The ship vanished without a trace.",
+        "other": "The sun disappeared behind a cloud."
+       },
+       "answerSafety": {
+        "basis": "speaker_intent_or_impression",
+        "isSingleAnswerSafe": false,
+        "rationale": "A sudden, complete, mysterious disappearance is best described with vanish."
+       },
+       "impressionChoice": {
+        "impressionDescription": "A ghost story describes a ship that suddenly and completely disappears in the fog, never to be seen again.",
+        "correctSpelling": "vanish",
+        "whyCorrect": "'Vanish' suggests sudden, complete, mysterious disappearance; 'disappear' is neutral."
+       },
+       "additionalDistractors": [
+        "appear"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: disappear suddenly or completely. The WordNet senses share this idea.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b15"
+  },
+  {
+   "headwordId": "8ed16af122b8ec9fdbc4bd88aded37dd1926b0b45fbbaf1b9db9874a3502f988",
+   "spelling": "powder",
+   "totalSensesInSource": 15,
+   "coreSenses": [
+    {
+     "senseId": "wn::8ed16af122b8ec9fdbc4bd88aded37dd1926b0b45fbbaf1b9db9874a3502f988::oewn-powder__1.27.00..",
+     "pos": "noun",
+     "sourceDefinition": "a solid substance in the form of tiny loose particles; a solid that has been pulverized",
+     "coreGlossShort": "a dry substance made of very small grains",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Cooking and everyday.",
+     "nuance": "baking / mustard / protein / washing powder.",
+     "naturalCollocations": [
+      {
+       "phrase": "mustard powder",
+       "source": "corpus"
+      },
+      {
+       "phrase": "baking powder",
+       "source": "corpus"
+      },
+      {
+       "phrase": "protein powder",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Just mix mustard powder with ice water, and you've got some hot Chinese mustard.",
+       "note": "Shows this sense in use: mix with water.",
+       "source": "corpus"
+      },
+      {
+       "text": "Add flour, baking powder, and milk.",
+       "note": "Shows this sense in use: add to the batter.",
+       "source": "corpus"
+      },
+      {
+       "text": "The powder is light enough to float on water.",
+       "note": "light enough to float",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "liquid",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe the form of a substance.",
+       "distinction": "A powder is dry and made of tiny grains; a liquid flows like water.",
+       "exampleContrast": {
+        "target": "Grind it into a fine powder.",
+        "other": "Pour the liquid into a cup."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Ground dry coffee becomes fine grains."
+       },
+       "blankFillTest": {
+        "sentence": "Grind the dry coffee beans into a fine ____ before adding hot water.",
+        "correctSpelling": "powder"
+       },
+       "additionalDistractors": [
+        "juice",
+        "cream"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a substance made of very small dry grains. Gunpowder and cosmetic powder are close; the verbs are left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b15"
+  },
+  {
+   "headwordId": "8052caeaa27b4395f4945aec1938b975091a7b91ea79eae255b59d52a4044f35",
+   "spelling": "wheat",
+   "totalSensesInSource": 6,
+   "coreSenses": [
+    {
+     "senseId": "wn::8052caeaa27b4395f4945aec1938b975091a7b91ea79eae255b59d52a4044f35::oewn-wheat__1.13.00..",
+     "pos": "noun",
+     "sourceDefinition": "grains of common wheat; sometimes cooked whole or cracked as cereal; usually ground into flour",
+     "coreGlossShort": "a grain used to make flour for bread and pasta; the plant it grows on",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in farming and food contexts.",
+     "nuance": "wheat flour; harvest wheat; a field of wheat.",
+     "naturalCollocations": [
+      {
+       "phrase": "harvest your wheat",
+       "source": "corpus"
+      },
+      {
+       "phrase": "wheat flour",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "When will you harvest your wheat?",
+       "note": "Shows this sense in use: harvest time.",
+       "source": "corpus"
+      },
+      {
+       "text": "Can Algerian wheat compete with subsidized wheat from Europe?",
+       "note": "Shows this sense in use: local vs imported.",
+       "source": "corpus"
+      },
+      {
+       "text": "I will harvest my wheat in July.",
+       "note": "Shows this sense in use: harvest in July.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "cotton",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are crops grown in fields.",
+       "distinction": "Wheat is a grain used for flour and bread; cotton is a plant used to make cloth.",
+       "exampleContrast": {
+        "target": "Bread is made from wheat.",
+        "other": "T-shirts are made from cotton."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Flour for bread comes from wheat."
+       },
+       "blankFillTest": {
+        "sentence": "Most bread is made from ____ flour, grown in huge fields in Canada and Ukraine.",
+        "correctSpelling": "wheat"
+       },
+       "additionalDistractors": [
+        "tobacco",
+        "sugar"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the grain used for flour and bread. The colour sense is rare.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b15"
+  },
+  {
+   "headwordId": "3782084be7b592c9fccf86fec279e6fb719bb34ebcaaab893dfb6046a45dc74c",
+   "spelling": "lawsuit",
+   "totalSensesInSource": 3,
+   "coreSenses": [
+    {
+     "senseId": "wn::3782084be7b592c9fccf86fec279e6fb719bb34ebcaaab893dfb6046a45dc74c::oewn-lawsuit__1.04.00..",
+     "pos": "noun",
+     "sourceDefinition": "a comprehensive term for any proceeding in a court of law whereby an individual seeks a legal remedy",
+     "coreGlossShort": "a case in a court of law in which one person or company asks for a decision against another",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in legal and news contexts.",
+     "nuance": "file / bring a lawsuit (against someone); win / lose a lawsuit.",
+     "naturalCollocations": [
+      {
+       "phrase": "filed a lawsuit",
+       "source": "corpus"
+      },
+      {
+       "phrase": "lost the lawsuit",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Alberto lost the lawsuit.",
+       "note": "Shows this sense in use: lost in court.",
+       "source": "corpus"
+      },
+      {
+       "text": "The lawsuit isn't yet resolved.",
+       "note": "Shows this sense in use: not resolved.",
+       "source": "corpus"
+      },
+      {
+       "text": "The lawsuit was dismissed as vexatious and meritless.",
+       "note": "Shows this sense in use: dismissed.",
+       "source": "corpus"
+      },
+      {
+       "text": "Our lawsuit is still on the docket, waiting for a hearing date.",
+       "note": "waiting for a hearing",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "contract",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are legal matters.",
+       "distinction": "A lawsuit is a case in court against someone; a contract is a legal agreement.",
+       "exampleContrast": {
+        "target": "They filed a lawsuit against the firm.",
+        "other": "They signed a contract with the firm."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Asking for damages after an accident means taking the company to court."
+       },
+       "blankFillTest": {
+        "sentence": "After the accident, the family filed a ____ against the company, asking for one million dollars in damages.",
+        "correctSpelling": "lawsuit"
+       },
+       "additionalDistractors": [
+        "receipt",
+        "budget"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b15"
+  },
+  {
+   "headwordId": "2902e9a297d2ee158c415bd33e956e7e99a48b0f7d84019c7b065c1ab9eb87c3",
+   "spelling": "fleet",
+   "totalSensesInSource": 29,
+   "coreSenses": [
+    {
+     "senseId": "wn::2902e9a297d2ee158c415bd33e956e7e99a48b0f7d84019c7b065c1ab9eb87c3::oewn-fleet__1.14.00..",
+     "pos": "noun",
+     "sourceDefinition": "a group of warships organized as a tactical unit",
+     "coreGlossShort": "a group of ships, especially warships, under one command",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Military and business.",
+     "nuance": "a fleet of ships / planes / taxis.",
+     "naturalCollocations": [
+      {
+       "phrase": "admiral's fleet",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "This is not a good time to be a sailor in the Black Sea Fleet.",
+       "note": "Shows this sense in use: a navy's fleet.",
+       "source": "corpus"
+      },
+      {
+       "text": "The commander of the admiral's fleet was Admiral Nagumo.",
+       "note": "commanded by an admiral",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "crew",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are connected with ships.",
+       "distinction": "A fleet is a group of ships; a crew is the people who work on one ship.",
+       "exampleContrast": {
+        "target": "The fleet sailed at dawn.",
+        "other": "The crew worked all night."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Twenty warships together form a fleet."
+       },
+       "blankFillTest": {
+        "sentence": "The navy sent a ____ of twenty warships to protect the coast.",
+        "correctSpelling": "fleet"
+       },
+       "additionalDistractors": [
+        "captain",
+        "harbour"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a group of ships (especially warships), also of planes or vehicles. 'Fleet of foot' (fast) is literary.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b15"
+  },
+  {
+   "headwordId": "d6a941bb49c5a35511d64bb2273f78091350f3abacd35bd6bfb5cb48cdc516a4",
+   "spelling": "accumulate",
+   "totalSensesInSource": 6,
+   "coreSenses": [
+    {
+     "senseId": "wn::d6a941bb49c5a35511d64bb2273f78091350f3abacd35bd6bfb5cb48cdc516a4::oewn-accumulate__2.30.00..",
+     "pos": "verb",
+     "sourceDefinition": "increase in amount by collecting or gathering",
+     "coreGlossShort": "to gradually increase in amount, or to gradually collect things",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Formal and technical.",
+     "nuance": "dust / debt / snow accumulates; accumulate wealth / knowledge.",
+     "naturalCollocations": [
+      {
+       "phrase": "accumulate frost",
+       "source": "corpus"
+      },
+      {
+       "phrase": "accumulate slowly",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Difficulties accumulate.",
+       "note": "difficulties build up",
+       "source": "corpus"
+      },
+      {
+       "text": "Car windows accumulate frost on winter mornings.",
+       "note": "Shows this sense in use: frost on windows.",
+       "source": "corpus"
+      },
+      {
+       "text": "Why does dust accumulate so quickly everywhere in the house?",
+       "note": "Shows this sense in use: dust everywhere.",
+       "source": "corpus"
+      },
+      {
+       "text": "Be careful not to let food residue accumulate on the stove's burners.",
+       "note": "Shows this sense in use: residue on burners.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "disappear",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe what happens to an amount over time.",
+       "distinction": "To accumulate is to build up gradually; to disappear is to go away.",
+       "exampleContrast": {
+        "target": "Dust accumulates under the bed.",
+        "other": "The snow disappeared."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Without cleaning, dust builds up."
+       },
+       "blankFillTest": {
+        "sentence": "If you don't clean regularly, dust will ____ on the shelves.",
+        "correctSpelling": "accumulate"
+       },
+       "additionalDistractors": [
+        "shrink",
+        "melt"
+       ]
+      },
+      {
+       "otherSpelling": "build up",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean increase gradually.",
+       "distinction": "Accumulate is formal and scientific; build up is everyday.",
+       "exampleContrast": {
+        "target": "Toxins accumulate in the liver.",
+        "other": "Snow built up on the roof."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "A scientific report uses the formal verb."
+       },
+       "registerChoice": {
+        "scenarioDescription": "A scientific report says that toxic chemicals gradually increase in the bodies of fish.",
+        "correctSpelling": "accumulate",
+        "whyCorrect": "'Accumulate' is formal; 'build up' is everyday."
+       },
+       "additionalDistractors": [
+        "disappear"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: gradually increase or collect. The two WordNet senses share this idea.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b15"
+  },
+  {
+   "headwordId": "60f9d7f218303e06838fdfe6ba171c5801e36919487986193c6af2561e0053a3",
+   "spelling": "conceive",
+   "totalSensesInSource": 7,
+   "coreSenses": [
+    {
+     "senseId": "wn::60f9d7f218303e06838fdfe6ba171c5801e36919487986193c6af2561e0053a3::oewn-conceive__2.36.00..",
+     "pos": "verb",
+     "sourceDefinition": "have the idea for",
+     "coreGlossShort": "to imagine or form an idea of something",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in formal contexts.",
+     "nuance": "conceive of something; It's hard to conceive (of)...",
+     "naturalCollocations": [
+      {
+       "phrase": "conceive of",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Can you conceive of him as the president?",
+       "note": "imagine him as president",
+       "source": "corpus"
+      },
+      {
+       "text": "The human mind cannot conceive of absolute nothingness.",
+       "note": "can't imagine nothingness",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "imagine",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean form a picture in the mind.",
+       "distinction": "Conceive often takes 'of' (conceive of a world); imagine takes a direct object (imagine a world).",
+       "exampleContrast": {
+        "target": "I can't conceive of life without music.",
+        "other": "I can't imagine life without music."
+       },
+       "answerSafety": {
+        "basis": "grammatical_constraint",
+        "isSingleAnswerSafe": true,
+        "rationale": "Before 'of a world' only 'conceive' fits."
+       },
+       "blankFillTest": {
+        "sentence": "It's hard to ____ of a world without the internet.",
+        "correctSpelling": "conceive"
+       },
+       "additionalDistractors": [
+        "picture",
+        "think"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::60f9d7f218303e06838fdfe6ba171c5801e36919487986193c6af2561e0053a3::oewn-conceive__2.29.00..",
+     "pos": "verb",
+     "sourceDefinition": "become pregnant; undergo conception",
+     "coreGlossShort": "to become pregnant with a baby",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in medical contexts.",
+     "nuance": "conceive (a child); difficult to conceive.",
+     "naturalCollocations": [
+      {
+       "phrase": "conceive naturally",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Rima doesn't ovulate regularly. It will be difficult for her to conceive.",
+       "note": "difficult to get pregnant",
+       "source": "corpus"
+      },
+      {
+       "text": "For women who are unable to conceive naturally, in vitro fertilization gives them a chance to have a child.",
+       "note": "IVF as an alternative",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "adopt",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are ways of having a child.",
+       "distinction": "To conceive is to become pregnant; to adopt is to legally take another person's child as your own.",
+       "exampleContrast": {
+        "target": "They conceived after IVF.",
+        "other": "They adopted a baby girl."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Having a baby 'naturally' after years of trying is conceiving."
+       },
+       "blankFillTest": {
+        "sentence": "After years of trying, the couple were finally able to ____ a baby naturally.",
+        "correctSpelling": "conceive"
+       },
+       "additionalDistractors": [
+        "raise",
+        "visit"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: imagine (conceive of), and become pregnant. 'Regard' is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b15"
+  },
+  {
+   "headwordId": "ad3dd8ce24a6ecd192843643230473e045282b1facf81c477834328f691007af",
+   "spelling": "bold",
+   "totalSensesInSource": 16,
+   "coreSenses": [
+    {
+     "senseId": "wn::ad3dd8ce24a6ecd192843643230473e045282b1facf81c477834328f691007af::oewn-bold__3.00.00..",
+     "pos": "adjective",
+     "sourceDefinition": "fearless and daring",
+     "coreGlossShort": "brave and confident; willing to take risks",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Positive (can suggest too confident).",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "a bold decision / idea / move; be so bold as to (formal).",
+     "naturalCollocations": [
+      {
+       "phrase": "bold ideas",
+       "source": "corpus"
+      },
+      {
+       "phrase": "bold experiment",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Successful businesses often start with bold ideas and tough decisions.",
+       "note": "Shows this sense in use: brave ideas.",
+       "source": "corpus"
+      },
+      {
+       "text": "The stars light the way for the bold.",
+       "note": "Shows this sense in use: the brave.",
+       "source": "corpus"
+      },
+      {
+       "text": "The passage of the prohibitory law was a bold experiment, and, as the sequel showed, more bold than wise.",
+       "note": "Shows this sense in use: a risky law.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "timid",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how willing someone is to take risks.",
+       "distinction": "Bold means brave and willing to take risks; timid means shy and easily frightened.",
+       "exampleContrast": {
+        "target": "It was a bold move.",
+        "other": "He's too timid to ask."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Leaving a safe job to start a company is a brave decision."
+       },
+       "blankFillTest": {
+        "sentence": "It was a ____ decision to leave her safe job and start her own company.",
+        "correctSpelling": "bold"
+       },
+       "additionalDistractors": [
+        "cautious",
+        "boring"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: brave and confident, willing to take risks. 'Strong and clear' (bold flavour/colour) and bold type are close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b15"
+  },
+  {
+   "headwordId": "5e5498ace1e18e8097e19f89d079c94d3b138403d4c6e2355f8a848f2f68659c",
+   "spelling": "alien",
+   "totalSensesInSource": 16,
+   "coreSenses": [
+    {
+     "senseId": "wn::5e5498ace1e18e8097e19f89d079c94d3b138403d4c6e2355f8a848f2f68659c::oewn-alien__1.18.02..",
+     "pos": "noun",
+     "sourceDefinition": "a form of life assumed to exist outside the Earth or its atmosphere",
+     "coreGlossShort": "a creature from another planet",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Science fiction and science.",
+     "nuance": "alien life; aliens from outer space.",
+     "naturalCollocations": [
+      {
+       "phrase": "alien colony",
+       "source": "corpus"
+      },
+      {
+       "phrase": "alien life",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The bird-like alien flew back to Martino.",
+       "note": "a bird-like creature",
+       "source": "corpus"
+      },
+      {
+       "text": "The best place to look for alien life would be in globular star clusters, according to new research.",
+       "note": "life in star clusters",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "astronaut",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are connected with space.",
+       "distinction": "An alien is a creature from another planet; an astronaut is a human who travels into space.",
+       "exampleContrast": {
+        "target": "The aliens landed in a field.",
+        "other": "The astronaut flew to the Moon."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A creature from another planet is an alien."
+       },
+       "blankFillTest": {
+        "sentence": "In the film, an ____ from another planet lands its spaceship in New York.",
+        "correctSpelling": "alien"
+       },
+       "additionalDistractors": [
+        "athlete",
+        "owner"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a creature from another planet. 'Foreign person' (legal) and 'strange, unfamiliar' (alien to) are left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b15"
+  },
+  {
+   "headwordId": "47916a1c2c4a446cf50cb51ac563647b3e3a62c6d0e4da0ae3404a7a7f1f8c14",
+   "spelling": "weave",
+   "totalSensesInSource": 14,
+   "coreSenses": [
+    {
+     "senseId": "wn::47916a1c2c4a446cf50cb51ac563647b3e3a62c6d0e4da0ae3404a7a7f1f8c14::oewn-weave__2.36.00..",
+     "pos": "verb",
+     "sourceDefinition": "create a piece of cloth by interlacing strands of fabric, such as wool or cotton",
+     "coreGlossShort": "to make cloth, baskets etc. by crossing threads or strips over and under each other",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral; craft: the feeling this sense usually carries.",
+     "tone": "Used mainly in crafts and nature contexts.",
+     "nuance": "weave cloth / a basket / a rug; a spider weaves a web. Past: wove, woven.",
+     "naturalCollocations": [
+      {
+       "phrase": "weave baskets",
+       "source": "corpus"
+      },
+      {
+       "phrase": "weave a web",
+       "source": "corpus"
+      },
+      {
+       "phrase": "weave a rug",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Have each of your wives weave a rug by tomorrow.",
+       "note": "Shows this sense in use: make a rug.",
+       "source": "corpus"
+      },
+      {
+       "text": "Yanni needs to prepare these vines to weave baskets.",
+       "note": "make baskets from vines",
+       "source": "corpus"
+      },
+      {
+       "text": "This type of spider doesn't weave a web.",
+       "note": "a spider that doesn't",
+       "source": "corpus"
+      },
+      {
+       "text": "Did you weave this basket yourself?",
+       "note": "Shows this sense in use: made a basket.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "knit",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are ways of making things from threads.",
+       "distinction": "To weave is to cross threads or strips over and under; to knit is to make loops of wool with needles.",
+       "exampleContrast": {
+        "target": "She weaves baskets.",
+        "other": "She knits scarves."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Baskets are made by crossing strips of grass."
+       },
+       "blankFillTest": {
+        "sentence": "People in the village ____ baskets from long dry grass.",
+        "correctSpelling": "weave"
+       },
+       "additionalDistractors": [
+        "paint",
+        "bake"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: make cloth, baskets or webs by crossing threads or strips. 'Move in and out' (weave through traffic) is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b15"
+  },
+  {
+   "headwordId": "9eaa4ca383d0dc01a38e3a07deb6fa6a12f4fcbf2259aea40005a753f27a8747",
+   "spelling": "tactic",
+   "totalSensesInSource": 6,
+   "coreSenses": [
+    {
+     "senseId": "wn::9eaa4ca383d0dc01a38e3a07deb6fa6a12f4fcbf2259aea40005a753f27a8747::oewn-tactic__1.09.00..",
+     "pos": "noun",
+     "sourceDefinition": "a plan for attaining a particular goal",
+     "coreGlossShort": "a planned method for achieving something",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Sport, politics, business.",
+     "nuance": "a new / different tactic; tactics (plural) in sport and war.",
+     "naturalCollocations": [
+      {
+       "phrase": "new tactic",
+       "source": "corpus"
+      },
+      {
+       "phrase": "another tactic",
+       "source": "corpus"
+      },
+      {
+       "phrase": "diversionary tactic",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I tried a new tactic.",
+       "note": "Shows this sense in use: tried a new method.",
+       "source": "corpus"
+      },
+      {
+       "text": "Racial profiling is a controversial police tactic.",
+       "note": "Shows this sense in use: a police method.",
+       "source": "corpus"
+      },
+      {
+       "text": "We will try another tactic.",
+       "note": "try a different plan",
+       "source": "corpus"
+      },
+      {
+       "text": "Her strange behaviour was just a diversionary tactic.",
+       "note": "Shows this sense in use: a distraction.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "uniform",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are things a sports coach can change.",
+       "distinction": "A tactic is a plan for winning; a uniform is the clothes the team wears.",
+       "exampleContrast": {
+        "target": "The coach changed tactics.",
+        "other": "The team wore a red uniform."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Telling the team to attack more is a change of plan."
+       },
+       "blankFillTest": {
+        "sentence": "The coach changed his ____ in the second half and told the team to attack more.",
+        "correctSpelling": "tactic"
+       },
+       "additionalDistractors": [
+        "salary",
+        "shirt"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b15"
+  },
+  {
+   "headwordId": "92091fad7416dbdb66f171d37b0d3f00e852a07e2fb1fe02b5418f51818a72d4",
+   "spelling": "mainstream",
+   "totalSensesInSource": 7,
+   "coreSenses": [
+    {
+     "senseId": "wn::92091fad7416dbdb66f171d37b0d3f00e852a07e2fb1fe02b5418f51818a72d4::oewn-mainstream__1.09.00..",
+     "pos": "noun",
+     "sourceDefinition": "the prevailing current of thought",
+     "coreGlossShort": "the ideas, styles or opinions that most people accept as normal",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in media and culture contexts.",
+     "nuance": "the mainstream; mainstream media / music / politics.",
+     "naturalCollocations": [
+      {
+       "phrase": "mainstream media",
+       "source": "corpus"
+      },
+      {
+       "phrase": "mainstream music",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Real skeptics also apply skepticism to fringe voices, not just mainstream ones.",
+       "note": "not just fringe voices",
+       "source": "corpus"
+      },
+      {
+       "text": "Listening to mainstream music was not a good idea.",
+       "note": "Shows this sense in use: popular music.",
+       "source": "corpus"
+      },
+      {
+       "text": "I think that furries will be more widely accepted in the mainstream as time goes on.",
+       "note": "accepted by most people",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "fringe",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how widely ideas or activities are accepted.",
+       "distinction": "Mainstream means accepted by most people; fringe means accepted only by a small group.",
+       "exampleContrast": {
+        "target": "Yoga is now mainstream.",
+        "other": "It was once a fringe activity."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Something millions of ordinary people do is normal for most people."
+       },
+       "blankFillTest": {
+        "sentence": "Once a small hobby, yoga is now completely ____: millions of ordinary people do it.",
+        "correctSpelling": "mainstream"
+       },
+       "additionalDistractors": [
+        "illegal",
+        "secret"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the ideas or styles accepted by most people (noun and adjective use).",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b15"
+  },
+  {
+   "headwordId": "d7d49541947db42d15b360ef3e225f81f7a21498884c79e024d53c004c818e18",
+   "spelling": "embed",
+   "totalSensesInSource": 10,
+   "coreSenses": [
+    {
+     "senseId": "wn::d7d49541947db42d15b360ef3e225f81f7a21498884c79e024d53c004c818e18::oewn-embed__2.35.00..",
+     "pos": "verb",
+     "sourceDefinition": "fix or set securely or deeply",
+     "coreGlossShort": "to fix something firmly inside something else; to put a video or code into a web page",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Computing and technical.",
+     "nuance": "embed a video / link / code in a page; embedded in the ice.",
+     "naturalCollocations": [
+      {
+       "phrase": "embed this video",
+       "source": "corpus"
+      },
+      {
+       "phrase": "embed the debt clock",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "How can I embed the debt clock on my Web site?",
+       "note": "Shows this sense in use: put on a website.",
+       "source": "corpus"
+      },
+      {
+       "text": "To embed this video, copy and paste the following HTML code onto your webpage.",
+       "note": "Shows this sense in use: copy the code.",
+       "source": "corpus"
+      },
+      {
+       "text": "A skating rink has been forced to close following public uproar over a decision to embed dead fish into the ice.",
+       "note": "Shows this sense in use: fix fish in the ice.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "delete",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are things you can do with a video on a website.",
+       "distinction": "To embed a video is to put it into a page; to delete it is to remove it.",
+       "exampleContrast": {
+        "target": "Embed the video in your blog.",
+        "other": "Delete the old video."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Letting readers watch on the page means putting the video into it."
+       },
+       "blankFillTest": {
+        "sentence": "You can ____ the video in your blog post so readers can watch it without leaving the page.",
+        "correctSpelling": "embed"
+       },
+       "additionalDistractors": [
+        "download",
+        "print"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: fix firmly inside something; put a video or code into a web page. Embedding journalists is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b15"
+  },
+  {
+   "headwordId": "832874e483126392137f49d21bc651272ccb41edb6599ec77ac1a5a6b7a94389",
+   "spelling": "portray",
+   "totalSensesInSource": 9,
+   "coreSenses": [
+    {
+     "senseId": "wn::832874e483126392137f49d21bc651272ccb41edb6599ec77ac1a5a6b7a94389::oewn-portray__2.32.00..",
+     "pos": "verb",
+     "sourceDefinition": "portray in words",
+     "coreGlossShort": "to describe or show someone or something in a particular way",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral; often critical (unfair portrayal).",
+     "tone": "Used mainly in media and art contexts.",
+     "nuance": "portray someone as (a hero / victim).",
+     "naturalCollocations": [
+      {
+       "phrase": "portray itself as",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The aggressor tried to portray itself as the victim.",
+       "note": "show itself as the victim",
+       "source": "corpus"
+      },
+      {
+       "text": "In this film they both portray notorious gang leaders.",
+       "note": "Shows this sense in use: play gang leaders.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "hide",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how information about someone is presented.",
+       "distinction": "To portray someone is to show or describe them in a way; to hide something is to keep it secret.",
+       "exampleContrast": {
+        "target": "The film portrays him as a hero.",
+        "other": "He hid the truth."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Showing the president as kind and honest is portraying him."
+       },
+       "blankFillTest": {
+        "sentence": "The documentary tries to ____ the president as a kind and honest leader.",
+        "correctSpelling": "portray"
+       },
+       "additionalDistractors": [
+        "forget",
+        "elect"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: describe or show someone in a particular way; play a character. The WordNet senses share this idea.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b15"
+  },
+  {
+   "headwordId": "929bf49a2e494b2e9c16110990d6b7b772b7e7798121eb7c7a1b81b148992726",
+   "spelling": "incidence",
+   "totalSensesInSource": 9,
+   "coreSenses": [
+    {
+     "senseId": "wn::929bf49a2e494b2e9c16110990d6b7b772b7e7798121eb7c7a1b81b148992726::oewn-incidence__1.24.00..",
+     "pos": "noun",
+     "sourceDefinition": "the relative frequency of occurrence of something",
+     "coreGlossShort": "how often something happens, especially something bad",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Medical and statistics.",
+     "nuance": "the incidence of (a disease / crime); a high / rising incidence.",
+     "naturalCollocations": [
+      {
+       "phrase": "incidence of",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "As a result of the riots, the incidence of looting in wealthy neighborhoods increased.",
+       "note": "how often looting happened",
+       "source": "corpus"
+      },
+      {
+       "text": "The incidence of people travelling on fake or stolen passports is not as rare as people would like to think.",
+       "note": "Shows this sense in use: fake passports.",
+       "source": "corpus"
+      },
+      {
+       "text": "This may contribute to the rising incidence of HIV in the over-50 age group.",
+       "note": "Shows this sense in use: rising HIV cases.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "incident",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both look similar and relate to events.",
+       "distinction": "Incidence means how often something happens; an incident is a single event.",
+       "exampleContrast": {
+        "target": "The incidence of asthma is rising.",
+        "other": "There was an incident at the station."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A rising rate of asthma refers to how often it happens."
+       },
+       "blankFillTest": {
+        "sentence": "Doctors have noticed a rising ____ of asthma among children in big cities.",
+        "correctSpelling": "incidence"
+       },
+       "additionalDistractors": [
+        "accident",
+        "instance"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: how often something happens (the incidence of). The physics angle of incidence is technical. Don't confuse with 'incident'.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b15"
+  },
+  {
+   "headwordId": "4767c9df77dff67577c688b9e77f5a3eedca5b3aeda4495e00a0f93523d35563",
+   "spelling": "carbohydrate",
+   "totalSensesInSource": 3,
+   "coreSenses": [
+    {
+     "senseId": "wn::4767c9df77dff67577c688b9e77f5a3eedca5b3aeda4495e00a0f93523d35563::oewn-carbohydrate__1.27.00..",
+     "pos": "noun",
+     "sourceDefinition": "an essential structural component of living cells and source of energy for animals; includes simple sugars with small molecules as well as macromolecular substances; are classified according to the number of monosaccharide groups they contain",
+     "coreGlossShort": "a substance in foods like bread, rice and potatoes that gives the body energy",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Nutrition and science.",
+     "nuance": "a high-carbohydrate diet; informal: carbs.",
+     "naturalCollocations": [
+      {
+       "phrase": "high carbohydrate diet",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Only manual laborers need a high carbohydrate diet.",
+       "note": "a diet for manual workers",
+       "source": "corpus"
+      },
+      {
+       "text": "Cellulose is a carbohydrate.",
+       "note": "Shows this sense in use: cellulose.",
+       "source": "corpus"
+      },
+      {
+       "text": "This chow contains not less than 23 per cent protein and 4.5 per cent fat, and about 57 per cent carbohydrate.",
+       "note": "Shows this sense in use: pet food content.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "protein",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are nutrients in food.",
+       "distinction": "Carbohydrates (bread, rice, pasta) mainly give energy; protein (meat, eggs, beans) builds muscle.",
+       "exampleContrast": {
+        "target": "Pasta is high in carbohydrate.",
+        "other": "Eggs are high in protein."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Bread, rice and pasta are full of carbohydrate."
+       },
+       "blankFillTest": {
+        "sentence": "Bread, rice and pasta are foods that contain a lot of ____, which gives the body energy.",
+        "correctSpelling": "carbohydrate"
+       },
+       "additionalDistractors": [
+        "vitamin",
+        "fibre"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense. Informal: carbs.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b15"
+  },
+  {
+   "headwordId": "551984ea2ec674342c8ae480456e6a910f5c8811b7390bfe38fa79c4eb51e941",
+   "spelling": "fungus",
+   "totalSensesInSource": 4,
+   "coreSenses": [
+    {
+     "senseId": "wn::551984ea2ec674342c8ae480456e6a910f5c8811b7390bfe38fa79c4eb51e941::oewn-fungus__1.20.00..",
+     "pos": "noun",
+     "sourceDefinition": "an organism of the kingdom Fungi lacking chlorophyll and feeding on organic matter; ranging from unicellular or multicellular organisms to spore-bearing syncytia",
+     "coreGlossShort": "a living thing such as a mushroom or mould, which grows on other things",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in biology contexts.",
+     "nuance": "Plural: fungi. Mushrooms and mould are fungi.",
+     "naturalCollocations": [
+      {
+       "phrase": "studied the fungus",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Ant colonies have underground fungus gardens.",
+       "note": "Shows this sense in use: ant gardens.",
+       "source": "corpus"
+      },
+      {
+       "text": "A fluffy pink fungus that decorates itself with gold nanoparticles has been found in Western Australia.",
+       "note": "Shows this sense in use: a fluffy pink one.",
+       "source": "corpus"
+      },
+      {
+       "text": "Aflatoxin is a natural poison produced by a fungus that grows on maize, cassava, ground nuts, and other crops.",
+       "note": "Shows this sense in use: produces poison.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "insect",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are kinds of living things.",
+       "distinction": "A fungus is like a mushroom or mould; an insect is a small animal with six legs.",
+       "exampleContrast": {
+        "target": "A mushroom is a fungus.",
+        "other": "An ant is an insect."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A mushroom is a fungus."
+       },
+       "blankFillTest": {
+        "sentence": "A mushroom is a type of ____ that grows in damp, dark places.",
+        "correctSpelling": "fungus"
+       },
+       "additionalDistractors": [
+        "mineral",
+        "bird"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense. Plural: fungi.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b15"
+  },
+  {
+   "headwordId": "d88a36ba3bf0b91bc6db73187c4fb5012c2afe49f018b56d37c6174515f2d122",
+   "spelling": "affiliation",
+   "totalSensesInSource": 5,
+   "coreSenses": [
+    {
+     "senseId": "wn::d88a36ba3bf0b91bc6db73187c4fb5012c2afe49f018b56d37c6174515f2d122::oewn-affiliation__1.26.00..",
+     "pos": "noun",
+     "sourceDefinition": "a social or business relationship",
+     "coreGlossShort": "a connection with a political party, religion, organisation or company",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Formal and official.",
+     "nuance": "political / religious affiliation; affiliation with (an organisation).",
+     "naturalCollocations": [
+      {
+       "phrase": "political affiliation",
+       "source": "corpus"
+      },
+      {
+       "phrase": "religious affiliation",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I have no affiliation with your university.",
+       "note": "no connection with a university",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom doesn't vote based on political affiliation.",
+       "note": "doesn't vote by party",
+       "source": "corpus"
+      },
+      {
+       "text": "There is no affiliation between our company and the owners of this logo.",
+       "note": "no link between companies",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "hobby",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are things a form might ask about.",
+       "distinction": "An affiliation is a connection to a group or party; a hobby is something you do for fun.",
+       "exampleContrast": {
+        "target": "State your political affiliation.",
+        "other": "Her hobby is painting."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Democrat, Republican or independent describes a party connection."
+       },
+       "blankFillTest": {
+        "sentence": "Voters were asked about their political ____: Democrat, Republican or independent.",
+        "correctSpelling": "affiliation"
+       },
+       "additionalDistractors": [
+        "salary",
+        "address"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a connection with a group (political/religious affiliation). 'The act of joining' is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b15"
+  },
+  {
+   "headwordId": "23b4e6b671246fe65474f3cf44b40e9e183d8387458cce28a9492df94a5c8aa9",
+   "spelling": "counterpart",
+   "totalSensesInSource": 8,
+   "coreSenses": [
+    {
+     "senseId": "wn::23b4e6b671246fe65474f3cf44b40e9e183d8387458cce28a9492df94a5c8aa9::oewn-counterpart__1.09.00..",
+     "pos": "noun",
+     "sourceDefinition": "a person or thing having the same function or characteristics as another",
+     "coreGlossShort": "a person or thing with the same job or function as another in a different place or organisation",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Politics and business.",
+     "nuance": "her French counterpart; its English counterpart.",
+     "naturalCollocations": [
+      {
+       "phrase": "French counterpart",
+       "source": "corpus"
+      },
+      {
+       "phrase": "English counterpart",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The finance minister met her French counterpart privately before the negotiations resumed yesterday.",
+       "note": "Shows this sense in use: ministers met.",
+       "source": "corpus"
+      },
+      {
+       "text": "The Indonesian sentence is a perfect side by side translation of its English counterpart.",
+       "note": "Shows this sense in use: a translation.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "opponent",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe a person from another side.",
+       "distinction": "A counterpart has the same role on another side; an opponent is someone you compete or fight against.",
+       "exampleContrast": {
+        "target": "The minister met his German counterpart.",
+        "other": "He beat his opponent in the final."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "The Korean minister met the Japanese minister of the same job."
+       },
+       "blankFillTest": {
+        "sentence": "The Korean foreign minister met her Japanese ____ to discuss trade.",
+        "correctSpelling": "counterpart"
+       },
+       "additionalDistractors": [
+        "enemy",
+        "assistant"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a person or thing with the same role in a different place or group. 'A duplicate copy' is rare.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b15"
+  },
+  {
+   "headwordId": "5e7a14dcccc683c0dd50a0214cea4a0ef2c898d0a1f082044adb9db01a3396d7",
+   "spelling": "orientation",
+   "totalSensesInSource": 17,
+   "coreSenses": [
+    {
+     "senseId": "wn::5e7a14dcccc683c0dd50a0214cea4a0ef2c898d0a1f082044adb9db01a3396d7::oewn-orientation__1.04.01..",
+     "pos": "noun",
+     "sourceDefinition": "a course introducing a new situation or environment",
+     "coreGlossShort": "a short course or meeting that introduces new students or employees to a place",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in school and work contexts.",
+     "nuance": "orientation session / week / day; also 'sexual orientation'.",
+     "naturalCollocations": [
+      {
+       "phrase": "orientation session",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Every student attends an orientation session before gaining access to the university archives.",
+       "note": "before using the archives",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "graduation",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are events in a student's university life.",
+       "distinction": "Orientation is at the start, to introduce the university; graduation is at the end, when you get your degree.",
+       "exampleContrast": {
+        "target": "New students attend orientation in September.",
+        "other": "Graduation is in June."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Meeting teachers and touring campus in the first week introduces new students."
+       },
+       "blankFillTest": {
+        "sentence": "During ____ week, new students tour the campus and meet their teachers.",
+        "correctSpelling": "orientation"
+       },
+       "additionalDistractors": [
+        "exam",
+        "holiday"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a course introducing new students or staff (orientation week), and the direction something faces. 'Sexual orientation' is a common fixed phrase; attitude senses are close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b15"
+  }
+ ]
+}

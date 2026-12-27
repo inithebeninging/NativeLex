@@ -1,0 +1,2216 @@
+{
+  "headwordId": "789a52c22055bd4ea9a1beba71687dcb50ddf0192a58f7c2b7e0388bbc1417e5",
+  "spelling": "proceed",
+  "posList": [
+    "verb"
+  ],
+  "usPronunciationArpabet": [
+    "P",
+    "R",
+    "AH0",
+    "S",
+    "IY1",
+    "D"
+  ],
+  "totalSensesInSource": 13,
+  "senseDraftsWithDefinition": 13,
+  "senseDrafts": [
+    {
+      "senseId": "wn::789a52c22055bd4ea9a1beba71687dcb50ddf0192a58f7c2b7e0388bbc1417e5::oewn-proceed__2.32.00..",
+      "pos": "verb",
+      "sourceDefinition": "continue talking",
+      "coreGlossShort": null,
+      "register": null,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "proceed",
+          "dependent": "with",
+          "pattern_type": "verb_prep",
+          "logdice": 10.75,
+          "confidence": "high"
+        },
+        {
+          "head": "proceed",
+          "dependent": "to",
+          "pattern_type": "verb_prep",
+          "logdice": 10.39,
+          "confidence": "high"
+        },
+        {
+          "head": "proceed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 10.84,
+          "confidence": "medium"
+        },
+        {
+          "head": "proceed",
+          "dependent": "from",
+          "pattern_type": "verb_prep",
+          "logdice": 10.33,
+          "confidence": "medium"
+        },
+        {
+          "head": "proceed",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 9.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "fce3faa4cfc5d6d3429af01b",
+          "text": "How do we have to proceed in this case?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44068795b48b01823969177f",
+          "text": "Please don't proceed with that.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "a5dd1eecfbd9ec84d18bb006",
+          "text": "We should proceed carefully.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "7ca3536479d6bb7d99c02482",
+          "text": "If one has organisational skills, then work should proceed smoothly.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "e30f8fa3261b2c9f037bfcc3",
+          "text": "efficient housecleaning should proceed one room at a time",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 9,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "9187f15a1df63e2855f01574",
+          "text": "Push through the crowds and proceed to the target area.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "5638dd6b1b8e49e7dbd1219ab6beb8e444e3206e324e145a7d2caf0a2062888d",
+          "otherSpelling": "continue",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "82307ef7cf9dbff3a7f591fcf58bd58170308735d6d04809ae011400b2d0bb17",
+          "otherSpelling": "preserve",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "b93660f6c30ea811a76412063fc411f5af0da66830fe1e2715f193b4e6df89ed",
+          "otherSpelling": "uphold",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "dec384f5826d795008cc98600c02d9d88d6e26e7f37b2da37d8f164c0d9f2b92",
+          "otherSpelling": "upheld",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "5638dd6b1b8e49e7dbd1219ab6beb8e444e3206e324e145a7d2caf0a2062888d",
+          "otherSpelling": "continue",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "82307ef7cf9dbff3a7f591fcf58bd58170308735d6d04809ae011400b2d0bb17",
+          "otherSpelling": "preserve",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::789a52c22055bd4ea9a1beba71687dcb50ddf0192a58f7c2b7e0388bbc1417e5::oewn-proceed__2.38.00..",
+      "pos": "verb",
+      "sourceDefinition": "move ahead; travel onward in time or space",
+      "coreGlossShort": null,
+      "register": null,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "proceed",
+          "dependent": "with",
+          "pattern_type": "verb_prep",
+          "logdice": 10.75,
+          "confidence": "high"
+        },
+        {
+          "head": "proceed",
+          "dependent": "to",
+          "pattern_type": "verb_prep",
+          "logdice": 10.39,
+          "confidence": "high"
+        },
+        {
+          "head": "proceed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 10.84,
+          "confidence": "medium"
+        },
+        {
+          "head": "proceed",
+          "dependent": "from",
+          "pattern_type": "verb_prep",
+          "logdice": 10.33,
+          "confidence": "medium"
+        },
+        {
+          "head": "proceed",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 9.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "fce3faa4cfc5d6d3429af01b",
+          "text": "How do we have to proceed in this case?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44068795b48b01823969177f",
+          "text": "Please don't proceed with that.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "a5dd1eecfbd9ec84d18bb006",
+          "text": "We should proceed carefully.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "7ca3536479d6bb7d99c02482",
+          "text": "If one has organisational skills, then work should proceed smoothly.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "e30f8fa3261b2c9f037bfcc3",
+          "text": "efficient housecleaning should proceed one room at a time",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 9,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "9187f15a1df63e2855f01574",
+          "text": "Push through the crowds and proceed to the target area.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "5638dd6b1b8e49e7dbd1219ab6beb8e444e3206e324e145a7d2caf0a2062888d",
+          "otherSpelling": "continue",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "82307ef7cf9dbff3a7f591fcf58bd58170308735d6d04809ae011400b2d0bb17",
+          "otherSpelling": "preserve",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "b93660f6c30ea811a76412063fc411f5af0da66830fe1e2715f193b4e6df89ed",
+          "otherSpelling": "uphold",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "dec384f5826d795008cc98600c02d9d88d6e26e7f37b2da37d8f164c0d9f2b92",
+          "otherSpelling": "upheld",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "5638dd6b1b8e49e7dbd1219ab6beb8e444e3206e324e145a7d2caf0a2062888d",
+          "otherSpelling": "continue",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "82307ef7cf9dbff3a7f591fcf58bd58170308735d6d04809ae011400b2d0bb17",
+          "otherSpelling": "preserve",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::789a52c22055bd4ea9a1beba71687dcb50ddf0192a58f7c2b7e0388bbc1417e5::oewn-proceed__2.41.00..",
+      "pos": "verb",
+      "sourceDefinition": "follow a procedure or take a course",
+      "coreGlossShort": null,
+      "register": null,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "proceed",
+          "dependent": "with",
+          "pattern_type": "verb_prep",
+          "logdice": 10.75,
+          "confidence": "high"
+        },
+        {
+          "head": "proceed",
+          "dependent": "to",
+          "pattern_type": "verb_prep",
+          "logdice": 10.39,
+          "confidence": "high"
+        },
+        {
+          "head": "proceed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 10.84,
+          "confidence": "medium"
+        },
+        {
+          "head": "proceed",
+          "dependent": "from",
+          "pattern_type": "verb_prep",
+          "logdice": 10.33,
+          "confidence": "medium"
+        },
+        {
+          "head": "proceed",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 9.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "fce3faa4cfc5d6d3429af01b",
+          "text": "How do we have to proceed in this case?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44068795b48b01823969177f",
+          "text": "Please don't proceed with that.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "a5dd1eecfbd9ec84d18bb006",
+          "text": "We should proceed carefully.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "7ca3536479d6bb7d99c02482",
+          "text": "If one has organisational skills, then work should proceed smoothly.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "e30f8fa3261b2c9f037bfcc3",
+          "text": "efficient housecleaning should proceed one room at a time",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 9,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "9187f15a1df63e2855f01574",
+          "text": "Push through the crowds and proceed to the target area.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "5638dd6b1b8e49e7dbd1219ab6beb8e444e3206e324e145a7d2caf0a2062888d",
+          "otherSpelling": "continue",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "82307ef7cf9dbff3a7f591fcf58bd58170308735d6d04809ae011400b2d0bb17",
+          "otherSpelling": "preserve",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "b93660f6c30ea811a76412063fc411f5af0da66830fe1e2715f193b4e6df89ed",
+          "otherSpelling": "uphold",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "dec384f5826d795008cc98600c02d9d88d6e26e7f37b2da37d8f164c0d9f2b92",
+          "otherSpelling": "upheld",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "5638dd6b1b8e49e7dbd1219ab6beb8e444e3206e324e145a7d2caf0a2062888d",
+          "otherSpelling": "continue",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "82307ef7cf9dbff3a7f591fcf58bd58170308735d6d04809ae011400b2d0bb17",
+          "otherSpelling": "preserve",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::789a52c22055bd4ea9a1beba71687dcb50ddf0192a58f7c2b7e0388bbc1417e5::oewn-proceed__2.30.00..",
+      "pos": "verb",
+      "sourceDefinition": "follow a certain course",
+      "coreGlossShort": null,
+      "register": null,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "proceed",
+          "dependent": "with",
+          "pattern_type": "verb_prep",
+          "logdice": 10.75,
+          "confidence": "high"
+        },
+        {
+          "head": "proceed",
+          "dependent": "to",
+          "pattern_type": "verb_prep",
+          "logdice": 10.39,
+          "confidence": "high"
+        },
+        {
+          "head": "proceed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 10.84,
+          "confidence": "medium"
+        },
+        {
+          "head": "proceed",
+          "dependent": "from",
+          "pattern_type": "verb_prep",
+          "logdice": 10.33,
+          "confidence": "medium"
+        },
+        {
+          "head": "proceed",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 9.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "fce3faa4cfc5d6d3429af01b",
+          "text": "How do we have to proceed in this case?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44068795b48b01823969177f",
+          "text": "Please don't proceed with that.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "a5dd1eecfbd9ec84d18bb006",
+          "text": "We should proceed carefully.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "7ca3536479d6bb7d99c02482",
+          "text": "If one has organisational skills, then work should proceed smoothly.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "e30f8fa3261b2c9f037bfcc3",
+          "text": "efficient housecleaning should proceed one room at a time",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 9,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "9187f15a1df63e2855f01574",
+          "text": "Push through the crowds and proceed to the target area.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "5638dd6b1b8e49e7dbd1219ab6beb8e444e3206e324e145a7d2caf0a2062888d",
+          "otherSpelling": "continue",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "82307ef7cf9dbff3a7f591fcf58bd58170308735d6d04809ae011400b2d0bb17",
+          "otherSpelling": "preserve",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "b93660f6c30ea811a76412063fc411f5af0da66830fe1e2715f193b4e6df89ed",
+          "otherSpelling": "uphold",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "dec384f5826d795008cc98600c02d9d88d6e26e7f37b2da37d8f164c0d9f2b92",
+          "otherSpelling": "upheld",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "5638dd6b1b8e49e7dbd1219ab6beb8e444e3206e324e145a7d2caf0a2062888d",
+          "otherSpelling": "continue",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "82307ef7cf9dbff3a7f591fcf58bd58170308735d6d04809ae011400b2d0bb17",
+          "otherSpelling": "preserve",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "wn::789a52c22055bd4ea9a1beba71687dcb50ddf0192a58f7c2b7e0388bbc1417e5::oewn-proceed__2.42.00..",
+      "pos": "verb",
+      "sourceDefinition": "continue a certain state, condition, or activity",
+      "coreGlossShort": null,
+      "register": null,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "proceed",
+          "dependent": "with",
+          "pattern_type": "verb_prep",
+          "logdice": 10.75,
+          "confidence": "high"
+        },
+        {
+          "head": "proceed",
+          "dependent": "to",
+          "pattern_type": "verb_prep",
+          "logdice": 10.39,
+          "confidence": "high"
+        },
+        {
+          "head": "proceed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 10.84,
+          "confidence": "medium"
+        },
+        {
+          "head": "proceed",
+          "dependent": "from",
+          "pattern_type": "verb_prep",
+          "logdice": 10.33,
+          "confidence": "medium"
+        },
+        {
+          "head": "proceed",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 9.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "fce3faa4cfc5d6d3429af01b",
+          "text": "How do we have to proceed in this case?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44068795b48b01823969177f",
+          "text": "Please don't proceed with that.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "a5dd1eecfbd9ec84d18bb006",
+          "text": "We should proceed carefully.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "7ca3536479d6bb7d99c02482",
+          "text": "If one has organisational skills, then work should proceed smoothly.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "e30f8fa3261b2c9f037bfcc3",
+          "text": "efficient housecleaning should proceed one room at a time",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 9,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "9187f15a1df63e2855f01574",
+          "text": "Push through the crowds and proceed to the target area.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "5638dd6b1b8e49e7dbd1219ab6beb8e444e3206e324e145a7d2caf0a2062888d",
+          "otherSpelling": "continue",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "82307ef7cf9dbff3a7f591fcf58bd58170308735d6d04809ae011400b2d0bb17",
+          "otherSpelling": "preserve",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "b93660f6c30ea811a76412063fc411f5af0da66830fe1e2715f193b4e6df89ed",
+          "otherSpelling": "uphold",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "dec384f5826d795008cc98600c02d9d88d6e26e7f37b2da37d8f164c0d9f2b92",
+          "otherSpelling": "upheld",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "5638dd6b1b8e49e7dbd1219ab6beb8e444e3206e324e145a7d2caf0a2062888d",
+          "otherSpelling": "continue",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "82307ef7cf9dbff3a7f591fcf58bd58170308735d6d04809ae011400b2d0bb17",
+          "otherSpelling": "preserve",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::6fd14630120ee6709d5b77a9::0",
+      "pos": null,
+      "sourceDefinition": "To move, pass, or go forward or onward; to advance; to carry on.",
+      "coreGlossShort": null,
+      "register": null,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "proceed",
+          "dependent": "with",
+          "pattern_type": "verb_prep",
+          "logdice": 10.75,
+          "confidence": "high"
+        },
+        {
+          "head": "proceed",
+          "dependent": "to",
+          "pattern_type": "verb_prep",
+          "logdice": 10.39,
+          "confidence": "high"
+        },
+        {
+          "head": "proceed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 10.84,
+          "confidence": "medium"
+        },
+        {
+          "head": "proceed",
+          "dependent": "from",
+          "pattern_type": "verb_prep",
+          "logdice": 10.33,
+          "confidence": "medium"
+        },
+        {
+          "head": "proceed",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 9.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "fce3faa4cfc5d6d3429af01b",
+          "text": "How do we have to proceed in this case?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44068795b48b01823969177f",
+          "text": "Please don't proceed with that.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "a5dd1eecfbd9ec84d18bb006",
+          "text": "We should proceed carefully.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "7ca3536479d6bb7d99c02482",
+          "text": "If one has organisational skills, then work should proceed smoothly.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "e30f8fa3261b2c9f037bfcc3",
+          "text": "efficient housecleaning should proceed one room at a time",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 9,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "9187f15a1df63e2855f01574",
+          "text": "Push through the crowds and proceed to the target area.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "5638dd6b1b8e49e7dbd1219ab6beb8e444e3206e324e145a7d2caf0a2062888d",
+          "otherSpelling": "continue",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "82307ef7cf9dbff3a7f591fcf58bd58170308735d6d04809ae011400b2d0bb17",
+          "otherSpelling": "preserve",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "b93660f6c30ea811a76412063fc411f5af0da66830fe1e2715f193b4e6df89ed",
+          "otherSpelling": "uphold",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "dec384f5826d795008cc98600c02d9d88d6e26e7f37b2da37d8f164c0d9f2b92",
+          "otherSpelling": "upheld",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "5638dd6b1b8e49e7dbd1219ab6beb8e444e3206e324e145a7d2caf0a2062888d",
+          "otherSpelling": "continue",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "82307ef7cf9dbff3a7f591fcf58bd58170308735d6d04809ae011400b2d0bb17",
+          "otherSpelling": "preserve",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::6fd14630120ee6709d5b77a9::1",
+      "pos": null,
+      "sourceDefinition": "To pass from one point, topic, or stage, to another.",
+      "coreGlossShort": null,
+      "register": null,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "proceed",
+          "dependent": "with",
+          "pattern_type": "verb_prep",
+          "logdice": 10.75,
+          "confidence": "high"
+        },
+        {
+          "head": "proceed",
+          "dependent": "to",
+          "pattern_type": "verb_prep",
+          "logdice": 10.39,
+          "confidence": "high"
+        },
+        {
+          "head": "proceed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 10.84,
+          "confidence": "medium"
+        },
+        {
+          "head": "proceed",
+          "dependent": "from",
+          "pattern_type": "verb_prep",
+          "logdice": 10.33,
+          "confidence": "medium"
+        },
+        {
+          "head": "proceed",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 9.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "fce3faa4cfc5d6d3429af01b",
+          "text": "How do we have to proceed in this case?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44068795b48b01823969177f",
+          "text": "Please don't proceed with that.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "a5dd1eecfbd9ec84d18bb006",
+          "text": "We should proceed carefully.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "7ca3536479d6bb7d99c02482",
+          "text": "If one has organisational skills, then work should proceed smoothly.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "e30f8fa3261b2c9f037bfcc3",
+          "text": "efficient housecleaning should proceed one room at a time",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 9,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "9187f15a1df63e2855f01574",
+          "text": "Push through the crowds and proceed to the target area.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "5638dd6b1b8e49e7dbd1219ab6beb8e444e3206e324e145a7d2caf0a2062888d",
+          "otherSpelling": "continue",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "82307ef7cf9dbff3a7f591fcf58bd58170308735d6d04809ae011400b2d0bb17",
+          "otherSpelling": "preserve",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "b93660f6c30ea811a76412063fc411f5af0da66830fe1e2715f193b4e6df89ed",
+          "otherSpelling": "uphold",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "dec384f5826d795008cc98600c02d9d88d6e26e7f37b2da37d8f164c0d9f2b92",
+          "otherSpelling": "upheld",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "5638dd6b1b8e49e7dbd1219ab6beb8e444e3206e324e145a7d2caf0a2062888d",
+          "otherSpelling": "continue",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "82307ef7cf9dbff3a7f591fcf58bd58170308735d6d04809ae011400b2d0bb17",
+          "otherSpelling": "preserve",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::6fd14630120ee6709d5b77a9::2",
+      "pos": null,
+      "sourceDefinition": "To come from; to have as its source or origin.",
+      "coreGlossShort": null,
+      "register": null,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "proceed",
+          "dependent": "with",
+          "pattern_type": "verb_prep",
+          "logdice": 10.75,
+          "confidence": "high"
+        },
+        {
+          "head": "proceed",
+          "dependent": "to",
+          "pattern_type": "verb_prep",
+          "logdice": 10.39,
+          "confidence": "high"
+        },
+        {
+          "head": "proceed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 10.84,
+          "confidence": "medium"
+        },
+        {
+          "head": "proceed",
+          "dependent": "from",
+          "pattern_type": "verb_prep",
+          "logdice": 10.33,
+          "confidence": "medium"
+        },
+        {
+          "head": "proceed",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 9.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "fce3faa4cfc5d6d3429af01b",
+          "text": "How do we have to proceed in this case?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44068795b48b01823969177f",
+          "text": "Please don't proceed with that.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "a5dd1eecfbd9ec84d18bb006",
+          "text": "We should proceed carefully.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "7ca3536479d6bb7d99c02482",
+          "text": "If one has organisational skills, then work should proceed smoothly.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "e30f8fa3261b2c9f037bfcc3",
+          "text": "efficient housecleaning should proceed one room at a time",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 9,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "9187f15a1df63e2855f01574",
+          "text": "Push through the crowds and proceed to the target area.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "5638dd6b1b8e49e7dbd1219ab6beb8e444e3206e324e145a7d2caf0a2062888d",
+          "otherSpelling": "continue",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "82307ef7cf9dbff3a7f591fcf58bd58170308735d6d04809ae011400b2d0bb17",
+          "otherSpelling": "preserve",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "b93660f6c30ea811a76412063fc411f5af0da66830fe1e2715f193b4e6df89ed",
+          "otherSpelling": "uphold",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "dec384f5826d795008cc98600c02d9d88d6e26e7f37b2da37d8f164c0d9f2b92",
+          "otherSpelling": "upheld",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "5638dd6b1b8e49e7dbd1219ab6beb8e444e3206e324e145a7d2caf0a2062888d",
+          "otherSpelling": "continue",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "82307ef7cf9dbff3a7f591fcf58bd58170308735d6d04809ae011400b2d0bb17",
+          "otherSpelling": "preserve",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::6fd14630120ee6709d5b77a9::3",
+      "pos": null,
+      "sourceDefinition": "To go on in an orderly or regulated manner; to begin and carry on a series of acts or measures; to act methodically.",
+      "coreGlossShort": null,
+      "register": null,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "proceed",
+          "dependent": "with",
+          "pattern_type": "verb_prep",
+          "logdice": 10.75,
+          "confidence": "high"
+        },
+        {
+          "head": "proceed",
+          "dependent": "to",
+          "pattern_type": "verb_prep",
+          "logdice": 10.39,
+          "confidence": "high"
+        },
+        {
+          "head": "proceed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 10.84,
+          "confidence": "medium"
+        },
+        {
+          "head": "proceed",
+          "dependent": "from",
+          "pattern_type": "verb_prep",
+          "logdice": 10.33,
+          "confidence": "medium"
+        },
+        {
+          "head": "proceed",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 9.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "fce3faa4cfc5d6d3429af01b",
+          "text": "How do we have to proceed in this case?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44068795b48b01823969177f",
+          "text": "Please don't proceed with that.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "a5dd1eecfbd9ec84d18bb006",
+          "text": "We should proceed carefully.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "7ca3536479d6bb7d99c02482",
+          "text": "If one has organisational skills, then work should proceed smoothly.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "e30f8fa3261b2c9f037bfcc3",
+          "text": "efficient housecleaning should proceed one room at a time",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 9,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "9187f15a1df63e2855f01574",
+          "text": "Push through the crowds and proceed to the target area.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "5638dd6b1b8e49e7dbd1219ab6beb8e444e3206e324e145a7d2caf0a2062888d",
+          "otherSpelling": "continue",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "82307ef7cf9dbff3a7f591fcf58bd58170308735d6d04809ae011400b2d0bb17",
+          "otherSpelling": "preserve",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "b93660f6c30ea811a76412063fc411f5af0da66830fe1e2715f193b4e6df89ed",
+          "otherSpelling": "uphold",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "dec384f5826d795008cc98600c02d9d88d6e26e7f37b2da37d8f164c0d9f2b92",
+          "otherSpelling": "upheld",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "5638dd6b1b8e49e7dbd1219ab6beb8e444e3206e324e145a7d2caf0a2062888d",
+          "otherSpelling": "continue",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "82307ef7cf9dbff3a7f591fcf58bd58170308735d6d04809ae011400b2d0bb17",
+          "otherSpelling": "preserve",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::6fd14630120ee6709d5b77a9::4",
+      "pos": null,
+      "sourceDefinition": "To be transacted; to take place; to occur.",
+      "coreGlossShort": null,
+      "register": null,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "proceed",
+          "dependent": "with",
+          "pattern_type": "verb_prep",
+          "logdice": 10.75,
+          "confidence": "high"
+        },
+        {
+          "head": "proceed",
+          "dependent": "to",
+          "pattern_type": "verb_prep",
+          "logdice": 10.39,
+          "confidence": "high"
+        },
+        {
+          "head": "proceed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 10.84,
+          "confidence": "medium"
+        },
+        {
+          "head": "proceed",
+          "dependent": "from",
+          "pattern_type": "verb_prep",
+          "logdice": 10.33,
+          "confidence": "medium"
+        },
+        {
+          "head": "proceed",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 9.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "fce3faa4cfc5d6d3429af01b",
+          "text": "How do we have to proceed in this case?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44068795b48b01823969177f",
+          "text": "Please don't proceed with that.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "a5dd1eecfbd9ec84d18bb006",
+          "text": "We should proceed carefully.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "7ca3536479d6bb7d99c02482",
+          "text": "If one has organisational skills, then work should proceed smoothly.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "e30f8fa3261b2c9f037bfcc3",
+          "text": "efficient housecleaning should proceed one room at a time",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 9,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "9187f15a1df63e2855f01574",
+          "text": "Push through the crowds and proceed to the target area.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "5638dd6b1b8e49e7dbd1219ab6beb8e444e3206e324e145a7d2caf0a2062888d",
+          "otherSpelling": "continue",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "82307ef7cf9dbff3a7f591fcf58bd58170308735d6d04809ae011400b2d0bb17",
+          "otherSpelling": "preserve",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "b93660f6c30ea811a76412063fc411f5af0da66830fe1e2715f193b4e6df89ed",
+          "otherSpelling": "uphold",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "dec384f5826d795008cc98600c02d9d88d6e26e7f37b2da37d8f164c0d9f2b92",
+          "otherSpelling": "upheld",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "5638dd6b1b8e49e7dbd1219ab6beb8e444e3206e324e145a7d2caf0a2062888d",
+          "otherSpelling": "continue",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "82307ef7cf9dbff3a7f591fcf58bd58170308735d6d04809ae011400b2d0bb17",
+          "otherSpelling": "preserve",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::6fd14630120ee6709d5b77a9::5",
+      "pos": null,
+      "sourceDefinition": "To be applicable or effective; to be valid.",
+      "coreGlossShort": null,
+      "register": null,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "proceed",
+          "dependent": "with",
+          "pattern_type": "verb_prep",
+          "logdice": 10.75,
+          "confidence": "high"
+        },
+        {
+          "head": "proceed",
+          "dependent": "to",
+          "pattern_type": "verb_prep",
+          "logdice": 10.39,
+          "confidence": "high"
+        },
+        {
+          "head": "proceed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 10.84,
+          "confidence": "medium"
+        },
+        {
+          "head": "proceed",
+          "dependent": "from",
+          "pattern_type": "verb_prep",
+          "logdice": 10.33,
+          "confidence": "medium"
+        },
+        {
+          "head": "proceed",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 9.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "fce3faa4cfc5d6d3429af01b",
+          "text": "How do we have to proceed in this case?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44068795b48b01823969177f",
+          "text": "Please don't proceed with that.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "a5dd1eecfbd9ec84d18bb006",
+          "text": "We should proceed carefully.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "7ca3536479d6bb7d99c02482",
+          "text": "If one has organisational skills, then work should proceed smoothly.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "e30f8fa3261b2c9f037bfcc3",
+          "text": "efficient housecleaning should proceed one room at a time",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 9,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "9187f15a1df63e2855f01574",
+          "text": "Push through the crowds and proceed to the target area.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "5638dd6b1b8e49e7dbd1219ab6beb8e444e3206e324e145a7d2caf0a2062888d",
+          "otherSpelling": "continue",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "82307ef7cf9dbff3a7f591fcf58bd58170308735d6d04809ae011400b2d0bb17",
+          "otherSpelling": "preserve",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "b93660f6c30ea811a76412063fc411f5af0da66830fe1e2715f193b4e6df89ed",
+          "otherSpelling": "uphold",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "dec384f5826d795008cc98600c02d9d88d6e26e7f37b2da37d8f164c0d9f2b92",
+          "otherSpelling": "upheld",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "5638dd6b1b8e49e7dbd1219ab6beb8e444e3206e324e145a7d2caf0a2062888d",
+          "otherSpelling": "continue",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "82307ef7cf9dbff3a7f591fcf58bd58170308735d6d04809ae011400b2d0bb17",
+          "otherSpelling": "preserve",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::6fd14630120ee6709d5b77a9::6",
+      "pos": null,
+      "sourceDefinition": "To begin and carry on a legal process.",
+      "coreGlossShort": null,
+      "register": null,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "proceed",
+          "dependent": "with",
+          "pattern_type": "verb_prep",
+          "logdice": 10.75,
+          "confidence": "high"
+        },
+        {
+          "head": "proceed",
+          "dependent": "to",
+          "pattern_type": "verb_prep",
+          "logdice": 10.39,
+          "confidence": "high"
+        },
+        {
+          "head": "proceed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 10.84,
+          "confidence": "medium"
+        },
+        {
+          "head": "proceed",
+          "dependent": "from",
+          "pattern_type": "verb_prep",
+          "logdice": 10.33,
+          "confidence": "medium"
+        },
+        {
+          "head": "proceed",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 9.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "fce3faa4cfc5d6d3429af01b",
+          "text": "How do we have to proceed in this case?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44068795b48b01823969177f",
+          "text": "Please don't proceed with that.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "a5dd1eecfbd9ec84d18bb006",
+          "text": "We should proceed carefully.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "7ca3536479d6bb7d99c02482",
+          "text": "If one has organisational skills, then work should proceed smoothly.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "e30f8fa3261b2c9f037bfcc3",
+          "text": "efficient housecleaning should proceed one room at a time",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 9,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "9187f15a1df63e2855f01574",
+          "text": "Push through the crowds and proceed to the target area.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "5638dd6b1b8e49e7dbd1219ab6beb8e444e3206e324e145a7d2caf0a2062888d",
+          "otherSpelling": "continue",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "82307ef7cf9dbff3a7f591fcf58bd58170308735d6d04809ae011400b2d0bb17",
+          "otherSpelling": "preserve",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "b93660f6c30ea811a76412063fc411f5af0da66830fe1e2715f193b4e6df89ed",
+          "otherSpelling": "uphold",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "dec384f5826d795008cc98600c02d9d88d6e26e7f37b2da37d8f164c0d9f2b92",
+          "otherSpelling": "upheld",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "5638dd6b1b8e49e7dbd1219ab6beb8e444e3206e324e145a7d2caf0a2062888d",
+          "otherSpelling": "continue",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "82307ef7cf9dbff3a7f591fcf58bd58170308735d6d04809ae011400b2d0bb17",
+          "otherSpelling": "preserve",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    },
+    {
+      "senseId": "kaikki::6fd14630120ee6709d5b77a9::7",
+      "pos": null,
+      "sourceDefinition": "To take an academic degree.",
+      "coreGlossShort": null,
+      "register": null,
+      "connotation": null,
+      "tone": null,
+      "nuance": null,
+      "naturalCollocations": [
+        {
+          "head": "proceed",
+          "dependent": "with",
+          "pattern_type": "verb_prep",
+          "logdice": 10.75,
+          "confidence": "high"
+        },
+        {
+          "head": "proceed",
+          "dependent": "to",
+          "pattern_type": "verb_prep",
+          "logdice": 10.39,
+          "confidence": "high"
+        },
+        {
+          "head": "proceed",
+          "dependent": "on",
+          "pattern_type": "verb_prep",
+          "logdice": 10.84,
+          "confidence": "medium"
+        },
+        {
+          "head": "proceed",
+          "dependent": "from",
+          "pattern_type": "verb_prep",
+          "logdice": 10.33,
+          "confidence": "medium"
+        },
+        {
+          "head": "proceed",
+          "dependent": "in",
+          "pattern_type": "verb_prep",
+          "logdice": 9.32,
+          "confidence": "medium"
+        }
+      ],
+      "contextExampleCandidates": [
+        {
+          "rank": 1,
+          "source_shard": "s6b",
+          "sentence_id": "fce3faa4cfc5d6d3429af01b",
+          "text": "How do we have to proceed in this case?",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 9,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 2,
+          "source_shard": "s6b",
+          "sentence_id": "44068795b48b01823969177f",
+          "text": "Please don't proceed with that.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 5,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 6,
+          "source_shard": "s6b",
+          "sentence_id": "a5dd1eecfbd9ec84d18bb006",
+          "text": "We should proceed carefully.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 4,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 7,
+          "source_shard": "s6b",
+          "sentence_id": "7ca3536479d6bb7d99c02482",
+          "text": "If one has organisational skills, then work should proceed smoothly.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 10,
+          "registerCandidate": "conversational_written",
+          "genreCandidate": null
+        },
+        {
+          "rank": 3,
+          "source_shard": "s6",
+          "sentence_id": "e30f8fa3261b2c9f037bfcc3",
+          "text": "efficient housecleaning should proceed one room at a time",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 9,
+          "registerCandidate": null,
+          "genreCandidate": null
+        },
+        {
+          "rank": 4,
+          "source_shard": "s6",
+          "sentence_id": "9187f15a1df63e2855f01574",
+          "text": "Push through the crowds and proceed to the target area.",
+          "distribution_status": "allowed_with_conditions",
+          "selection_method": "reused_stage7_public",
+          "wordCount": 10,
+          "registerCandidate": null,
+          "genreCandidate": null
+        }
+      ],
+      "registerCandidates": [
+        {
+          "register": "conversational_written",
+          "count": 6,
+          "shareOfExamples": 1.0
+        }
+      ],
+      "synonymClusterCandidates": [
+        {
+          "otherHeadwordId": "5638dd6b1b8e49e7dbd1219ab6beb8e444e3206e324e145a7d2caf0a2062888d",
+          "otherSpelling": "continue",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "82307ef7cf9dbff3a7f591fcf58bd58170308735d6d04809ae011400b2d0bb17",
+          "otherSpelling": "preserve",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "b93660f6c30ea811a76412063fc411f5af0da66830fe1e2715f193b4e6df89ed",
+          "otherSpelling": "uphold",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "dec384f5826d795008cc98600c02d9d88d6e26e7f37b2da37d8f164c0d9f2b92",
+          "otherSpelling": "upheld",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "5638dd6b1b8e49e7dbd1219ab6beb8e444e3206e324e145a7d2caf0a2062888d",
+          "otherSpelling": "continue",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        },
+        {
+          "otherHeadwordId": "82307ef7cf9dbff3a7f591fcf58bd58170308735d6d04809ae011400b2d0bb17",
+          "otherSpelling": "preserve",
+          "relationType": "near_synonym",
+          "otherDefinitionCandidates": [],
+          "otherCardAvailableInBundle": false
+        }
+      ],
+      "synonymDiscriminations": [],
+      "groundingNotesDraft": "DRAFT: grounded in 10 real corpus example(s) (observed registers: conversational_written).",
+      "aiRequiredContentGaps": []
+    }
+  ]
+}

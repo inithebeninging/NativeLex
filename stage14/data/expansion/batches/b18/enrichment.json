@@ -1,0 +1,1747 @@
+{
+ "schemaVersion": "stage14-enrichment-v1",
+ "batchLabel": "expansion_b18",
+ "words": [
+  {
+   "headwordId": "d9d8a58993e0c2bcfe771c1813418a53506c9705efa83546499a3e08c921f692",
+   "spelling": "legislature",
+   "totalSensesInSource": 4,
+   "coreSenses": [
+    {
+     "senseId": "wn::d9d8a58993e0c2bcfe771c1813418a53506c9705efa83546499a3e08c921f692::oewn-legislature__1.14.00..",
+     "pos": "noun",
+     "sourceDefinition": "persons who make or amend or repeal laws",
+     "coreGlossShort": "the group of people in a country or state who make and change laws",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in politics and law contexts.",
+     "nuance": "a bicameral (two-chamber) legislature; passed by the legislature.",
+     "naturalCollocations": [
+      {
+       "phrase": "bicameral legislature",
+       "source": "corpus"
+      },
+      {
+       "phrase": "unicameral legislature",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The bill was eviscerated before being passed by the legislature.",
+       "note": "Shows this sense in use: passed a bill.",
+       "source": "corpus"
+      },
+      {
+       "text": "The legislature has enacted far-reaching laws.",
+       "note": "Shows this sense in use: made new laws.",
+       "source": "corpus"
+      },
+      {
+       "text": "Australia has a bicameral legislature.",
+       "note": "Shows this sense in use: two chambers.",
+       "source": "corpus"
+      },
+      {
+       "text": "In a bicameral legislature, both chambers must approve a bill before it becomes law.",
+       "note": "both chambers approve",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "judiciary",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are branches of government.",
+       "distinction": "The legislature makes laws; the judiciary (the courts) decides cases using the laws.",
+       "exampleContrast": {
+        "target": "The legislature passed the bill.",
+        "other": "The judiciary ruled on the case."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Lawmakers voting on a new tax law make up the legislature."
+       },
+       "blankFillTest": {
+        "sentence": "The state ____ voted to pass the new tax law by 60 votes to 40.",
+        "correctSpelling": "legislature"
+       },
+       "additionalDistractors": [
+        "police",
+        "army"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b18"
+  },
+  {
+   "headwordId": "e27be22817a7ba6a4554316ae59d555b25b26c1f18d6e2c66bd2fcb8c9786ad0",
+   "spelling": "rack",
+   "totalSensesInSource": 61,
+   "coreSenses": [
+    {
+     "senseId": "wn::e27be22817a7ba6a4554316ae59d555b25b26c1f18d6e2c66bd2fcb8c9786ad0::oewn-rack__1.06.00..",
+     "pos": "noun",
+     "sourceDefinition": "a support for displaying or holding various articles",
+     "coreGlossShort": "a frame or shelf for holding or hanging things",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in home and everyday contexts.",
+     "nuance": "towel / bike / luggage / umbrella / spice rack; idiom: rack your brain(s).",
+     "naturalCollocations": [
+      {
+       "phrase": "towel rack",
+       "source": "corpus"
+      },
+      {
+       "phrase": "umbrella rack",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "He purchased a new towel rack.",
+       "note": "Shows this sense in use: bought a new one.",
+       "source": "corpus"
+      },
+      {
+       "text": "I also want a towel rack in the bathroom.",
+       "note": "Shows this sense in use: for the bathroom.",
+       "source": "corpus"
+      },
+      {
+       "text": "Fixing a towel rack is really easy.",
+       "note": "Shows this sense in use: easy to fix.",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom closed his umbrella and put it in the umbrella rack near the door.",
+       "note": "for umbrellas by the door",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "drawer",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are places to keep things at home.",
+       "distinction": "A rack is an open frame for hanging or holding things; a drawer is a box that slides in and out of furniture.",
+       "exampleContrast": {
+        "target": "Hang the towel on the rack.",
+        "other": "Put your socks in the drawer."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Bikes are locked to an open metal frame."
+       },
+       "blankFillTest": {
+        "sentence": "Students lock their bikes to the metal bike ____ outside the school.",
+        "correctSpelling": "rack"
+       },
+       "additionalDistractors": [
+        "sink",
+        "pillow"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a frame for holding or hanging things (towel rack). Idiom: rack your brain(s) (think very hard). Torture and meat senses are left out.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b18"
+  },
+  {
+   "headwordId": "715b26c433a3ca8dc2fc66e00121cb5e2878c2d987ce87ea836f82ad9a928697",
+   "spelling": "goat",
+   "totalSensesInSource": 13,
+   "coreSenses": [
+    {
+     "senseId": "wn::715b26c433a3ca8dc2fc66e00121cb5e2878c2d987ce87ea836f82ad9a928697::oewn-goat__1.05.00..",
+     "pos": "noun",
+     "sourceDefinition": "any of numerous agile ruminants related to sheep but having a beard and straight horns",
+     "coreGlossShort": "an animal with horns and a beard, kept for its milk, meat or hair",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Animals and farming.",
+     "nuance": "goat's milk / cheese; billy goat (male).",
+     "naturalCollocations": [
+      {
+       "phrase": "billy goat",
+       "source": "corpus"
+      },
+      {
+       "phrase": "goat's milk",
+       "source": "corpus"
+      },
+      {
+       "phrase": "hungry goat",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "We fed the hungry goat every morning.",
+       "note": "fed it every morning",
+       "source": "corpus"
+      },
+      {
+       "text": "He called the goat by its name.",
+       "note": "Shows this sense in use: called it by name.",
+       "source": "corpus"
+      },
+      {
+       "text": "Benedito marveled at his billy goat's agility as it leaped from rock to rock.",
+       "note": "Shows this sense in use: jumped on rocks.",
+       "source": "corpus"
+      },
+      {
+       "text": "On your way home, pick up a half-gallon of goat's milk.",
+       "note": "Shows this sense in use: buy its milk.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "sheep",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are farm animals that eat grass.",
+       "distinction": "A goat has horns, a beard and climbs well; a sheep has thick wool.",
+       "exampleContrast": {
+        "target": "The goat climbed onto the rock.",
+        "other": "We get wool from sheep."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "An animal climbing a steep rock for leaves is a goat."
+       },
+       "blankFillTest": {
+        "sentence": "The ____ climbed easily up the steep rocks to eat the leaves.",
+        "correctSpelling": "goat"
+       },
+       "additionalDistractors": [
+        "cow",
+        "pig"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the animal. 'A victim' (scapegoat) is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b18"
+  },
+  {
+   "headwordId": "17e316b688af23f8bd0162e318f46cdd8da35caafe1c77b631bb449c882442cc",
+   "spelling": "suspicious",
+   "totalSensesInSource": 5,
+   "coreSenses": [
+    {
+     "senseId": "wn::17e316b688af23f8bd0162e318f46cdd8da35caafe1c77b631bb449c882442cc::oewn-suspicious__5.00.00.questionable.00",
+     "pos": "adjective",
+     "sourceDefinition": "not as expected",
+     "coreGlossShort": "making you think something wrong or illegal is happening",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+     "tone": "Police and everyday.",
+     "nuance": "a suspicious object / package / sound / behaviour; anything suspicious.",
+     "naturalCollocations": [
+      {
+       "phrase": "suspicious object",
+       "source": "corpus"
+      },
+      {
+       "phrase": "anything suspicious",
+       "source": "corpus"
+      },
+      {
+       "phrase": "suspicious sound",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Someone should inform the police that there's a suspicious object.",
+       "note": "Shows this sense in use: inform the police.",
+       "source": "corpus"
+      },
+      {
+       "text": "That's quite suspicious.",
+       "note": "Shows this sense in use: quite strange.",
+       "source": "corpus"
+      },
+      {
+       "text": "The police didn't find anything suspicious.",
+       "note": "Shows this sense in use: nothing found.",
+       "source": "corpus"
+      },
+      {
+       "text": "Lorenzo heard a suspicious sound.",
+       "note": "Shows this sense in use: heard a sound.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "harmless",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how dangerous something seems.",
+       "distinction": "Suspicious means it seems wrong or dangerous; harmless means it is safe.",
+       "exampleContrast": {
+        "target": "Report any suspicious bags.",
+        "other": "The spider is harmless."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A bag left alone at an airport should be reported because it seems wrong."
+       },
+       "blankFillTest": {
+        "sentence": "Please tell the staff if you see a ____ bag left alone in the airport.",
+        "correctSpelling": "suspicious"
+       },
+       "additionalDistractors": [
+        "heavy",
+        "colourful"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::17e316b688af23f8bd0162e318f46cdd8da35caafe1c77b631bb449c882442cc::oewn-suspicious__5.00.00.distrustful.00",
+     "pos": "adjective",
+     "sourceDefinition": "openly distrustful and unwilling to confide",
+     "coreGlossShort": "not trusting someone; thinking they may have done something wrong",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "be suspicious of someone; don't be so suspicious.",
+     "naturalCollocations": [
+      {
+       "phrase": "so suspicious",
+       "source": "corpus"
+      },
+      {
+       "phrase": "less suspicious",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Don't be so suspicious.",
+       "note": "Shows this sense in use: trust more.",
+       "source": "corpus"
+      },
+      {
+       "text": "This would make him less suspicious.",
+       "note": "seem more trustworthy",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "trusting",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how you feel about other people's honesty.",
+       "distinction": "Suspicious means not trusting people; trusting means believing they are honest.",
+       "exampleContrast": {
+        "target": "She's suspicious of strangers.",
+        "other": "She's very trusting of strangers."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "After being cheated, she does not trust salesmen."
+       },
+       "blankFillTest": {
+        "sentence": "After being cheated twice, she became very ____ of salesmen who offered cheap deals.",
+        "correctSpelling": "suspicious"
+       },
+       "additionalDistractors": [
+        "fond",
+        "proud"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: making you think something is wrong (a suspicious object), and not trusting someone (suspicious of).",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b18"
+  },
+  {
+   "headwordId": "dff50361528506b17cc70f2f9ada9696641f510805622d44c07e458a2b8c75c2",
+   "spelling": "invisible",
+   "totalSensesInSource": 10,
+   "coreSenses": [
+    {
+     "senseId": "wn::dff50361528506b17cc70f2f9ada9696641f510805622d44c07e458a2b8c75c2::oewn-invisible__3.00.00..",
+     "pos": "adjective",
+     "sourceDefinition": "impossible or nearly impossible to see; imperceptible by the eye",
+     "coreGlossShort": "impossible to see with the eyes",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Science and stories.",
+     "nuance": "invisible to the naked / human eye; become invisible.",
+     "naturalCollocations": [
+      {
+       "phrase": "invisible force",
+       "source": "corpus"
+      },
+      {
+       "phrase": "invisible to the human eye",
+       "source": "corpus"
+      },
+      {
+       "phrase": "became invisible",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Karl was pushed by an invisible force.",
+       "note": "Shows this sense in use: pushed by a force.",
+       "source": "corpus"
+      },
+      {
+       "text": "He became invisible.",
+       "note": "disappeared from view",
+       "source": "corpus"
+      },
+      {
+       "text": "Under this cloak, we are invisible!",
+       "note": "Shows this sense in use: under the cloak.",
+       "source": "corpus"
+      },
+      {
+       "text": "Infrared and ultra-violet rays are types of light invisible to the human eye.",
+       "note": "Shows this sense in use: infrared rays.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "visible",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe whether something can be seen.",
+       "distinction": "Invisible means it cannot be seen; visible means it can.",
+       "exampleContrast": {
+        "target": "Air is invisible.",
+        "other": "The mountain was visible from the town."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Bacteria too small to see without a microscope cannot be seen."
+       },
+       "blankFillTest": {
+        "sentence": "Bacteria are so small that they are ____ without a microscope.",
+        "correctSpelling": "invisible"
+       },
+       "additionalDistractors": [
+        "dangerous",
+        "colourful"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: impossible to see. 'Not noticed' (invisible to society) is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b18"
+  },
+  {
+   "headwordId": "582a11979434860039a0f461dc5eef27b97d4cb39c021dba0a53a8bfde01372c",
+   "spelling": "betray",
+   "totalSensesInSource": 13,
+   "coreSenses": [
+    {
+     "senseId": "wn::582a11979434860039a0f461dc5eef27b97d4cb39c021dba0a53a8bfde01372c::oewn-betray__2.37.00..",
+     "pos": "verb",
+     "sourceDefinition": "disappoint, prove undependable to; abandon, forsake",
+     "coreGlossShort": "to be disloyal to someone who trusts you, e.g. by telling their secrets or helping their enemies",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Negative; strong: the feeling this sense usually carries.",
+     "tone": "Everyday and stories.",
+     "nuance": "betray a friend / your country / someone's trust.",
+     "naturalCollocations": [
+      {
+       "phrase": "betray me",
+       "source": "corpus"
+      },
+      {
+       "phrase": "betray yourself",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "By giving up on your dreams, you betray yourself.",
+       "note": "Shows this sense in use: giving up dreams.",
+       "source": "corpus"
+      },
+      {
+       "text": "If Tom has betrayed you before, he'll probably betray you again.",
+       "note": "Shows this sense in use: did it before.",
+       "source": "corpus"
+      },
+      {
+       "text": "I'd never betray her.",
+       "note": "Shows this sense in use: never do it to her.",
+       "source": "corpus"
+      },
+      {
+       "text": "I feel hurt because you chose to betray me.",
+       "note": "Shows this sense in use: feel hurt.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "protect",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how you treat someone who trusts you.",
+       "distinction": "To betray someone is to be disloyal and hurt them; to protect them is to keep them safe.",
+       "exampleContrast": {
+        "target": "He betrayed his friend.",
+        "other": "He protected his friend."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Telling everyone a friend's secret is disloyal."
+       },
+       "blankFillTest": {
+        "sentence": "She told everyone my secret; I never thought my best friend would ____ me like that.",
+        "correctSpelling": "betray"
+       },
+       "additionalDistractors": [
+        "visit",
+        "thank"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: be disloyal to someone who trusts you. 'Reveal without meaning to' (her voice betrayed her fear) is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b18"
+  },
+  {
+   "headwordId": "5ca0667687eb3a609f29edf7c7d119a76252ade25bf82902d4f924e35c1d8741",
+   "spelling": "crawl",
+   "totalSensesInSource": 25,
+   "coreSenses": [
+    {
+     "senseId": "wn::5ca0667687eb3a609f29edf7c7d119a76252ade25bf82902d4f924e35c1d8741::oewn-crawl__2.38.00..",
+     "pos": "verb",
+     "sourceDefinition": "move slowly; in the case of people or animals with the body near the ground",
+     "coreGlossShort": "to move slowly on your hands and knees or with your body close to the ground",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "babies crawl; crawl into bed; traffic moves at a crawl.",
+     "naturalCollocations": [
+      {
+       "phrase": "crawl into bed",
+       "source": "corpus"
+      },
+      {
+       "phrase": "crawl up his leg",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "He felt something crawl up his leg.",
+       "note": "something on his leg",
+       "source": "corpus"
+      },
+      {
+       "text": "I just want to crawl into bed and get some sleep.",
+       "note": "Shows this sense in use: go to bed.",
+       "source": "corpus"
+      },
+      {
+       "text": "The creature came out of the water and began to crawl.",
+       "note": "Shows this sense in use: came out of water.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "run",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are ways of moving.",
+       "distinction": "To crawl is to move slowly on hands and knees; to run is to move fast on your feet.",
+       "exampleContrast": {
+        "target": "The baby crawled to the door.",
+        "other": "The boy ran to the door."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A baby who can't walk yet moves on hands and knees."
+       },
+       "blankFillTest": {
+        "sentence": "Our baby can't walk yet, but she can ____ across the room on her hands and knees.",
+        "correctSpelling": "crawl"
+       },
+       "additionalDistractors": [
+        "jump",
+        "dance"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: move on hands and knees, or slowly (crawl into bed, at a crawl). The swimming stroke is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b18"
+  },
+  {
+   "headwordId": "f0a0647d000cf7d02e98a6f60287eb7dd249ddcceeae020f2915222099cb4aad",
+   "spelling": "simulation",
+   "totalSensesInSource": 9,
+   "coreSenses": [
+    {
+     "senseId": "wn::f0a0647d000cf7d02e98a6f60287eb7dd249ddcceeae020f2915222099cb4aad::oewn-simulation__1.09.00..",
+     "pos": "noun",
+     "sourceDefinition": "(computer science) the technique of representing the real world by a computer program",
+     "coreGlossShort": "a model of a real situation, often made by a computer, used for training, study or games",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Computing and training.",
+     "nuance": "computer simulation; flight simulation; simulation game.",
+     "naturalCollocations": [
+      {
+       "phrase": "computer simulation",
+       "source": "corpus"
+      },
+      {
+       "phrase": "only a simulation",
+       "source": "corpus"
+      },
+      {
+       "phrase": "simulation game",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "This is only a simulation.",
+       "note": "Shows this sense in use: not real.",
+       "source": "corpus"
+      },
+      {
+       "text": "Is this a simulation?",
+       "note": "Shows this sense in use: is this real?.",
+       "source": "corpus"
+      },
+      {
+       "text": "If the universe is a computer simulation, where are the unicorns?",
+       "note": "Shows this sense in use: the universe as one.",
+       "source": "corpus"
+      },
+      {
+       "text": "Build your own championship team in a new football management simulation game, launching in early November.",
+       "note": "Shows this sense in use: a football game.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "documentary",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both show a version of the real world.",
+       "distinction": "A simulation is a model that copies a situation, often interactively; a documentary is a film about real events.",
+       "exampleContrast": {
+        "target": "Pilots train in a flight simulation.",
+        "other": "We watched a documentary about whales."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Pilots practising emergencies on a computer use a model of real flight."
+       },
+       "blankFillTest": {
+        "sentence": "Pilots practise emergency landings in a computer ____ before flying real planes.",
+        "correctSpelling": "simulation"
+       },
+       "additionalDistractors": [
+        "museum",
+        "biography"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a model of a real situation, often on a computer (simulation game). 'Pretending' is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b18"
+  },
+  {
+   "headwordId": "05e3da1c6d7b6dd6747f7b5bede124618e12ce0e8ba1e0330235fec4b3cb574f",
+   "spelling": "threshold",
+   "totalSensesInSource": 13,
+   "coreSenses": [
+    {
+     "senseId": "wn::05e3da1c6d7b6dd6747f7b5bede124618e12ce0e8ba1e0330235fec4b3cb574f::oewn-threshold__1.28.00..",
+     "pos": "noun",
+     "sourceDefinition": "the starting point for a new state or experience",
+     "coreGlossShort": "the level or point at which something starts to happen or change",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in science and formal contexts.",
+     "nuance": "a certain threshold; a low / high pain threshold; above / below the threshold.",
+     "naturalCollocations": [
+      {
+       "phrase": "certain threshold",
+       "source": "corpus"
+      },
+      {
+       "phrase": "low threshold",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "When the input exceeds a certain threshold, an output signal is instantaneously released.",
+       "note": "Shows this sense in use: input exceeds it.",
+       "source": "corpus"
+      },
+      {
+       "text": "You start getting diminishing returns once you reach a certain threshold.",
+       "note": "Shows this sense in use: diminishing returns.",
+       "source": "corpus"
+      },
+      {
+       "text": "I have a low threshold for pain.",
+       "note": "Shows this sense in use: I feel pain easily.",
+       "source": "corpus"
+      },
+      {
+       "text": "Anorexia has a threshold beyond which it becomes uncontrollable.",
+       "note": "Shows this sense in use: beyond control.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "average",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are levels used to compare amounts.",
+       "distinction": "A threshold is the point where something starts to happen; an average is the typical middle amount.",
+       "exampleContrast": {
+        "target": "Income above the threshold is taxed.",
+        "other": "The average income is $40,000."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Paying tax once income goes over a certain level is a threshold."
+       },
+       "blankFillTest": {
+        "sentence": "You only pay tax if your income goes above a certain ____, about $12,000 a year.",
+        "correctSpelling": "threshold"
+       },
+       "additionalDistractors": [
+        "discount",
+        "wage"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::05e3da1c6d7b6dd6747f7b5bede124618e12ce0e8ba1e0330235fec4b3cb574f::oewn-threshold__1.06.02..",
+     "pos": "noun",
+     "sourceDefinition": "the entrance (the space in a wall) through which you enter or leave a room or building; the space that a door can close",
+     "coreGlossShort": "the entrance of a room or building; the floor under a doorway",
+     "register": [
+      "literature"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in literary contexts.",
+     "nuance": "cross / step over the threshold; on the threshold of (about to begin).",
+     "naturalCollocations": [
+      {
+       "phrase": "crossed the threshold",
+       "source": "corpus"
+      },
+      {
+       "phrase": "cross the threshold",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Vampires cannot cross the threshold of a house without having been invited.",
+       "note": "Shows this sense in use: vampires and houses.",
+       "source": "corpus"
+      },
+      {
+       "text": "I finally crossed the threshold of that house.",
+       "note": "Shows this sense in use: finally entered.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "chimney",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are parts of a house.",
+       "distinction": "The threshold is the entrance at the door; a chimney takes smoke out through the roof.",
+       "exampleContrast": {
+        "target": "He stood at the threshold.",
+        "other": "Smoke came from the chimney."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Carrying a bride into a new home means stepping over the entrance."
+       },
+       "blankFillTest": {
+        "sentence": "By tradition, the groom carries his bride across the ____ of their new home.",
+        "correctSpelling": "threshold"
+       },
+       "additionalDistractors": [
+        "ceiling",
+        "garden"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a level at which something starts to happen (a pain threshold), and the entrance of a house (cross the threshold).",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b18"
+  },
+  {
+   "headwordId": "c954b1a77ec09113c23eab03a2bbe51a6ffd9a91ee4d11e5c91b83716a21ff76",
+   "spelling": "hierarchy",
+   "totalSensesInSource": 5,
+   "coreSenses": [
+    {
+     "senseId": "wn::c954b1a77ec09113c23eab03a2bbe51a6ffd9a91ee4d11e5c91b83716a21ff76::oewn-hierarchy__1.14.01..",
+     "pos": "noun",
+     "sourceDefinition": "the organization of people at different ranks in an administrative body",
+     "coreGlossShort": "a system in which people or things are arranged by rank or importance",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Organisations and society.",
+     "nuance": "the social / company hierarchy; higher up / lower down in the hierarchy.",
+     "naturalCollocations": [
+      {
+       "phrase": "social hierarchy",
+       "source": "corpus"
+      },
+      {
+       "phrase": "natural hierarchy",
+       "source": "corpus"
+      },
+      {
+       "phrase": "cruel hierarchy",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "There's no such thing as a natural hierarchy.",
+       "note": "doesn't exist naturally",
+       "source": "corpus"
+      },
+      {
+       "text": "Peer helpers made the teacher's job a lot easier, but established a cruel hierarchy among the students.",
+       "note": "Shows this sense in use: among students.",
+       "source": "corpus"
+      },
+      {
+       "text": "Calling someone a chum simply shows your overestimation of your place in the social hierarchy.",
+       "note": "your place in society",
+       "source": "corpus"
+      },
+      {
+       "text": "He thinks it's completely clear that you're higher up in the hierarchy.",
+       "note": "Shows this sense in use: higher up.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "democracy",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how a group is organised.",
+       "distinction": "A hierarchy ranks people from top to bottom; a democracy gives everyone an equal vote.",
+       "exampleContrast": {
+        "target": "The army has a strict hierarchy.",
+        "other": "In a democracy, people vote."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Generals at the top and soldiers at the bottom form a ranked system."
+       },
+       "blankFillTest": {
+        "sentence": "The army has a strict ____, with generals at the top and soldiers at the bottom.",
+        "correctSpelling": "hierarchy"
+       },
+       "additionalDistractors": [
+        "holiday",
+        "budget"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a system where people or things are ranked by importance.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b18"
+  },
+  {
+   "headwordId": "3ea871eac1b63c86040178cd914d537ea20e264fa3763df37e4b9348584f11c0",
+   "spelling": "hormone",
+   "totalSensesInSource": 6,
+   "coreSenses": [
+    {
+     "senseId": "wn::3ea871eac1b63c86040178cd914d537ea20e264fa3763df37e4b9348584f11c0::oewn-hormone__1.08.00..",
+     "pos": "noun",
+     "sourceDefinition": "the secretion of an endocrine gland that is transmitted by the blood to the tissue on which it has a specific effect",
+     "coreGlossShort": "a chemical made in the body that controls growth, mood and other functions",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Medical and biology.",
+     "nuance": "growth / stress / thyroid hormone; hormone imbalance; hormone (replacement) therapy.",
+     "naturalCollocations": [
+      {
+       "phrase": "hormone imbalance",
+       "source": "corpus"
+      },
+      {
+       "phrase": "hormone secretion",
+       "source": "corpus"
+      },
+      {
+       "phrase": "hormone replacement therapy",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Female hormone imbalance is a major cause of infertility.",
+       "note": "a cause of infertility",
+       "source": "corpus"
+      },
+      {
+       "text": "Copper plays an important role in nerve conduction, bone growth and hormone secretion.",
+       "note": "Shows this sense in use: copper's role.",
+       "source": "corpus"
+      },
+      {
+       "text": "Your thyroid-stimulating hormone was high again.",
+       "note": "Shows this sense in use: thyroid test result.",
+       "source": "corpus"
+      },
+      {
+       "text": "Hormones impair one's judgment.",
+       "note": "Shows this sense in use: affect judgment.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "bone",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are parts of the body.",
+       "distinction": "A hormone is a chemical in the blood that sends signals; a bone is a hard part of the skeleton.",
+       "exampleContrast": {
+        "target": "Adrenaline is a stress hormone.",
+        "other": "He broke a bone."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Adrenaline, released in the blood when afraid, is a body chemical."
+       },
+       "blankFillTest": {
+        "sentence": "Adrenaline is a ____ that your body releases into the blood when you are frightened.",
+        "correctSpelling": "hormone"
+       },
+       "additionalDistractors": [
+        "muscle",
+        "organ"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b18"
+  },
+  {
+   "headwordId": "3a782ecbc30f7ad4704fde790315895b9bcd5671151ba96718d44fa59a78e8f2",
+   "spelling": "synthesis",
+   "totalSensesInSource": 13,
+   "coreSenses": [
+    {
+     "senseId": "wn::3a782ecbc30f7ad4704fde790315895b9bcd5671151ba96718d44fa59a78e8f2::oewn-synthesis__1.22.00..",
+     "pos": "noun",
+     "sourceDefinition": "the process of producing a chemical compound (usually by the union of simpler chemical compounds)",
+     "coreGlossShort": "the process of producing a substance by combining simpler chemicals",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in science contexts.",
+     "nuance": "protein / lipid synthesis; chemical synthesis.",
+     "naturalCollocations": [
+      {
+       "phrase": "protein synthesis",
+       "source": "corpus"
+      },
+      {
+       "phrase": "lipid synthesis",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Ribosomes are the organelles responsible for protein synthesis.",
+       "note": "Shows this sense in use: ribosomes.",
+       "source": "corpus"
+      },
+      {
+       "text": "As the lab was filled with a fetid odor, I could tell the synthesis had gone awry.",
+       "note": "went wrong in the lab",
+       "source": "corpus"
+      },
+      {
+       "text": "The smooth endoplasmic reticulum is the organelle responsible for lipid synthesis.",
+       "note": "Shows this sense in use: the smooth ER.",
+       "source": "corpus"
+      },
+      {
+       "text": "The molecule's complexity makes its synthesis almost impossible.",
+       "note": "very difficult to make",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "analysis",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are scientific processes.",
+       "distinction": "Synthesis builds something by combining parts; analysis breaks something down to study it.",
+       "exampleContrast": {
+        "target": "the synthesis of a new drug",
+        "other": "the analysis of a blood sample"
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Plants making sugar from light, water and carbon dioxide build a substance."
+       },
+       "blankFillTest": {
+        "sentence": "Plants use sunlight for the ____ of sugar from water and carbon dioxide.",
+        "correctSpelling": "synthesis"
+       },
+       "additionalDistractors": [
+        "decay",
+        "storage"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: making a substance by chemical reaction (protein synthesis), and combining ideas into a whole.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b18"
+  },
+  {
+   "headwordId": "e0cad29b0c43796ee3e30c631f62ee30ad67398834f8638be74a2b9bc7e8d207",
+   "spelling": "recipient",
+   "totalSensesInSource": 6,
+   "coreSenses": [
+    {
+     "senseId": "wn::e0cad29b0c43796ee3e30c631f62ee30ad67398834f8638be74a2b9bc7e8d207::oewn-recipient__1.18.00..",
+     "pos": "noun",
+     "sourceDefinition": "a person who receives something",
+     "coreGlossShort": "a person or organisation that receives something",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Formal and official.",
+     "nuance": "the recipient of (an award / aid / a letter); recipient address.",
+     "naturalCollocations": [
+      {
+       "phrase": "recipient of the letter",
+       "source": "corpus"
+      },
+      {
+       "phrase": "recipient address",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Algeria isn't a recipient of foreign aid.",
+       "note": "Shows this sense in use: no foreign aid.",
+       "source": "corpus"
+      },
+      {
+       "text": "Do you mean the sender or the recipient of the letter?",
+       "note": "Shows this sense in use: sender or receiver.",
+       "source": "corpus"
+      },
+      {
+       "text": "Please enter the recipient address.",
+       "note": "Shows this sense in use: enter the address.",
+       "source": "corpus"
+      },
+      {
+       "text": "The recipient is unknown.",
+       "note": "Shows this sense in use: unknown.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "sender",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are people involved with a letter or parcel.",
+       "distinction": "The recipient receives it; the sender sends it.",
+       "exampleContrast": {
+        "target": "The recipient signed for the parcel.",
+        "other": "The sender's address is on the back."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "The person whose name is on the envelope gets the letter."
+       },
+       "blankFillTest": {
+        "sentence": "Write the name and address of the ____ clearly on the front of the envelope.",
+        "correctSpelling": "recipient"
+       },
+       "additionalDistractors": [
+        "author",
+        "postman"
+       ]
+      },
+      {
+       "otherSpelling": "receiver",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean a person who receives something.",
+       "distinction": "Recipient is used for people receiving awards, aid, organs etc.; receiver is more often a device (a phone receiver) or a sports position.",
+       "exampleContrast": {
+        "target": "She was the recipient of the Nobel Prize.",
+        "other": "He picked up the telephone receiver."
+       },
+       "answerSafety": {
+        "basis": "speaker_intent_or_impression",
+        "isSingleAnswerSafe": false,
+        "rationale": "A person given a Nobel Prize is called the recipient."
+       },
+       "impressionChoice": {
+        "impressionDescription": "A news report names the scientist who was given this year's Nobel Prize in Medicine.",
+        "correctSpelling": "recipient",
+        "whyCorrect": "'Recipient' is the usual word for a person receiving an award or aid."
+       },
+       "additionalDistractors": [
+        "sender"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a person who receives something. The grammar sense is technical.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b18"
+  },
+  {
+   "headwordId": "ded8ed6a482514895e3aefd8bdc9e76f2729822216804595a63ea8e1bdbf3839",
+   "spelling": "hallway",
+   "totalSensesInSource": 2,
+   "coreSenses": [
+    {
+     "senseId": "wn::ded8ed6a482514895e3aefd8bdc9e76f2729822216804595a63ea8e1bdbf3839::oewn-hallway__1.06.00..",
+     "pos": "noun",
+     "sourceDefinition": "an interior passage or corridor onto which rooms open",
+     "coreGlossShort": "a passage inside a building with rooms on either side; the area just inside the front door",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in home and buildings contexts.",
+     "nuance": "down the hallway; in the hallway.",
+     "naturalCollocations": [
+      {
+       "phrase": "down the busy hallway",
+       "source": "corpus"
+      },
+      {
+       "phrase": "empty hallway",
+       "source": "corpus"
+      },
+      {
+       "phrase": "in the hallway",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "There is a little hallway with two doors.",
+       "note": "Shows this sense in use: two doors.",
+       "source": "corpus"
+      },
+      {
+       "text": "Ziri walked down the busy hallway.",
+       "note": "Shows this sense in use: walked along it.",
+       "source": "corpus"
+      },
+      {
+       "text": "Diego made his way down the empty hallway.",
+       "note": "Shows this sense in use: an empty passage.",
+       "source": "corpus"
+      },
+      {
+       "text": "Ziri was shocked to discover the hallway was dark.",
+       "note": "Shows this sense in use: it was dark.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "balcony",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are parts of a building.",
+       "distinction": "A hallway is a passage inside leading to rooms; a balcony is a platform outside a window.",
+       "exampleContrast": {
+        "target": "Hang your coat in the hallway.",
+        "other": "We had coffee on the balcony."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Hanging coats as you come in the front door happens in the hallway."
+       },
+       "blankFillTest": {
+        "sentence": "Please leave your shoes and coat in the ____ when you come in the front door.",
+        "correctSpelling": "hallway"
+       },
+       "additionalDistractors": [
+        "attic",
+        "basement"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b18"
+  },
+  {
+   "headwordId": "f821bd241697bc74cc1bd2cf48ec0505dba4218f76ad807266fe2a2031f44114",
+   "spelling": "transcribe",
+   "totalSensesInSource": 11,
+   "coreSenses": [
+    {
+     "senseId": "wn::f821bd241697bc74cc1bd2cf48ec0505dba4218f76ad807266fe2a2031f44114::oewn-transcribe__2.32.01..",
+     "pos": "verb",
+     "sourceDefinition": "write out from speech, notes, etc.",
+     "coreGlossShort": "to write down exactly what someone said, or copy something into written form",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in work and education contexts.",
+     "nuance": "transcribe an interview / a recording / lyrics.",
+     "naturalCollocations": [
+      {
+       "phrase": "transcribe the lyrics",
+       "source": "corpus"
+      },
+      {
+       "phrase": "transcribe audio",
+       "source": "corpus"
+      },
+      {
+       "phrase": "transcribe this manuscript",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Transcribe this manuscript.",
+       "note": "Shows this sense in use: copy a manuscript.",
+       "source": "corpus"
+      },
+      {
+       "text": "Choose a song and transcribe the lyrics.",
+       "note": "write down a song's words",
+       "source": "corpus"
+      },
+      {
+       "text": "My job is to transcribe audio to text for the hard of hearing.",
+       "note": "Shows this sense in use: audio to text.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "translate",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are ways of turning words into text.",
+       "distinction": "To transcribe is to write down speech in the same language; to translate is to change it into another language.",
+       "exampleContrast": {
+        "target": "Transcribe the interview.",
+        "other": "Translate the letter into French."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Writing down every word of a recorded interview is transcribing."
+       },
+       "blankFillTest": {
+        "sentence": "The journalist had to ____ the two-hour interview, writing down every word.",
+        "correctSpelling": "transcribe"
+       },
+       "additionalDistractors": [
+        "shorten",
+        "record"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: write down spoken words or copy text in writing. Music, phonetics and DNA senses are technical.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b18"
+  },
+  {
+   "headwordId": "ea26daaca7baef8248e8815de0e91ca5d9b3807411a36065e5687c2bc6bde40e",
+   "spelling": "standardize",
+   "totalSensesInSource": 3,
+   "coreSenses": [
+    {
+     "senseId": "wn::ea26daaca7baef8248e8815de0e91ca5d9b3807411a36065e5687c2bc6bde40e::oewn-standardize__2.30.00..",
+     "pos": "verb",
+     "sourceDefinition": "cause to conform to standard or norm",
+     "coreGlossShort": "to make things the same type, size or method by following one standard",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Business and official.",
+     "nuance": "standardize procedures / tests; standardized testing.",
+     "naturalCollocations": [
+      {
+       "phrase": "standardize procedures",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The agency intends to standardize procedures across regional offices before launching its national database.",
+       "note": "across regional offices",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "customize",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how products or processes are designed.",
+       "distinction": "To standardize is to make everything the same; to customize is to change it for each person.",
+       "exampleContrast": {
+        "target": "They standardized the forms.",
+        "other": "You can customize your phone's screen."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Making all phone chargers the same type follows one standard."
+       },
+       "blankFillTest": {
+        "sentence": "The EU wants to ____ phone chargers so that one cable works for every phone.",
+        "correctSpelling": "standardize"
+       },
+       "additionalDistractors": [
+        "design",
+        "repair"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: make things follow the same rules or standard. Common: standardized test.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b18"
+  },
+  {
+   "headwordId": "ed61c1eb1ea969c561c3cd0fdbe7e92b6740005a41a12cc9fce19b581e4480e2",
+   "spelling": "sniff",
+   "totalSensesInSource": 16,
+   "coreSenses": [
+    {
+     "senseId": "wn::ed61c1eb1ea969c561c3cd0fdbe7e92b6740005a41a12cc9fce19b581e4480e2::oewn-sniff__2.39.00..",
+     "pos": "verb",
+     "sourceDefinition": "perceive by inhaling through the nose",
+     "coreGlossShort": "to smell something by breathing in quickly through your nose",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "sniff the milk / air; sniff out (find by smell); noun: a quick sniff.",
+     "naturalCollocations": [
+      {
+       "phrase": "sniff out",
+       "source": "corpus"
+      },
+      {
+       "phrase": "quick sniff",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Trained dogs can sniff out traces of explosives concealed inside tightly sealed containers.",
+       "note": "dogs find explosives",
+       "source": "corpus"
+      },
+      {
+       "text": "A quick sniff of the tofu proved it to be well past expiry.",
+       "note": "the tofu had gone off",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "taste",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are ways of checking food.",
+       "distinction": "To sniff is to smell with your nose; to taste is to try with your tongue.",
+       "exampleContrast": {
+        "target": "Sniff the milk to see if it's bad.",
+        "other": "Taste the soup to check the salt."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A dog checks a bag by smelling it."
+       },
+       "blankFillTest": {
+        "sentence": "The police dog began to ____ the bag, looking for drugs.",
+        "correctSpelling": "sniff"
+       },
+       "additionalDistractors": [
+        "lick",
+        "bite"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: smell something by breathing in through the nose (sniff out = find by smell). 'Sniff loudly' is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b18"
+  },
+  {
+   "headwordId": "1fd594ce5ca21108b78ad0caccf475b16e20f26294e0c8f55ec5b60c5bb3973f",
+   "spelling": "shield",
+   "totalSensesInSource": 27,
+   "coreSenses": [
+    {
+     "senseId": "wn::1fd594ce5ca21108b78ad0caccf475b16e20f26294e0c8f55ec5b60c5bb3973f::oewn-shield__2.33.00..",
+     "pos": "verb",
+     "sourceDefinition": "protect, hide, or conceal from danger or harm",
+     "coreGlossShort": "to protect someone or something from danger, harm or something unpleasant",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in everyday and news contexts.",
+     "nuance": "shield (someone) from (the sun / the press / danger).",
+     "naturalCollocations": [
+      {
+       "phrase": "shield assets",
+       "source": "corpus"
+      },
+      {
+       "phrase": "shield Ryan's eyes",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The company used offshore subsidiaries to shield assets from creditors during the bankruptcy proceedings.",
+       "note": "Shows this sense in use: offshore companies.",
+       "source": "corpus"
+      },
+      {
+       "text": "The visor would shield Ryan's eyes from the sun.",
+       "note": "Shows this sense in use: a visor and the sun.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "expose",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe what happens to someone in a dangerous situation.",
+       "distinction": "To shield someone is to protect them; to expose them is to leave them unprotected.",
+       "exampleContrast": {
+        "target": "She shielded the baby from the rain.",
+        "other": "The workers were exposed to chemicals."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Parents try to protect their children from bad news."
+       },
+       "blankFillTest": {
+        "sentence": "Parents often try to ____ their children from bad news.",
+        "correctSpelling": "shield"
+       },
+       "additionalDistractors": [
+        "warn",
+        "tell"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: protect from harm (verb). The noun (a soldier's shield, a protective cover) is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b18"
+  },
+  {
+   "headwordId": "203e8706f8e13f35a75fee33cd7d3381a595b83da0194344f6cda2bc49e77042",
+   "spelling": "invert",
+   "totalSensesInSource": 18,
+   "coreSenses": [
+    {
+     "senseId": "wn::203e8706f8e13f35a75fee33cd7d3381a595b83da0194344f6cda2bc49e77042::oewn-invert__2.30.03..",
+     "pos": "verb",
+     "sourceDefinition": "reverse the position, order, relation, or condition of",
+     "coreGlossShort": "to turn something upside down or put it in the opposite order or position",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Technical and computing.",
+     "nuance": "invert the colours / an image; inverted commas (BrE quotation marks).",
+     "naturalCollocations": [
+      {
+       "phrase": "invert the colors",
+       "source": "corpus"
+      },
+      {
+       "phrase": "invert colors",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The software lets readers invert the colors to reduce glare in dimly lit rooms.",
+       "note": "Shows this sense in use: reduce glare.",
+       "source": "corpus"
+      },
+      {
+       "text": "Tap the “A” button to add a blue filter and invert colors so light becomes dark and dark becomes light.",
+       "note": "Shows this sense in use: light becomes dark.",
+       "source": "corpus"
+      },
+      {
+       "text": "It might help if you invert the colours.",
+       "note": "Shows this sense in use: might help.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "copy",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are things you can do to an image.",
+       "distinction": "To invert an image is to reverse it (e.g. black becomes white); to copy it is to make another the same.",
+       "exampleContrast": {
+        "target": "Invert the colours of the photo.",
+        "other": "Copy the photo to a folder."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Making white text on black from black on white reverses the colours."
+       },
+       "blankFillTest": {
+        "sentence": "Press this button to ____ the screen colours, so black text on white becomes white on black.",
+        "correctSpelling": "invert"
+       },
+       "additionalDistractors": [
+        "save",
+        "share"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: turn upside down or reverse the order (invert the colours). Music sense is technical.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b18"
+  },
+  {
+   "headwordId": "e6c337d781c22f39e6667c9647f1805bd55aa27be76d824fa61f8b0b14eff9ef",
+   "spelling": "gut",
+   "totalSensesInSource": 17,
+   "coreSenses": [
+    {
+     "senseId": "wn::e6c337d781c22f39e6667c9647f1805bd55aa27be76d824fa61f8b0b14eff9ef::oewn-gut__1.08.00..",
+     "pos": "noun",
+     "sourceDefinition": "the part of the alimentary canal between the stomach and the anus",
+     "coreGlossShort": "the tube in your body from the stomach to the bottom; (informal) your stomach, as the place where you feel instincts",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral; informal in 'gut feeling'.",
+     "tone": "Biology and everyday.",
+     "nuance": "gut bacteria / health; gut feeling / instinct; trust your gut; guts (courage).",
+     "naturalCollocations": [
+      {
+       "phrase": "gut instinct",
+       "source": "corpus"
+      },
+      {
+       "phrase": "gut feeling",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "My gut instinct was to decline the offer until I understood the financial implications.",
+       "note": "Shows this sense in use: declined the offer.",
+       "source": "corpus"
+      },
+      {
+       "text": "Claudio knew in his gut that something wasn't right.",
+       "note": "knew something was wrong",
+       "source": "corpus"
+      },
+      {
+       "text": "My gut is finally rebelling.",
+       "note": "Shows this sense in use: rebelling.",
+       "source": "corpus"
+      },
+      {
+       "text": "Trust your gut.",
+       "note": "Shows this sense in use: trust it.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "brain",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are organs that can 'tell' you things.",
+       "distinction": "Your gut (stomach) gives you instinctive feelings; your brain does careful thinking.",
+       "exampleContrast": {
+        "target": "My gut told me he was lying.",
+        "other": "Use your brain to solve the problem."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A feeling you can't explain, not careful thinking, comes from your 'gut'."
+       },
+       "blankFillTest": {
+        "sentence": "I had no proof, but my ____ told me that he was lying.",
+        "correctSpelling": "gut"
+       },
+       "additionalDistractors": [
+        "heart rate",
+        "passport"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the stomach and intestines (gut bacteria), and (informal) a feeling you can't explain (gut feeling / instinct, trust your gut). Plural guts = courage (informal). Verb 'gut a fish' is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b18"
+  }
+ ]
+}

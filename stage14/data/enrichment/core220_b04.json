@@ -1,0 +1,2890 @@
+{
+  "schemaVersion": "stage14-enrichment-v1",
+  "batchLabel": "core220_extension_b04",
+  "words": [
+    {
+      "headwordId": "b2f101290b5357a9e42e1cb6f92fa9f19d88569c20d55a278441d9d459519119",
+      "spelling": "yield",
+      "totalSensesInSource": 39,
+      "coreSenses": [
+        {
+          "senseId": "wn::b2f101290b5357a9e42e1cb6f92fa9f19d88569c20d55a278441d9d459519119::oewn-yield__1.04.00..",
+          "pos": "noun",
+          "sourceDefinition": "production of a certain amount",
+          "coreGlossShort": "the amount of crops, profit or product something produces",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Farming, finance and science writing.",
+          "nuance": "Crop yield, high yield, yield per hectare; formal compared with 'amount'.",
+          "naturalCollocations": [
+            {
+              "phrase": "crop yield",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a high yield",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The company shares give a high yield.",
+              "note": "shares giving a high yield",
+              "source": "corpus"
+            },
+            {
+              "text": "A cultivar is a plant deliberately selected for its characteristics, such as color, crop yield or disease resistance.",
+              "note": "plants selected for crop yield",
+              "source": "corpus"
+            },
+            {
+              "text": "Yields of major U.S. crops (such as corn, soybeans, wheat, rice, sorghum, and cotton) are expected to decline over this century as a consequence of increases in temperatures and possibly changes in water availability and disease and pest outbreaks.",
+              "note": "yields of major crops expected to fall",
+              "source": "corpus"
+            },
+            {
+              "text": "The yield is essentially zero.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "field",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are connected with farming.",
+              "distinction": "A field is the land where crops grow; the yield is how much they produce.",
+              "exampleContrast": {
+                "target": "The rice yield was high this year.",
+                "other": "The farmer walked across the field."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Rain can increase the amount produced; a field (land) does not 'rise by 20 percent'."
+              },
+              "blankFillTest": {
+                "sentence": "Thanks to the rain, this year's rice ____ rose by twenty percent.",
+                "correctSpelling": "yield"
+              },
+              "additionalDistractors": [
+                "tractor",
+                "village"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 41.81,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::b2f101290b5357a9e42e1cb6f92fa9f19d88569c20d55a278441d9d459519119::oewn-yield__2.40.02..",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 6.968
+          },
+          "tier": "C1_1"
+        },
+        {
+          "senseId": "wn::b2f101290b5357a9e42e1cb6f92fa9f19d88569c20d55a278441d9d459519119::oewn-yield__2.42.00..",
+          "pos": "verb",
+          "sourceDefinition": "give in, as to influence or pressure",
+          "coreGlossShort": "to give way to someone or something, such as traffic or pressure",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral; can suggest losing an argument.",
+          "tone": "Formal; road signs in the US say 'Yield' (British 'Give Way').",
+          "nuance": "Yield to pressure, yield to traffic; formal compared with 'give in'.",
+          "naturalCollocations": [
+            {
+              "phrase": "yield to",
+              "source": "corpus"
+            },
+            {
+              "phrase": "yield sign",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I yield to no one in abhorrence of violence.",
+              "note": "'I yield to no one in abhorrence of violence'",
+              "source": "corpus"
+            },
+            {
+              "text": "The driver sped past the yield sign, not slowing in the slightest.",
+              "note": "speeding past a yield sign",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "resist",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how someone reacts to pressure.",
+              "distinction": "Resist means fight against it; yield means give way to it.",
+              "exampleContrast": {
+                "target": "The government refused to yield to pressure.",
+                "other": "She resisted the temptation."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Drivers must give way to buses at that sign, which contradicts 'resist'."
+              },
+              "blankFillTest": {
+                "sentence": "At this sign, drivers must ____ to buses coming from the left.",
+                "correctSpelling": "yield"
+              },
+              "additionalDistractors": [
+                "sing",
+                "laugh"
+              ]
+            }
+          ],
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "yield to",
+              "wrongPhrase": "yield at",
+              "whyWrong": "You yield 'to' a person, vehicle or pressure; 'yield at' is not used this way."
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 41.81,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::b2f101290b5357a9e42e1cb6f92fa9f19d88569c20d55a278441d9d459519119::oewn-yield__2.40.02..",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 6.968
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "yield has many senses (income from property, give way under pressure, surrender, be the cause of). Kept: the noun 'amount produced' (crop yield) and the verb 'give way to traffic or pressure'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "74aefd115ad9c04450008c794acfd7901d9307a10df73fc96a734989aed29c48",
+      "spelling": "conduct",
+      "totalSensesInSource": 22,
+      "coreSenses": [
+        {
+          "senseId": "wn::74aefd115ad9c04450008c794acfd7901d9307a10df73fc96a734989aed29c48::oewn-conduct__2.41.00..",
+          "pos": "verb",
+          "sourceDefinition": "direct the course of; manage or control",
+          "coreGlossShort": "to organize and carry out an activity",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Formal and academic: conduct research, a survey, an experiment.",
+          "nuance": "Verb stress: con-DUCT. Collocates with research, experiments, studies, interviews, business.",
+          "naturalCollocations": [
+            {
+              "phrase": "conduct an experiment",
+              "source": "corpus"
+            },
+            {
+              "phrase": "conduct studies",
+              "source": "corpus"
+            },
+            {
+              "phrase": "conduct business",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom decided to conduct an experiment.",
+              "note": "deciding to conduct an experiment",
+              "source": "corpus"
+            },
+            {
+              "text": "Polish scientists conduct studies in Africa.",
+              "note": "scientists conducting studies",
+              "source": "corpus"
+            },
+            {
+              "text": "You cannot conduct business like this",
+              "note": "not conducting business like this",
+              "source": "corpus"
+            },
+            {
+              "text": "I'm not authorized to conduct business.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "make",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both can mean carry out an activity.",
+              "distinction": "'Make' is everyday and rarely used with 'research'; 'conduct' is the formal verb for research and experiments.",
+              "exampleContrast": {
+                "target": "The team conducted a survey.",
+                "other": "She made a cake."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "'Do research', 'carry out research' and 'conduct research' are all fine; the difference is formality, so a blank could accept several."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A university report states that scientists carried out a careful series of laboratory tests.",
+                "correctSpelling": "conduct",
+                "whyCorrect": "'Conduct' is the standard formal verb for research and experiments."
+              },
+              "additionalDistractors": [
+                "bake",
+                "sleep"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 43.29,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::74aefd115ad9c04450008c794acfd7901d9307a10df73fc96a734989aed29c48::oewn-conduct__1.04.00..",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 6.613
+          },
+          "tier": "C1_1"
+        },
+        {
+          "senseId": "wn::74aefd115ad9c04450008c794acfd7901d9307a10df73fc96a734989aed29c48::oewn-conduct__1.04.00..",
+          "pos": "noun",
+          "sourceDefinition": "manner of acting or controlling yourself",
+          "coreGlossShort": "the way someone behaves, especially in public or at work",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Often used when judging behaviour as good or bad.",
+          "tone": "Formal, legal and school rules ('code of conduct').",
+          "nuance": "Noun stress: CON-duct. Conduct is uncountable and formal; 'behaviour' is the everyday word.",
+          "naturalCollocations": [
+            {
+              "phrase": "shameful conduct",
+              "source": "corpus"
+            },
+            {
+              "phrase": "code of conduct",
+              "source": "editorial"
+            },
+            {
+              "phrase": "rash conduct",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "You will soon regret your rash conduct.",
+              "note": "regretting rash conduct",
+              "source": "corpus"
+            },
+            {
+              "text": "I will never forgive her for her egocentric and shameful conduct towards Gilliatt",
+              "note": "shameful conduct towards someone",
+              "source": "corpus"
+            },
+            {
+              "text": "criminal behavior or conduct that violates the rights of other individuals is antisocial",
+              "note": "conduct that violates others' rights",
+              "source": "corpus"
+            },
+            {
+              "text": "the reprobate conduct of a gambling aristocrat",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "conductor",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are forms of the same word.",
+              "distinction": "A conductor is a person who leads an orchestra or checks tickets; conduct is behaviour.",
+              "exampleContrast": {
+                "target": "His conduct at the meeting was unacceptable.",
+                "other": "The conductor checked our tickets."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Behaviour can be rude; a person (conductor) cannot be 'very rude' in the sense of 'his ___ at the meeting'."
+              },
+              "blankFillTest": {
+                "sentence": "The manager apologised for his rude ____ at the meeting.",
+                "correctSpelling": "conduct"
+              },
+              "additionalDistractors": [
+                "recipe",
+                "umbrella"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 43.29,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::74aefd115ad9c04450008c794acfd7901d9307a10df73fc96a734989aed29c48::oewn-conduct__1.04.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 29.46
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "conduct also means lead an orchestra, guide someone somewhere and transmit electricity. Kept: the verb 'carry out' (conduct an experiment) and the noun 'behaviour' (stress on the first syllable).",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "304aeb6aeb9281204cf0b2723b2d0d855d70719de14de5aa270752aa275e307b",
+      "spelling": "contract",
+      "totalSensesInSource": 30,
+      "coreSenses": [
+        {
+          "senseId": "wn::304aeb6aeb9281204cf0b2723b2d0d855d70719de14de5aa270752aa275e307b::oewn-contract__1.10.00..",
+          "pos": "noun",
+          "sourceDefinition": "a binding agreement between two or more persons that is enforceable by law",
+          "coreGlossShort": "a written legal agreement between people or companies",
+          "register": [
+            "official"
+          ],
+          "connotation": "Neutral, serious; the word itself carries no strong positive or negative feeling.",
+          "tone": "Business and legal language.",
+          "nuance": "Sign a contract, a contract with someone; stress on CON-tract for the noun.",
+          "naturalCollocations": [
+            {
+              "phrase": "sign the contract",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a contract with",
+              "source": "editorial"
+            },
+            {
+              "phrase": "make copies of the contract",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "You have to sign the contract here.",
+              "note": "signing a contract here",
+              "source": "corpus"
+            },
+            {
+              "text": "Have you signed your contract yet?",
+              "note": "'Have you signed your contract yet?'",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom had his secretary make three copies of the contract.",
+              "note": "making copies of a contract",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "receipt",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are business documents.",
+              "distinction": "A receipt proves you paid; a contract is an agreement about what both sides must do in future.",
+              "exampleContrast": {
+                "target": "She signed a two-year contract.",
+                "other": "Keep the receipt in case you return it."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Agreeing to work for two years is recorded in a contract; a receipt only proves a payment."
+              },
+              "blankFillTest": {
+                "sentence": "She signed a two-year ____ with the football club.",
+                "correctSpelling": "contract"
+              },
+              "additionalDistractors": [
+                "menu",
+                "ticket"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 27.75,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::304aeb6aeb9281204cf0b2723b2d0d855d70719de14de5aa270752aa275e307b::oewn-contract__1.10.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 16.065
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "contract also means a bridge bid and 'squeeze, shrink, catch a disease'. Kept: the noun 'written legal agreement', which almost every example shows.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "102e069c3720545aa2d57c42829b73b9b3d49f9fa0c35e8bbfa22838dc9fd30e",
+      "spelling": "odd",
+      "totalSensesInSource": 22,
+      "coreSenses": [
+        {
+          "senseId": "wn::102e069c3720545aa2d57c42829b73b9b3d49f9fa0c35e8bbfa22838dc9fd30e::oewn-odd__5.00.00.strange.00",
+          "pos": "adjective",
+          "sourceDefinition": "beyond or deviating from the usual or expected",
+          "coreGlossShort": "strange or unusual; not what you expect",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Mildly negative or curious; softer than 'weird'.",
+          "tone": "Everyday and slightly formal.",
+          "nuance": "Odd is a mild word for strange: an odd fellow, it is odd that...",
+          "naturalCollocations": [
+            {
+              "phrase": "very odd",
+              "source": "corpus"
+            },
+            {
+              "phrase": "an odd fellow",
+              "source": "corpus"
+            },
+            {
+              "phrase": "odd behaviour",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "That's very, very odd.",
+              "note": "'That's very, very odd.'",
+              "source": "corpus"
+            },
+            {
+              "text": "The man's behavior was very odd.",
+              "note": "a man's very odd behaviour",
+              "source": "corpus"
+            },
+            {
+              "text": "it is odd that his name is never mentioned",
+              "note": "'it is odd that his name is never mentioned'",
+              "source": "corpus"
+            },
+            {
+              "text": "There was something odd about the way Tom looked at me yesterday.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "ordinary",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe whether something is normal.",
+              "distinction": "Ordinary means normal and common; odd means strange.",
+              "exampleContrast": {
+                "target": "It's odd that he didn't call.",
+                "other": "It was an ordinary day."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Something you cannot explain is strange, which contradicts 'ordinary'."
+              },
+              "blankFillTest": {
+                "sentence": "It's very ____ that he left without saying goodbye; he never does that.",
+                "correctSpelling": "odd"
+              },
+              "additionalDistractors": [
+                "tall",
+                "wooden"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 40.7,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::102e069c3720545aa2d57c42829b73b9b3d49f9fa0c35e8bbfa22838dc9fd30e::oewn-odd__5.00.00.strange.00",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 18.207
+          },
+          "tier": "B2_2"
+        },
+        {
+          "senseId": "wn::102e069c3720545aa2d57c42829b73b9b3d49f9fa0c35e8bbfa22838dc9fd30e::oewn-odd__3.00.00..",
+          "pos": "adjective",
+          "sourceDefinition": "not divisible by two",
+          "coreGlossShort": "(of a number) not able to be divided exactly by two, such as 1, 3, 5",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Maths and everyday ('odd-numbered floors').",
+          "nuance": "Odd numbers: 1, 3, 5; even numbers: 2, 4, 6.",
+          "naturalCollocations": [
+            {
+              "phrase": "odd-numbered",
+              "source": "corpus"
+            },
+            {
+              "phrase": "odd numbers",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "This elevator doesn't stop on odd-numbered floors.",
+              "note": "a lift that skips odd-numbered floors",
+              "source": "corpus"
+            },
+            {
+              "text": "Seven, nine and eleven are odd numbers.",
+              "note": "the maths sense with clear examples",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "even",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe whole numbers.",
+              "distinction": "Even numbers divide by two exactly (2, 4, 6); odd numbers do not (1, 3, 5).",
+              "exampleContrast": {
+                "target": "Seven is an odd number.",
+                "other": "Eight is an even number."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Three, five and seven cannot be divided by two, so they are not even."
+              },
+              "blankFillTest": {
+                "sentence": "Three, five and seven are all ____ numbers.",
+                "correctSpelling": "odd"
+              },
+              "additionalDistractors": [
+                "square",
+                "negative"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 40.7,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::102e069c3720545aa2d57c42829b73b9b3d49f9fa0c35e8bbfa22838dc9fd30e::oewn-odd__5.00.00.strange.00",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 7.497
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "odd also means 'remaining from a pair' (an odd sock), 'a few more than' (thirty odd) and 'not used up'. Kept: 'strange' and 'not divisible by two' (odd numbers).",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "af913eb7dd1306fb51740072d9d51810052c62d998cf89f2a97a76d1761d892c",
+      "spelling": "refuse",
+      "totalSensesInSource": 16,
+      "coreSenses": [
+        {
+          "senseId": "wn::af913eb7dd1306fb51740072d9d51810052c62d998cf89f2a97a76d1761d892c::oewn-refuse__2.32.00..",
+          "pos": "verb",
+          "sourceDefinition": "show unwillingness towards",
+          "coreGlossShort": "to say you will not do or accept something",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Firm; can sound impolite if blunt.",
+          "tone": "Everyday and formal.",
+          "nuance": "Refuse an offer / a request; refuse to do something. Stronger and more direct than 'decline'.",
+          "naturalCollocations": [
+            {
+              "phrase": "refuse an offer",
+              "source": "editorial"
+            },
+            {
+              "phrase": "refuse a request",
+              "source": "editorial"
+            },
+            {
+              "phrase": "refuse to follow",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Why did you refuse my offer?",
+              "note": "Shows this sense in context: refusing an offer",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom didn't have the heart to refuse Mary's request.",
+              "note": "not having the heart to refuse a request",
+              "source": "corpus"
+            },
+            {
+              "text": "She will probably refuse to follow his advice, because she doesn't appreciate it.",
+              "note": "refusing to follow advice",
+              "source": "corpus"
+            },
+            {
+              "text": "Who would refuse such a generous offer?",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "deny",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean saying no to something.",
+              "distinction": "Deny means say something is not true; refuse means not do or not accept something. You refuse an offer; you deny an accusation.",
+              "exampleContrast": {
+                "target": "She refused the job offer.",
+                "other": "He denied stealing the money."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "An offer is rejected, not 'denied' (claimed false); only 'refuse' fits 'the job offer'."
+              },
+              "blankFillTest": {
+                "sentence": "She decided to ____ the job offer because the salary was too low.",
+                "correctSpelling": "refuse"
+              },
+              "additionalDistractors": [
+                "borrow",
+                "forget"
+              ]
+            }
+          ],
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "refuse to follow",
+              "wrongPhrase": "refuse for follow",
+              "whyWrong": "'Refuse' takes a to-infinitive: refuse to do something."
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 129.49,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::af913eb7dd1306fb51740072d9d51810052c62d998cf89f2a97a76d1761d892c::oewn-refuse__2.40.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 30.705
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "refuse as a noun (pronounced REF-yoos) means rubbish, and it has technical medical and archaic senses. Kept: the verb 'say no to something' (re-FUSE).",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "32d78dbd6700ffcd6e9b0a3ee27eacb94a9d577f27cabb6e08b6447fab06785c",
+      "spelling": "row",
+      "totalSensesInSource": 19,
+      "coreSenses": [
+        {
+          "senseId": "wn::32d78dbd6700ffcd6e9b0a3ee27eacb94a9d577f27cabb6e08b6447fab06785c::oewn-row__1.14.00..",
+          "pos": "noun",
+          "sourceDefinition": "an arrangement of objects or people side by side in a line",
+          "coreGlossShort": "a line of people or things next to each other",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Everyday; theatre, classroom and gardening.",
+          "nuance": "Sit in the first row; three times in a row = three times one after another.",
+          "naturalCollocations": [
+            {
+              "phrase": "the first row",
+              "source": "corpus"
+            },
+            {
+              "phrase": "in a row",
+              "source": "corpus"
+            },
+            {
+              "phrase": "row of",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom is sitting in the first row.",
+              "note": "sitting in the first row",
+              "source": "corpus"
+            },
+            {
+              "text": "We lost three times in a row.",
+              "note": "losing three times in a row",
+              "source": "corpus"
+            },
+            {
+              "text": "We've won the competition three years in a row.",
+              "note": "winning three years in a row",
+              "source": "corpus"
+            },
+            {
+              "text": "Did you get front-row seats?",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "In the starting position of the game, black has the rooks on a8 and h8, the knights on b8 and g8, the bishops on c8 and f8, the queen on d8 and the king on e8. Its eight pawns occupy the seventh row of the board, from a7 to h7.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "single chrysanthemums resemble daisies and may have more than one row of petals",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "raw",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words look similar.",
+              "distinction": "Raw means not cooked; a row is a line of things.",
+              "exampleContrast": {
+                "target": "We sat in the front row.",
+                "other": "Don't eat raw chicken."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Theatre seats are arranged in rows; 'the front raw' is meaningless."
+              },
+              "blankFillTest": {
+                "sentence": "We had seats in the front ____ of the theatre.",
+                "correctSpelling": "row"
+              },
+              "additionalDistractors": [
+                "roof",
+                "menu"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 65.49,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::32d78dbd6700ffcd6e9b0a3ee27eacb94a9d577f27cabb6e08b6447fab06785c::oewn-row__1.14.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 48.288
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "row also means a layer of bricks and (pronounced to rhyme with 'cow') an angry argument. Kept: 'a line of seats or things' and the phrase 'in a row' (one after another).",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "e442e8a11b46e65a7e37dee364d3d79b2cbf4e881a69fe213f500302b2fddb14",
+      "spelling": "tear",
+      "totalSensesInSource": 26,
+      "coreSenses": [
+        {
+          "senseId": "wn::e442e8a11b46e65a7e37dee364d3d79b2cbf4e881a69fe213f500302b2fddb14::oewn-tear__1.08.01..",
+          "pos": "noun",
+          "sourceDefinition": "a drop of the clear salty saline solution secreted by the lacrimal glands",
+          "coreGlossShort": "a drop of water that comes from your eye when you cry (rhymes with 'here')",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Emotional; the word adds an emotional colour to what is described.",
+          "tone": "Everyday and literary.",
+          "nuance": "Shed tears, burst into tears; 'a tear rolled down her cheek'.",
+          "naturalCollocations": [
+            {
+              "phrase": "shed a tear",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a tear rolled down",
+              "source": "editorial"
+            },
+            {
+              "phrase": "in tears",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "A single tear rolled down her cheek.",
+              "note": "a single tear rolling down a cheek",
+              "source": "corpus"
+            },
+            {
+              "text": "This brings a tear to my eye.",
+              "note": "something bringing a tear to the eye",
+              "source": "corpus"
+            },
+            {
+              "text": "Many peoples of antiquity have been gone for thousands of years, and nobody sheds a tear for them.",
+              "note": "nobody shedding a tear",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "sweat",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are drops of liquid from the body.",
+              "distinction": "Sweat comes from the skin when you are hot; tears come from your eyes when you cry.",
+              "exampleContrast": {
+                "target": "A tear rolled down her cheek.",
+                "other": "Sweat ran down his back."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Crying produces tears from the eyes; sweat does not come from the eyes."
+              },
+              "blankFillTest": {
+                "sentence": "She was crying, and a ____ rolled from her eye down her cheek.",
+                "correctSpelling": "tear"
+              },
+              "additionalDistractors": [
+                "leaf",
+                "stone"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 156.87,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::e442e8a11b46e65a7e37dee364d3d79b2cbf4e881a69fe213f500302b2fddb14::oewn-tear__2.35.00..",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 6.034
+          },
+          "tier": "C1_1"
+        },
+        {
+          "senseId": "wn::e442e8a11b46e65a7e37dee364d3d79b2cbf4e881a69fe213f500302b2fddb14::oewn-tear__2.35.00..",
+          "pos": "verb",
+          "sourceDefinition": "separate or cause to separate abruptly",
+          "coreGlossShort": "to pull something apart so it rips (rhymes with 'hair')",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; can be violent.",
+          "tone": "Used in everyday speech and writing.",
+          "nuance": "Tear paper, tear up a letter, tear off a stub, tear down a building. Past: tore, torn.",
+          "naturalCollocations": [
+            {
+              "phrase": "tear up",
+              "source": "corpus"
+            },
+            {
+              "phrase": "tear off",
+              "source": "corpus"
+            },
+            {
+              "phrase": "tear down",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I want you to tear up her pictures.",
+              "note": "tearing up someone's pictures",
+              "source": "corpus"
+            },
+            {
+              "text": "tear off the stub above the broken line",
+              "note": "Shows this sense in context: tearing off a stub",
+              "source": "corpus"
+            },
+            {
+              "text": "Nobody is going to tear down this house.",
+              "note": "tearing down a house",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "fold",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are things you do to paper.",
+              "distinction": "Fold means bend paper over neatly; tear means rip it into pieces.",
+              "exampleContrast": {
+                "target": "He tore the letter into pieces.",
+                "other": "She folded the letter carefully."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Paper that ends up in small pieces was ripped, not folded."
+              },
+              "blankFillTest": {
+                "sentence": "In anger, he began to ____ the letter into tiny pieces.",
+                "correctSpelling": "tear"
+              },
+              "additionalDistractors": [
+                "read",
+                "post"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 156.87,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::e442e8a11b46e65a7e37dee364d3d79b2cbf4e881a69fe213f500302b2fddb14::oewn-tear__2.35.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 54.302
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "tear has two pronunciations: /tɪər/ (a drop from the eye) and /teər/ (rip). Kept: both main senses, the noun 'drop of liquid from the eye' and the verb 'pull apart'. The rare 'drinking spree' sense is left out.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "da6a726b1a6357b471534732097c09cbef6a53b5bda28e4d8f62c08590561eb0",
+      "spelling": "fair",
+      "totalSensesInSource": 48,
+      "coreSenses": [
+        {
+          "senseId": "wn::da6a726b1a6357b471534732097c09cbef6a53b5bda28e4d8f62c08590561eb0::oewn-fair__3.00.03..",
+          "pos": "adjective",
+          "sourceDefinition": "free from favoritism or self-interest or bias or deception; conforming with established standards or rules",
+          "coreGlossShort": "treating people equally and according to the rules",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive; it presents the person or thing in a favourable light.",
+          "tone": "Everyday and formal.",
+          "nuance": "A fair judgement, a fair fight, 'that's only fair'; the opposite is 'unfair'.",
+          "naturalCollocations": [
+            {
+              "phrase": "a fair fight",
+              "source": "corpus"
+            },
+            {
+              "phrase": "only fair",
+              "source": "corpus"
+            },
+            {
+              "phrase": "very fair",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The judgement is very fair to both parties.",
+              "note": "a judgement fair to both parties",
+              "source": "corpus"
+            },
+            {
+              "text": "That's only fair.",
+              "note": "Shows this sense in context: 'That's only fair.'",
+              "source": "corpus"
+            },
+            {
+              "text": "The first fight is a fair fight.",
+              "note": "Shows this sense in context: a fair fight",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "fare",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words sound exactly the same.",
+              "distinction": "A fare is the price of a journey; fair means just and equal.",
+              "exampleContrast": {
+                "target": "The judge was fair to both sides.",
+                "other": "The bus fare is two dollars."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A referee treating both teams equally is fair; 'fare' is a ticket price."
+              },
+              "blankFillTest": {
+                "sentence": "The referee was ____ and treated both teams in exactly the same way.",
+                "correctSpelling": "fair"
+              },
+              "additionalDistractors": [
+                "late",
+                "hungry"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 92.87,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::da6a726b1a6357b471534732097c09cbef6a53b5bda28e4d8f62c08590561eb0::oewn-fair__3.00.03..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 50.436
+          },
+          "tier": "B2_1"
+        },
+        {
+          "senseId": "wn::da6a726b1a6357b471534732097c09cbef6a53b5bda28e4d8f62c08590561eb0::oewn-fair__1.04.01..",
+          "pos": "noun",
+          "sourceDefinition": "a traveling show; having sideshows and rides and games of skill etc.",
+          "coreGlossShort": "a public event with rides, games and stalls",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Cheerful; it presents the person or thing in a favourable light.",
+          "tone": "Everyday; also 'trade fair', 'book fair'.",
+          "nuance": "A fair is an event with stalls or rides; a festival is mainly about celebration or performances.",
+          "naturalCollocations": [
+            {
+              "phrase": "annual fair",
+              "source": "corpus"
+            },
+            {
+              "phrase": "trade fair",
+              "source": "editorial"
+            },
+            {
+              "phrase": "book fair",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Every village, however small, has its annual fair.",
+              "note": "every village having its annual fair",
+              "source": "corpus"
+            },
+            {
+              "text": "The children rode the big wheel at the summer fair.",
+              "note": "the rides-and-games sense in a typical setting",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "fare",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words sound the same.",
+              "distinction": "A fare is the money you pay for a bus or train; a fair is an event.",
+              "exampleContrast": {
+                "target": "We went to the county fair.",
+                "other": "How much is the train fare?"
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Children ride a big wheel at an event; you cannot ride on a ticket price."
+              },
+              "blankFillTest": {
+                "sentence": "The children rode the big wheel at the summer ____.",
+                "correctSpelling": "fair"
+              },
+              "additionalDistractors": [
+                "desk",
+                "printer"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 92.87,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::da6a726b1a6357b471534732097c09cbef6a53b5bda28e4d8f62c08590561eb0::oewn-fair__3.00.03..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.801
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "fair has many senses (pale hair or skin, sunny weather, beautiful, a fair copy, a baseball term). Kept: 'treating people equally' and the noun 'a public event with stalls and rides'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "fed6b2cacda10892acb3d826ffc2b6e4fe9d81712de50315f04d2c71867ed35d",
+      "spelling": "spare",
+      "totalSensesInSource": 40,
+      "coreSenses": [
+        {
+          "senseId": "wn::fed6b2cacda10892acb3d826ffc2b6e4fe9d81712de50315f04d2c71867ed35d::oewn-spare__5.00.02.unnecessary.00",
+          "pos": "adjective",
+          "sourceDefinition": "kept in reserve especially for emergency use",
+          "coreGlossShort": "extra and kept in case you need it",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral, practical; the word itself carries no strong positive or negative feeling.",
+          "tone": "Used in everyday speech and writing.",
+          "nuance": "A spare key, a spare tyre, spare parts, a spare room.",
+          "naturalCollocations": [
+            {
+              "phrase": "a spare key",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a spare tire",
+              "source": "corpus"
+            },
+            {
+              "phrase": "spare parts",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I have a spare key.",
+              "note": "Shows this sense in context: having a spare key",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom forgot we needed a spare tire.",
+              "note": "forgetting a spare tire",
+              "source": "corpus"
+            },
+            {
+              "text": "He is making spare parts in a car factory.",
+              "note": "Shows this sense in context: making spare parts",
+              "source": "corpus"
+            },
+            {
+              "text": "Don't forget that we need a spare tire.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "spear",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words look alike.",
+              "distinction": "A spear is a long pointed weapon; spare means extra.",
+              "exampleContrast": {
+                "target": "Keep a spare key under the mat.",
+                "other": "The hunter threw a spear."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "An extra key kept for emergencies is a spare key; 'spear key' is meaningless."
+              },
+              "blankFillTest": {
+                "sentence": "I always keep a ____ key under the flowerpot in case I lose mine.",
+                "correctSpelling": "spare"
+              },
+              "additionalDistractors": [
+                "broken",
+                "loud"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 40.33,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::fed6b2cacda10892acb3d826ffc2b6e4fe9d81712de50315f04d2c71867ed35d::oewn-spare__5.00.00.unoccupied.00",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.941
+          },
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::fed6b2cacda10892acb3d826ffc2b6e4fe9d81712de50315f04d2c71867ed35d::oewn-spare__5.00.00.unoccupied.00",
+          "pos": "adjective",
+          "sourceDefinition": "not taken up by scheduled activities",
+          "coreGlossShort": "(of time) free, not used for work",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive; it presents the person or thing in a favourable light.",
+          "tone": "Used in everyday speech and writing.",
+          "nuance": "Spare time = free time; 'in my spare time I read'. Verb: 'Could you spare a few minutes?'",
+          "naturalCollocations": [
+            {
+              "phrase": "spare time",
+              "source": "corpus"
+            },
+            {
+              "phrase": "in my spare time",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "In my spare time, I read books.",
+              "note": "reading in spare time",
+              "source": "corpus"
+            },
+            {
+              "text": "Yanni doesn't have any spare time.",
+              "note": "having no spare time",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "busy",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how someone's time is used.",
+              "distinction": "Busy time is full of work; spare time is free.",
+              "exampleContrast": {
+                "target": "In my spare time I paint.",
+                "other": "I'm busy this week."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Hobbies happen when you are not working, which contradicts 'busy time'."
+              },
+              "blankFillTest": {
+                "sentence": "In her ____ time, she likes to paint and go hiking.",
+                "correctSpelling": "spare"
+              },
+              "additionalDistractors": [
+                "early",
+                "heavy"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 40.33,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::fed6b2cacda10892acb3d826ffc2b6e4fe9d81712de50315f04d2c71867ed35d::oewn-spare__5.00.00.unoccupied.00",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 7.982
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "spare also means thin, simple in style, a spare in bowling and 'not harm' (spare someone's life). Kept: the adjective 'extra, kept in reserve' and 'free time' (spare time).",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "4e2628962376c95e2f227d1ff08120c820e2dffa636865a521747831d98ed1b5",
+      "spelling": "tender",
+      "totalSensesInSource": 47,
+      "coreSenses": [
+        {
+          "senseId": "wn::4e2628962376c95e2f227d1ff08120c820e2dffa636865a521747831d98ed1b5::oewn-tender__3.00.01..",
+          "pos": "adjective",
+          "sourceDefinition": "easy to cut or chew",
+          "coreGlossShort": "(of meat or vegetables) soft and easy to cut or chew",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive for food; it presents the person or thing in a favourable light.",
+          "tone": "Cooking and restaurant language.",
+          "nuance": "Tender meat is soft; tough meat is hard to chew.",
+          "naturalCollocations": [
+            {
+              "phrase": "tender meat",
+              "source": "editorial"
+            },
+            {
+              "phrase": "very tender",
+              "source": "corpus"
+            },
+            {
+              "phrase": "make them tender",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The meat is really tender.",
+              "note": "'The meat is really tender.'",
+              "source": "corpus"
+            },
+            {
+              "text": "That beef is very tender. It just melts in your mouth.",
+              "note": "beef so tender it melts in the mouth",
+              "source": "corpus"
+            },
+            {
+              "text": "Put slices of raw ham in a frying pan with 1/2 a cupful of water to make them tender.",
+              "note": "cooking ham to make it tender",
+              "source": "corpus"
+            },
+            {
+              "text": "This beef is tender.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The beef was tender and flavorful.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "tough",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how easy meat is to chew.",
+              "distinction": "Tough meat is hard to chew; tender meat is soft.",
+              "exampleContrast": {
+                "target": "The steak was tender and juicy.",
+                "other": "The steak was tough and dry."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Meat that melts in your mouth is soft, which contradicts 'tough'."
+              },
+              "blankFillTest": {
+                "sentence": "The beef was so ____ that it almost melted in my mouth.",
+                "correctSpelling": "tender"
+              },
+              "additionalDistractors": [
+                "loud",
+                "sharp"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 38.11,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::4e2628962376c95e2f227d1ff08120c820e2dffa636865a521747831d98ed1b5::oewn-tender__3.00.03..",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 4.168
+          },
+          "tier": "C1_2"
+        },
+        {
+          "senseId": "wn::4e2628962376c95e2f227d1ff08120c820e2dffa636865a521747831d98ed1b5::oewn-tender__3.00.03..",
+          "pos": "adjective",
+          "sourceDefinition": "given to sympathy or gentleness or sentimentality",
+          "coreGlossShort": "gentle, kind and loving",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Warm, affectionate; it presents the person or thing in a favourable light.",
+          "tone": "Everyday and literary; 'tender loving care' is a fixed phrase.",
+          "nuance": "Tender describes soft, loving feeling or touch: a tender kiss, a tender moment.",
+          "naturalCollocations": [
+            {
+              "phrase": "tender loving care",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a tender kiss",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "She gave the children lots of love and tender loving care",
+              "note": "'tender loving care' for children",
+              "source": "corpus"
+            },
+            {
+              "text": "He gave his daughter a tender kiss on the forehead.",
+              "note": "shows the gentle, loving sense with a typical noun",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "harsh",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe the way someone treats others.",
+              "distinction": "Harsh means cruel or severe; tender means gentle and loving.",
+              "exampleContrast": {
+                "target": "She spoke in a tender voice.",
+                "other": "His words were harsh."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A mother calming a baby speaks gently, which contradicts 'harsh'."
+              },
+              "blankFillTest": {
+                "sentence": "The mother sang a ____ lullaby to calm her crying baby.",
+                "correctSpelling": "tender"
+              },
+              "additionalDistractors": [
+                "frozen",
+                "square"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 38.11,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::4e2628962376c95e2f227d1ff08120c820e2dffa636865a521747831d98ed1b5::oewn-tender__3.00.03..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 27.986
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "tender has many senses (young, easily hurt plants, a boat that leans, money as legal tender, the verb 'offer formally'). Kept: 'soft, easy to chew' (food) and 'gentle and loving'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "c9613997237f65491e06a014bcfff2df59b60534cf4c5d1eaf001e4764d4f15b",
+      "spelling": "trace",
+      "totalSensesInSource": 38,
+      "coreSenses": [
+        {
+          "senseId": "wn::c9613997237f65491e06a014bcfff2df59b60534cf4c5d1eaf001e4764d4f15b::oewn-trace__1.10.00..",
+          "pos": "noun",
+          "sourceDefinition": "an indication that something has been present",
+          "coreGlossShort": "a sign or mark showing that someone or something was there",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral, often mysterious.",
+          "tone": "Everyday, news and crime stories.",
+          "nuance": "Without (a) trace = completely, leaving no sign. 'A trace of' = a very small amount.",
+          "naturalCollocations": [
+            {
+              "phrase": "without a trace",
+              "source": "corpus"
+            },
+            {
+              "phrase": "no trace of",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a trace of an accent",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom disappeared without leaving the slightest trace.",
+              "note": "disappearing without the slightest trace",
+              "source": "corpus"
+            },
+            {
+              "text": "He left, leaving no trace.",
+              "note": "Shows this sense in context: leaving no trace",
+              "source": "corpus"
+            },
+            {
+              "text": "he speaks French with a trace of an accent",
+              "note": "a trace of an accent",
+              "source": "corpus"
+            },
+            {
+              "text": "there wasn't a trace of evidence for the claim",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom has been acquitted, thanks to exculpatory statements from witnesses, but there is no trace of the real culprit.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "track",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both can mean signs left behind.",
+              "distinction": "Tracks are marks of feet or wheels; 'without a trace' is a fixed phrase for leaving no sign at all.",
+              "exampleContrast": {
+                "target": "He vanished without a trace.",
+                "other": "We followed the deer tracks."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "The fixed phrase is 'without a trace'; 'without a track' is not used."
+              },
+              "blankFillTest": {
+                "sentence": "The thief vanished without a ____, and the police never found him.",
+                "correctSpelling": "trace"
+              },
+              "additionalDistractors": [
+                "ticket",
+                "window"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 61.05,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::c9613997237f65491e06a014bcfff2df59b60534cf4c5d1eaf001e4764d4f15b::oewn-trace__1.10.01..",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 6.105
+          },
+          "tier": "C1_1"
+        },
+        {
+          "senseId": "wn::c9613997237f65491e06a014bcfff2df59b60534cf4c5d1eaf001e4764d4f15b::oewn-trace__2.31.00..",
+          "pos": "verb",
+          "sourceDefinition": "follow, discover, or ascertain the course of development of something",
+          "coreGlossShort": "to find someone or something by following information",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Everyday and investigative.",
+          "nuance": "Trace a missing person, trace your family history, trace a call.",
+          "naturalCollocations": [
+            {
+              "phrase": "trace his birth mother",
+              "source": "corpus"
+            },
+            {
+              "phrase": "trace back to",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Tom is trying to trace his birth mother.",
+              "note": "trying to trace his birth mother",
+              "source": "corpus"
+            },
+            {
+              "text": "trace major population movements for the Pueblo groups in particular",
+              "note": "tracing population movements",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "hide",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are about where something or someone is.",
+              "distinction": "Hide means keep something from being found; trace means find it.",
+              "exampleContrast": {
+                "target": "The police traced the call to a hotel.",
+                "other": "She hid the letter."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "The police found where the call came from, which contradicts 'hide'."
+              },
+              "blankFillTest": {
+                "sentence": "The police managed to ____ the phone call to a small hotel.",
+                "correctSpelling": "trace"
+              },
+              "additionalDistractors": [
+                "paint",
+                "swim"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 61.05,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::c9613997237f65491e06a014bcfff2df59b60534cf4c5d1eaf001e4764d4f15b::oewn-trace__1.10.01..",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 8.547
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "trace also means a harness strap, a drawing made by tracing and 'follow the course of development'. Kept: the noun 'a sign or small amount left behind' and the verb 'find where someone or something is'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "01befc8002e096a3dae61d300a623f518fee8493f537cf985555dbeb39aeaa45",
+      "spelling": "trust",
+      "totalSensesInSource": 37,
+      "coreSenses": [
+        {
+          "senseId": "wn::01befc8002e096a3dae61d300a623f518fee8493f537cf985555dbeb39aeaa45::oewn-trust__2.31.00..",
+          "pos": "verb",
+          "sourceDefinition": "have confidence or faith in",
+          "coreGlossShort": "to believe that someone is honest and will not harm you",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive; it presents the person or thing in a favourable light.",
+          "tone": "Used in everyday speech and writing.",
+          "nuance": "Trust someone; trust someone with something; 'trust me'.",
+          "naturalCollocations": [
+            {
+              "phrase": "trust me",
+              "source": "corpus"
+            },
+            {
+              "phrase": "trust you",
+              "source": "corpus"
+            },
+            {
+              "phrase": "trust someone with",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I don't trust anyone except myself.",
+              "note": "trusting no one except oneself",
+              "source": "corpus"
+            },
+            {
+              "text": "Trust me on this one.",
+              "note": "'Trust me on this one.'",
+              "source": "corpus"
+            },
+            {
+              "text": "Don't trust Tom with so much money.",
+              "note": "not trusting someone with money",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "doubt",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe what you think of someone's honesty.",
+              "distinction": "Doubt means not be sure someone is honest; trust means believe they are.",
+              "exampleContrast": {
+                "target": "I trust her completely.",
+                "other": "I doubt his story."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Lending a car to someone because they are an old friend shows belief in them, which contradicts 'doubt'."
+              },
+              "blankFillTest": {
+                "sentence": "I ____ him completely, so I lent him my car without asking questions.",
+                "correctSpelling": "trust"
+              },
+              "additionalDistractors": [
+                "hire",
+                "paint"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 155.39,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::01befc8002e096a3dae61d300a623f518fee8493f537cf985555dbeb39aeaa45::oewn-trust__2.31.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 76.813
+          },
+          "tier": "B2_1"
+        },
+        {
+          "senseId": "wn::01befc8002e096a3dae61d300a623f518fee8493f537cf985555dbeb39aeaa45::oewn-trust__1.09.01..",
+          "pos": "noun",
+          "sourceDefinition": "complete confidence in a person or plan etc",
+          "coreGlossShort": "the belief that someone is honest and reliable",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive; it presents the person or thing in a favourable light.",
+          "tone": "Everyday and formal.",
+          "nuance": "Have trust in someone, build trust, lose someone's trust.",
+          "naturalCollocations": [
+            {
+              "phrase": "trust in",
+              "source": "corpus"
+            },
+            {
+              "phrase": "absolute trust",
+              "source": "corpus"
+            },
+            {
+              "phrase": "the trust in our relationship",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I have absolute trust in Tom.",
+              "note": "having absolute trust in someone",
+              "source": "corpus"
+            },
+            {
+              "text": "I appreciate the trust in our relationship.",
+              "note": "appreciating trust in a relationship",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "trustee",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both come from the same root.",
+              "distinction": "A trustee is a person who manages money for others; trust is a feeling of confidence.",
+              "exampleContrast": {
+                "target": "Trust takes years to build.",
+                "other": "The trustees met on Monday."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Something that takes years to build and seconds to lose is a feeling (trust), not a person."
+              },
+              "blankFillTest": {
+                "sentence": "____ takes years to build and only seconds to lose.",
+                "correctSpelling": "trust"
+              },
+              "additionalDistractors": [
+                "traffic",
+                "furniture"
+              ]
+            }
+          ],
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "trust in",
+              "wrongPhrase": "trust on",
+              "whyWrong": "You have trust 'in' someone; 'trust on' is not correct."
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 155.39,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::01befc8002e096a3dae61d300a623f518fee8493f537cf985555dbeb39aeaa45::oewn-trust__2.31.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 4.415
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "trust also means a legal arrangement for property and a group of companies (antitrust). Kept: the verb 'believe someone is honest' and the noun 'confidence in someone'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "9aee30d6bde81b0b532215af7460e0d110e66623677e0f068dc20759b7f94749",
+      "spelling": "vessel",
+      "totalSensesInSource": 10,
+      "coreSenses": [
+        {
+          "senseId": "wn::9aee30d6bde81b0b532215af7460e0d110e66623677e0f068dc20759b7f94749::oewn-vessel__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "a craft designed for water transportation",
+          "coreGlossShort": "a ship or large boat",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Formal, news and maritime language.",
+          "nuance": "Vessel is the formal word for a ship; everyday speech says 'ship' or 'boat'.",
+          "naturalCollocations": [
+            {
+              "phrase": "the vessel will depart",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a fishing vessel",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The vessel will depart immediately.",
+              "note": "a vessel departing immediately",
+              "source": "corpus"
+            },
+            {
+              "text": "The coast guard searched the fishing vessel for illegal cargo.",
+              "note": "shows the formal maritime use in a news-like sentence",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "ship",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean a large boat.",
+              "distinction": "Ship is the everyday word; vessel is formal and used in official, legal and news contexts.",
+              "exampleContrast": {
+                "target": "The vessel sailed at dawn.",
+                "other": "The ship sailed at dawn."
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "Both are correct; vessel is the formal register."
+              },
+              "registerChoice": {
+                "scenarioDescription": "An official coast guard report describes a cargo ship stopped at sea.",
+                "correctSpelling": "vessel",
+                "whyCorrect": "Official maritime reports use 'vessel'."
+              },
+              "additionalDistractors": [
+                "kettle",
+                "bucket"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "average",
+            "corpusPerMillion": 18.5,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::9aee30d6bde81b0b532215af7460e0d110e66623677e0f068dc20759b7f94749::oewn-vessel__1.08.00..",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.841
+          },
+          "tier": "C1_3"
+        },
+        {
+          "senseId": "wn::9aee30d6bde81b0b532215af7460e0d110e66623677e0f068dc20759b7f94749::oewn-vessel__1.08.00..",
+          "pos": "noun",
+          "sourceDefinition": "a tube in which a body fluid circulates",
+          "coreGlossShort": "a tube that carries blood around the body (blood vessel)",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Medical and biology.",
+          "nuance": "Blood vessels include arteries, veins and capillaries.",
+          "naturalCollocations": [
+            {
+              "phrase": "blood vessel",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Cannulate the blood vessel in the neck",
+              "note": "a blood vessel in the neck",
+              "source": "corpus"
+            },
+            {
+              "text": "A burst blood vessel made his eye turn red.",
+              "note": "the medical sense in an everyday situation",
+              "source": "editorial"
+            },
+            {
+              "text": "The blood vessel was blocked by a clot.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The surgeon accidentally nicked a blood vessel.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Arteries, veins, and capillaries are the three main types of blood vessel.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The doctor may advise cautery, a method that burns the blood vessel with electric current, silver nitrate or a laser.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The greatest wisdom has no shape; the greatest vessel is the latest to be completed; the greatest music has the most tenuous notes.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "nerve",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are thin structures inside the body.",
+              "distinction": "A nerve carries signals; a blood vessel carries blood.",
+              "exampleContrast": {
+                "target": "A blood vessel burst in his eye.",
+                "other": "The dentist touched a nerve."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Blood flows through vessels, not nerves."
+              },
+              "blankFillTest": {
+                "sentence": "Blood flows from the heart through every ____ in the body.",
+                "correctSpelling": "vessel"
+              },
+              "additionalDistractors": [
+                "bone",
+                "tooth"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "average",
+            "corpusPerMillion": 18.5,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::9aee30d6bde81b0b532215af7460e0d110e66623677e0f068dc20759b7f94749::oewn-vessel__1.08.00..",
+            "basicSenseEvidence": "all",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 15.977
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "vessel has three senses and all three are kept as two entries: a ship and a container are common in writing; the blood vessel is a fixed medical phrase.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "e29d5d4389ba3ce6560babc056af95f752866194ac9c2328c03ef03409caac61",
+      "spelling": "appeal",
+      "totalSensesInSource": 32,
+      "coreSenses": [
+        {
+          "senseId": "wn::e29d5d4389ba3ce6560babc056af95f752866194ac9c2328c03ef03409caac61::oewn-appeal__2.37.00..",
+          "pos": "verb",
+          "sourceDefinition": "be attractive to",
+          "coreGlossShort": "to seem attractive or interesting to someone",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive; it presents the person or thing in a favourable light.",
+          "tone": "Everyday and marketing.",
+          "nuance": "Something appeals TO someone. Noun: 'universal appeal'.",
+          "naturalCollocations": [
+            {
+              "phrase": "appeal to",
+              "source": "corpus"
+            },
+            {
+              "phrase": "appeal to a younger market",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The places I go to won't appeal to you.",
+              "note": "places that won't appeal to someone",
+              "source": "corpus"
+            },
+            {
+              "text": "the old product was reincarnated to appeal to a younger market",
+              "note": "a product changed to appeal to a younger market",
+              "source": "corpus"
+            },
+            {
+              "text": "Women who drink beer from a bottle don't appeal to me.",
+              "note": "something that doesn't appeal to someone",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "apply",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words look similar.",
+              "distinction": "Apply means request formally (apply for a job) or put on; appeal to means attract.",
+              "exampleContrast": {
+                "target": "Spicy food doesn't appeal to me.",
+                "other": "She applied for the job."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "'Doesn't apply to me' means 'is not relevant to me', not 'does not attract me'; with 'Spicy food ... I prefer mild dishes', only 'appeal' fits."
+              },
+              "blankFillTest": {
+                "sentence": "Spicy food doesn't really ____ to me; I prefer mild dishes.",
+                "correctSpelling": "appeal"
+              },
+              "additionalDistractors": [
+                "belong",
+                "listen"
+              ]
+            }
+          ],
+          "collocationDiscriminations": [
+            {
+              "correctPhrase": "appeal to",
+              "wrongPhrase": "appeal for",
+              "whyWrong": "Something attractive 'appeals to' someone; 'appeal for' means ask for something (appeal for help)."
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 73.26,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::e29d5d4389ba3ce6560babc056af95f752866194ac9c2328c03ef03409caac61::oewn-appeal__2.41.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.748
+          },
+          "tier": "C1_3"
+        },
+        {
+          "senseId": "wn::e29d5d4389ba3ce6560babc056af95f752866194ac9c2328c03ef03409caac61::oewn-appeal__2.41.00..",
+          "pos": "verb",
+          "sourceDefinition": "take a court case to a higher court for review",
+          "coreGlossShort": "to ask a higher court to change a legal decision",
+          "register": [
+            "official"
+          ],
+          "connotation": "Neutral, serious; the word itself carries no strong positive or negative feeling.",
+          "tone": "Legal and news language.",
+          "nuance": "Appeal a conviction / a decision (American) or appeal against it (British); noun: file an appeal.",
+          "naturalCollocations": [
+            {
+              "phrase": "appeal his conviction",
+              "source": "corpus"
+            },
+            {
+              "phrase": "file an appeal",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Sami plans to appeal his conviction.",
+              "note": "planning to appeal a conviction",
+              "source": "corpus"
+            },
+            {
+              "text": "Their lawyer filed an appeal.",
+              "note": "a lawyer filing an appeal",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom's appeal has been denied.",
+              "note": "an appeal being denied",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "accept",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how someone responds to a court decision.",
+              "distinction": "Accept means agree to it; appeal means challenge it in a higher court.",
+              "exampleContrast": {
+                "target": "He will appeal the verdict.",
+                "other": "He accepted the verdict."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A lawyer who believes the decision is wrong will challenge it, which contradicts 'accept'."
+              },
+              "blankFillTest": {
+                "sentence": "His lawyer says he will ____ the decision because the judge made a mistake.",
+                "correctSpelling": "appeal"
+              },
+              "additionalDistractors": [
+                "bake",
+                "paint"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 73.26,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::e29d5d4389ba3ce6560babc056af95f752866194ac9c2328c03ef03409caac61::oewn-appeal__2.41.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 6.728
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "appeal also means an urgent request for money and 'resort to an authority'. Kept: 'be attractive to' (appeal to) and the legal 'ask a higher court to change a decision'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "7d540111ef92fd16337bbce643a5aabe7a503ef8cad0a004dc7c3fcafe5a287b",
+      "spelling": "bill",
+      "totalSensesInSource": 41,
+      "coreSenses": [
+        {
+          "senseId": "wn::7d540111ef92fd16337bbce643a5aabe7a503ef8cad0a004dc7c3fcafe5a287b::oewn-bill__1.10.01..",
+          "pos": "noun",
+          "sourceDefinition": "an itemized statement of money owed for goods shipped or services rendered",
+          "coreGlossShort": "a document showing how much money you must pay",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Everyday; British restaurants ask for 'the bill', Americans 'the check'.",
+          "nuance": "Pay the bill, split the bill, the electric bill; idiom 'foot the bill' = pay.",
+          "naturalCollocations": [
+            {
+              "phrase": "pay the bill",
+              "source": "corpus"
+            },
+            {
+              "phrase": "split the bill",
+              "source": "corpus"
+            },
+            {
+              "phrase": "electric bill",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Yanni didn't pay the electric bill.",
+              "note": "not paying the electric bill",
+              "source": "corpus"
+            },
+            {
+              "text": "I agreed to split the bill with Tom.",
+              "note": "Shows this sense in context: splitting the bill",
+              "source": "corpus"
+            },
+            {
+              "text": "The man left the restaurant without paying his bill.",
+              "note": "leaving without paying the bill",
+              "source": "corpus"
+            },
+            {
+              "text": "naturally, the lawyer sent us a huge bill",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "tip",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are money paid in a restaurant.",
+              "distinction": "A tip is extra money you choose to give; the bill is what you must pay.",
+              "exampleContrast": {
+                "target": "Could we have the bill, please?",
+                "other": "We left a tip."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "The electricity company sends what you owe; a tip is a voluntary extra, not sent by a company."
+              },
+              "blankFillTest": {
+                "sentence": "We haven't paid the electricity ____ yet, and it is due on Friday.",
+                "correctSpelling": "bill"
+              },
+              "additionalDistractors": [
+                "socket",
+                "lamp"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 109.14,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::7d540111ef92fd16337bbce643a5aabe7a503ef8cad0a004dc7c3fcafe5a287b::oewn-bill__1.10.04..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 9.258
+          },
+          "tier": "C1_1"
+        },
+        {
+          "senseId": "wn::7d540111ef92fd16337bbce643a5aabe7a503ef8cad0a004dc7c3fcafe5a287b::oewn-bill__1.10.04..",
+          "pos": "noun",
+          "sourceDefinition": "a statute in draft before it becomes law",
+          "coreGlossShort": "a written proposal for a new law",
+          "register": [
+            "official"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Politics and news contexts.",
+          "nuance": "Parliament passes, debates or rejects a bill; once passed, it becomes an act or law.",
+          "naturalCollocations": [
+            {
+              "phrase": "pass the bill",
+              "source": "editorial"
+            },
+            {
+              "phrase": "push the bill through",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The government pushed the bill through the Diet.",
+              "note": "a government pushing a bill through parliament",
+              "source": "corpus"
+            },
+            {
+              "text": "Parliament will vote on the new climate bill next week.",
+              "note": "the law-proposal sense in a typical news setting",
+              "source": "editorial"
+            },
+            {
+              "text": "The governor should act on the new energy bill",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The bill's correct, thank you.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "ballot",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are connected with voting.",
+              "distinction": "A ballot is the paper a voter marks; a bill is a proposed law.",
+              "exampleContrast": {
+                "target": "The bill passed by ten votes.",
+                "other": "Voters filled in their ballots."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Parliament debates proposed laws, not voters' papers."
+              },
+              "blankFillTest": {
+                "sentence": "Parliament debated the new education ____ for three days before passing it.",
+                "correctSpelling": "bill"
+              },
+              "additionalDistractors": [
+                "teacher",
+                "stadium"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 109.14,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::7d540111ef92fd16337bbce643a5aabe7a503ef8cad0a004dc7c3fcafe5a287b::oewn-bill__1.10.04..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 67.728
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "bill also means a bird's beak, a cap's brim, a poster and a cutting tool. Kept: 'statement of money owed' and 'a proposed law'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "9b71b1c022bd84e4d9b4aef5507b0818b6f39da332bf32b2973452be3d5f6774",
+      "spelling": "board",
+      "totalSensesInSource": 37,
+      "coreSenses": [
+        {
+          "senseId": "wn::9b71b1c022bd84e4d9b4aef5507b0818b6f39da332bf32b2973452be3d5f6774::oewn-board__1.06.00..",
+          "pos": "noun",
+          "sourceDefinition": "a flat piece of material designed for a special purpose",
+          "coreGlossShort": "a flat piece of wood or other material used for a purpose",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Used in everyday speech and writing.",
+          "nuance": "Cutting board, chessboard, notice board, whiteboard.",
+          "naturalCollocations": [
+            {
+              "phrase": "cutting board",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a board with 64 squares",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I ordered a new cutting board from a catalog.",
+              "note": "ordering a new cutting board",
+              "source": "corpus"
+            },
+            {
+              "text": "Avoid cutting strong-smelling foods like garlic and onions on a wooden cutting board.",
+              "note": "cutting garlic on a wooden cutting board",
+              "source": "corpus"
+            },
+            {
+              "text": "Checkers can be played on a board with 64 (8X8) or 100 (10X10) squares, alternately light and dark.",
+              "note": "a game board with 64 squares",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "bored",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words sound exactly the same.",
+              "distinction": "Bored is how you feel when nothing is interesting; a board is a flat piece of material.",
+              "exampleContrast": {
+                "target": "Chop the onions on a cutting board.",
+                "other": "I'm bored."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Onions are chopped on a flat object; 'a wooden bored' is not a noun phrase."
+              },
+              "blankFillTest": {
+                "sentence": "Chop the onions on a wooden ____ so you don't damage the counter.",
+                "correctSpelling": "board"
+              },
+              "additionalDistractors": [
+                "bowl",
+                "towel"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 112.47,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::9b71b1c022bd84e4d9b4aef5507b0818b6f39da332bf32b2973452be3d5f6774::oewn-board__1.14.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 3.652
+          },
+          "tier": "C1_2"
+        },
+        {
+          "senseId": "wn::9b71b1c022bd84e4d9b4aef5507b0818b6f39da332bf32b2973452be3d5f6774::oewn-board__1.14.00..",
+          "pos": "noun",
+          "sourceDefinition": "a committee having supervisory powers",
+          "coreGlossShort": "a group of people who make decisions for a company or organization",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral, official; the word itself carries no strong positive or negative feeling.",
+          "tone": "Business and organizational language.",
+          "nuance": "Board of directors, board of trustees; 'on the board' = a member.",
+          "naturalCollocations": [
+            {
+              "phrase": "board of trustees",
+              "source": "corpus"
+            },
+            {
+              "phrase": "board of directors",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The chairman addressed the board of trustees",
+              "note": "addressing a board of trustees",
+              "source": "corpus"
+            },
+            {
+              "text": "The board of directors voted to hire a new CEO.",
+              "note": "shows the company-leadership sense",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "crowd",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are groups of people.",
+              "distinction": "A crowd is many people together with no official role; a board is an official decision-making group.",
+              "exampleContrast": {
+                "target": "The board approved the budget.",
+                "other": "A crowd gathered outside."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Official company decisions are made by the board of directors; 'crowd of directors' is not a body."
+              },
+              "blankFillTest": {
+                "sentence": "The ____ of directors voted to hire a new chief executive.",
+                "correctSpelling": "board"
+              },
+              "additionalDistractors": [
+                "queue",
+                "choir"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 112.47,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::9b71b1c022bd84e4d9b4aef5507b0818b6f39da332bf32b2973452be3d5f6774::oewn-board__1.14.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 72.305
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "board has many senses (food and 'full board', a circuit board, a switchboard, a table). Kept: 'flat piece of wood or material' (cutting board, game board), 'a group that runs an organization', and the verb 'get on a plane or ship' is noted in examples.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "fcce49047e714afffc4f1581b5ce472263ed7631521c9c8d5bcded98d3988d6d",
+      "spelling": "branch",
+      "totalSensesInSource": 27,
+      "coreSenses": [
+        {
+          "senseId": "wn::fcce49047e714afffc4f1581b5ce472263ed7631521c9c8d5bcded98d3988d6d::oewn-branch__1.20.00..",
+          "pos": "noun",
+          "sourceDefinition": "a division of a stem, or secondary stem arising from the main stem of a plant",
+          "coreGlossShort": "a part of a tree that grows out from the trunk",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Everyday; idiom 'saw off the branch you're sitting on'.",
+          "nuance": "A branch grows from the trunk; twigs grow from branches.",
+          "naturalCollocations": [
+            {
+              "phrase": "the highest branch",
+              "source": "corpus"
+            },
+            {
+              "phrase": "a heavy branch",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The bird landed on the highest branch",
+              "note": "a bird landing on the highest branch",
+              "source": "corpus"
+            },
+            {
+              "text": "Ziri lifted the heavy branch with ease.",
+              "note": "lifting a heavy branch",
+              "source": "corpus"
+            },
+            {
+              "text": "It's the equivalent of sawing off the branch you're sitting on.",
+              "note": "the idiom about sawing off your own branch",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "root",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are parts of a tree.",
+              "distinction": "Roots grow under the ground; branches grow above it.",
+              "exampleContrast": {
+                "target": "The bird sat on a branch.",
+                "other": "The tree's roots go deep."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A bird lands high up in the tree, which contradicts 'root' (underground)."
+              },
+              "blankFillTest": {
+                "sentence": "The little bird landed on the highest ____ of the tree.",
+                "correctSpelling": "branch"
+              },
+              "additionalDistractors": [
+                "trunk",
+                "seed"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 56.98,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::fcce49047e714afffc4f1581b5ce472263ed7631521c9c8d5bcded98d3988d6d::oewn-branch__1.14.00..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.57
+          },
+          "tier": "C1_3"
+        },
+        {
+          "senseId": "wn::fcce49047e714afffc4f1581b5ce472263ed7631521c9c8d5bcded98d3988d6d::oewn-branch__1.14.00..",
+          "pos": "noun",
+          "sourceDefinition": "a division of some larger or more complex organization",
+          "coreGlossShort": "one local office or shop of a larger organization",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Business, banking and news.",
+          "nuance": "A bank branch, open a new branch; the main office is the headquarters.",
+          "naturalCollocations": [
+            {
+              "phrase": "open a new branch",
+              "source": "editorial"
+            },
+            {
+              "phrase": "a local branch",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Next month, we'll be opening a new branch in Chicago.",
+              "note": "opening a new branch in Chicago",
+              "source": "corpus"
+            },
+            {
+              "text": "The headquarters of the Central Military District, the Presidium of the Ural Branch of the Russian Academy of Sciences, and 35 territorial bodies of the federal government are located here.",
+              "note": "the Ural Branch of an academy",
+              "source": "corpus"
+            },
+            {
+              "text": "There is a philosophical branch of Buddhism, and a religious one, and in each of them several tendencies have developed.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "brunch",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The two words look and sound similar.",
+              "distinction": "Brunch is a late breakfast meal; a branch is a local office.",
+              "exampleContrast": {
+                "target": "The bank has a branch in every town.",
+                "other": "We had brunch at eleven."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A bank opens offices, not meals."
+              },
+              "blankFillTest": {
+                "sentence": "The bank is opening a new ____ in the city centre next month.",
+                "correctSpelling": "branch"
+              },
+              "additionalDistractors": [
+                "recipe",
+                "season"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 56.98,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::fcce49047e714afffc4f1581b5ce472263ed7631521c9c8d5bcded98d3988d6d::oewn-branch__1.14.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 27.919
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "branch also means a stream, a fork shape and a consequence. Kept: 'part of a tree' and 'a local office of a company or organization'.",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    },
+    {
+      "headwordId": "038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431",
+      "spelling": "cast",
+      "totalSensesInSource": 76,
+      "coreSenses": [
+        {
+          "senseId": "wn::038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431::oewn-cast__1.14.00..",
+          "pos": "noun",
+          "sourceDefinition": "the actors in a play",
+          "coreGlossShort": "all the actors in a film, play or show",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Entertainment contexts.",
+          "nuance": "The cast is the actors; the crew is the people who work behind the camera. Verb: cast someone in a role.",
+          "naturalCollocations": [
+            {
+              "phrase": "the cast",
+              "source": "editorial"
+            },
+            {
+              "phrase": "cast in the role",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "He cast a young woman in the role of Desdemona",
+              "note": "casting a young woman as Desdemona",
+              "source": "corpus"
+            },
+            {
+              "text": "The whole cast came on stage to bow at the end of the play.",
+              "note": "the actors-as-a-group sense in a theatre",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "crew",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are groups who make a film or play.",
+              "distinction": "The crew works behind the scenes (camera, lights); the cast are the actors on screen or stage.",
+              "exampleContrast": {
+                "target": "The cast took a bow.",
+                "other": "The camera crew packed up."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Actors on stage who bow are the cast, not the crew behind the scenes."
+              },
+              "blankFillTest": {
+                "sentence": "At the end of the play, the whole ____ came on stage to bow.",
+                "correctSpelling": "cast"
+              },
+              "additionalDistractors": [
+                "audience",
+                "ticket"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 46.62,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431::oewn-cast__1.06.02..",
+            "basicSenseEvidence": "general",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 5.245
+          },
+          "tier": "C1_1"
+        },
+        {
+          "senseId": "wn::038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431::oewn-cast__1.06.02..",
+          "pos": "noun",
+          "sourceDefinition": "bandage consisting of a firm covering (often made of plaster of Paris) that immobilizes broken bones while they heal",
+          "coreGlossShort": "a hard covering that holds a broken bone still while it heals",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; the word itself carries no strong positive or negative feeling.",
+          "tone": "Medical and everyday.",
+          "nuance": "Wear a cast, have your arm in a cast, a plaster cast.",
+          "naturalCollocations": [
+            {
+              "phrase": "wear a cast",
+              "source": "corpus"
+            },
+            {
+              "phrase": "plaster cast",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The doctor told Tom that he had to wear a cast for three weeks.",
+              "note": "having to wear a cast for three weeks",
+              "source": "corpus"
+            },
+            {
+              "text": "Being alone is above all just a kind of mental plaster cast, in which something heals.",
+              "note": "a mental 'plaster cast' as a metaphor",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "bandage",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are used to treat injuries.",
+              "distinction": "A bandage is soft cloth for a cut or sprain; a cast is hard and holds a broken bone still.",
+              "exampleContrast": {
+                "target": "His broken leg is in a cast.",
+                "other": "Put a bandage on the cut."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A broken bone needs a hard covering for weeks; a soft bandage cannot hold it still for that purpose."
+              },
+              "blankFillTest": {
+                "sentence": "She broke her arm and had to wear a hard plaster ____ for six weeks.",
+                "correctSpelling": "cast"
+              },
+              "additionalDistractors": [
+                "glove",
+                "sleeve"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 46.62,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431::oewn-cast__1.06.02..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 2.914
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "cast has many senses (a mould, appearance, a fishing throw, dice). Kept: the noun 'the actors in a film or play', the medical 'plaster cast' and the verb in fixed phrases (cast a vote, cast a glance).",
+      "enrichedAtUtc": "2026-12-23T00:00:00.000Z",
+      "confidence": "editorial_authored"
+    }
+  ]
+}

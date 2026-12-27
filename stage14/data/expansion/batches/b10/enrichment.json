@@ -1,0 +1,1574 @@
+{
+ "schemaVersion": "stage14-enrichment-v1",
+ "batchLabel": "expansion_b10",
+ "words": [
+  {
+   "headwordId": "2993df7c017e595188b527cf94e3c2fe2807c5aec50385092105b55c5468b4d4",
+   "spelling": "sin",
+   "totalSensesInSource": 16,
+   "coreSenses": [
+    {
+     "senseId": "wn::2993df7c017e595188b527cf94e3c2fe2807c5aec50385092105b55c5468b4d4::oewn-sin__1.04.00..",
+     "pos": "noun",
+     "sourceDefinition": "an act that is regarded by theologians as a transgression of God's will",
+     "coreGlossShort": "an act that breaks a religious or moral law",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Negative; religious.",
+     "tone": "Religion and everyday (figurative).",
+     "nuance": "commit a sin; a major/deadly sin; Hate the sin, love the sinner.",
+     "naturalCollocations": [
+      {
+       "phrase": "major sin",
+       "source": "corpus"
+      },
+      {
+       "phrase": "greatest sin",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Getting drunk is a major sin in Islam.",
+       "note": "forbidden in a religion",
+       "source": "corpus"
+      },
+      {
+       "text": "In many religions, masturbation is considered a sin and an impure act.",
+       "note": "Shows this sense in use: an impure act.",
+       "source": "corpus"
+      },
+      {
+       "text": "Hate the sin, love the sinner.",
+       "note": "hate the act, love the person",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "virtue",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are moral judgements about an action or quality.",
+       "distinction": "A sin is a wrong act against religious law; a virtue is a good quality.",
+       "exampleContrast": {
+        "target": "Lying is a sin.",
+        "other": "Honesty is a virtue."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Something that must be confessed is a wrong act."
+       },
+       "blankFillTest": {
+        "sentence": "In many religions, lying is considered a ____ that must be confessed.",
+        "correctSpelling": "sin"
+       },
+       "additionalDistractors": [
+        "duty",
+        "gift"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: an act against religious or moral law (noun). The maths abbreviation (sin) and Hebrew letter are left out; the verb is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b10"
+  },
+  {
+   "headwordId": "f5a23e734e8c9cc0a8fafec7d46bd6bba27fd7ce3c4291746b4fd93cdab7c83e",
+   "spelling": "cease",
+   "totalSensesInSource": 7,
+   "coreSenses": [
+    {
+     "senseId": "wn::f5a23e734e8c9cc0a8fafec7d46bd6bba27fd7ce3c4291746b4fd93cdab7c83e::oewn-cease__2.42.00..",
+     "pos": "verb",
+     "sourceDefinition": "put an end to a state or an activity",
+     "coreGlossShort": "to stop doing something or stop existing",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Formal and official.",
+     "nuance": "cease operations / production; cease to (exist / amaze); cease and desist (legal).",
+     "naturalCollocations": [
+      {
+       "phrase": "cease operations",
+       "source": "corpus"
+      },
+      {
+       "phrase": "cease to",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Dead leaves forever cease to move.",
+       "note": "Shows this sense in use: stop moving.",
+       "source": "corpus"
+      },
+      {
+       "text": "May the absurd and inhuman war cease! And may peace and concord prevail!",
+       "note": "Shows this sense in use: may the war end.",
+       "source": "corpus"
+      },
+      {
+       "text": "The factory will cease operations next month.",
+       "note": "Shows this sense in use: the factory stops.",
+       "source": "corpus"
+      },
+      {
+       "text": "I never cease to be amazed at the transience of our mortal life.",
+       "note": "never stop being amazed",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "begin",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe a change in an activity.",
+       "distinction": "To cease is to stop; to begin is to start.",
+       "exampleContrast": {
+        "target": "The factory ceased production.",
+        "other": "The factory began production."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A factory closing for good stops production."
+       },
+       "blankFillTest": {
+        "sentence": "The old factory will ____ production at the end of the year and close for good.",
+        "correctSpelling": "cease"
+       },
+       "additionalDistractors": [
+        "expand",
+        "increase"
+       ]
+      },
+      {
+       "otherSpelling": "stop",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean end an activity.",
+       "distinction": "Cease is formal (notices, law); stop is everyday.",
+       "exampleContrast": {
+        "target": "The service will cease on 1 May.",
+        "other": "Stop talking!"
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "An official notice uses the formal verb."
+       },
+       "registerChoice": {
+        "scenarioDescription": "An official notice announces that the night bus service will end on 1 May.",
+        "correctSpelling": "cease",
+        "whyCorrect": "'Cease' is formal; 'stop' is everyday."
+       },
+       "additionalDistractors": [
+        "begin"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: stop (formal). The noun only exists in 'without cease'.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b10"
+  },
+  {
+   "headwordId": "49bfbb0b716061ba82751f5fa47a796581aa9d6b447ed70834ca8fe9b23b17c0",
+   "spelling": "gang",
+   "totalSensesInSource": 24,
+   "coreSenses": [
+    {
+     "senseId": "wn::49bfbb0b716061ba82751f5fa47a796581aa9d6b447ed70834ca8fe9b23b17c0::oewn-gang__1.14.01..",
+     "pos": "noun",
+     "sourceDefinition": "an association of criminals",
+     "coreGlossShort": "a group of criminals or violent young people",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+     "tone": "Used mainly in news and everyday contexts.",
+     "nuance": "join a gang; a member of a gang; gang violence.",
+     "naturalCollocations": [
+      {
+       "phrase": "member of a gang",
+       "source": "corpus"
+      },
+      {
+       "phrase": "joined the gang",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Ziri joined a famous gang.",
+       "note": "joined a criminal group",
+       "source": "corpus"
+      },
+      {
+       "text": "Ziri got involved with a gang in high school.",
+       "note": "Shows this sense in use: involved at school.",
+       "source": "corpus"
+      },
+      {
+       "text": "He was attacked by a gang. They beat him and took away his wallet.",
+       "note": "Shows this sense in use: attacked by a group.",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom isn't in a gang.",
+       "note": "Shows this sense in use: not in one.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "choir",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are groups of people.",
+       "distinction": "A gang is a group of criminals; a choir is a group of singers.",
+       "exampleContrast": {
+        "target": "The gang robbed a bank.",
+        "other": "The choir sang beautifully."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "People who rob banks form a criminal gang."
+       },
+       "blankFillTest": {
+        "sentence": "The police arrested three members of a criminal ____ who had robbed several banks.",
+        "correctSpelling": "gang"
+       },
+       "additionalDistractors": [
+        "orchestra",
+        "jury"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a group of criminals. 'A group of friends' (the gang) is informal and close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b10"
+  },
+  {
+   "headwordId": "73d805be762751aa4785797620b276477490af34ab027cbfcb75c1004dc63ded",
+   "spelling": "manual",
+   "totalSensesInSource": 21,
+   "coreSenses": [
+    {
+     "senseId": "wn::73d805be762751aa4785797620b276477490af34ab027cbfcb75c1004dc63ded::oewn-manual__1.10.00..",
+     "pos": "noun",
+     "sourceDefinition": "a small handbook",
+     "coreGlossShort": "a book that tells you how to use or repair something",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Everyday and technical.",
+     "nuance": "instruction / user / owner's manual.",
+     "naturalCollocations": [
+      {
+       "phrase": "instruction manual",
+       "source": "corpus"
+      },
+      {
+       "phrase": "read the manual",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "It's best to keep a household medical manual by your pillow and read it from time to time.",
+       "note": "Shows this sense in use: a medical handbook.",
+       "source": "corpus"
+      },
+      {
+       "text": "If I'd only taken the time to read the instruction manual!",
+       "note": "Shows this sense in use: should have read it.",
+       "source": "corpus"
+      },
+      {
+       "text": "Have you read the manual?",
+       "note": "Shows this sense in use: have you read it?.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "receipt",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are papers that come with a product.",
+       "distinction": "A manual explains how to use something; a receipt proves you paid.",
+       "exampleContrast": {
+        "target": "Read the instruction manual.",
+        "other": "Keep the receipt."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "To learn how to set up a printer, read the instructions."
+       },
+       "blankFillTest": {
+        "sentence": "If you don't know how to set up the printer, read the instruction ____.",
+        "correctSpelling": "manual"
+       },
+       "additionalDistractors": [
+        "label",
+        "envelope"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::73d805be762751aa4785797620b276477490af34ab027cbfcb75c1004dc63ded::oewn-manual__5.00.00.blue-collar.00",
+     "pos": "adjective",
+     "sourceDefinition": "doing or requiring physical work",
+     "coreGlossShort": "done with the hands and physical effort, not by machines or the mind",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in work contexts.",
+     "nuance": "manual work / labour / worker.",
+     "naturalCollocations": [
+      {
+       "phrase": "manual worker",
+       "source": "corpus"
+      },
+      {
+       "phrase": "manual labor",
+       "source": "corpus"
+      },
+      {
+       "phrase": "manual work",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Carlos is a skilled manual worker with years of experience.",
+       "note": "a skilled hand worker",
+       "source": "corpus"
+      },
+      {
+       "text": "\"So you believe that everyone should do manual labor, no exceptions?\" the doctor asked.",
+       "note": "Shows this sense in use: physical labour.",
+       "source": "corpus"
+      },
+      {
+       "text": "Unfortunately, it was just manual work.",
+       "note": "Shows this sense in use: only physical work.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "automatic",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how work is done.",
+       "distinction": "Manual work is done by hand; automatic work is done by a machine.",
+       "exampleContrast": {
+        "target": "Lifting boxes is manual work.",
+        "other": "The doors are automatic."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Lifting and carrying rocks all day is work done by hand."
+       },
+       "blankFillTest": {
+        "sentence": "Building the stone wall was hard ____ work: lifting and carrying heavy rocks all day.",
+        "correctSpelling": "manual"
+       },
+       "additionalDistractors": [
+        "digital",
+        "mental"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a book of instructions (noun), and done with the hands (adjective: manual work). The military drill is left out.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b10"
+  },
+  {
+   "headwordId": "e12fc71cb9226fd0d7065a13cd207702a26b4a0d0aa77886c25485d9c24cc4ff",
+   "spelling": "grasp",
+   "totalSensesInSource": 12,
+   "coreSenses": [
+    {
+     "senseId": "wn::e12fc71cb9226fd0d7065a13cd207702a26b4a0d0aa77886c25485d9c24cc4ff::oewn-grasp__2.31.00..",
+     "pos": "verb",
+     "sourceDefinition": "get the meaning of something",
+     "coreGlossShort": "to understand something, especially something difficult",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Everyday and academic.",
+     "nuance": "grasp an idea / concept / the meaning.",
+     "naturalCollocations": [
+      {
+       "phrase": "grasp some concepts",
+       "source": "corpus"
+      },
+      {
+       "phrase": "grasp the correlation",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I'm unable to grasp the correlation between these two things.",
+       "note": "can't understand the link",
+       "source": "corpus"
+      },
+      {
+       "text": "You aren't old enough to grasp some concepts.",
+       "note": "too young to understand",
+       "source": "corpus"
+      },
+      {
+       "text": "Yanni began to grasp the trouble Skura was in.",
+       "note": "Shows this sense in use: began to understand.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "forget",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe what happens to an idea in your mind.",
+       "distinction": "To grasp an idea is to understand it; to forget it is to lose it from memory.",
+       "exampleContrast": {
+        "target": "She grasped the idea quickly.",
+        "other": "She forgot the idea."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A complicated idea is hard to understand at first."
+       },
+       "blankFillTest": {
+        "sentence": "The idea was so complicated that most students couldn't ____ it at first.",
+        "correctSpelling": "grasp"
+       },
+       "additionalDistractors": [
+        "ignore",
+        "repeat"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: understand (verb). Physical grasp (hold firmly) and the nouns are close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b10"
+  },
+  {
+   "headwordId": "3f8d4a73b108e4fdef332d37d8908f96f996b63de4b56b8ca70560a413e1b54f",
+   "spelling": "hedge",
+   "totalSensesInSource": 19,
+   "coreSenses": [
+    {
+     "senseId": "wn::3f8d4a73b108e4fdef332d37d8908f96f996b63de4b56b8ca70560a413e1b54f::oewn-hedge__1.06.00..",
+     "pos": "noun",
+     "sourceDefinition": "a fence formed by a row of closely planted shrubs or bushes",
+     "coreGlossShort": "a row of bushes growing close together, used as a fence",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Gardens and countryside.",
+     "nuance": "trim / cut the hedge; a thick hedge.",
+     "naturalCollocations": [
+      {
+       "phrase": "dense hedge",
+       "source": "corpus"
+      },
+      {
+       "phrase": "trimmed the hedge",
+       "source": "corpus"
+      },
+      {
+       "phrase": "in the hedge",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The garden is surrounded by a dense hedge.",
+       "note": "Shows this sense in use: around the garden.",
+       "source": "corpus"
+      },
+      {
+       "text": "Have you trimmed the hedge?",
+       "note": "Shows this sense in use: cut it.",
+       "source": "corpus"
+      },
+      {
+       "text": "There's a blackbird nesting in the hedge.",
+       "note": "Shows this sense in use: a bird nests there.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "wall",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both can form the edge of a garden.",
+       "distinction": "A hedge is a row of growing bushes; a wall is built of stone or brick.",
+       "exampleContrast": {
+        "target": "Trim the hedge.",
+        "other": "Paint the wall."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A thick green place for a bird's nest is a hedge."
+       },
+       "blankFillTest": {
+        "sentence": "A blackbird built its nest in the thick green ____ at the bottom of the garden.",
+        "correctSpelling": "hedge"
+       },
+       "additionalDistractors": [
+        "path",
+        "roof"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a row of bushes forming a fence. Finance (hedge fund) and 'avoid answering' (hedge) are left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b10"
+  },
+  {
+   "headwordId": "256e8abbe78fb903c9463226109ae236bf53836f66e021ea175a6802753b7930",
+   "spelling": "neat",
+   "totalSensesInSource": 21,
+   "coreSenses": [
+    {
+     "senseId": "wn::256e8abbe78fb903c9463226109ae236bf53836f66e021ea175a6802753b7930::oewn-neat__5.00.00.tidy.00",
+     "pos": "adjective",
+     "sourceDefinition": "clean or organized",
+     "coreGlossShort": "tidy and carefully arranged",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Positive: suggests something good or admired.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "neat rows / piles / handwriting; neat and tidy.",
+     "naturalCollocations": [
+      {
+       "phrase": "neat rows",
+       "source": "corpus"
+      },
+      {
+       "phrase": "neat piles",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Yanni is neat and clean-shaven.",
+       "note": "clean-shaven and tidy",
+       "source": "corpus"
+      },
+      {
+       "text": "He’s very neat and careful with his physical appearance.",
+       "note": "careful with appearance",
+       "source": "corpus"
+      },
+      {
+       "text": "Ziri planted vegetables in neat rows.",
+       "note": "Shows this sense in use: vegetables in rows.",
+       "source": "corpus"
+      },
+      {
+       "text": "Ziri arranged the debris in neat piles.",
+       "note": "Shows this sense in use: debris in piles.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "messy",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how organised something is.",
+       "distinction": "Neat means tidy; messy means untidy.",
+       "exampleContrast": {
+        "target": "Her room is neat.",
+        "other": "His room is messy."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Everything in its place means tidy."
+       },
+       "blankFillTest": {
+        "sentence": "Her desk is always ____: every pen and paper is in its place.",
+        "correctSpelling": "neat"
+       },
+       "additionalDistractors": [
+        "dirty",
+        "crowded"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: tidy and organised. 'Excellent' (informal, American) and 'neat whisky' are left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b10"
+  },
+  {
+   "headwordId": "59a56e97bc0c924749081be8364b10d76825954e22b551848e381828522a6443",
+   "spelling": "probe",
+   "totalSensesInSource": 18,
+   "coreSenses": [
+    {
+     "senseId": "wn::59a56e97bc0c924749081be8364b10d76825954e22b551848e381828522a6443::oewn-probe__1.04.00..",
+     "pos": "noun",
+     "sourceDefinition": "an exploratory action or expedition",
+     "coreGlossShort": "a spacecraft without people, sent to explore space",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in science and news contexts.",
+     "nuance": "space probe; send / launch a probe.",
+     "naturalCollocations": [
+      {
+       "phrase": "space probe",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Karl was controlling a mechanical arm to catch the space probe.",
+       "note": "caught by a robot arm",
+       "source": "corpus"
+      },
+      {
+       "text": "The probe launch was successful.",
+       "note": "launched successfully",
+       "source": "corpus"
+      },
+      {
+       "text": "A NASA probe has reached Jupiter for the first up-close study of the largest planet in the solar system.",
+       "note": "Shows this sense in use: reached Jupiter.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "astronaut",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both travel into space.",
+       "distinction": "A probe is an unmanned spacecraft; an astronaut is a person.",
+       "exampleContrast": {
+        "target": "The probe reached Mars.",
+        "other": "The astronaut walked on the Moon."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "An unmanned explorer is a probe, not a person."
+       },
+       "blankFillTest": {
+        "sentence": "NASA sent an unmanned ____ to study Jupiter's moons up close.",
+        "correctSpelling": "probe"
+       },
+       "additionalDistractors": [
+        "pilot",
+        "planet"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a spacecraft sent to explore (space probe). 'An investigation' (a probe into corruption) and the surgical tool are close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b10"
+  },
+  {
+   "headwordId": "25e4e28dbac94004e63505e727c7e1f2e7c617899a0293c74dd6f9f9f7b9ac7b",
+   "spelling": "flesh",
+   "totalSensesInSource": 21,
+   "coreSenses": [
+    {
+     "senseId": "wn::25e4e28dbac94004e63505e727c7e1f2e7c617899a0293c74dd6f9f9f7b9ac7b::oewn-flesh__1.08.02..",
+     "pos": "noun",
+     "sourceDefinition": "the soft tissue of the body of a vertebrate: mainly muscle tissue and fat",
+     "coreGlossShort": "the soft part of a person's or animal's body between the skin and the bones",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Descriptive and literary.",
+     "nuance": "flesh and blood (family; a real person).",
+     "naturalCollocations": [
+      {
+       "phrase": "made of flesh",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Ziri's skin tore, revealing the flesh underneath.",
+       "note": "Shows this sense in use: under torn skin.",
+       "source": "corpus"
+      },
+      {
+       "text": "People are made of flesh, not wood.",
+       "note": "Shows this sense in use: not made of wood.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "bone",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are parts of the body.",
+       "distinction": "Flesh is the soft part under the skin; bone is hard.",
+       "exampleContrast": {
+        "target": "The knife cut into the flesh.",
+        "other": "He broke a bone."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "The soft part of the arm under the skin is flesh."
+       },
+       "blankFillTest": {
+        "sentence": "The knife cut through his skin and deep into the soft ____ of his arm.",
+        "correctSpelling": "flesh"
+       },
+       "additionalDistractors": [
+        "hair",
+        "nail"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the soft part of a body under the skin. 'Fruit flesh' is close; idiom: (my own) flesh and blood = family.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b10"
+  },
+  {
+   "headwordId": "876d79517526a71ef4fc6965aaee12a41aa9b4a583a1e03cb127288e48d614cf",
+   "spelling": "span",
+   "totalSensesInSource": 25,
+   "coreSenses": [
+    {
+     "senseId": "wn::876d79517526a71ef4fc6965aaee12a41aa9b4a583a1e03cb127288e48d614cf::oewn-span__1.28.00..",
+     "pos": "noun",
+     "sourceDefinition": "the complete duration of something",
+     "coreGlossShort": "the length of time that something lasts",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Everyday and science.",
+     "nuance": "attention span; life span; time span.",
+     "naturalCollocations": [
+      {
+       "phrase": "attention span",
+       "source": "corpus"
+      },
+      {
+       "phrase": "life span",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "She has a short attention span.",
+       "note": "Shows this sense in use: can't focus long.",
+       "source": "corpus"
+      },
+      {
+       "text": "The average life span of the Japanese has lengthened to a great extent.",
+       "note": "Shows this sense in use: people live longer.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "speed",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are measurements.",
+       "distinction": "A span is a length of time; speed is how fast something moves.",
+       "exampleContrast": {
+        "target": "Kids have a short attention span.",
+        "other": "The car's speed is 100 km/h."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Children can focus only for a short time."
+       },
+       "blankFillTest": {
+        "sentence": "Young children have a short attention ____, so lessons should change activity often.",
+        "correctSpelling": "span"
+       },
+       "additionalDistractors": [
+        "price",
+        "weight"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the length of time something lasts (attention span, life span). Bridge spans and 'spick and span' (very clean) are left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b10"
+  },
+  {
+   "headwordId": "be6bbe4eb02eb14a33432ecf247e37dce181c30028ae2fea1751de1206499ac2",
+   "spelling": "adolescent",
+   "totalSensesInSource": 7,
+   "coreSenses": [
+    {
+     "senseId": "wn::be6bbe4eb02eb14a33432ecf247e37dce181c30028ae2fea1751de1206499ac2::oewn-adolescent__5.00.00.immature.01",
+     "pos": "adjective",
+     "sourceDefinition": "in the state of development between puberty and maturity",
+     "coreGlossShort": "at the age between being a child and an adult; relating to teenagers",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Formal; psychology and education.",
+     "nuance": "adolescent boys/girls; adolescent literature. Everyday: teenage.",
+     "naturalCollocations": [
+      {
+       "phrase": "adolescent literature",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The book is considered a classic piece of adolescent literature.",
+       "note": "Shows this sense in use: books for teenagers.",
+       "source": "corpus"
+      },
+      {
+       "text": "The adolescent giraffe was banished from the herd.",
+       "note": "Shows this sense in use: a young giraffe.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "elderly",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe a stage of life.",
+       "distinction": "Adolescent means teenage; elderly means old.",
+       "exampleContrast": {
+        "target": "Adolescent boys grow quickly.",
+        "other": "Elderly people need care."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Puberty happens to teenagers."
+       },
+       "blankFillTest": {
+        "sentence": "Many ____ boys and girls feel moody and confused during puberty.",
+        "correctSpelling": "adolescent"
+       },
+       "additionalDistractors": [
+        "newborn",
+        "retired"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: relating to teenagers. The noun (an adolescent) and 'immature' are close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b10"
+  },
+  {
+   "headwordId": "5459f822410ca5af3beddef558c67e7ace2cfe8a65722c0c4df6b822d0811784",
+   "spelling": "situate",
+   "totalSensesInSource": 6,
+   "coreSenses": [
+    {
+     "senseId": "wn::5459f822410ca5af3beddef558c67e7ace2cfe8a65722c0c4df6b822d0811784::oewn-situate__2.35.00..",
+     "pos": "verb",
+     "sourceDefinition": "put (something somewhere) firmly",
+     "coreGlossShort": "to put or build something in a particular place",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Formal and descriptive.",
+     "nuance": "Mostly passive: be situated on/in/near.",
+     "naturalCollocations": [
+      {
+       "phrase": "situate yourself",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Situate yourself near the door if you need to leave early.",
+       "note": "Shows this sense in use: sit near the door.",
+       "source": "corpus"
+      },
+      {
+       "text": "Situated on hilly terrain, the cathedral can be seen from a long distance.",
+       "note": "Shows this sense in use: on a hill.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "remove",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are about where something is.",
+       "distinction": "To situate something is to put it in a place; to remove it is to take it away.",
+       "exampleContrast": {
+        "target": "They situated the school near the park.",
+        "other": "They removed the old school."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Choosing a place near the road for the new hospital is situating it."
+       },
+       "blankFillTest": {
+        "sentence": "The architects decided to ____ the new hospital close to the main road so ambulances could reach it fast.",
+        "correctSpelling": "situate"
+       },
+       "additionalDistractors": [
+        "demolish",
+        "paint"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: put something in a particular place; mostly passive 'be situated'.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b10"
+  },
+  {
+   "headwordId": "d0cacde4e5742d7b1dd303003885c29dc98692422485db3bd230094433c75571",
+   "spelling": "correlation",
+   "totalSensesInSource": 6,
+   "coreSenses": [
+    {
+     "senseId": "wn::d0cacde4e5742d7b1dd303003885c29dc98692422485db3bd230094433c75571::oewn-correlation__1.24.00..",
+     "pos": "noun",
+     "sourceDefinition": "a reciprocal relation between two or more things",
+     "coreGlossShort": "a connection between two things in which one changes when the other does",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Academic and statistics.",
+     "nuance": "a correlation between A and B; Correlation does not imply causation.",
+     "naturalCollocations": [
+      {
+       "phrase": "direct correlation",
+       "source": "corpus"
+      },
+      {
+       "phrase": "correlation analysis",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "I'm unable to grasp the correlation between these two things.",
+       "note": "Shows this sense in use: can't see the link.",
+       "source": "corpus"
+      },
+      {
+       "text": "Is there a direct correlation?",
+       "note": "Shows this sense in use: is there a link?.",
+       "source": "corpus"
+      },
+      {
+       "text": "Correlation does not equal causation.",
+       "note": "not the same as causing",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "causation",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe a relationship between two things.",
+       "distinction": "Correlation means two things change together; causation means one actually causes the other.",
+       "exampleContrast": {
+        "target": "There is a correlation between ice cream sales and heat.",
+        "other": "Smoking causes cancer: that is causation."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Things that change together without proof of cause show correlation."
+       },
+       "blankFillTest": {
+        "sentence": "Studies found a strong ____ between sleeping less and gaining weight, but that doesn't prove one causes the other.",
+        "correctSpelling": "correlation"
+       },
+       "additionalDistractors": [
+        "distance",
+        "argument"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a connection between two things that change together. The statistical senses share this meaning.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b10"
+  },
+  {
+   "headwordId": "b8f2ebb0d7e306d95af2621595cc507ff82b50b15fbf14fa8a1d0fd2c6032a2b",
+   "spelling": "membrane",
+   "totalSensesInSource": 6,
+   "coreSenses": [
+    {
+     "senseId": "wn::b8f2ebb0d7e306d95af2621595cc507ff82b50b15fbf14fa8a1d0fd2c6032a2b::oewn-membrane__1.08.00..",
+     "pos": "noun",
+     "sourceDefinition": "a pliable sheet of tissue that covers or lines or connects the organs or cells of animals or plants",
+     "coreGlossShort": "a thin layer of skin or tissue that covers or lines parts of the body",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Biology and medicine.",
+     "nuance": "mucous membrane; cell membrane.",
+     "naturalCollocations": [
+      {
+       "phrase": "mucous membrane",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The mucous membrane is very sensitive.",
+       "note": "Shows this sense in use: very sensitive.",
+       "source": "corpus"
+      },
+      {
+       "text": "Endometritis is a disease where bacteria enter the uterus and cause inflammation of the inner membrane.",
+       "note": "Shows this sense in use: an inner lining.",
+       "source": "corpus"
+      },
+      {
+       "text": "The eardrum is a thin, impermeable membrane.",
+       "note": "Shows this sense in use: the eardrum.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "bone",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are parts of the body.",
+       "distinction": "A membrane is a thin soft layer; a bone is hard.",
+       "exampleContrast": {
+        "target": "The eardrum is a membrane.",
+        "other": "The skull is a bone."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Something thin that vibrates with sound is a membrane."
+       },
+       "blankFillTest": {
+        "sentence": "The eardrum is a thin ____ that vibrates when sound waves hit it.",
+        "correctSpelling": "membrane"
+       },
+       "additionalDistractors": [
+        "muscle",
+        "tooth"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a thin layer of tissue in the body; also a thin sheet that filters. The two WordNet senses are close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b10"
+  },
+  {
+   "headwordId": "c1eb22dcf69c5a15b59f3b685b8c7283d9a8b5acb3a9a9ef1f146837e1e8c713",
+   "spelling": "premium",
+   "totalSensesInSource": 14,
+   "coreSenses": [
+    {
+     "senseId": "wn::c1eb22dcf69c5a15b59f3b685b8c7283d9a8b5acb3a9a9ef1f146837e1e8c713::oewn-premium__1.21.02..",
+     "pos": "noun",
+     "sourceDefinition": "payment for insurance",
+     "coreGlossShort": "the amount you pay regularly for insurance",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in finance contexts.",
+     "nuance": "insurance premium; pay a premium; premiums go up.",
+     "naturalCollocations": [
+      {
+       "phrase": "insurance premium",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Tom has a high insurance premium.",
+       "note": "Shows this sense in use: high insurance cost.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "refund",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are payments, so they are easy to confuse.",
+       "distinction": "A premium is what you pay regularly for insurance; a refund is money given back to you.",
+       "exampleContrast": {
+        "target": "My insurance premium went up.",
+        "other": "I got a refund for the broken phone."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "After accidents, the regular insurance payment goes up."
+       },
+       "blankFillTest": {
+        "sentence": "If you have several car accidents, your insurance ____ will go up next year.",
+        "correctSpelling": "premium"
+       },
+       "additionalDistractors": [
+        "discount",
+        "salary"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the regular payment for insurance. The adjective 'premium' (high quality: premium teas) and bonuses are left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b10"
+  },
+  {
+   "headwordId": "4f50706491d55a0b8d3d35e998cf07458165e96bf47a58473fd27d2e7c7b4f68",
+   "spelling": "discourse",
+   "totalSensesInSource": 19,
+   "coreSenses": [
+    {
+     "senseId": "wn::4f50706491d55a0b8d3d35e998cf07458165e96bf47a58473fd27d2e7c7b4f68::oewn-discourse__1.10.00..",
+     "pos": "noun",
+     "sourceDefinition": "an extended communication (often interactive) dealing with some particular topic",
+     "coreGlossShort": "serious communication or discussion about a subject, especially in public or academic life",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in academic, politics contexts.",
+     "nuance": "political / public discourse; discourse analysis.",
+     "naturalCollocations": [
+      {
+       "phrase": "discourse analysis",
+       "source": "corpus"
+      },
+      {
+       "phrase": "moralizing discourse",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Whether written or spoken, formally monologic or dialogic, discourse is studied as interaction.",
+       "note": "studied as interaction",
+       "source": "corpus"
+      },
+      {
+       "text": "The discourse analysis reveals the hidden intentions of the geopolitical actors.",
+       "note": "Shows this sense in use: reveals intentions.",
+       "source": "corpus"
+      },
+      {
+       "text": "Transphobic discourse wrongly treats the treatment for gender dysphoria as a symptom of it.",
+       "note": "harmful public language",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "silence",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe what happens in communication.",
+       "distinction": "Discourse is serious spoken or written communication; silence is the absence of speech.",
+       "exampleContrast": {
+        "target": "Political discourse has become angry.",
+        "other": "There was silence in the room."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Public speeches full of insults are political communication."
+       },
+       "blankFillTest": {
+        "sentence": "Politicians' public ____ has become more aggressive, full of insults and angry speeches.",
+        "correctSpelling": "discourse"
+       },
+       "additionalDistractors": [
+        "budget",
+        "salary"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: serious spoken or written communication, especially public or academic language. Religious sermons and the verb are dated.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b10"
+  },
+  {
+   "headwordId": "8cfd8b8e8869825aeec3ad438ed7cd59f99d99f255134d164e3630ae4a7b59d2",
+   "spelling": "semantic",
+   "totalSensesInSource": 5,
+   "coreSenses": [
+    {
+     "senseId": "wn::8cfd8b8e8869825aeec3ad438ed7cd59f99d99f255134d164e3630ae4a7b59d2::oewn-semantic__3.01.00..",
+     "pos": "adjective",
+     "sourceDefinition": "of or relating to meaning or the study of meaning",
+     "coreGlossShort": "connected with the meaning of words and sentences",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in linguistics contexts.",
+     "nuance": "semantic meaning / field / relationship; semantic games (arguing about word meanings).",
+     "naturalCollocations": [
+      {
+       "phrase": "semantic games",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "You're just playing semantic games now.",
+       "note": "Shows this sense in use: arguing about words.",
+       "source": "corpus"
+      },
+      {
+       "text": "Many Toki Pona words have quite large semantic spaces.",
+       "note": "word meanings are wide",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "phonetic",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe aspects of language.",
+       "distinction": "Semantic relates to meaning; phonetic relates to sounds.",
+       "exampleContrast": {
+        "target": "'Big' and 'large' are semantically close.",
+        "other": "Phonetic symbols show pronunciation."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Words that mean almost the same thing have a close meaning relationship."
+       },
+       "blankFillTest": {
+        "sentence": "'Big' and 'large' have a close ____ relationship: they mean almost the same thing.",
+        "correctSpelling": "semantic"
+       },
+       "additionalDistractors": [
+        "musical",
+        "physical"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b10"
+  },
+  {
+   "headwordId": "7e2cd6c94524cb8ec52781543cb9b83a067849df246f30afbfe481ef962f0291",
+   "spelling": "affirm",
+   "totalSensesInSource": 9,
+   "coreSenses": [
+    {
+     "senseId": "wn::7e2cd6c94524cb8ec52781543cb9b83a067849df246f30afbfe481ef962f0291::oewn-affirm__2.32.00..",
+     "pos": "verb",
+     "sourceDefinition": "to declare or affirm solemnly and formally as true",
+     "coreGlossShort": "to state firmly or formally that something is true",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in formal and legal contexts.",
+     "nuance": "affirm that...; affirm a decision (law).",
+     "naturalCollocations": [
+      {
+       "phrase": "affirm that",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "According to the data in this problem, can we affirm that reflection or refraction is going to occur?",
+       "note": "can we state it is true?",
+       "source": "corpus"
+      },
+      {
+       "text": "I checked my notes one more time to affirm that it was the place I had been told about.",
+       "note": "Shows this sense in use: confirm the place.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "say",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean state something.",
+       "distinction": "Affirm is formal and means declaring firmly that something is true; say is the everyday word.",
+       "exampleContrast": {
+        "target": "The witness affirmed that she saw him.",
+        "other": "She said she saw him."
+       },
+       "answerSafety": {
+        "basis": "register_or_frequency",
+        "isSingleAnswerSafe": false,
+        "rationale": "A formal declaration in court uses the formal verb."
+       },
+       "registerChoice": {
+        "scenarioDescription": "In court, a witness formally declares that every word of her statement is true.",
+        "correctSpelling": "affirm",
+        "whyCorrect": "'Affirm' is formal; 'say' is everyday."
+       },
+       "additionalDistractors": [
+        "deny"
+       ]
+      },
+      {
+       "otherSpelling": "deny",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are statements about whether something is true.",
+       "distinction": "To affirm is to say something is true; to deny is to say it is not.",
+       "exampleContrast": {
+        "target": "He affirmed his innocence.",
+        "other": "He denied the charges."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Under oath, the witness confirms the statement is true."
+       },
+       "blankFillTest": {
+        "sentence": "Under oath, the witness was asked to ____ that every word in her statement was true.",
+        "correctSpelling": "affirm"
+       },
+       "additionalDistractors": [
+        "forget",
+        "wonder"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: state formally that something is true. 'Support or strengthen' (affirm identity) is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b10"
+  },
+  {
+   "headwordId": "e60cf27d5be0e2b3ed029689133d2ead81106a8e34c5b1d2a3ebb73bfd293040",
+   "spelling": "longtime",
+   "totalSensesInSource": 3,
+   "coreSenses": [
+    {
+     "senseId": "wn::e60cf27d5be0e2b3ed029689133d2ead81106a8e34c5b1d2a3ebb73bfd293040::oewn-longtime__5.00.00.old.01",
+     "pos": "adjective",
+     "sourceDefinition": "having existed or persisted or continued in a particular role or state for a long time",
+     "coreGlossShort": "having been in a particular role or relationship for a long time",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in news and everyday contexts.",
+     "nuance": "a longtime friend / resident / supporter.",
+     "naturalCollocations": [
+      {
+       "phrase": "longtime residents",
+       "source": "corpus"
+      },
+      {
+       "phrase": "longtime companion",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Tom and I are longtime residents of Boston.",
+       "note": "lived there a long time",
+       "source": "corpus"
+      },
+      {
+       "text": "Lee is a longtime proponent of UBI.",
+       "note": "a supporter for years",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom is a longtime sufferer of migraines.",
+       "note": "had migraines for years",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "temporary",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how long someone has been in a role.",
+       "distinction": "Longtime means for many years; temporary means only for a short time.",
+       "exampleContrast": {
+        "target": "He's a longtime resident.",
+        "other": "She's a temporary worker."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Forty years on one street makes him a resident of many years."
+       },
+       "blankFillTest": {
+        "sentence": "Mr Lee has lived on this street for forty years; he is one of its ____ residents.",
+        "correctSpelling": "longtime"
+       },
+       "additionalDistractors": [
+        "recent",
+        "future"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b10"
+  },
+  {
+   "headwordId": "95e2066af8f5d4dd5ead80acb426879868e6df534212fcdea68da8d6a3663e56",
+   "spelling": "contour",
+   "totalSensesInSource": 12,
+   "coreSenses": [
+    {
+     "senseId": "wn::95e2066af8f5d4dd5ead80acb426879868e6df534212fcdea68da8d6a3663e56::oewn-contour__1.10.00..",
+     "pos": "noun",
+     "sourceDefinition": "a line drawn on a map connecting points of equal height",
+     "coreGlossShort": "a line on a map joining places of the same height",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in geography contexts.",
+     "nuance": "contour line; contour map.",
+     "naturalCollocations": [
+      {
+       "phrase": "contour line",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Each contour line on the map represents a vertical interval of twenty meters.",
+       "note": "Shows this sense in use: a 20-metre interval.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "border",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are lines on a map.",
+       "distinction": "A contour line joins points of the same height; a border separates two countries or areas.",
+       "exampleContrast": {
+        "target": "Contour lines close together mean a steep hill.",
+        "other": "The border runs along the river."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Lines close together showing a steep hill are height lines."
+       },
+       "blankFillTest": {
+        "sentence": "On the map, the ____ lines are very close together, so the hill must be steep.",
+        "correctSpelling": "contour"
+       },
+       "additionalDistractors": [
+        "railway",
+        "coast"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a line on a map joining points of equal height, and the outline / shape of something. The make-up verb is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b10"
+  }
+ ]
+}

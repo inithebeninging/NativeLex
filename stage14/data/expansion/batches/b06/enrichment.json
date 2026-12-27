@@ -1,0 +1,1631 @@
+{
+ "schemaVersion": "stage14-enrichment-v1",
+ "batchLabel": "expansion_b06",
+ "words": [
+  {
+   "headwordId": "bea784a8537d0a34bf78d75c8fbb3c24b8a884e5cdec3b03db132f4358fec636",
+   "spelling": "luxury",
+   "totalSensesInSource": 11,
+   "coreSenses": [
+    {
+     "senseId": "wn::bea784a8537d0a34bf78d75c8fbb3c24b8a884e5cdec3b03db132f4358fec636::oewn-luxury__1.07.00..",
+     "pos": "noun",
+     "sourceDefinition": "something that is an indulgence rather than a necessity",
+     "coreGlossShort": "something expensive or pleasant that you enjoy but do not really need; great comfort",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Positive: pleasure; can suggest excess.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "a luxury (countable); live in luxury (uncountable); luxury cars/hotels.",
+     "naturalCollocations": [
+      {
+       "phrase": "luxury cars",
+       "source": "corpus"
+      },
+      {
+       "phrase": "live in luxury",
+       "source": "corpus"
+      },
+      {
+       "phrase": "is a luxury",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Algeria does not have this luxury.",
+       "note": "a country can't afford it",
+       "source": "corpus"
+      },
+      {
+       "text": "Taking a taxi is a luxury for me.",
+       "note": "Shows this sense in use: a taxi is a treat.",
+       "source": "corpus"
+      },
+      {
+       "text": "I would like to live in luxury.",
+       "note": "live very comfortably",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "necessity",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe how much you need something.",
+       "distinction": "A luxury is pleasant but not needed; a necessity is something you must have.",
+       "exampleContrast": {
+        "target": "A sports car is a luxury.",
+        "other": "Food is a necessity."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Something students can afford only once a month is a treat, not a need."
+       },
+       "blankFillTest": {
+        "sentence": "For many students, eating in restaurants is a ____ they can only afford once a month.",
+        "correctSpelling": "luxury"
+       },
+       "additionalDistractors": [
+        "duty",
+        "chore"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: something expensive and pleasant but not necessary; comfort and expense (live in luxury).",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b06"
+  },
+  {
+   "headwordId": "e8efa4bdfd5fc67943583a1c3247e0757fc4ed1d4c727dca832bf95efd21b226",
+   "spelling": "website",
+   "totalSensesInSource": 2,
+   "coreSenses": [
+    {
+     "senseId": "wn::e8efa4bdfd5fc67943583a1c3247e0757fc4ed1d4c727dca832bf95efd21b226::oewn-website__1.10.00..",
+     "pos": "noun",
+     "sourceDefinition": "a computer connected to the internet that maintains a series of web pages on the World Wide Web; a computer connected to the internet that maintains a series of web pages on the World Wide Web",
+     "coreGlossShort": "a set of pages on the internet about a person, company or subject",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "have / create / visit a website; on the website.",
+     "naturalCollocations": [
+      {
+       "phrase": "own website",
+       "source": "corpus"
+      },
+      {
+       "phrase": "new website",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Sami has his own website.",
+       "note": "Shows this sense in use: a personal site.",
+       "source": "corpus"
+      },
+      {
+       "text": "I'm interested in creating my own website.",
+       "note": "Shows this sense in use: wants to make one.",
+       "source": "corpus"
+      },
+      {
+       "text": "She has a website for her business.",
+       "note": "Shows this sense in use: a business site.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "keyboard",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are connected with computers.",
+       "distinction": "A website is pages on the internet; a keyboard is the device you type on.",
+       "exampleContrast": {
+        "target": "Visit our website.",
+        "other": "My keyboard is broken."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Seeing a menu and booking online happens on a website."
+       },
+       "blankFillTest": {
+        "sentence": "The restaurant has a ____ where you can see the menu and book a table online.",
+        "correctSpelling": "website"
+       },
+       "additionalDistractors": [
+        "password",
+        "printer"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b06"
+  },
+  {
+   "headwordId": "6122d0c915d8eb53f88640b06a3efa7d6a227f5ee26a2128d5c6142ba6e648a7",
+   "spelling": "commander",
+   "totalSensesInSource": 13,
+   "coreSenses": [
+    {
+     "senseId": "wn::6122d0c915d8eb53f88640b06a3efa7d6a227f5ee26a2128d5c6142ba6e648a7::oewn-commander__1.18.00..",
+     "pos": "noun",
+     "sourceDefinition": "an officer in command of a military unit",
+     "coreGlossShort": "an officer in charge of a group of soldiers",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in military and news contexts.",
+     "nuance": "military commander; the orders of the commander.",
+     "naturalCollocations": [
+      {
+       "phrase": "orders of the commander",
+       "source": "corpus"
+      },
+      {
+       "phrase": "regiment commander",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The commander refused to negotiate.",
+       "note": "refused to negotiate",
+       "source": "corpus"
+      },
+      {
+       "text": "The soldiers did not agree to the orders of the commander.",
+       "note": "soldiers disagreed with his orders",
+       "source": "corpus"
+      },
+      {
+       "text": "The commander called reinforcements up.",
+       "note": "called for more troops",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "prisoner",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are people in a war.",
+       "distinction": "A commander gives orders to soldiers; a prisoner has been captured.",
+       "exampleContrast": {
+        "target": "The commander ordered an attack.",
+        "other": "The prisoner was released."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "The person who orders troops to retreat is in charge."
+       },
+       "blankFillTest": {
+        "sentence": "The ____ ordered his troops to retreat across the river.",
+        "correctSpelling": "commander"
+       },
+       "additionalDistractors": [
+        "civilian",
+        "tourist"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a military officer in charge. Naval and air-force ranks are technical.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b06"
+  },
+  {
+   "headwordId": "99db1938391ca60638893adae2012ed2f682ed08e2c7c8103229caef0a6640f9",
+   "spelling": "scandal",
+   "totalSensesInSource": 11,
+   "coreSenses": [
+    {
+     "senseId": "wn::99db1938391ca60638893adae2012ed2f682ed08e2c7c8103229caef0a6640f9::oewn-scandal__1.11.00..",
+     "pos": "noun",
+     "sourceDefinition": "a disgraceful event",
+     "coreGlossShort": "an event or situation that shocks people because it is morally wrong",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+     "tone": "Used mainly in news contexts.",
+     "nuance": "a corruption / political scandal; cause / cover up a scandal.",
+     "naturalCollocations": [
+      {
+       "phrase": "corruption scandal",
+       "source": "corpus"
+      },
+      {
+       "phrase": "cover up the scandal",
+       "source": "corpus"
+      },
+      {
+       "phrase": "huge scandal",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The exhibition caused a minor scandal.",
+       "note": "an exhibition shocked people",
+       "source": "corpus"
+      },
+      {
+       "text": "A huge scandal happened.",
+       "note": "something shocking happened",
+       "source": "corpus"
+      },
+      {
+       "text": "Marie tried to cover up the scandal.",
+       "note": "Shows this sense in use: tried to hide it.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "celebration",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are events that get public attention.",
+       "distinction": "A scandal is a shocking, shameful event; a celebration is a happy one.",
+       "exampleContrast": {
+        "target": "The scandal ended his career.",
+        "other": "The celebration lasted all night."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Secret payments that force a resignation are a scandal."
+       },
+       "blankFillTest": {
+        "sentence": "The minister resigned after a ____ about secret payments from an oil company.",
+        "correctSpelling": "scandal"
+       },
+       "additionalDistractors": [
+        "holiday",
+        "victory"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: an event that shocks people because it is wrong or immoral. 'Gossip' is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b06"
+  },
+  {
+   "headwordId": "337548d28d8beec5e1c87d657e699bb61ef65b03b90618ade51a659ae8c62e14",
+   "spelling": "sacrifice",
+   "totalSensesInSource": 28,
+   "coreSenses": [
+    {
+     "senseId": "wn::337548d28d8beec5e1c87d657e699bb61ef65b03b90618ade51a659ae8c62e14::oewn-sacrifice__1.04.01..",
+     "pos": "noun",
+     "sourceDefinition": "the act of losing or surrendering something as a penalty for a mistake or fault or failure to perform etc.",
+     "coreGlossShort": "the act of giving up something important for someone or something else",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Positive: generosity; also loss.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "make a sacrifice (for someone).",
+     "naturalCollocations": [
+      {
+       "phrase": "huge sacrifice",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Fadil wanted to make a huge sacrifice for Dania.",
+       "note": "give up a lot for someone",
+       "source": "corpus"
+      },
+      {
+       "text": "Sacrifice is part of our vocation.",
+       "note": "Shows this sense in use: part of a calling.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "reward",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both relate to what you gain or lose for your efforts.",
+       "distinction": "A sacrifice is something you give up; a reward is something you receive.",
+       "exampleContrast": {
+        "target": "She made sacrifices for her children.",
+        "other": "He got a reward for his hard work."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Working two jobs to pay for a son's education means giving things up."
+       },
+       "blankFillTest": {
+        "sentence": "Working two jobs to pay for her son's education was a great ____ for her.",
+        "correctSpelling": "sacrifice"
+       },
+       "additionalDistractors": [
+        "hobby",
+        "holiday"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::337548d28d8beec5e1c87d657e699bb61ef65b03b90618ade51a659ae8c62e14::oewn-sacrifice__2.40.00..",
+     "pos": "verb",
+     "sourceDefinition": "endure the loss of",
+     "coreGlossShort": "to give up something important for a person or a goal",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Positive: generosity.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "sacrifice something for someone/something.",
+     "naturalCollocations": [
+      {
+       "phrase": "sacrifice everything",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Tom was willing to sacrifice everything for you.",
+       "note": "Shows this sense in use: give up everything.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "enjoy",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both describe a person's relation to something they have.",
+       "distinction": "To sacrifice something is to give it up; to enjoy it is to have pleasure from it.",
+       "exampleContrast": {
+        "target": "She sacrificed her free time.",
+        "other": "She enjoyed her free time."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Giving up comfort so that children have a better life is sacrificing."
+       },
+       "blankFillTest": {
+        "sentence": "Parents often ____ their own comfort so that their children can have a better life.",
+        "correctSpelling": "sacrifice"
+       },
+       "additionalDistractors": [
+        "increase",
+        "keep"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: giving up something valuable for someone or something (noun and verb). Religious sacrifice and the baseball sense are left out.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b06"
+  },
+  {
+   "headwordId": "6fa94856301027365a33e850066954c340e9fab52156248e50a544d384974e08",
+   "spelling": "beam",
+   "totalSensesInSource": 42,
+   "coreSenses": [
+    {
+     "senseId": "wn::6fa94856301027365a33e850066954c340e9fab52156248e50a544d384974e08::oewn-beam__1.19.00..",
+     "pos": "noun",
+     "sourceDefinition": "a column of light (as from a beacon)",
+     "coreGlossShort": "a line of light shining from somewhere",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in descriptive contexts.",
+     "nuance": "a beam of light / sunlight; a torch beam.",
+     "naturalCollocations": [
+      {
+       "phrase": "beam of light",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "With his flashlight, Dmitri shined a beam of light into the dark forest.",
+       "note": "Shows this sense in use: a flashlight shines.",
+       "source": "corpus"
+      },
+      {
+       "text": "A beam of light through the window woke the professor up out of a deep sleep.",
+       "note": "light woke the professor",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "shadow",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are connected with light.",
+       "distinction": "A beam is a line of light; a shadow is a dark area where light is blocked.",
+       "exampleContrast": {
+        "target": "A beam of light shone in.",
+        "other": "The tree cast a long shadow."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Sunlight coming through a gap forms a line of light."
+       },
+       "blankFillTest": {
+        "sentence": "A ____ of sunlight came through the gap in the curtains.",
+        "correctSpelling": "beam"
+       },
+       "additionalDistractors": [
+        "drop",
+        "cloud"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a line of light. The building beam and gymnastics balance beam are close; radio/ship senses are technical.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b06"
+  },
+  {
+   "headwordId": "9aa802a8d5c009199f0e9fa514b005a574b30e4010f2874e4f40f3c8ffd2d356",
+   "spelling": "wipe",
+   "totalSensesInSource": 22,
+   "coreSenses": [
+    {
+     "senseId": "wn::9aa802a8d5c009199f0e9fa514b005a574b30e4010f2874e4f40f3c8ffd2d356::oewn-wipe__2.35.00..",
+     "pos": "verb",
+     "sourceDefinition": "rub with a circular motion",
+     "coreGlossShort": "to clean or dry a surface by rubbing it with a cloth or your hand",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "wipe the table; wipe down (a surface); wipe something off.",
+     "naturalCollocations": [
+      {
+       "phrase": "wipe the table",
+       "source": "corpus"
+      },
+      {
+       "phrase": "wipe down",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Please wipe the table off.",
+       "note": "Shows this sense in use: clean the table.",
+       "source": "corpus"
+      },
+      {
+       "text": "Could you wipe down the countertops, please?",
+       "note": "Shows this sense in use: clean the counters.",
+       "source": "corpus"
+      },
+      {
+       "text": "Wipe the dust off the table.",
+       "note": "Shows this sense in use: remove dust.",
+       "source": "corpus"
+      },
+      {
+       "text": "Could you wipe down the bathroom sink after brushing your teeth?",
+       "note": "Shows this sense in use: clean the sink.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "paint",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are things you do to a surface.",
+       "distinction": "To wipe is to clean by rubbing; to paint is to cover with colour.",
+       "exampleContrast": {
+        "target": "Wipe the table.",
+        "other": "Paint the wall."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Removing crumbs with a damp cloth is wiping."
+       },
+       "blankFillTest": {
+        "sentence": "Use a damp cloth to ____ the crumbs off the kitchen table.",
+        "correctSpelling": "wipe"
+       },
+       "additionalDistractors": [
+        "cook",
+        "fold"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: clean a surface by rubbing (verb). The noun 'a wipe' is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b06"
+  },
+  {
+   "headwordId": "79968456b189f17563a5a14d2f603569ec4068b1140b7897c45f32dedcc4e0cf",
+   "spelling": "chase",
+   "totalSensesInSource": 37,
+   "coreSenses": [
+    {
+     "senseId": "wn::79968456b189f17563a5a14d2f603569ec4068b1140b7897c45f32dedcc4e0cf::oewn-chase__2.38.00..",
+     "pos": "verb",
+     "sourceDefinition": "go after with the intent to catch",
+     "coreGlossShort": "to run or go after someone or something to catch them",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "chase (after) someone; chase away.",
+     "naturalCollocations": [
+      {
+       "phrase": "chase after",
+       "source": "corpus"
+      },
+      {
+       "phrase": "chase those kids",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "My cat likes to chase the mouse cursor.",
+       "note": "a cat follows the cursor",
+       "source": "corpus"
+      },
+      {
+       "text": "Ziri watched the children chase after the runaway balloon.",
+       "note": "children run after a balloon",
+       "source": "corpus"
+      },
+      {
+       "text": "Those who chase two rabbits at once will catch neither.",
+       "note": "Shows this sense in use: two rabbits at once.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "hide",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are things animals or people do in a game or hunt.",
+       "distinction": "To chase is to run after something; to hide is to go where you can't be seen.",
+       "exampleContrast": {
+        "target": "The dog chased the ball.",
+        "other": "The cat hid under the bed."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A dog running after a ball is chasing it."
+       },
+       "blankFillTest": {
+        "sentence": "The dog loves to ____ the ball across the garden.",
+        "correctSpelling": "chase"
+       },
+       "additionalDistractors": [
+        "sleep",
+        "eat"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: run after someone or something to catch them (verb). The noun (a car chase) is close; printing and metalwork senses are technical.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b06"
+  },
+  {
+   "headwordId": "35b176a52147f1266dd41d918c7d44d402e4561bc670326b67ce1f4c6c57979d",
+   "spelling": "overlook",
+   "totalSensesInSource": 15,
+   "coreSenses": [
+    {
+     "senseId": "wn::35b176a52147f1266dd41d918c7d44d402e4561bc670326b67ce1f4c6c57979d::oewn-overlook__2.39.01..",
+     "pos": "verb",
+     "sourceDefinition": "look past, fail to notice",
+     "coreGlossShort": "to not notice something, or to choose to ignore a mistake",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral; can be kind (forgive).",
+     "tone": "Everyday and formal.",
+     "nuance": "overlook a mistake / problem / detail.",
+     "naturalCollocations": [
+      {
+       "phrase": "overlook your mistakes",
+       "source": "corpus"
+      },
+      {
+       "phrase": "overlook the small problems",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Could you please overlook it this time?",
+       "note": "Shows this sense in use: ignore it this time.",
+       "source": "corpus"
+      },
+      {
+       "text": "We should overlook the small problems.",
+       "note": "Shows this sense in use: ignore small issues.",
+       "source": "corpus"
+      },
+      {
+       "text": "I will overlook your lateness this time.",
+       "note": "Shows this sense in use: forgive lateness.",
+       "source": "corpus"
+      },
+      {
+       "text": "Sami chose to overlook all of those things.",
+       "note": "Shows this sense in use: chose to ignore.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "punish",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are ways of responding to a mistake.",
+       "distinction": "To overlook a mistake is to ignore or forgive it; to punish it is to make someone suffer for it.",
+       "exampleContrast": {
+        "target": "I'll overlook it this time.",
+        "other": "The school punished him."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Because it was his first day, the teacher ignores the lateness."
+       },
+       "blankFillTest": {
+        "sentence": "The teacher decided to ____ his lateness this time, because it was his first day.",
+        "correctSpelling": "overlook"
+       },
+       "additionalDistractors": [
+        "report",
+        "record"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: fail to notice, or choose to ignore (forgive) a mistake. 'Have a view over' (a room overlooking the sea) is left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b06"
+  },
+  {
+   "headwordId": "1587ab629cbf5d6e2ad7899d3fbd7558004887415cc7e925c9620689b817833e",
+   "spelling": "circuit",
+   "totalSensesInSource": 28,
+   "coreSenses": [
+    {
+     "senseId": "wn::1587ab629cbf5d6e2ad7899d3fbd7558004887415cc7e925c9620689b817833e::oewn-circuit__1.06.00..",
+     "pos": "noun",
+     "sourceDefinition": "an electrical device that provides a path for electrical current to flow",
+     "coreGlossShort": "a complete path that electricity flows around",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in technical contexts.",
+     "nuance": "electrical circuit; circuit breaker; short circuit.",
+     "naturalCollocations": [
+      {
+       "phrase": "protection circuit",
+       "source": "corpus"
+      },
+      {
+       "phrase": "circuit breakers",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "A defect was found in the water-cooling circuit.",
+       "note": "a faulty cooling circuit",
+       "source": "corpus"
+      },
+      {
+       "text": "With this system a protection circuit has been built in.",
+       "note": "Shows this sense in use: a safety circuit.",
+       "source": "corpus"
+      },
+      {
+       "text": "Yanni used a circuit tester.",
+       "note": "Shows this sense in use: a testing tool.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "pipe",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are paths that something flows through.",
+       "distinction": "Electricity flows around a circuit; water flows through a pipe.",
+       "exampleContrast": {
+        "target": "The circuit was broken.",
+        "other": "The pipe was leaking."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Electricity needs a complete electrical path."
+       },
+       "blankFillTest": {
+        "sentence": "If the wires are not connected properly, electricity cannot flow around the ____.",
+        "correctSpelling": "circuit"
+       },
+       "additionalDistractors": [
+        "tunnel",
+        "bridge"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: an electrical circuit. Racing circuit, tour circuit and the legal sense are left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b06"
+  },
+  {
+   "headwordId": "dc131ca6576ad72c7c7c81d5278152ba21c75c893df9fd290448c5e80491de3c",
+   "spelling": "closet",
+   "totalSensesInSource": 28,
+   "coreSenses": [
+    {
+     "senseId": "wn::dc131ca6576ad72c7c7c81d5278152ba21c75c893df9fd290448c5e80491de3c::oewn-closet__1.06.03..",
+     "pos": "noun",
+     "sourceDefinition": "a small room (or recess) or cabinet used for storage space",
+     "coreGlossShort": "a cupboard or small room for keeping clothes and other things",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Everyday (American; British 'wardrobe/cupboard').",
+     "nuance": "closet door; in the closet.",
+     "naturalCollocations": [
+      {
+       "phrase": "closet door",
+       "source": "corpus"
+      },
+      {
+       "phrase": "storage closet",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Claudio has a very large closet.",
+       "note": "Shows this sense in use: a big storage space.",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom opened the closet and hung up his coat.",
+       "note": "Shows this sense in use: hung his coat.",
+       "source": "corpus"
+      },
+      {
+       "text": "There's no room in my closet for anything else.",
+       "note": "Shows this sense in use: no space left.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "oven",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are things in a home that you open.",
+       "distinction": "A closet is for storing clothes and things; an oven is for cooking.",
+       "exampleContrast": {
+        "target": "Hang it in the closet.",
+        "other": "Put the cake in the oven."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A coat is hung in a closet."
+       },
+       "blankFillTest": {
+        "sentence": "He opened the ____ and hung his coat on a hanger.",
+        "correctSpelling": "closet"
+       },
+       "additionalDistractors": [
+        "fridge",
+        "window"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a cupboard or small room for storing clothes and things (American). British toilet and 'private room' senses are dated.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b06"
+  },
+  {
+   "headwordId": "14867d7a9236aa761fad4a92e9606742862b7f9dbcacdf31ab77df99b4fc064f",
+   "spelling": "dye",
+   "totalSensesInSource": 6,
+   "coreSenses": [
+    {
+     "senseId": "wn::14867d7a9236aa761fad4a92e9606742862b7f9dbcacdf31ab77df99b4fc064f::oewn-dye__2.30.00..",
+     "pos": "verb",
+     "sourceDefinition": "color with dye",
+     "coreGlossShort": "to change the colour of hair, cloth etc. using a special substance",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in everyday contexts.",
+     "nuance": "dye your hair (black/red). Forms: dyed, dyeing (not 'dying').",
+     "naturalCollocations": [
+      {
+       "phrase": "dye her hair",
+       "source": "corpus"
+      },
+      {
+       "phrase": "dye his hair",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Mary would never dye her hair.",
+       "note": "would never colour it",
+       "source": "corpus"
+      },
+      {
+       "text": "Sami wants to dye his hair.",
+       "note": "Shows this sense in use: wants to colour it.",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom said that he wanted to dye his hair black.",
+       "note": "Shows this sense in use: black hair.",
+       "source": "corpus"
+      },
+      {
+       "text": "They dye their hair, don't they?",
+       "note": "Shows this sense in use: colour their hair.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "cut",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are things you can do to your hair.",
+       "distinction": "To dye hair is to change its colour; to cut it is to make it shorter.",
+       "exampleContrast": {
+        "target": "She dyed her hair red.",
+        "other": "She cut her hair short."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Making hair bright red means changing its colour."
+       },
+       "blankFillTest": {
+        "sentence": "She wants to ____ her hair bright red for the party.",
+        "correctSpelling": "dye"
+       },
+       "additionalDistractors": [
+        "brush",
+        "dry"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: change the colour of hair or cloth (verb). The noun (hair dye) is close. Don't confuse with 'die'.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b06"
+  },
+  {
+   "headwordId": "85730f96b4a0f245ef4db7cb60d14c587be2d4fb0f665d4739bfd24c7de06f81",
+   "spelling": "pitcher",
+   "totalSensesInSource": 15,
+   "coreSenses": [
+    {
+     "senseId": "wn::85730f96b4a0f245ef4db7cb60d14c587be2d4fb0f665d4739bfd24c7de06f81::oewn-pitcher__1.06.00..",
+     "pos": "noun",
+     "sourceDefinition": "an open vessel with a handle and a spout for pouring",
+     "coreGlossShort": "a container with a handle and a lip, used for pouring liquids",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Everyday (American; British 'jug').",
+     "nuance": "a pitcher of water / lemonade.",
+     "naturalCollocations": [
+      {
+       "phrase": "pitcher of water",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Please put a pitcher of water in my room.",
+       "note": "Shows this sense in use: water for the room.",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom brought a pitcher of cucumber water.",
+       "note": "Shows this sense in use: cucumber water.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "plate",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are things used at the table.",
+       "distinction": "A pitcher holds liquid for pouring; a plate holds food.",
+       "exampleContrast": {
+        "target": "Pour from the pitcher.",
+        "other": "Put the food on a plate."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Lemonade is poured from a container for liquids."
+       },
+       "blankFillTest": {
+        "sentence": "She poured lemonade from a glass ____ into four cups.",
+        "correctSpelling": "pitcher"
+       },
+       "additionalDistractors": [
+        "spoon",
+        "fork"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::85730f96b4a0f245ef4db7cb60d14c587be2d4fb0f665d4739bfd24c7de06f81::oewn-pitcher__1.18.00..",
+     "pos": "noun",
+     "sourceDefinition": "(baseball) the person who does the pitching",
+     "coreGlossShort": "(baseball) the player who throws the ball to the batter",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in sport contexts.",
+     "nuance": "a left-handed pitcher; a good pitcher.",
+     "naturalCollocations": [
+      {
+       "phrase": "left-handed pitcher",
+       "source": "corpus"
+      },
+      {
+       "phrase": "good pitcher",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Tom is a left-handed pitcher.",
+       "note": "throws with the left hand",
+       "source": "corpus"
+      },
+      {
+       "text": "I know Tom is a better pitcher this year than he was last year.",
+       "note": "Shows this sense in use: better this year.",
+       "source": "corpus"
+      },
+      {
+       "text": "I know Tom is a good pitcher.",
+       "note": "Shows this sense in use: a skilled player.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "batter",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are baseball players.",
+       "distinction": "The pitcher throws the ball; the batter tries to hit it.",
+       "exampleContrast": {
+        "target": "The pitcher threw a fast ball.",
+        "other": "The batter hit a home run."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "The player who throws toward home plate is the pitcher."
+       },
+       "blankFillTest": {
+        "sentence": "In baseball, the ____ stands in the middle of the field and throws the ball toward home plate.",
+        "correctSpelling": "pitcher"
+       },
+       "additionalDistractors": [
+        "referee",
+        "coach"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a jug for pouring, and the baseball player who throws the ball.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b06"
+  },
+  {
+   "headwordId": "5bf520c0ae71297b5e79fa78b10788ed221f7440a82318da6c8d6d57efbe7eda",
+   "spelling": "therapist",
+   "totalSensesInSource": 3,
+   "coreSenses": [
+    {
+     "senseId": "wn::5bf520c0ae71297b5e79fa78b10788ed221f7440a82318da6c8d6d57efbe7eda::oewn-therapist__1.18.00..",
+     "pos": "noun",
+     "sourceDefinition": "a person skilled in a particular type of therapy",
+     "coreGlossShort": "a person trained to treat physical or mental problems without drugs or surgery",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in health contexts.",
+     "nuance": "physical / speech therapist; see a therapist (for mental health).",
+     "naturalCollocations": [
+      {
+       "phrase": "physical therapist",
+       "source": "corpus"
+      },
+      {
+       "phrase": "speech therapist",
+       "source": "corpus"
+      },
+      {
+       "phrase": "seeing a therapist",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Kalman started seeing a therapist.",
+       "note": "Shows this sense in use: started treatment.",
+       "source": "corpus"
+      },
+      {
+       "text": "I think he should see a therapist.",
+       "note": "Shows this sense in use: should get help.",
+       "source": "corpus"
+      },
+      {
+       "text": "Tom is seeing his speech therapist.",
+       "note": "Shows this sense in use: help with speech.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "patient",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are people involved in treatment.",
+       "distinction": "A therapist gives treatment; a patient receives it.",
+       "exampleContrast": {
+        "target": "My therapist helped me.",
+        "other": "The therapist has ten patients."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A trained professional helps him walk again after an operation."
+       },
+       "blankFillTest": {
+        "sentence": "After his knee operation, he worked with a physical ____ to learn to walk again.",
+        "correctSpelling": "therapist"
+       },
+       "additionalDistractors": [
+        "driver",
+        "teacher"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Single WordNet sense.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b06"
+  },
+  {
+   "headwordId": "9b565d0ad6e20613c9373f1f316f7c2c2dd3724012b443e0d5758ddf72013209",
+   "spelling": "triangle",
+   "totalSensesInSource": 15,
+   "coreSenses": [
+    {
+     "senseId": "wn::9b565d0ad6e20613c9373f1f316f7c2c2dd3724012b443e0d5758ddf72013209::oewn-triangle__1.25.00..",
+     "pos": "noun",
+     "sourceDefinition": "a three-sided polygon",
+     "coreGlossShort": "a flat shape with three straight sides",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in everyday and maths contexts.",
+     "nuance": "draw a triangle; the angles of a triangle; love triangle (three people).",
+     "naturalCollocations": [
+      {
+       "phrase": "angles of a triangle",
+       "source": "corpus"
+      },
+      {
+       "phrase": "draw a triangle",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Rodrigo saw a blue triangle on the wall.",
+       "note": "a blue shape on the wall",
+       "source": "corpus"
+      },
+      {
+       "text": "The trigonometric functions sine, cosine, and tangent relate the various sides and angles of a triangle.",
+       "note": "Shows this sense in use: trigonometry.",
+       "source": "corpus"
+      },
+      {
+       "text": "A triangle is a shape with three sides.",
+       "note": "Shows this sense in use: three sides.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "square",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are flat shapes.",
+       "distinction": "A triangle has three sides; a square has four equal sides.",
+       "exampleContrast": {
+        "target": "Draw a triangle.",
+        "other": "Draw a square."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A shape with three sides is a triangle."
+       },
+       "blankFillTest": {
+        "sentence": "A ____ has three sides and three corners.",
+        "correctSpelling": "triangle"
+       },
+       "additionalDistractors": [
+        "circle",
+        "rectangle"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the three-sided shape. The musical instrument and drawing tool are left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b06"
+  },
+  {
+   "headwordId": "9a7c00ab0e4b334700199175483a2d3691aad4e98d2865f5d0e48dda84cf0d9f",
+   "spelling": "cylinder",
+   "totalSensesInSource": 14,
+   "coreSenses": [
+    {
+     "senseId": "wn::9a7c00ab0e4b334700199175483a2d3691aad4e98d2865f5d0e48dda84cf0d9f::oewn-cylinder__1.06.01..",
+     "pos": "noun",
+     "sourceDefinition": "a cylindrical container for oxygen or compressed air",
+     "coreGlossShort": "a strong tube-shaped metal container for gas",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Everyday and technical.",
+     "nuance": "gas / oxygen cylinder.",
+     "naturalCollocations": [
+      {
+       "phrase": "gas cylinder",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Call Disk Gás and ask for a new cylinder.",
+       "note": "Shows this sense in use: order a new one.",
+       "source": "corpus"
+      },
+      {
+       "text": "The gas was compressed into a gas cylinder.",
+       "note": "Shows this sense in use: compressed gas.",
+       "source": "corpus"
+      },
+      {
+       "text": "A butane cylinder weighs 35 kg.",
+       "note": "Shows this sense in use: weighs 35 kg.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "bag",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are containers.",
+       "distinction": "A cylinder is a strong metal container for gas under pressure; a bag is a soft container.",
+       "exampleContrast": {
+        "target": "The diver's air cylinder was full.",
+        "other": "She carried a shopping bag."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Compressed air for breathing underwater is stored in a metal cylinder."
+       },
+       "blankFillTest": {
+        "sentence": "Divers carry a ____ of compressed air on their backs so they can breathe underwater.",
+        "correctSpelling": "cylinder"
+       },
+       "additionalDistractors": [
+        "bucket",
+        "basket"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: a metal container for gas, and the tube shape. The engine cylinder is technical.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b06"
+  },
+  {
+   "headwordId": "eb5d582700cb67491c32554bdf74cf2ab9a3793dc918c5d07f103fd7bb48d65b",
+   "spelling": "shark",
+   "totalSensesInSource": 29,
+   "coreSenses": [
+    {
+     "senseId": "wn::eb5d582700cb67491c32554bdf74cf2ab9a3793dc918c5d07f103fd7bb48d65b::oewn-shark__1.05.00..",
+     "pos": "noun",
+     "sourceDefinition": "any of numerous elongate mostly marine carnivorous fishes with heterocercal caudal fins and tough skin covered with small toothlike scales",
+     "coreGlossShort": "a large sea fish with sharp teeth",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral; often fearful.",
+     "tone": "Used mainly in nature contexts.",
+     "nuance": "shark attack; shark's fin.",
+     "naturalCollocations": [
+      {
+       "phrase": "saw a shark",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Have you ever seen a shark?",
+       "note": "Shows this sense in use: ever seen one?.",
+       "source": "corpus"
+      },
+      {
+       "text": "Shark's teeth are sharp.",
+       "note": "Shows this sense in use: sharp teeth.",
+       "source": "corpus"
+      },
+      {
+       "text": "The shark is chasing the clownfish.",
+       "note": "hunting a small fish",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "turtle",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are animals that live in the sea.",
+       "distinction": "A shark is a fish with a grey fin and sharp teeth; a turtle is a reptile with a shell.",
+       "exampleContrast": {
+        "target": "A shark swam past.",
+        "other": "A turtle laid eggs on the beach."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "A grey fin that frightens swimmers belongs to a shark."
+       },
+       "blankFillTest": {
+        "sentence": "The swimmers rushed out of the sea when they saw the grey fin of a ____.",
+        "correctSpelling": "shark"
+       },
+       "additionalDistractors": [
+        "crab",
+        "seagull"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the sea fish. 'A dishonest person' (loan shark) is informal and left for later.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b06"
+  },
+  {
+   "headwordId": "e4c3ef1f2a05ebc4e2fbef9e662b33dfa3acbacd08d3980eb97e0c4b878531ec",
+   "spelling": "migrate",
+   "totalSensesInSource": 9,
+   "coreSenses": [
+    {
+     "senseId": "wn::e4c3ef1f2a05ebc4e2fbef9e662b33dfa3acbacd08d3980eb97e0c4b878531ec::oewn-migrate__2.38.01..",
+     "pos": "verb",
+     "sourceDefinition": "move periodically or seasonally",
+     "coreGlossShort": "(of birds and animals) to travel to another region at a certain season; (of people) to move to another country",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Used mainly in nature and society contexts.",
+     "nuance": "migrate to / south / north.",
+     "naturalCollocations": [
+      {
+       "phrase": "migrate to",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Swallows migrate to a warm climate.",
+       "note": "Shows this sense in use: swallows go south.",
+       "source": "corpus"
+      },
+      {
+       "text": "In autumn, many birds migrate to the south.",
+       "note": "Shows this sense in use: birds fly south.",
+       "source": "corpus"
+      },
+      {
+       "text": "Humpback whales migrate annually through the Sargasso Sea.",
+       "note": "whales travel yearly",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "hibernate",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are ways animals deal with winter.",
+       "distinction": "Animals that migrate travel to warmer places; animals that hibernate sleep through the winter.",
+       "exampleContrast": {
+        "target": "Swallows migrate in autumn.",
+        "other": "Bears hibernate in winter."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Flying south for warmer weather is migrating."
+       },
+       "blankFillTest": {
+        "sentence": "Every autumn, many birds ____ south to find warmer weather and food.",
+        "correctSpelling": "migrate"
+       },
+       "additionalDistractors": [
+        "nest",
+        "sleep"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: animals moving seasonally, and people moving to another country. The two WordNet senses share one meaning.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b06"
+  },
+  {
+   "headwordId": "d89bcbc8b560476b958aeb65dfbb0e2bc60dcc0cd5270579d16f6504ab10f716",
+   "spelling": "syntax",
+   "totalSensesInSource": 6,
+   "coreSenses": [
+    {
+     "senseId": "wn::d89bcbc8b560476b958aeb65dfbb0e2bc60dcc0cd5270579d16f6504ab10f716::oewn-syntax__1.09.01..",
+     "pos": "noun",
+     "sourceDefinition": "the grammatical arrangement of words in sentences",
+     "coreGlossShort": "the rules for arranging words and phrases into sentences",
+     "register": [
+      "academic"
+     ],
+     "connotation": "Neutral: no strong positive or negative feeling.",
+     "tone": "Linguistics and computing.",
+     "nuance": "German syntax; grammar and syntax.",
+     "naturalCollocations": [
+      {
+       "phrase": "German syntax",
+       "source": "corpus"
+      },
+      {
+       "phrase": "grammar and syntax",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Grammar is divided into phonology, morphology, syntax and semantics.",
+       "note": "Shows this sense in use: a part of grammar.",
+       "source": "corpus"
+      },
+      {
+       "text": "German syntax is absolutely rigorous.",
+       "note": "Shows this sense in use: strict word order.",
+       "source": "corpus"
+      },
+      {
+       "text": "Ido is an international language. What matters is its grammar and syntax. Punctuation can differ by country.",
+       "note": "what matters in a language",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "vocabulary",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are parts of a language.",
+       "distinction": "Syntax is the rules for word order in sentences; vocabulary is the words themselves.",
+       "exampleContrast": {
+        "target": "German syntax puts the verb at the end.",
+        "other": "She has a large vocabulary."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Rules for putting words in order are syntax."
+       },
+       "blankFillTest": {
+        "sentence": "The ____ of a language is the set of rules for putting words in the right order in a sentence.",
+        "correctSpelling": "syntax"
+       },
+       "additionalDistractors": [
+        "pronunciation",
+        "spelling"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: the rules for arranging words in sentences. The two linguistics senses share one meaning; programming syntax is close.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b06"
+  },
+  {
+   "headwordId": "36252576ca8aee23fe0acfb070dee7a2962ae1f9b6e204af51b253b519708e0f",
+   "spelling": "inferior",
+   "totalSensesInSource": 21,
+   "coreSenses": [
+    {
+     "senseId": "wn::36252576ca8aee23fe0acfb070dee7a2962ae1f9b6e204af51b253b519708e0f::oewn-inferior__3.00.02..",
+     "pos": "adjective",
+     "sourceDefinition": "of low or inferior quality",
+     "coreGlossShort": "not as good as someone or something else",
+     "register": [
+      "formal"
+     ],
+     "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+     "tone": "Used mainly in formal contexts.",
+     "nuance": "inferior to (not 'than'); feel inferior.",
+     "naturalCollocations": [
+      {
+       "phrase": "inferior to",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "This wine is inferior to that one in flavor.",
+       "note": "Shows this sense in use: worse in flavour.",
+       "source": "corpus"
+      },
+      {
+       "text": "The cheap wine is inferior to the more expensive.",
+       "note": "Shows this sense in use: cheap wine is worse.",
+       "source": "corpus"
+      },
+      {
+       "text": "I think this one is inferior to that in quality.",
+       "note": "Shows this sense in use: lower in quality.",
+       "source": "corpus"
+      },
+      {
+       "text": "This machine is inferior to that one in durability.",
+       "note": "Shows this sense in use: less durable.",
+       "source": "corpus"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "worse",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both mean lower in quality.",
+       "distinction": "Inferior takes 'to' (inferior to the original); worse takes 'than' (worse than the original).",
+       "exampleContrast": {
+        "target": "This copy is inferior to the original.",
+        "other": "This copy is worse than the original."
+       },
+       "answerSafety": {
+        "basis": "grammatical_constraint",
+        "isSingleAnswerSafe": true,
+        "rationale": "Before 'to the original' only 'inferior' fits."
+       },
+       "blankFillTest": {
+        "sentence": "This cheap copy is ____ to the original in every way.",
+        "correctSpelling": "inferior"
+       },
+       "additionalDistractors": [
+        "lower",
+        "poorer"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    }
+   ],
+   "excludedSenseRationale": "Taught: lower in quality or rank (inferior to). The astronomy and printing senses are technical.",
+   "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+   "confidence": "editorial_authored",
+   "batchLabel": "expansion_b06"
+  }
+ ]
+}

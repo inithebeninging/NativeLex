@@ -1,0 +1,98 @@
+{
+  "stage5b_unchanged": true,
+  "word_counts": {
+    "before": 101715,
+    "after_preserved": 101715,
+    "primary_pool_rows": 101715
+  },
+  "independent_lemma_headwords": 81999,
+  "pure_inflection_only_headwords": 19716,
+  "pool_counts": [
+    {
+      "pool": "Advanced Sense Pool",
+      "granularity": "headword",
+      "count": 4
+    },
+    {
+      "pool": "Advanced Sense Pool",
+      "granularity": "sense",
+      "count": 9035
+    },
+    {
+      "pool": "Core Learning Pool",
+      "granularity": "headword",
+      "count": 54989
+    },
+    {
+      "pool": "Excluded Pool",
+      "granularity": "headword",
+      "count": 21586
+    },
+    {
+      "pool": "Foundation Pool",
+      "granularity": "headword",
+      "count": 3130
+    },
+    {
+      "pool": "Rare Pool",
+      "granularity": "headword",
+      "count": 67
+    },
+    {
+      "pool": "Specialized Pool",
+      "granularity": "headword",
+      "count": 1481
+    },
+    {
+      "pool": "Unresolved Pool",
+      "granularity": "headword",
+      "count": 20458
+    },
+    {
+      "pool": "Valid Vocabulary Pool",
+      "granularity": "headword",
+      "count": 80129
+    }
+  ],
+  "primary_pool_duplicates": 0,
+  "foundation_exclusion": {
+    "foundation_total": 3176,
+    "foundation_pool_primary": 3130,
+    "also_in_advanced_sense_pool": 2039
+  },
+  "inflection_breakdown": [
+    {
+      "inflected": 0,
+      "independent": 0,
+      "count": 24839
+    },
+    {
+      "inflected": 0,
+      "independent": 1,
+      "count": 46750
+    },
+    {
+      "inflected": 1,
+      "independent": 0,
+      "count": 19716
+    },
+    {
+      "inflected": 1,
+      "independent": 1,
+      "count": 10410
+    }
+  ],
+  "core_learning_pool": {
+    "headwords": 54989,
+    "pos_units": 46297,
+    "sense_units": 78187,
+    "expression_pool": 225783
+  },
+  "distribution_split": {
+    "0": 6100,
+    "1": 95615
+  },
+  "core_learning_distribution_split": {
+    "1": 54989
+  }
+}

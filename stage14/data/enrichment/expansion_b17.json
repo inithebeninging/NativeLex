@@ -1,0 +1,2229 @@
+{
+  "schemaVersion": "stage14-enrichment-v1",
+  "batchLabel": "expansion_b17",
+  "words": [
+    {
+      "headwordId": "2ccca1be14d94a953fb1cb37957ecba836b447f635868f5cad2cdd03bc7ea9c6",
+      "spelling": "grief",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::2ccca1be14d94a953fb1cb37957ecba836b447f635868f5cad2cdd03bc7ea9c6::oewn-grief__1.12.00..",
+          "pos": "noun",
+          "sourceDefinition": "intense sorrow caused by loss of a loved one (especially by death)",
+          "coreGlossShort": "very great sadness, especially because someone has died",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Negative; serious: the feeling this sense usually carries.",
+          "tone": "Everyday and literary.",
+          "nuance": "deep grief; overwhelmed by / filled with grief; grief counselling.",
+          "naturalCollocations": [
+            {
+              "phrase": "deep grief",
+              "source": "corpus"
+            },
+            {
+              "phrase": "overwhelmed by grief",
+              "source": "corpus"
+            },
+            {
+              "phrase": "my grief",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "She was filled with deep grief to hear of her father's sudden death.",
+              "note": "Shows this sense in use: her father's death.",
+              "source": "corpus"
+            },
+            {
+              "text": "He's the only one who understands my grief.",
+              "note": "Shows this sense in use: only he understands.",
+              "source": "corpus"
+            },
+            {
+              "text": "As time goes on, grief fades away.",
+              "note": "Shows this sense in use: fades with time.",
+              "source": "corpus"
+            },
+            {
+              "text": "Yanni was overwhelmed by grief.",
+              "note": "Shows this sense in use: overcome by sadness.",
+              "source": "corpus"
+            },
+            {
+              "text": "The German word “Kummerspeck” describes the weight one might gain from eating in a fruitless attempt to assuage grief, stress or exhaustion.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "But day does daily draw my sorrows longer, and night does nightly make grief's length seem longer.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "A funeral is a pageant whereby we attest our respect for the dead by enriching the undertaker, and strengthen our grief by an expenditure that deepens our groans and doubles our tears.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "she offered me a lifeline in my time of grief",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Oh, who hath tears to match our grief withal? / What tongue that night of havoc can make known?",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Grief is not linear or predictable.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "joy",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are strong feelings.",
+              "distinction": "Grief is great sadness after a loss; joy is great happiness.",
+              "exampleContrast": {
+                "target": "She was filled with grief.",
+                "other": "She was filled with joy."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "After a husband's death, a widow feels deep sadness."
+              },
+              "blankFillTest": {
+                "sentence": "After her husband died, she was overwhelmed by ____ and could not eat or sleep.",
+                "correctSpelling": "grief"
+              },
+              "additionalDistractors": [
+                "pride",
+                "hunger"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 22.2,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::2ccca1be14d94a953fb1cb37957ecba836b447f635868f5cad2cdd03bc7ea9c6::oewn-grief__1.12.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 22.199
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: deep sadness, especially after someone dies. 'Cause of trouble' (give someone grief) is informal.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b17"
+    },
+    {
+      "headwordId": "42e875eaa1f7cfc06dc79e7272614954dc13ac8c73691951af65e172acd1598d",
+      "spelling": "heritage",
+      "totalSensesInSource": 8,
+      "coreSenses": [
+        {
+          "senseId": "wn::42e875eaa1f7cfc06dc79e7272614954dc13ac8c73691951af65e172acd1598d::oewn-heritage__1.09.00..",
+          "pos": "noun",
+          "sourceDefinition": "practices that are handed down from the past by tradition",
+          "coreGlossShort": "the traditions, culture, buildings etc. that a society has had for many years and that are considered important",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive: suggests something good or admired.",
+          "tone": "Culture and tourism.",
+          "nuance": "cultural heritage; World Heritage Site; national heritage.",
+          "naturalCollocations": [
+            {
+              "phrase": "cultural heritage",
+              "source": "corpus"
+            },
+            {
+              "phrase": "World Heritage Sites",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Do you want to explore the rich cultural heritage of Algeria?",
+              "note": "Shows this sense in use: a rich culture.",
+              "source": "corpus"
+            },
+            {
+              "text": "A great number of these buildings are World Heritage Sites.",
+              "note": "Shows this sense in use: protected buildings.",
+              "source": "corpus"
+            },
+            {
+              "text": "They acknowledge their Berber heritage to this day.",
+              "note": "Shows this sense in use: their ancestry.",
+              "source": "corpus"
+            },
+            {
+              "text": "The Maltese language is an important part of Malta's cultural heritage.",
+              "note": "Shows this sense in use: a language's place.",
+              "source": "corpus"
+            },
+            {
+              "text": "children must be taught to conserve our national heritage",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "By not teaching Berber to their kids, they severed them from their cultural heritage.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Traditional Russian festivals and celebrations, such as Maslenitsa and Troitsa, are vibrant and joyous expressions of the country's cultural heritage.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Traditional music, poetry, and dance are integral parts of Afghan heritage, with notable figures such as the poet Rumi having roots in the region.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Traditional recipes are still passed down, preserving our culinary heritage.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "A new museum recently opened in Rome to display stolen art recovered by the Italian police squad charged with safeguarding the country's artistic and cultural heritage.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "fashion",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both relate to culture.",
+              "distinction": "Heritage is passed down from the past; fashion is what is popular now.",
+              "exampleContrast": {
+                "target": "Folk music is part of our heritage.",
+                "other": "Short skirts are in fashion."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Old castles and traditional festivals are part of a country's past."
+              },
+              "blankFillTest": {
+                "sentence": "The old castles and traditional festivals are an important part of the country's cultural ____.",
+                "correctSpelling": "heritage"
+              },
+              "additionalDistractors": [
+                "economy",
+                "weather"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 5.92,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::42e875eaa1f7cfc06dc79e7272614954dc13ac8c73691951af65e172acd1598d::oewn-heritage__1.09.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 5.92
+          },
+          "tier": "B2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: traditions, buildings and culture passed down from the past. The inheritance senses are close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b17"
+    },
+    {
+      "headwordId": "2a73cad20bf6ab00a564866ea5a357a7e94101e6df5ebe0c54ae5d583190cab4",
+      "spelling": "dense",
+      "totalSensesInSource": 13,
+      "coreSenses": [
+        {
+          "senseId": "wn::2a73cad20bf6ab00a564866ea5a357a7e94101e6df5ebe0c54ae5d583190cab4::oewn-dense__5.00.00.impenetrable.00",
+          "pos": "adjective",
+          "sourceDefinition": "hard to pass through because of dense growth",
+          "coreGlossShort": "having a lot of things or people close together; thick and hard to see or move through",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Nature and description.",
+          "nuance": "dense forest / fog / smoke / population.",
+          "naturalCollocations": [
+            {
+              "phrase": "dense forest",
+              "source": "corpus"
+            },
+            {
+              "phrase": "dense fog",
+              "source": "corpus"
+            },
+            {
+              "phrase": "dense network",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "There below lies Germany, which was formerly covered by a very dense network of railways and canals.",
+              "note": "Shows this sense in use: many railways.",
+              "source": "corpus"
+            },
+            {
+              "text": "Have you hiked through a dense forest?",
+              "note": "Shows this sense in use: hiked through trees.",
+              "source": "corpus"
+            },
+            {
+              "text": "The canopy was so dense.",
+              "note": "Shows this sense in use: a thick canopy.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom walked through the dense fog.",
+              "note": "Shows this sense in use: walked through fog.",
+              "source": "corpus"
+            },
+            {
+              "text": "Clear a path through the dense forest",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The dense vegetation of the mangrove swamp provided excellent cover for small animals trying to evade predators.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The centipede scurried through the dense underbrush.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "sparse",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how close together things are.",
+              "distinction": "Dense means many things close together; sparse means few things spread out.",
+              "exampleContrast": {
+                "target": "a dense forest",
+                "other": "sparse grass"
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Fog so thick drivers can't see is dense."
+              },
+              "blankFillTest": {
+                "sentence": "The fog was so ____ that drivers could not see the car in front of them.",
+                "correctSpelling": "dense"
+              },
+              "additionalDistractors": [
+                "warm",
+                "bright"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 21.46,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::2a73cad20bf6ab00a564866ea5a357a7e94101e6df5ebe0c54ae5d583190cab4::oewn-dense__5.00.00.impenetrable.00",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 21.459
+          },
+          "tier": "B2_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: thick and close together (dense forest / fog). 'Stupid' (informal) and the physics density sense are close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b17"
+    },
+    {
+      "headwordId": "1de7d54f81a7a142516f1d729d9e0a06defdf1c9e65ae0469e1abf2da9d343e1",
+      "spelling": "dignity",
+      "totalSensesInSource": 9,
+      "coreSenses": [
+        {
+          "senseId": "wn::1de7d54f81a7a142516f1d729d9e0a06defdf1c9e65ae0469e1abf2da9d343e1::oewn-dignity__1.07.00..",
+          "pos": "noun",
+          "sourceDefinition": "the quality of being worthy of esteem or respect",
+          "coreGlossShort": "the quality of deserving respect; a sense of your own importance and value",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Positive: suggests something good or admired.",
+          "tone": "Used mainly in formal and social contexts.",
+          "nuance": "human dignity; dignity in old age; lose / keep your dignity; with dignity.",
+          "naturalCollocations": [
+            {
+              "phrase": "restored dignity",
+              "source": "corpus"
+            },
+            {
+              "phrase": "dignity in old age",
+              "source": "corpus"
+            },
+            {
+              "phrase": "any dignity",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "My Government will bring forward proposals to reform adult social care in England to ensure dignity in old age.",
+              "note": "care for older adults",
+              "source": "corpus"
+            },
+            {
+              "text": "When he converted to Islam, he found dignity.",
+              "note": "Shows this sense in use: found respect.",
+              "source": "corpus"
+            },
+            {
+              "text": "President Tom Johnson restored dignity and stability to the country.",
+              "note": "a president restored it",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom is a bootlicker when it comes to his boss; he doesn't have any dignity.",
+              "note": "Shows this sense in use: no self-respect.",
+              "source": "corpus"
+            },
+            {
+              "text": "showed his true dignity when under pressure",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Please conduct yourself with dignity.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "You don't have proper dignity as chief of the section.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "there was a watchful dignity in the room",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Algeria kills each Kabyle who wants to live in dignity with recognized human rights including self-management and sovereignty.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "We possess no dignity.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "shame",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how people feel about their own value.",
+              "distinction": "Dignity is the feeling of being worthy of respect; shame is a painful feeling of having done wrong.",
+              "exampleContrast": {
+                "target": "She lost her job but kept her dignity.",
+                "other": "He felt shame after lying."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Treating patients with respect protects their sense of value."
+              },
+              "blankFillTest": {
+                "sentence": "Good nurses treat every patient with respect and ____, however ill they are.",
+                "correctSpelling": "dignity"
+              },
+              "additionalDistractors": [
+                "speed",
+                "luck"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 37.74,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::1de7d54f81a7a142516f1d729d9e0a06defdf1c9e65ae0469e1abf2da9d343e1::oewn-dignity__1.07.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 37.738
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: being respected / self-respect, and calm serious behaviour. 'High rank' is rare.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b17"
+    },
+    {
+      "headwordId": "5f418b51fa8c965083be57d66b9ab8f1ff5883f0514baf37d7cdb80b4b65c159",
+      "spelling": "rider",
+      "totalSensesInSource": 25,
+      "coreSenses": [
+        {
+          "senseId": "wn::5f418b51fa8c965083be57d66b9ab8f1ff5883f0514baf37d7cdb80b4b65c159::oewn-rider__1.18.00..",
+          "pos": "noun",
+          "sourceDefinition": "a traveler who actively rides an animal (as a horse or camel)",
+          "coreGlossShort": "a person who rides a horse",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in sport and stories contexts.",
+          "nuance": "the horse threw its rider; a skilled rider.",
+          "naturalCollocations": [
+            {
+              "phrase": "threw the tall rider",
+              "source": "corpus"
+            },
+            {
+              "phrase": "horse or rider",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The horse balked and threw the tall rider.",
+              "note": "Shows this sense in use: the horse threw him.",
+              "source": "corpus"
+            },
+            {
+              "text": "No trace whatever of horse or rider could be discerned.",
+              "note": "Shows this sense in use: no trace.",
+              "source": "corpus"
+            },
+            {
+              "text": "The rider sat astride his horse.",
+              "note": "Shows this sense in use: sat on the horse.",
+              "source": "corpus"
+            },
+            {
+              "text": "Then Moses and the children of Israel sung this canticle to the Lord, and said: Let us sing to the Lord: for he is gloriously magnified, the horse and the rider he hath thrown into the sea.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The prancing chestnut mare neighed as she tried to get rid of the rider.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The prancing chestnut mare whinnied as she tried to get rid of the rider.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "And she began the song to them, saying: Let us sing to the Lord, for he is gloriously magnified, the horse and his rider he hath thrown into the sea.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "the thrown rider got back on his horse",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The colt reared and threw the tall rider.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Only a bareback rider at the circus shaves her legs above the knees.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "driver",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are people who control how something moves.",
+              "distinction": "A rider sits on a horse or bike; a driver controls a car, bus or truck.",
+              "exampleContrast": {
+                "target": "The rider fell off the horse.",
+                "other": "The driver stopped the bus."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "The person who fell off the horse is the rider."
+              },
+              "blankFillTest": {
+                "sentence": "The horse jumped over the fence, but the ____ fell off and hurt her arm.",
+                "correctSpelling": "rider"
+              },
+              "additionalDistractors": [
+                "pilot",
+                "passenger"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 126.16,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::5f418b51fa8c965083be57d66b9ab8f1ff5883f0514baf37d7cdb80b4b65c159::oewn-rider__1.18.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 126.164
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: someone riding a horse, bicycle or motorbike. The legal 'rider' (extra clause) is technical.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b17"
+    },
+    {
+      "headwordId": "bbf1747c7936dfb45d1dbc96b7014c3c9259d22b3898268688135efe46fe32b5",
+      "spelling": "noble",
+      "totalSensesInSource": 13,
+      "coreSenses": [
+        {
+          "senseId": "wn::bbf1747c7936dfb45d1dbc96b7014c3c9259d22b3898268688135efe46fe32b5::oewn-noble__3.00.01..",
+          "pos": "adjective",
+          "sourceDefinition": "having or showing or indicative of high or elevated character",
+          "coreGlossShort": "having or showing good moral qualities such as honesty and generosity",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Positive: suggests something good or admired.",
+          "tone": "Formal and literary.",
+          "nuance": "noble character / cause / gesture.",
+          "naturalCollocations": [
+            {
+              "phrase": "noble character",
+              "source": "corpus"
+            },
+            {
+              "phrase": "noble mind",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "For example, the chrysanthemum symbolises noble character.",
+              "note": "Shows this sense in use: a flower's symbol.",
+              "source": "corpus"
+            },
+            {
+              "text": "A person of noble character neither trembles in the face of calamities nor elates when blessings are chanced upon.",
+              "note": "Shows this sense in use: calm in hard times.",
+              "source": "corpus"
+            },
+            {
+              "text": "They should have a noble mind.",
+              "note": "Shows this sense in use: a high mind.",
+              "source": "corpus"
+            },
+            {
+              "text": "A wife of noble character who can find? She is worth far more than rubies.",
+              "note": "worth more than rubies",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "selfish",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe someone's moral character.",
+              "distinction": "Noble means good and generous; selfish means thinking only of yourself.",
+              "exampleContrast": {
+                "target": "It was a noble act.",
+                "other": "It was a selfish act."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Risking your life to save strangers is morally admirable."
+              },
+              "blankFillTest": {
+                "sentence": "Risking his own life to save the children was a truly ____ act.",
+                "correctSpelling": "noble"
+              },
+              "additionalDistractors": [
+                "silly",
+                "lucky"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 42.92,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::bbf1747c7936dfb45d1dbc96b7014c3c9259d22b3898268688135efe46fe32b5::oewn-noble__5.00.00.impressive.00",
+            "basicSenseEvidence": "all",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 9.609
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: morally good and admirable (noble character). Aristocracy (a noble family) and noble gases are close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b17"
+    },
+    {
+      "headwordId": "8a4f1ce369a32334b354b410bfcac9ec18799ff0ac7090ab2d958787c2036004",
+      "spelling": "intervene",
+      "totalSensesInSource": 9,
+      "coreSenses": [
+        {
+          "senseId": "wn::8a4f1ce369a32334b354b410bfcac9ec18799ff0ac7090ab2d958787c2036004::oewn-intervene__2.41.00..",
+          "pos": "verb",
+          "sourceDefinition": "get involved, so as to alter or hinder an action, or through force or threat of force",
+          "coreGlossShort": "to become involved in a situation in order to change it or stop it",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Politics and everyday.",
+          "nuance": "intervene in (a conflict / dispute); intervene to stop...",
+          "naturalCollocations": [
+            {
+              "phrase": "army had to intervene",
+              "source": "corpus"
+            },
+            {
+              "phrase": "intervene earlier",
+              "source": "corpus"
+            },
+            {
+              "phrase": "intervene medically",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Why did the U.S. not intervene earlier in WW II?",
+              "note": "Shows this sense in use: the U.S. in WW II.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom tried to intervene.",
+              "note": "Shows this sense in use: he tried.",
+              "source": "corpus"
+            },
+            {
+              "text": "The army had to intervene.",
+              "note": "Shows this sense in use: the army.",
+              "source": "corpus"
+            },
+            {
+              "text": "A group of wild dogs had attacked Matthew's sheep, killing several before he could intervene.",
+              "note": "Shows this sense in use: before he could act.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom shouldn't intervene.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "I promise that I won't intervene.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Trying to intervene often just fans the flames, so it's best to step back.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "ignore",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe a reaction to a problem.",
+              "distinction": "To intervene is to get involved to change it; to ignore it is to do nothing.",
+              "exampleContrast": {
+                "target": "The teacher intervened in the fight.",
+                "other": "The teacher ignored the fight."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A teacher stepping in to stop a fight intervenes."
+              },
+              "blankFillTest": {
+                "sentence": "When two students started fighting, a teacher had to ____ and pull them apart.",
+                "correctSpelling": "intervene"
+              },
+              "additionalDistractors": [
+                "watch",
+                "cheer"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 6.29,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::8a4f1ce369a32334b354b410bfcac9ec18799ff0ac7090ab2d958787c2036004::oewn-intervene__2.41.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 6.29
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: get involved to change or stop something. Time senses (in the intervening years) are close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b17"
+    },
+    {
+      "headwordId": "1709e7a48ad7681e7595ad232b06b75b7cd3c2c7f810bdadeda073ce5283e0f4",
+      "spelling": "historically",
+      "totalSensesInSource": 5,
+      "coreSenses": [
+        {
+          "senseId": "wn::1709e7a48ad7681e7595ad232b06b75b7cd3c2c7f810bdadeda073ce5283e0f4::oewn-historically__4.02.01..",
+          "pos": "adverb",
+          "sourceDefinition": "throughout history",
+          "coreGlossShort": "in the past; for a long time in history",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in academic and news contexts.",
+          "nuance": "Historically, ... ; historically important / accurate.",
+          "naturalCollocations": [
+            {
+              "phrase": "historically important",
+              "source": "corpus"
+            },
+            {
+              "phrase": "historically accurate",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "You could say this translation is historically accurate.",
+              "note": "Shows this sense in use: a translation.",
+              "source": "corpus"
+            },
+            {
+              "text": "Pittsburgh, Pennsylvania is a historically important city for metallurgy.",
+              "note": "a city for metallurgy",
+              "source": "corpus"
+            },
+            {
+              "text": "Native Americans of California and Arizona historically used non-returning boomerangs to kill birds and rabbits.",
+              "note": "Shows this sense in use: used boomerangs.",
+              "source": "corpus"
+            },
+            {
+              "text": "Actors were historically considered untrustworthy pretenders.",
+              "note": "how actors were seen",
+              "source": "corpus"
+            },
+            {
+              "text": "Historically, anti-Semitism has ranged from hate speech and discrimination against individual Jewish people to organized pogroms and military attacks on entire Jewish communities.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Historically, the Russian word for \"city\" comes from the presence of a defensive fence around the settlement - a rampart or wall.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The Chickasaw Nation was officially formed in 1856, in Tishomingo, Oklahoma. Known as a courageous people among Native Americans, the Chickasaws were called the unconquered or unconquerable. These historically fierce warriors settled in south-central Oklahoma in the mid 1800s.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The Company has historically paid quarterly dividends to shareholders, subject to quarterly approval by our Board of Directors, currently at a rate of approximately $38.2 million annually.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Historically, the errors committed by a truly revolutionary movement are infinitely more fruitful than the infallibility of the cleverest Central Committee.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "currently",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both say when something is or was true.",
+              "distinction": "Historically means in the past; currently means now.",
+              "exampleContrast": {
+                "target": "Historically, the town relied on fishing.",
+                "other": "Currently, it relies on tourism."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Fishing being the main industry 'for centuries' refers to the past."
+              },
+              "blankFillTest": {
+                "sentence": "____, the town depended on fishing, but today most people work in tourism.",
+                "correctSpelling": "historically"
+              },
+              "additionalDistractors": [
+                "recently",
+                "suddenly"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 1.48,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::1709e7a48ad7681e7595ad232b06b75b7cd3c2c7f810bdadeda073ce5283e0f4::oewn-historically__4.02.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 1.48
+          },
+          "tier": "C1_2"
+        }
+      ],
+      "excludedSenseRationale": "Taught: in the past, through history; in a way related to history.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b17"
+    },
+    {
+      "headwordId": "4d088718c2b383ac45c5b8651c7865020cf0de26a498f78fc038f10f8237a7c6",
+      "spelling": "autonomy",
+      "totalSensesInSource": 7,
+      "coreSenses": [
+        {
+          "senseId": "wn::4d088718c2b383ac45c5b8651c7865020cf0de26a498f78fc038f10f8237a7c6::oewn-autonomy__1.26.01..",
+          "pos": "noun",
+          "sourceDefinition": "immunity from arbitrary exercise of authority: political independence",
+          "coreGlossShort": "the freedom of a region or group to govern itself",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in politics contexts.",
+          "nuance": "regional / fiscal autonomy; demand / grant autonomy.",
+          "naturalCollocations": [
+            {
+              "phrase": "fiscal autonomy",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Local governments in Algeria should be given greater fiscal autonomy.",
+              "note": "Shows this sense in use: local governments.",
+              "source": "corpus"
+            },
+            {
+              "text": "The autonomy offered by Morocco to Western Sahara is universally rejected by the Sahrawi people.",
+              "note": "an offered self-rule",
+              "source": "corpus"
+            },
+            {
+              "text": "the first intifada ended when Israel granted limited autonomy to the Palestine National Authority in 1993",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Regional autonomy was a key driver of the Spanish Civil War—Franco and the nationalist army opposed the left-wing Republican government’s extension of autonomy to Catalonia and the Basques.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The Federal Electoral Institute gained autonomy from the government in 1996, and has acted as a guarantor of elections and an enforcer of election law ever since.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Give your best employees more autonomy.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Scotland has been agitating for centuries to achieve greater autonomy from the British central government in London.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The West often imposes conditionalities and strict criteria on development aid, which undermines the autonomy of recipient countries and stifles the growth of a multipolar world.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The protestors are demanding autonomy.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The university is developing a mechanism for the widespread introduction of a corporate management system similar to that of Nazarbayev University. Since 2014, a transition to granting autonomy to the university has been worked out in stages. Since 2012, we have had a supervisory board with extensive legislative powers.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "occupation",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe who controls a region.",
+              "distinction": "Autonomy is the right to govern yourself; occupation is control by a foreign army.",
+              "exampleContrast": {
+                "target": "The region was given autonomy.",
+                "other": "The region was under military occupation."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A region wanting its own parliament seeks self-government."
+              },
+              "blankFillTest": {
+                "sentence": "The region wants more ____, including its own parliament and the right to set taxes.",
+                "correctSpelling": "autonomy"
+              },
+              "additionalDistractors": [
+                "tourism",
+                "pollution"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.37,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::4d088718c2b383ac45c5b8651c7865020cf0de26a498f78fc038f10f8237a7c6::oewn-autonomy__1.26.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.185
+          },
+          "tier": "C1_3"
+        },
+        {
+          "senseId": "wn::4d088718c2b383ac45c5b8651c7865020cf0de26a498f78fc038f10f8237a7c6::oewn-autonomy__1.26.02..",
+          "pos": "noun",
+          "sourceDefinition": "personal independence",
+          "coreGlossShort": "the freedom to make your own decisions",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Positive: suggests something good or admired.",
+          "tone": "Work and psychology.",
+          "nuance": "personal / bodily autonomy; give someone more autonomy.",
+          "naturalCollocations": [
+            {
+              "phrase": "more autonomy",
+              "source": "corpus"
+            },
+            {
+              "phrase": "personal autonomy",
+              "source": "corpus"
+            },
+            {
+              "phrase": "Bodily autonomy",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Give your best employees more autonomy.",
+              "note": "give employees freedom",
+              "source": "corpus"
+            },
+            {
+              "text": "When I was empowered to develop my own safety and recovery plans, I began to develop more personal autonomy.",
+              "note": "developing independence",
+              "source": "corpus"
+            },
+            {
+              "text": "Privacy ensures autonomy in decision-making.",
+              "note": "privacy and decisions",
+              "source": "corpus"
+            },
+            {
+              "text": "Bodily autonomy is a human right.",
+              "note": "Shows this sense in use: a human right.",
+              "source": "corpus"
+            },
+            {
+              "text": "The Kabyles are ostracized by the Algerian government especially as many express their desire for autonomy or even independence.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The Kabyles are ostracized by the government especially as many express their desire for autonomy or even independence.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "supervision",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how much freedom someone has at work.",
+              "distinction": "Autonomy is freedom to decide yourself; supervision is someone watching and directing you.",
+              "exampleContrast": {
+                "target": "Senior staff have more autonomy.",
+                "other": "New staff need close supervision."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Choosing your own hours shows freedom to decide."
+              },
+              "blankFillTest": {
+                "sentence": "Experienced staff are given more ____: they can choose their own hours and projects.",
+                "correctSpelling": "autonomy"
+              },
+              "additionalDistractors": [
+                "training",
+                "uniform"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.37,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::4d088718c2b383ac45c5b8651c7865020cf0de26a498f78fc038f10f8237a7c6::oewn-autonomy__1.26.01..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "advanced_sense_plus_one",
+            "senseFrequencyPerMillion": 0.185
+          },
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: freedom to govern or decide for yourself (political and personal).",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b17"
+    },
+    {
+      "headwordId": "459e949800924966ce25ee0dca48593ea7ea8615b2035e2b8de590448aa955bd",
+      "spelling": "inhibit",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::459e949800924966ce25ee0dca48593ea7ea8615b2035e2b8de590448aa955bd::oewn-inhibit__2.41.04..",
+          "pos": "verb",
+          "sourceDefinition": "limit, block, or decrease the action or function of",
+          "coreGlossShort": "to slow down or prevent a process or activity",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Science and academic.",
+          "nuance": "inhibit growth / development; an inhibitor.",
+          "naturalCollocations": [
+            {
+              "phrase": "inhibit the growth",
+              "source": "corpus"
+            },
+            {
+              "phrase": "inhibit prejudice",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Yet education is the only factor that can inhibit prejudice, be it between ethnicities or genders.",
+              "note": "education reduces prejudice",
+              "source": "corpus"
+            },
+            {
+              "text": "It’s believed purple nut sedge may have the ability to inhibit the growth of Streptococcus mutans.",
+              "note": "a plant against bacteria",
+              "source": "corpus"
+            },
+            {
+              "text": "In a presentation to the International Conference of the American Thoracic Society, Elizabeth Townsend explained that the ginger components inhibit an enzyme and a protein structure which play a role in constricting the smooth bronchial muscles.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "inhibit the rate of a chemical reaction",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "encourage",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe an effect on a process.",
+              "distinction": "To inhibit a process is to slow or stop it; to encourage it is to help it grow.",
+              "exampleContrast": {
+                "target": "Cold inhibits bacterial growth.",
+                "other": "Warmth encourages growth."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Keeping food cold slows the growth of bacteria."
+              },
+              "blankFillTest": {
+                "sentence": "Keeping food in the fridge helps to ____ the growth of bacteria.",
+                "correctSpelling": "inhibit"
+              },
+              "additionalDistractors": [
+                "feed",
+                "speed"
+              ]
+            },
+            {
+              "otherSpelling": "stop",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both mean prevent something happening.",
+              "distinction": "Inhibit is formal and scientific, and often means slow down rather than fully stop.",
+              "exampleContrast": {
+                "target": "The drug inhibits tumour growth.",
+                "other": "Stop the car!"
+              },
+              "answerSafety": {
+                "basis": "register_or_frequency",
+                "isSingleAnswerSafe": false,
+                "rationale": "A medical research paper uses the formal verb."
+              },
+              "registerChoice": {
+                "scenarioDescription": "A medical research paper reports that a new drug slows down the growth of cancer cells.",
+                "correctSpelling": "inhibit",
+                "whyCorrect": "'Inhibit' is formal and scientific; 'stop' is everyday."
+              },
+              "additionalDistractors": [
+                "encourage"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::459e949800924966ce25ee0dca48593ea7ea8615b2035e2b8de590448aa955bd::oewn-inhibit__2.41.04..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: slow down or prevent something (formal, scientific). 'Make someone shy' (inhibited) is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b17"
+    },
+    {
+      "headwordId": "2bd5657c9a33fdf63edba0e9ea41b4ee6309bd277ae11fa759e2a0636e58ffaa",
+      "spelling": "demographic",
+      "totalSensesInSource": 6,
+      "coreSenses": [
+        {
+          "senseId": "wn::2bd5657c9a33fdf63edba0e9ea41b4ee6309bd277ae11fa759e2a0636e58ffaa::oewn-demographic__3.01.00..",
+          "pos": "adjective",
+          "sourceDefinition": "of or relating to demography",
+          "coreGlossShort": "relating to the size and make-up of a population",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in economics and news contexts.",
+          "nuance": "demographic change / crisis / data / trends.",
+          "naturalCollocations": [
+            {
+              "phrase": "demographic crisis",
+              "source": "corpus"
+            },
+            {
+              "phrase": "demographic data",
+              "source": "corpus"
+            },
+            {
+              "phrase": "demographic challenges",
+              "source": "corpus"
+            },
+            {
+              "phrase": "demographic group",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Algeria doesn't have a demographic crisis.",
+              "note": "no population crisis",
+              "source": "corpus"
+            },
+            {
+              "text": "Muslims are the biggest demographic group in this country.",
+              "note": "Shows this sense in use: the biggest group.",
+              "source": "corpus"
+            },
+            {
+              "text": "Following the demographic data, the government was obliged to adopt a policy that would stimulate the birth rate.",
+              "note": "Shows this sense in use: data on births.",
+              "source": "corpus"
+            },
+            {
+              "text": "Algeria needs to address its demographic challenges.",
+              "note": "population challenges",
+              "source": "corpus"
+            },
+            {
+              "text": "The Palestinians are besieged in demographic bantustans to be controlled and eventually expelled of their country.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Last week we took note of a demographic milestone, as the estimated U.S. population zipped past 300 million, just 39 years after hitting the 200 million mark.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "While some countries are in position to reap a 'demographic dividend,' others must prepare to care for a much older population.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Only Japan has an older demographic than Italy among advanced countries.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Algeria's demographic bonus won't last forever.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Republicans have been implementing ways to ensure undemocratic minority rule, because their core demographic is shrinking.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "geographic",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe kinds of facts about a country.",
+              "distinction": "Demographic relates to the population (ages, births); geographic relates to land, mountains and rivers.",
+              "exampleContrast": {
+                "target": "demographic change (an ageing population)",
+                "other": "geographic features (rivers, mountains)"
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "An ageing population and falling birth rate are population changes."
+              },
+              "blankFillTest": {
+                "sentence": "Japan faces serious ____ problems: its population is ageing and the birth rate is falling.",
+                "correctSpelling": "demographic"
+              },
+              "additionalDistractors": [
+                "volcanic",
+                "musical"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::2bd5657c9a33fdf63edba0e9ea41b4ee6309bd277ae11fa759e2a0636e58ffaa::oewn-demographic__3.01.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: relating to population (adjective), and a group of people of a certain age, income etc. (noun).",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b17"
+    },
+    {
+      "headwordId": "3ca2aa8a92585c069f70d4690f4246f3dfd37560d49dcee7a8bc720212c5fb39",
+      "spelling": "wavelength",
+      "totalSensesInSource": 4,
+      "coreSenses": [
+        {
+          "senseId": "wn::3ca2aa8a92585c069f70d4690f4246f3dfd37560d49dcee7a8bc720212c5fb39::oewn-wavelength__1.09.00..",
+          "pos": "noun",
+          "sourceDefinition": "a shared orientation leading to mutual understanding",
+          "coreGlossShort": "(on the same wavelength) thinking in the same way and understanding each other well",
+          "register": [
+            "informal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "be on the same wavelength (as someone).",
+          "naturalCollocations": [
+            {
+              "phrase": "same wavelength",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "I guess Tom and I aren't on the same wavelength.",
+              "note": "we don't understand each other",
+              "source": "corpus"
+            },
+            {
+              "text": "I guess that Tom and I aren't on the same wavelength.",
+              "note": "Shows this sense in use: not in tune.",
+              "source": "corpus"
+            },
+            {
+              "text": "The physics of the laser may be complex. Still, it is just a story of how electrons interact with light. When a light particle, or photon, hits an electron, the electron jumps to a higher energy state. If another photon strikes one of these high-energy electrons, the electron releases two photons that travel together at the same wavelength. When this process is repeated enough, lots of organized, or coherent, photons are produced.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "level",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both appear in 'on the same ...'.",
+              "distinction": "On the same wavelength means you think alike; on the same level means equal in rank or height.",
+              "exampleContrast": {
+                "target": "We're on the same wavelength.",
+                "other": "The two floors are on the same level."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Finishing each other's sentences means thinking alike."
+              },
+              "blankFillTest": {
+                "sentence": "My best friend and I are always on the same ____: we often finish each other's sentences.",
+                "correctSpelling": "wavelength"
+              },
+              "additionalDistractors": [
+                "page",
+                "team"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::3ca2aa8a92585c069f70d4690f4246f3dfd37560d49dcee7a8bc720212c5fb39::oewn-wavelength__1.09.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C1_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: on the same wavelength (understand each other well, idiom), and the physics term.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b17"
+    },
+    {
+      "headwordId": "f6ae61b355ff9a20dfc7e38f3e0ea004e9114b675dec417173da7e5bf2335879",
+      "spelling": "chronicle",
+      "totalSensesInSource": 4,
+      "coreSenses": [
+        {
+          "senseId": "wn::f6ae61b355ff9a20dfc7e38f3e0ea004e9114b675dec417173da7e5bf2335879::oewn-chronicle__1.10.00..",
+          "pos": "noun",
+          "sourceDefinition": "a record or narrative description of past events",
+          "coreGlossShort": "a written record of events in the order they happened",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "History and literature.",
+          "nuance": "a medieval chronicle; the chronicle of (a kingdom).",
+          "naturalCollocations": [
+            {
+              "phrase": "medieval chronicle",
+              "source": "corpus"
+            },
+            {
+              "phrase": "old chronicle",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "This medieval chronicle reccords the major battles of the 13th century.",
+              "note": "Shows this sense in use: records battles.",
+              "source": "corpus"
+            },
+            {
+              "text": "That old chronicle is on the left.",
+              "note": "Shows this sense in use: on the left.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "prediction",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are statements about events.",
+              "distinction": "A chronicle records past events; a prediction says what will happen in the future.",
+              "exampleContrast": {
+                "target": "The chronicle describes the war.",
+                "other": "His prediction came true."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A monk writing down events year by year produces a record of the past."
+              },
+              "blankFillTest": {
+                "sentence": "A monk wrote a ____ of the kingdom, recording every battle and king year by year.",
+                "correctSpelling": "chronicle"
+              },
+              "additionalDistractors": [
+                "forecast",
+                "recipe"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "C1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 8.14,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::f6ae61b355ff9a20dfc7e38f3e0ea004e9114b675dec417173da7e5bf2335879::oewn-chronicle__1.10.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 8.14
+          },
+          "tier": "C1_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a written record of events in time order (noun); verb 'chronicle' is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b17"
+    },
+    {
+      "headwordId": "62a23d463055a026473313a327186bc1d03b884ede34d974a31d3f2369fc5a67",
+      "spelling": "weed",
+      "totalSensesInSource": 22,
+      "coreSenses": [
+        {
+          "senseId": "wn::62a23d463055a026473313a327186bc1d03b884ede34d974a31d3f2369fc5a67::oewn-weed__1.20.00..",
+          "pos": "noun",
+          "sourceDefinition": "any plant that crowds out cultivated plants",
+          "coreGlossShort": "a wild plant growing where it is not wanted, e.g. in a garden or field",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+          "tone": "Gardening and farming.",
+          "nuance": "weed control; weed killer; pull up weeds; verb: weed the garden.",
+          "naturalCollocations": [
+            {
+              "phrase": "weed control",
+              "source": "corpus"
+            },
+            {
+              "phrase": "weed killers",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The farm relies on crop rotation as an inexpensive method of weed control.",
+              "note": "Shows this sense in use: crop rotation.",
+              "source": "corpus"
+            },
+            {
+              "text": "These plants are resistant to weed killers.",
+              "note": "Shows this sense in use: resistant plants.",
+              "source": "corpus"
+            },
+            {
+              "text": "I wish Tom would weed the garden.",
+              "note": "Shows this sense in use: weed the garden.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "crop",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are plants growing in a field.",
+              "distinction": "A weed is a plant nobody wants there; a crop is a plant grown on purpose to be harvested.",
+              "exampleContrast": {
+                "target": "Pull up the weeds.",
+                "other": "The wheat crop was good this year."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Unwanted wild plants growing between the vegetables are weeds."
+              },
+              "blankFillTest": {
+                "sentence": "Every Saturday I pull up the ____s growing between the vegetables.",
+                "correctSpelling": "weed"
+              },
+              "additionalDistractors": [
+                "seed",
+                "fruit"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 31.82,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::62a23d463055a026473313a327186bc1d03b884ede34d974a31d3f2369fc5a67::oewn-weed__1.20.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 31.819
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a wild plant growing where it is not wanted. The slang 'weed' (marijuana) is common in films but left out.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b17"
+    },
+    {
+      "headwordId": "0ebd75c2e3c0d52c4607eb8bd0fc89eae0b5215effc2489a6aeb39ec8803adee",
+      "spelling": "limb",
+      "totalSensesInSource": 17,
+      "coreSenses": [
+        {
+          "senseId": "wn::0ebd75c2e3c0d52c4607eb8bd0fc89eae0b5215effc2489a6aeb39ec8803adee::oewn-limb__1.08.00..",
+          "pos": "noun",
+          "sourceDefinition": "one of the jointed appendages of an animal used for locomotion or grasping: arm, leg, wing, flipper",
+          "coreGlossShort": "an arm or a leg of a person or animal",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in medical and formal contexts.",
+          "nuance": "artificial / prosthetic limb; idioms: go out on a limb, life and limb.",
+          "naturalCollocations": [
+            {
+              "phrase": "injured limb",
+              "source": "corpus"
+            },
+            {
+              "phrase": "prosthetic limb",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The surgeon explained why restoring movement to the injured limb would take several months.",
+              "note": "Shows this sense in use: restoring movement.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom has a prosthetic limb.",
+              "note": "Shows this sense in use: an artificial one.",
+              "source": "corpus"
+            },
+            {
+              "text": "She went out on a limb defending him, and now she has lost her job.",
+              "note": "Shows this sense in use: took a risk.",
+              "source": "corpus"
+            },
+            {
+              "text": "Just then one of my eyes saw a roadrunner skipping down the hill with a young tarantula in his bill, and the other eye noticed a rabbit-hawk sitting on a dead limb in a water-elm.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The first aid in case of viper-bite should consist in placing a tight ligature (string or a boot-lace) around the limb above the punctures.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "organ",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are parts of the body.",
+              "distinction": "A limb is an arm or leg; an organ is an inside part like the heart or liver.",
+              "exampleContrast": {
+                "target": "He lost a limb in the war.",
+                "other": "The heart is an organ."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "After losing a leg, a soldier gets an artificial arm or leg."
+              },
+              "blankFillTest": {
+                "sentence": "After losing his leg in the accident, he learned to walk with an artificial ____.",
+                "correctSpelling": "limb"
+              },
+              "additionalDistractors": [
+                "muscle",
+                "skin"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 26.27,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::0ebd75c2e3c0d52c4607eb8bd0fc89eae0b5215effc2489a6aeb39ec8803adee::oewn-limb__1.08.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 26.269
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: an arm or leg. Idioms: go out on a limb (take a risk), risk life and limb. Tree and technical senses are close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b17"
+    },
+    {
+      "headwordId": "735fe88459383d58d25199507be3a5804cf55ca1b3fc0293e0a128f16c46bbee",
+      "spelling": "phonological",
+      "totalSensesInSource": 3,
+      "coreSenses": [
+        {
+          "senseId": "wn::735fe88459383d58d25199507be3a5804cf55ca1b3fc0293e0a128f16c46bbee::oewn-phonological__3.01.00..",
+          "pos": "adjective",
+          "sourceDefinition": "of or relating to phonology",
+          "coreGlossShort": "relating to the sounds of a language and how they are organised",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Linguistics and education.",
+          "nuance": "phonological awareness / rules / system.",
+          "naturalCollocations": [
+            {
+              "phrase": "phonological awareness",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Children develop phonological awareness as they learn to distinguish individual sounds within familiar words.",
+              "note": "children learning sounds",
+              "source": "corpus"
+            },
+            {
+              "text": "English is often not pronounced in a phonological way.",
+              "note": "English pronunciation",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "grammatical",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe areas of language.",
+              "distinction": "Phonological relates to sounds; grammatical relates to sentence structure.",
+              "exampleContrast": {
+                "target": "/p/ and /b/ are a phonological contrast.",
+                "other": "'He go' is a grammatical error."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Hearing the difference between 'ship' and 'sheep' is about sounds."
+              },
+              "blankFillTest": {
+                "sentence": "Hearing the difference between 'ship' and 'sheep' is a ____ skill.",
+                "correctSpelling": "phonological"
+              },
+              "additionalDistractors": [
+                "musical",
+                "visual"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::735fe88459383d58d25199507be3a5804cf55ca1b3fc0293e0a128f16c46bbee::oewn-phonological__3.01.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "Single WordNet sense.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b17"
+    },
+    {
+      "headwordId": "f73e4b22539528cc31227baa254ae36eacb13cebc4a2bfc2345351d3e29b7a05",
+      "spelling": "neuron",
+      "totalSensesInSource": 4,
+      "coreSenses": [
+        {
+          "senseId": "wn::f73e4b22539528cc31227baa254ae36eacb13cebc4a2bfc2345351d3e29b7a05::oewn-neuron__1.08.00..",
+          "pos": "noun",
+          "sourceDefinition": "a cell that is specialized to conduct nerve impulses",
+          "coreGlossShort": "a cell in the brain or nervous system that carries messages",
+          "register": [
+            "academic"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Biology and medicine.",
+          "nuance": "sensory / motor neurons; neurons fire.",
+          "naturalCollocations": [
+            {
+              "phrase": "sensory neuron",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "A single sensory neuron can respond to several different kinds of physical stimulation.",
+              "note": "responds to stimulation",
+              "source": "corpus"
+            },
+            {
+              "text": "A neuron has dendrites and axons with synapses.",
+              "note": "Shows this sense in use: dendrites and axons.",
+              "source": "corpus"
+            },
+            {
+              "text": "Not a single neuron appeared to be firing.",
+              "note": "Shows this sense in use: not firing.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "vein",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are parts of the body that carry something.",
+              "distinction": "A neuron carries nerve signals; a vein carries blood.",
+              "exampleContrast": {
+                "target": "Neurons send signals to the brain.",
+                "other": "Veins carry blood to the heart."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Brain cells that send electrical messages are neurons."
+              },
+              "blankFillTest": {
+                "sentence": "The human brain contains about 86 billion ____s that send electrical messages.",
+                "correctSpelling": "neuron"
+              },
+              "additionalDistractors": [
+                "bone",
+                "tooth"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::f73e4b22539528cc31227baa254ae36eacb13cebc4a2bfc2345351d3e29b7a05::oewn-neuron__1.08.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "Single WordNet sense.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b17"
+    },
+    {
+      "headwordId": "419e293319c3d16cb0a2ebe29574a980ba7cfc7aa543b90aaba430cea0c46333",
+      "spelling": "demonstrator",
+      "totalSensesInSource": 10,
+      "coreSenses": [
+        {
+          "senseId": "wn::419e293319c3d16cb0a2ebe29574a980ba7cfc7aa543b90aaba430cea0c46333::oewn-demonstrator__1.18.00..",
+          "pos": "noun",
+          "sourceDefinition": "someone who participates in a public display of group feeling",
+          "coreGlossShort": "a person who takes part in a public protest",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral: no strong positive or negative feeling.",
+          "tone": "Used mainly in news contexts.",
+          "nuance": "peaceful demonstrators; police and demonstrators.",
+          "naturalCollocations": [
+            {
+              "phrase": "peaceful demonstrator",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "A lone peaceful demonstrator remained outside the embassy long after the television crews departed.",
+              "note": "Shows this sense in use: outside the embassy.",
+              "source": "corpus"
+            },
+            {
+              "text": "Demonstrators in Paris promote veganism as one way to curb greenhouse emissions.",
+              "note": "Shows this sense in use: in Paris.",
+              "source": "corpus"
+            },
+            {
+              "text": "The demonstrator was told by police to move back but she refused and was arrested.",
+              "note": "Shows this sense in use: refused to move.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "spectator",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are people at a public event.",
+              "distinction": "A demonstrator takes part in a protest; a spectator watches an event.",
+              "exampleContrast": {
+                "target": "Demonstrators carried signs.",
+                "other": "Spectators cheered the runners."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "People marching with signs against a war are protesters."
+              },
+              "blankFillTest": {
+                "sentence": "Thousands of ____s marched through the city carrying signs against the war.",
+                "correctSpelling": "demonstrator"
+              },
+              "additionalDistractors": [
+                "tourist",
+                "shopper"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "C2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.0,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C2",
+            "basicSenseId": "wn::419e293319c3d16cb0a2ebe29574a980ba7cfc7aa543b90aaba430cea0c46333::oewn-demonstrator__1.18.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 0.0
+          },
+          "tier": "C2_3"
+        }
+      ],
+      "excludedSenseRationale": "Taught: a person in a public protest. 'Someone who shows how a product works' is close.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b17"
+    },
+    {
+      "headwordId": "1b0fce9a411ed1dd06a0f0037b3bcf7b99c64d1789510b2f4ed95c26bde9b2ed",
+      "spelling": "devil",
+      "totalSensesInSource": 30,
+      "coreSenses": [
+        {
+          "senseId": "wn::1b0fce9a411ed1dd06a0f0037b3bcf7b99c64d1789510b2f4ed95c26bde9b2ed::oewn-devil__1.18.00..",
+          "pos": "noun",
+          "sourceDefinition": "an evil supernatural being",
+          "coreGlossShort": "an evil spirit; (the Devil) the most powerful evil being in Christianity and other religions",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+          "tone": "Religion, stories and idioms.",
+          "nuance": "the Devil; idioms: the devil is in the details, speak of the devil, tempt the devil.",
+          "naturalCollocations": [
+            {
+              "phrase": "devil is in the details",
+              "source": "corpus"
+            },
+            {
+              "phrase": "tempt the devil",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "As usual, the devil is in the details of the proposed funding arrangement.",
+              "note": "Shows this sense in use: a funding plan.",
+              "source": "corpus"
+            },
+            {
+              "text": "Don't tempt the devil.",
+              "note": "Shows this sense in use: don't take risks.",
+              "source": "corpus"
+            },
+            {
+              "text": "God will punish the devil.",
+              "note": "Shows this sense in use: God will punish him.",
+              "source": "corpus"
+            },
+            {
+              "text": "Our house in the outskirts of Quezon City stood in a red savannah. When it was dry weather, often red dust devils would sweep the grounds. Sometimes, they could be as big as a house. I sometimes ventured to stand in the middle of a red dust devil, as I felt the swirling air.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Ziri turned into a devil.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Go to the devil.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "angel",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are spiritual beings in religion.",
+              "distinction": "The devil is evil; an angel is good and serves God.",
+              "exampleContrast": {
+                "target": "He made a deal with the devil.",
+                "other": "She looked like an angel."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "In the story, the evil spirit offers riches in exchange for his soul."
+              },
+              "blankFillTest": {
+                "sentence": "In the old story, the farmer sold his soul to the ____ in exchange for gold.",
+                "correctSpelling": "devil"
+              },
+              "additionalDistractors": [
+                "king",
+                "priest"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 48.1,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::1b0fce9a411ed1dd06a0f0037b3bcf7b99c64d1789510b2f4ed95c26bde9b2ed::oewn-devil__1.18.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 48.098
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: the most powerful evil spirit (the Devil). Idioms: the devil is in the details; speak of the devil. Exclamations (What the devil...?) and 'a little devil' (naughty child) are informal.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b17"
+    },
+    {
+      "headwordId": "2c2de24b1dff019f6eca69a49d89dbdff84653f3f4ac1d6fe795dd58897fdb0e",
+      "spelling": "cheat",
+      "totalSensesInSource": 20,
+      "coreSenses": [
+        {
+          "senseId": "wn::2c2de24b1dff019f6eca69a49d89dbdff84653f3f4ac1d6fe795dd58897fdb0e::oewn-cheat__2.41.00..",
+          "pos": "verb",
+          "sourceDefinition": "deprive somebody of something by deceit",
+          "coreGlossShort": "to act dishonestly to win or get an advantage, or to trick someone out of something",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Negative: suggests something bad, harmful or unwelcome.",
+          "tone": "Used mainly in everyday contexts.",
+          "nuance": "cheat in / on an exam; cheat someone (out of money); cheat on a partner (be unfaithful); a cheat; cheat sheet / codes.",
+          "naturalCollocations": [
+            {
+              "phrase": "cheat on the exam",
+              "source": "corpus"
+            },
+            {
+              "phrase": "cheat codes",
+              "source": "corpus"
+            },
+            {
+              "phrase": "cheat in the examination",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Mary used her time machine to cheat on the exam.",
+              "note": "Shows this sense in use: a time machine.",
+              "source": "corpus"
+            },
+            {
+              "text": "We all consider it wrong to cheat in the examination.",
+              "note": "we all think it's wrong",
+              "source": "corpus"
+            },
+            {
+              "text": "If you enable debug mode in the game, you can even use cheat codes in it.",
+              "note": "Shows this sense in use: in a game.",
+              "source": "corpus"
+            },
+            {
+              "text": "I would never dare cheat on my wife with another woman.",
+              "note": "Shows this sense in use: on a partner.",
+              "source": "corpus"
+            },
+            {
+              "text": "Even though you felt the need to try and cheat me, I will at least abide by my original contract.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "copy",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both can happen in an exam.",
+              "distinction": "To cheat is the general word for acting dishonestly; to copy is to write the same as someone else (one way of cheating).",
+              "exampleContrast": {
+                "target": "He cheated in the exam.",
+                "other": "He copied his friend's answers."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Hiding notes in your sleeve during a test is acting dishonestly."
+              },
+              "blankFillTest": {
+                "sentence": "The teacher caught him trying to ____ in the test with notes hidden in his sleeve.",
+                "correctSpelling": "cheat"
+              },
+              "additionalDistractors": [
+                "study",
+                "sleep"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 4 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 39.96,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::2c2de24b1dff019f6eca69a49d89dbdff84653f3f4ac1d6fe795dd58897fdb0e::oewn-cheat__2.41.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 39.958
+          },
+          "tier": "B2_1"
+        }
+      ],
+      "excludedSenseRationale": "Taught: act dishonestly to win or gain (cheat in an exam / cheat someone), and 'a cheat' (dishonest person). 'Cheat on' a partner = be unfaithful. Grass senses are left out.",
+      "enrichedAtUtc": "2026-12-26T00:00:00.000Z",
+      "confidence": "editorial_authored",
+      "batchLabel": "expansion_b17"
+    }
+  ]
+}
