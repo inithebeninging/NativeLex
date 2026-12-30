@@ -67,7 +67,7 @@ export function renderSettings(main: HTMLElement): void {
 
   <div class="panel" style="margin-top:18px">
     <h2>Level</h2>
-    <p class="muted">Lessons start from <strong data-testid="start-tier">${app.startTier}</strong>. Retaking the test only moves this start point -- reviews, graduation and everything you studied are kept.</p>
+    <p class="muted">Your level: <strong data-testid="start-tier">${app.startTier}</strong>. It only decides which new words a lesson pre-check may let you skip -- lessons, reviews, graduation and everything you studied are kept.</p>
     <div class="actions"><button class="button secondary" data-action="level-test-retake">Retake level test</button></div>
     ${app.precheckSkipped.size > 0 ? `<p class="muted" style="margin-top:12px" data-testid="precheck-skip-count">${app.precheckSkipped.size} sense(s) skipped as already known in lesson pre-checks.</p>
     <div class="actions"><button class="button ghost small" data-action="restore-precheck-skips">Bring them back into lessons</button></div>` : ''}

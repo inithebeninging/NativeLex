@@ -24,7 +24,7 @@ export interface UserSyncPayload {
   app: AppStateEnvelope;
   /** precheckSkippedSenseIds is optional: absent in payloads written before lesson pre-checks. */
   levelTest: { hasTakenLevelTest: boolean; startTier: string; history: LevelTestAttempt[]; precheckSkippedSenseIds?: string[] };
-  /** Derived from startTier + content tiers (plus pre-check skips); stored for reference,
+  /** The pre-check skips (the level test no longer skips senses); stored for reference,
    * recomputed on download. */
   skippedSenseIds: string[];
 }

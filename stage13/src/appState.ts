@@ -25,7 +25,7 @@ import type { Article } from '../../stage14/src/articles/types.js';
 import { graduationKey, startGraduation, recordGraduationEvent } from '../../stage14/src/mastery/graduation.js';
 import type { GraduationState, MasterySignalConfig } from '../../stage14/src/mastery/types.js';
 import { InMemoryExampleMemory } from '../../stage14/src/lessonWave/slotQuestions.js';
-import { skippedSenseIds, type LevelTestResult, type Tier } from '../../stage14/src/levelTest/levelTest.js';
+import { type LevelTestResult, type Tier } from '../../stage14/src/levelTest/levelTest.js';
 import {
   loadStartTier, saveLevelTestAttempt, hasTakenLevelTest, loadLevelTestHistory, restoreLevelTestState,
   loadPrecheckSkips, addPrecheckSkips, clearPrecheckSkips, hasPrecheckSkipList,
@@ -196,11 +196,10 @@ export class AppState {
     }));
   }
 
+  /** Only lesson pre-checks skip senses. The level test no longer does: its start tier is saved
+   * and used by the pre-check, but every learner gets the full curriculum. */
   private computeSkippedSenses(): void {
-    const tiers = new Map<string, Tier>();
-    for (const w of this.enrichment.values()) for (const s of w.coreSenses) if (s.tier) tiers.set(s.senseId, s.tier as Tier);
-    this.skippedSenses = skippedSenseIds(this.startTier, tiers);
-    for (const id of this.precheckSkipped) this.skippedSenses.add(id);
+    this.skippedSenses = new Set(this.precheckSkipped);
   }
 
   /** True when the word has enrichment but every sense is skipped (level test or pre-check). */
@@ -254,21 +253,13 @@ export class AppState {
     return active.find((s) => this.senseChapter.get(s.senseId) === chapter) ?? active[0];
   }
 
-  /** Applies a level-test result (or a skip, result null). Saves it to localStorage, recomputes
-   * the skipped senses and chapter slices, and -- only if the wave in progress has not
-   * introduced anything yet, or now has nothing left to teach -- restarts the wave at the new
-   * start point. FSRS, graduation, Word Dex and lexicon records are never touched. */
+  /** Applies a level-test result (or a skip, result null): saves it to localStorage and sets the
+   * start tier. Lessons, chapters and the wave in progress are not changed by it (the start tier
+   * only limits which words a lesson pre-check may skip). FSRS, graduation, Word Dex and lexicon
+   * records are never touched. */
   applyLevelTestResult(startTier: Tier, result: LevelTestResult | null): void {
     saveLevelTestAttempt({ takenAtUtc: this.clock.now().toISOString(), result, startTier });
     this.startTier = startTier;
-    this.computeSkippedSenses();
-    this.applyChapterSlices();
-    const wave = this.currentWave;
-    if (wave) {
-      const stillTaught = new Set(this.chapters[wave.chapterIndex]?.headwordIds ?? []);
-      const nothingLeft = wave.candidateHeadwordIds.every((h) => !stillTaught.has(h));
-      if (wave.introducedHeadwordIds.length === 0 || nothingLeft) this.resetCurrentWave();
-    }
     if (!this.currentWave && this.currentChapterIndex < this.chapters.length) this.ensureWaveStarted(WAVE_TARGET_DEFAULT);
   }
 

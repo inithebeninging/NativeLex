@@ -71,7 +71,7 @@ export function maybeShowLevelTestOnboarding(): void {
   if (hasTakenLevelTest()) return;
   openDialog(`<div class="dialog-body" data-testid="level-test-onboarding">
     <h2>Find your starting point</h2>
-    <p class="muted">An 18-question multiple-choice check (about 5 minutes). Lessons then start at your level and skip the senses you already know. You can retake it anytime from Settings.</p>
+    <p class="muted">An 18-question multiple-choice check (about 5 minutes). Your level decides which new words a lesson's quick pre-check may let you skip; every lesson stays in your course. You can retake it anytime from Settings.</p>
     <div class="actions" style="margin-top:16px">
       <button class="button" data-action="level-test-start">Start</button>
       <button class="button ghost" data-action="level-test-skip">Skip — start from B2_1</button>
@@ -136,18 +136,18 @@ export async function onLevelTestAction(action: string, target: HTMLElement): Pr
 
 export function renderLevelTest(main: HTMLElement): void {
   if (!session) {
-    main.innerHTML = `<section class="panel"><h1>Level test</h1><p class="muted">18 multiple-choice questions. Your learning records are kept as they are; only where lessons start changes.</p><div class="actions"><button class="button" data-action="level-test-retake">Start</button></div></section>`;
+    main.innerHTML = `<section class="panel"><h1>Level test</h1><p class="muted">18 multiple-choice questions. Your learning records and lessons are kept as they are; only your level changes.</p><div class="actions"><button class="button" data-action="level-test-retake">Start</button></div></section>`;
     return;
   }
   if (session.result) {
     const r = session.result;
     main.innerHTML = `<section class="panel" data-testid="level-test-result">
       <span class="eyebrow muted">LEVEL TEST</span>
-      <h1 style="margin-top:10px">Start from ${escapeHtml(r.startTier)}</h1>
+      <h1 style="margin-top:10px">Your level: ${escapeHtml(r.startTier)}</h1>
       <p>Part 1: B2 ${r.part1CorrectByLevel.B2}/4 · C1 ${r.part1CorrectByLevel.C1}/4 · C2 ${r.part1CorrectByLevel.C2}/4 → ${escapeHtml(r.part1Level)}</p>
       <p>Part 2: ${r.part2Correct}/${session.part2Answers.length} at ${escapeHtml(r.part1Level)}</p>
-      <p class="muted">Answers you were sure of count most; guesses count little.${r.adjustedFrom ? ` A confident wrong answer moved the start from ${escapeHtml(r.adjustedFrom)} to ${escapeHtml(r.startTier)}, so you review that range.` : ''}</p>
-      <p class="muted">${app.skippedSenses.size} sense(s) before ${escapeHtml(r.startTier)} are skipped. Everything you already studied is kept.</p>
+      <p class="muted">Answers you were sure of count most; guesses count little.${r.adjustedFrom ? ` A confident wrong answer moved the start from ${escapeHtml(r.adjustedFrom)} to ${escapeHtml(r.startTier)}.` : ''}</p>
+      <p class="muted">All lessons stay in your course. Everything you already studied is kept.</p>
       <div class="actions"><button class="button" data-action="level-test-done">Go to lessons</button></div>
     </section>`;
     return;

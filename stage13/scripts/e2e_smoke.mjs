@@ -74,7 +74,7 @@ async function run() {
       }
       const result = page.locator('[data-testid="level-test-result"]');
       step(`[${viewport.name}] Level test: 18 multiple-choice questions, then a start tier`, answeredTest === 18 && (await result.isVisible()), `answered=${answeredTest}`);
-      step(`[${viewport.name}] Level test result names a tier`, /Start from (B2|C1|C2)_[123]/.test((await result.locator('h1').textContent()) ?? ''));
+      step(`[${viewport.name}] Level test result names a tier`, /Your level: (B2|C1|C2)_[123]/.test((await result.locator('h1').textContent()) ?? ''));
       await page.click('[data-action="level-test-done"]');
       await page.goto(baseUrl, { waitUntil: 'networkidle' });
     } else {

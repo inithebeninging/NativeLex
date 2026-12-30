@@ -113,3 +113,17 @@ describe('WAVE_CONFIG stays the 12-lesson-budget completion mode this all depend
     expect(WAVE_CONFIG.completion.maxLessonsPerWaveSoftCap).toBe(12);
   });
 });
+
+describe('level test no longer changes lessons', () => {
+  it('a high start tier leaves the chapters, skipped senses and the wave in progress as they were', () => {
+    const chapters = [{ chapterIndex: 0, headwordIds: ['a', 'b', 'c', 'd'] }];
+    const app = makeApp(chapters);
+    const wave = app.ensureWaveStarted(4)!;
+    app.applyLevelTestResult('C2_3', null);
+    expect(app.startTier).toBe('C2_3');
+    expect(app.skippedSenses.size).toBe(0);
+    expect(app.chapters).toEqual(chapters);
+    expect(app.currentWave?.waveId).toBe(wave.waveId);
+    expect(app.currentWave?.candidateHeadwordIds).toEqual(['a', 'b', 'c', 'd']);
+  });
+});
