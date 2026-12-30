@@ -227,6 +227,27 @@ export class AppState {
     if (!this.currentWave && this.currentChapterIndex < this.chapters.length) this.ensureWaveStarted(WAVE_TARGET_DEFAULT);
   }
 
+  /** Settings "Reset learning progress": clears every learning record -- FSRS cards, mastery,
+   * graduation (so the Word Dex too), waves and chapter progress, daily progress, question and
+   * example history, pre-check skips -- and starts again at chapter 1, wave 1. Kept: settings,
+   * the learner's own lexicon entries, and the level-test result. */
+  async resetLearningProgress(): Promise<void> {
+    const { settings, lexiconEntries } = this;
+    this.applyEnvelope(undefined);
+    this.settings = settings;
+    this.lexiconEntries = lexiconEntries;
+    this.orch.dailyProgress = { ...this.orch.dailyProgress, dailyLessonGoal: settings.dailyLessonGoal };
+    this.orch.advanceToLocalDate(this.localDateToday());
+    clearPrecheckSkips();
+    this.precheckSkipped = new Set();
+    this.computeSkippedSenses();
+    this.applyChapterSlices();
+    this.runtime = new QuestionRuntime(this.orch, () => this.contentStore.getMergedBundle(), Date.now());
+    await this.contentStore.ensureChaptersLoadedUpTo(this.currentChapterIndex);
+    this.ensureWaveStarted(WAVE_TARGET_DEFAULT);
+    await this.persist();
+  }
+
   /** The senses of a word that lessons may teach and test now: reached in the curriculum (its
    * chapter is the current one or earlier) and not skipped by the level test. */
   activeSenses(headwordId: string): WordEnrichment['coreSenses'] {

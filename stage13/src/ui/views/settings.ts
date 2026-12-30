@@ -83,6 +83,8 @@ export function renderSettings(main: HTMLElement): void {
     <h2>Backup</h2>
     <p class="muted">Learning records are stored in this browser on this device. Export a backup before clearing browser data or changing devices.</p>
     <div class="actions"><button class="button" data-action="backup">Export backup</button><button class="button secondary" data-action="restore">Restore backup</button></div>
+    <p class="muted" style="margin-top:12px">Start over: clears all waves, chapters, reviews and the Word Dex. Your settings, lexicon entries and level are kept.</p>
+    <div class="actions"><button class="button ghost small" data-action="reset-progress">Reset learning progress</button></div>
   </div>
 
   <div class="account-panel" data-testid="account-panel">
@@ -110,6 +112,17 @@ export function renderSettings(main: HTMLElement): void {
 }
 
 export async function onSettingsAction(action: string, target: HTMLElement): Promise<void> {
+  if (action === 'reset-progress') {
+    openDialog(`<div class="dialog-head"><h2>Reset all learning progress?</h2>${closeButton()}</div><p>This deletes every wave, chapter, review schedule and Word Dex record on this device${signedInEmail ? ' and, at the next sync, in your account' : ''}, and starts again from lesson 1. Settings, lexicon entries and your level are kept. This cannot be undone -- export a backup first if you may want it back.</p><div class="actions"><button class="button" data-action="confirm-reset-progress">Reset progress</button><button class="button secondary" data-action="backup">Export backup first</button></div>`);
+    return;
+  }
+  if (action === 'confirm-reset-progress') {
+    await app.resetLearningProgress();
+    closeDialog();
+    // Reload so no lesson or pre-check still open in memory outlives the reset.
+    location.reload();
+    return;
+  }
   if (action === 'restore-precheck-skips') {
     app.clearPrecheckSkips();
     await app.persist();
