@@ -37,6 +37,18 @@ const CATEGORY_ORDER: readonly LevelTestCategory[] = ['vocabulary', 'nuance', 'c
 
 let state: PrecheckState | null = null;
 
+/** Words answered in the last pre-check but not skipped (not right-and-sure). The learner has
+ * already been asked about them, so the lesson's intro goes straight to the teach screen instead
+ * of asking "Do you know this word?" again. Handed to the lesson once, by takePrecheckTeachDirect. */
+let teachDirect = new Set<string>();
+
+/** Returns the words to teach directly and clears the list, so it never reaches a later lesson. */
+export function takePrecheckTeachDirect(): Set<string> {
+  const out = teachDirect;
+  teachDirect = new Set();
+  return out;
+}
+
 /** One question per new word whose intro sense could be skipped at all (likely known at the
  * current start tier); words without such a question are simply left out. */
 export function buildPrecheckItems(headwordIds: readonly string[], seed: number): PrecheckItem[] {
@@ -65,6 +77,7 @@ export function isPrecheckActive(): boolean {
 /** Shows the offer screen; the learner may start the check or go straight to the lesson. */
 export function offerPrecheck(items: PrecheckItem[], onDone: (changed: boolean) => void): void {
   state = { stage: 'offer', items, index: 0, chosen: null, answers: [], skipped: [], onDone };
+  teachDirect = new Set();
 }
 
 function finish(): void {
@@ -77,7 +90,9 @@ function finish(): void {
 
 function close(): void {
   if (!state) return;
-  const { onDone, skipped } = state;
+  const { onDone, skipped, answers, items } = state;
+  const skippedSet = new Set(skipped);
+  teachDirect = new Set(items.filter((it) => answers.some((a) => a.senseId === it.senseId) && !skippedSet.has(it.senseId)).map((it) => it.headwordId));
   state = null;
   onDone(skipped.length > 0);
 }

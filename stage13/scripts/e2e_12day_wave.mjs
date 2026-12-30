@@ -139,6 +139,7 @@ async function completeTodaysLesson(page, viewport, lessonIndex) {
     await page.waitForTimeout(200);
     await page.click('[data-action="start-lesson"]');
     await page.waitForTimeout(400);
+    if (await page.locator('[data-action="precheck-skip"]').isVisible().catch(() => false)) { await page.click('[data-action="precheck-skip"]'); await page.waitForTimeout(300); } // optional lesson pre-check
 
     // Lesson 1 has 4 context_intro slots (12 total); lesson 2 onward has 2 (10 total) -- see
     // lessonPacing.slotRolesForLesson. Up to 30, not 20: retries (one per wrong/skipped item) can

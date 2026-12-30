@@ -26,7 +26,7 @@ import type { EnrichedSense } from '../../../../stage14/src/types.js';
 import { crossWaveUnresolvedHeadwordIds } from '../../../../stage14/src/lessonWave/crossWaveReview.js';
 import { totalExposuresForHeadword, hasUnmetGraduationSignal, prioritizeByExposureAndSignals, applyExposureHold, heldReviewDue } from '../../../../stage14/src/lessonWave/exposurePriority.js';
 import { renderNuanceScale, toneBarClass } from '../nuanceScale.js';
-import { buildPrecheckItems, isPrecheckActive, offerPrecheck, onPrecheckAction, renderPrecheck } from './precheck.js';
+import { buildPrecheckItems, isPrecheckActive, offerPrecheck, onPrecheckAction, renderPrecheck, takePrecheckTeachDirect } from './precheck.js';
 
 /** Keeps a Stage10 question only if it teaches one of this word's core senses (see
  * questionGuards.ts's linkToCoreSense). */
@@ -153,6 +153,9 @@ interface LessonSession {
    * read by pickPostIntroQuestion to route that slot to a deepening question instead of the
    * warmup. */
   introKnownAlready: Set<string>;
+  /** Words this lesson's pre-check already asked about without skipping them: their intro opens
+   * on the teach screen, not on "Do you know this word?" (see precheck.ts). */
+  precheckTeachDirect: Set<string>;
   /** Question types and example sentences already used in this lesson (Stage14 slotQuestions.ts). */
   questionLog: LessonQuestionLog;
   /** Indices into plan.items that were answered wrong or skipped -- re-asked ONCE each, appended
@@ -337,7 +340,7 @@ export function startLessonWithPlan(plan: LessonPlan | null, slotPlan: LessonSlo
   }
   session = {
     plan, index: 0, question: null, card: null, shownAt: 0, graded: null, attemptCount: 1, hintUsed: false, correctCount: 0,
-    reassemblyPool: [], reassemblyChosen: [], kind: plan.kind, path: plan.path, slotPlan, completionRecorded: false, pendingIntro: null, introShown: new Set(), introKnownAlready: new Set(), questionLog: new LessonQuestionLog(),
+    reassemblyPool: [], reassemblyChosen: [], kind: plan.kind, path: plan.path, slotPlan, completionRecorded: false, pendingIntro: null, introShown: new Set(), introKnownAlready: new Set(), precheckTeachDirect: takePrecheckTeachDirect(), questionLog: new LessonQuestionLog(),
     wrongOrSkippedIndices: [], retriesAppended: false, retryStartIndex: null, lessonPassed: null, recapOnlyIndices: new Set(),
     countsTowardWave,
   };
@@ -514,7 +517,7 @@ function loadCurrentQuestion(): void {
   if ((newToWave || !app.taughtHeadwordIds.has(item.headwordId)) && !session.introShown.has(item.headwordId)) {
     const sense = app.introSense(item.headwordId);
     if (sense) {
-      session.pendingIntro = { headwordId: item.headwordId, card, sense, stage: 'ask', thenAsk: slot?.role !== 'context_intro' };
+      session.pendingIntro = { headwordId: item.headwordId, card, sense, stage: session.precheckTeachDirect.has(item.headwordId) ? 'reveal' : 'ask', thenAsk: slot?.role !== 'context_intro' };
       session.question = null;
       session.card = card;
       return;

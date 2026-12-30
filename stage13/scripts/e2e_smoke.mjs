@@ -99,6 +99,7 @@ async function run() {
     await startLessonBtn.waitFor({ state: 'visible', timeout: 5000 });
     await startLessonBtn.click();
     await page.waitForTimeout(300);
+    if (await page.locator('[data-action="precheck-skip"]').isVisible().catch(() => false)) { await page.click('[data-action="precheck-skip"]'); await page.waitForTimeout(300); } // optional lesson pre-check
 
     const introShown = await page.locator('[data-action="intro-teach"]').isVisible().catch(() => false);
     step(`[${viewport.name}] New word intro shows "Do you know this word?" before the first question`, introShown);
