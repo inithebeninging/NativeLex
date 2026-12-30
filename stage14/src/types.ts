@@ -105,6 +105,10 @@ export interface ImpressionChoiceScenario {
   whyCorrect: string;
 }
 
+export type NuanceIntensity = 1 | 2 | 3 | 4 | 5;
+export const NUANCE_TONES = ['neutral', 'formal', 'informal', 'positive', 'negative', 'offensive'] as const;
+export type NuanceTone = (typeof NUANCE_TONES)[number];
+
 export interface EnrichedSense {
   senseId: string;
   pos: string | null;
@@ -132,6 +136,16 @@ export interface EnrichedSense {
   connotation: string;
   tone: string;
   nuance: string;
+  /** Optional synonym-intensity data, merged in from data/nuance/nuance_scales.json
+   * (src/nuance/nuanceScale.ts). Absent for most senses; the UI then shows nothing extra. */
+  nuanceGroup?: string;
+  /** How strong this word is within its nuanceGroup, 1 (mild) .. 5 (strongest). */
+  intensity?: NuanceIntensity;
+  /** Colour-coded nuance type (register or tone). Named nuanceTone because `tone` above is
+   * already the free-text usage note. */
+  nuanceTone?: NuanceTone;
+  /** Other words of the same nuanceGroup to compare against (spellings). */
+  compareWith?: string[];
   /** Natural collocations for THIS sense specifically. May overlap with Stage7's word-level
    * usage.collocations when those are good and relevant; may add editorially-supplied ones when
    * the corpus had none (e.g. "albeit" has 0 collocations in Stage7 data) -- each entry says

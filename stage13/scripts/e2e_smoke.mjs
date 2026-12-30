@@ -68,7 +68,7 @@ async function run() {
         const opt = page.locator('[data-testid="level-test-question"] [data-action="level-test-choose"]').first();
         if (!(await opt.isVisible().catch(() => false))) break;
         await opt.click();
-        await page.click('[data-action="level-test-next"]');
+        await page.click('[data-action="level-test-confidence"][data-confidence="sure"]');
         answeredTest++;
         await page.waitForTimeout(30);
       }

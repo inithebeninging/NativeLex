@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "note": "Synonym intensity groups. groups.<id>.members: spelling -> intensity 1 (mild) .. 5 (strongest); members need not be app words. senses: senseId -> the sense's place in a group. The embarrassment group is reference data: none of its words is in the current word list yet.",
+  "groups": {
+    "embarrassment": { "label": "Embarrassment", "members": { "embarrass": 2, "shame": 3, "humiliate": 4, "mortify": 5 } },
+    "insult": { "label": "Insult strength", "members": { "dumb": 2, "idiot": 3, "bastard": 5 } },
+    "unwillingness": { "label": "Unwillingness", "members": { "hesitant": 2, "reluctant": 3, "unwilling": 4, "loath": 4 } },
+    "dislike": { "label": "Dislike", "members": { "dislike": 2, "hate": 4, "loathe": 5 } },
+    "criticism": { "label": "Criticism", "members": { "criticize": 2, "censure": 3, "condemn": 4, "denounce": 5 } },
+    "loudness": { "label": "Loudness", "members": { "shout": 3, "yell": 4, "scream": 5 } }
+  },
+  "senses": {
+    "wn::f71823541c37747e8dc0c5742ac98f551c5ce31f2f0844c79367bfa4154543d3::oewn-dumb__5.00.00.stupid.00": { "nuanceGroup": "insult", "intensity": 2, "nuanceTone": "informal", "compareWith": ["idiot", "bastard"] },
+    "wn::0fccb99f0b6fe32a58903f3dfb9ef49dfa8af03b6974bb61e35ddaa656aea938::oewn-idiot__1.18.00..": { "nuanceGroup": "insult", "intensity": 3, "nuanceTone": "informal", "compareWith": ["dumb", "bastard"] },
+    "wn::478da1643ba0e419eaf687897feed429fde44375a352a64a3e09e39713a96fa3::oewn-bastard__1.18.00..": { "nuanceGroup": "insult", "intensity": 5, "nuanceTone": "offensive", "compareWith": ["dumb", "idiot"] },
+    "kaikki::f96b45068af1c3477c815bed::0": { "nuanceGroup": "unwillingness", "intensity": 2, "nuanceTone": "neutral", "compareWith": ["reluctant", "unwilling"] },
+    "wn::596f18dff22e57699b07aea49901ae74a1622fa276d4aa852a5fc760c6c39c88::oewn-reluctant__5.00.00.unwilling.00": { "nuanceGroup": "unwillingness", "intensity": 3, "nuanceTone": "neutral", "compareWith": ["hesitant", "unwilling", "loath"] },
+    "wn::280b8ac55d2dc99a2c786728c2715545dbab8a9e6d0651ec8358a2c60414bb6c::oewn-unwilling__3.00.00..": { "nuanceGroup": "unwillingness", "intensity": 4, "nuanceTone": "neutral", "compareWith": ["hesitant", "reluctant"] },
+    "wn::bf29b51ab1d94a503fe36ca5b0d5deb3431cbfae108b3f493dc97290e591cf81::oewn-loath__5.00.00.unwilling.00": { "nuanceGroup": "unwillingness", "intensity": 4, "nuanceTone": "formal", "compareWith": ["reluctant", "unwilling"] },
+    "wn::d46b07714fdee13dcf082e516fceb4a82dd09f0c1ad80a56f9272478e7cc77bd::oewn-loathe__2.37.00..": { "nuanceGroup": "dislike", "intensity": 5, "nuanceTone": "negative", "compareWith": ["dislike", "hate"] },
+    "wn::58d0dda00d1d0fcf7dda38092123d017895455510c2d90791fda664359fd015a::oewn-censure__2.32.00..": { "nuanceGroup": "criticism", "intensity": 3, "nuanceTone": "formal", "compareWith": ["criticize", "condemn"] },
+    "wn::60d337f09a552291dbb02d0d8d01e9afeba65c96301f4e0006449d30bf97c900::oewn-condemn__2.32.00..": { "nuanceGroup": "criticism", "intensity": 4, "nuanceTone": "formal", "compareWith": ["criticize", "censure", "denounce"] },
+    "wn::845b5e55c434639ca06caa261512b7194f7de9d7398a10a53a90e49828699a3a::oewn-yell__2.32.01..": { "nuanceGroup": "loudness", "intensity": 4, "nuanceTone": "neutral", "compareWith": ["shout", "scream"] }
+  }
+}

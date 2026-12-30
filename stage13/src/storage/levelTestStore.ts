@@ -5,7 +5,13 @@
 import type { LevelTestResult, Tier } from '../../../stage14/src/levelTest/levelTest.js';
 import { TIERS } from '../../../stage14/src/levelTest/levelTest.js';
 
-export const LEVEL_TEST_KEYS = { taken: 'hasTakenLevelTest', startTier: 'startTier', history: 'levelTestHistory' } as const;
+export const LEVEL_TEST_KEYS = {
+  taken: 'hasTakenLevelTest',
+  startTier: 'startTier',
+  history: 'levelTestHistory',
+  /** Senses the learner skipped in a lesson pre-check (stage14 levelTest/precheck.ts). */
+  precheckSkips: 'precheckSkippedSenseIds',
+} as const;
 export const DEFAULT_START_TIER: Tier = 'B2_1';
 const MAX_HISTORY = 20;
 
@@ -52,13 +58,41 @@ export function saveLevelTestAttempt(attempt: LevelTestAttempt, store: KeyValueS
   store.setItem(LEVEL_TEST_KEYS.history, JSON.stringify([...loadLevelTestHistory(store), attempt].slice(-MAX_HISTORY)));
 }
 
+export function loadPrecheckSkips(store: KeyValueStorage | null = storage()): string[] {
+  try {
+    const raw = store?.getItem(LEVEL_TEST_KEYS.precheckSkips);
+    const parsed = raw ? JSON.parse(raw) : [];
+    return Array.isArray(parsed) ? parsed.filter((x): x is string => typeof x === 'string') : [];
+  } catch {
+    return [];
+  }
+}
+
+/** True once a pre-check list was ever written on this device (even an empty, cleared one). */
+export function hasPrecheckSkipList(store: KeyValueStorage | null = storage()): boolean {
+  return store?.getItem(LEVEL_TEST_KEYS.precheckSkips) != null;
+}
+
+/** Adds sense ids to the pre-check skip list (deduplicated); returns the full list. */
+export function addPrecheckSkips(senseIds: readonly string[], store: KeyValueStorage | null = storage()): string[] {
+  const merged = Array.from(new Set([...loadPrecheckSkips(store), ...senseIds]));
+  store?.setItem(LEVEL_TEST_KEYS.precheckSkips, JSON.stringify(merged));
+  return merged;
+}
+
+export function clearPrecheckSkips(store: KeyValueStorage | null = storage()): void {
+  store?.setItem(LEVEL_TEST_KEYS.precheckSkips, JSON.stringify([]));
+}
+
 /** Writes level-test keys downloaded by account sync back to localStorage as they were saved on
  * the other device (no new attempt is recorded). An unknown startTier falls back to the default. */
 export function restoreLevelTestState(
-  state: { hasTakenLevelTest: boolean; startTier: string; history: LevelTestAttempt[] },
+  state: { hasTakenLevelTest: boolean; startTier: string; history: LevelTestAttempt[]; precheckSkippedSenseIds?: string[] },
   store: KeyValueStorage | null = storage(),
 ): void {
   if (!store) return;
+  // Payloads from older app versions have no pre-check list: keep this device's list then.
+  if (Array.isArray(state.precheckSkippedSenseIds)) store.setItem(LEVEL_TEST_KEYS.precheckSkips, JSON.stringify(state.precheckSkippedSenseIds));
   store.setItem(LEVEL_TEST_KEYS.taken, state.hasTakenLevelTest ? 'true' : 'false');
   store.setItem(LEVEL_TEST_KEYS.startTier, (TIERS as readonly string[]).includes(state.startTier) ? state.startTier : DEFAULT_START_TIER);
   store.setItem(LEVEL_TEST_KEYS.history, JSON.stringify((state.history ?? []).slice(-MAX_HISTORY)));

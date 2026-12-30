@@ -5,6 +5,8 @@
  * so the merge happens once at asset-prep time, not per request.
  */
 import type { WordEnrichment } from '../../../stage14/src/types.js';
+import { applyNuanceScales } from '../../../stage14/src/nuance/nuanceScale.js';
+import { NUANCE_SCALES } from './nuanceScales.js';
 
 let cached: Map<string, WordEnrichment> | null = null;
 
@@ -14,7 +16,8 @@ export async function loadEnrichmentMap(basePath = './data/enrichment/'): Promis
     const res = await fetch(`${basePath}enrichment.json`);
     if (!res.ok) throw new Error(`enrichment fetch failed: ${res.status}`);
     const raw: Record<string, WordEnrichment> = await res.json();
-    cached = new Map(Object.entries(raw));
+    // Optional synonym-intensity fields for the few senses that have them (display only).
+    cached = applyNuanceScales(new Map(Object.entries(raw)), NUANCE_SCALES);
   } catch {
     // Enrichment is additive content, not required for the app's core loop -- no enrichment
     // available (offline edge case, or a build that hasn't run prepare_assets.mjs) degrades to

@@ -69,6 +69,8 @@ export function renderSettings(main: HTMLElement): void {
     <h2>Level</h2>
     <p class="muted">Lessons start from <strong data-testid="start-tier">${app.startTier}</strong>. Retaking the test only moves this start point -- reviews, graduation and everything you studied are kept.</p>
     <div class="actions"><button class="button secondary" data-action="level-test-retake">Retake level test</button></div>
+    ${app.precheckSkipped.size > 0 ? `<p class="muted" style="margin-top:12px" data-testid="precheck-skip-count">${app.precheckSkipped.size} sense(s) skipped as already known in lesson pre-checks.</p>
+    <div class="actions"><button class="button ghost small" data-action="restore-precheck-skips">Bring them back into lessons</button></div>` : ''}
   </div>
 
   <div class="panel" style="margin-top:18px">
@@ -108,6 +110,13 @@ export function renderSettings(main: HTMLElement): void {
 }
 
 export async function onSettingsAction(action: string, target: HTMLElement): Promise<void> {
+  if (action === 'restore-precheck-skips') {
+    app.clearPrecheckSkips();
+    await app.persist();
+    toast('Pre-check skips cleared -- those words come back in future lessons.');
+    render();
+    return;
+  }
   if (action === 'theme-cycle') {
     const order: Array<typeof app.settings.theme> = ['system', 'dark', 'light'];
     const next = order[(order.indexOf(app.settings.theme) + 1) % order.length]!;

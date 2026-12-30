@@ -1,0 +1,48 @@
+/** Word-card nuance visuals: a nuance-type colour bar + badge, an intensity gauge (4/5 ■■■■□) and,
+ * when the sense names words to compare with, a small intensity comparison bar for its group.
+ * Every function returns '' for a sense without the data, so existing cards render unchanged. */
+import type { EnrichedSense, NuanceTone } from '../../../stage14/src/types.js';
+import { comparisonRows, intensityGauge, MAX_INTENSITY } from '../../../stage14/src/nuance/nuanceScale.js';
+import { NUANCE_SCALES } from '../engine/nuanceScales.js';
+import { escapeHtml } from './dom.js';
+
+export const NUANCE_TONE_LABELS: Record<NuanceTone, string> = {
+  neutral: 'Neutral',
+  formal: 'Formal',
+  informal: 'Informal',
+  positive: 'Positive',
+  negative: 'Negative',
+  offensive: 'Offensive',
+};
+
+/** Class for the card's left colour bar ('' when the sense has no nuance type). */
+export function toneBarClass(sense: EnrichedSense): string {
+  return sense.nuanceTone ? ` tone-bar tone-${sense.nuanceTone}` : '';
+}
+
+export function renderNuanceScale(sense: EnrichedSense, spelling: string): string {
+  if (!sense.nuanceTone && !sense.intensity) return '';
+  const badge = sense.nuanceTone ? `<span class="tone-badge tone-${sense.nuanceTone}">${NUANCE_TONE_LABELS[sense.nuanceTone]}</span>` : '';
+  const gauge = sense.intensity
+    ? `<span class="intensity-gauge" aria-label="Intensity ${sense.intensity} of ${MAX_INTENSITY}"><span class="mini-label">INTENSITY</span> <span aria-hidden="true">${intensityGauge(sense.intensity)}</span></span>`
+    : '';
+  const rows = comparisonRows(sense, spelling, NUANCE_SCALES.groups);
+  const group = sense.nuanceGroup ? NUANCE_SCALES.groups[sense.nuanceGroup] : undefined;
+  const compare =
+    rows.length > 0
+      ? `<div class="intensity-compare" role="list" aria-label="Intensity compared with similar words">
+        <span class="mini-label">${escapeHtml((group?.label ?? 'Compare').toUpperCase())} · MILD → STRONG</span>
+        ${rows
+          .map(
+            (r) => `<div class="cmp-row${r.current ? ' current' : ''}" role="listitem" aria-label="${escapeHtml(r.word)}: ${r.intensity} of ${MAX_INTENSITY}">
+          <span class="cmp-word">${escapeHtml(r.word)}</span><span class="cmp-track"><span class="cmp-fill" style="width:${(r.intensity / MAX_INTENSITY) * 100}%"></span></span><span class="cmp-num">${r.intensity}</span>
+        </div>`
+          )
+          .join('')}
+      </div>`
+      : '';
+  return `<div class="nuance-scale">
+    <div class="nuance-scale-head">${badge}${gauge}</div>
+    ${compare}
+  </div>`;
+}

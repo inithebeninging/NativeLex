@@ -15,6 +15,7 @@ import { escapeHtml } from '../dom.js';
 import { icon } from '../icons.js';
 import { render } from '../renderLoop.js';
 import { speakText, REGISTER_LABELS } from './study.js';
+import { renderNuanceScale, toneBarClass } from '../nuanceScale.js';
 
 let openHeadwordId: string | null = null;
 
@@ -67,8 +68,9 @@ function renderDetail(headwordId: string): string {
     <div class="actions" style="margin:10px 0 18px"><button class="icon-button" data-action="speak" data-text="${escapeHtml(spelling)}" aria-label="Play pronunciation">${icon('sound')}</button></div>
     ${enrichment.coreSenses
       .map(
-        (sense, i) => `<div class="${i > 0 ? 'nuance' : ''}" style="${i > 0 ? 'margin-top:18px;padding-top:18px;border-top:1px solid var(--line)' : ''}">
+        (sense, i) => `<div class="${i > 0 ? 'nuance' : ''}${toneBarClass(sense)}" style="${i > 0 ? 'margin-top:18px;padding-top:18px;border-top:1px solid var(--line)' : ''}">
         <p class="definition">${escapeHtml(sense.coreGlossShort)}</p>
+        ${renderNuanceScale(sense, spelling)}
         ${sense.nuance ? `<div class="nuance" style="margin-top:10px"><span class="mini-label">NUANCE</span><p>${escapeHtml(sense.nuance)}</p></div>` : ''}
         ${sense.register.length > 0 ? `<div class="actions" style="margin-top:10px">${sense.register.map((r) => `<span class="pill">${escapeHtml(REGISTER_LABELS[r] ?? r)}</span>`).join('')}</div>` : ''}
         ${sense.naturalCollocations.length > 0 ? `<div class="nuance" style="margin-top:10px"><span class="mini-label">COLLOCATIONS</span><p>${sense.naturalCollocations.map((c) => escapeHtml(c.phrase)).join(' · ')}</p></div>` : ''}

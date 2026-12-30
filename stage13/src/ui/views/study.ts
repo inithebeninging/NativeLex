@@ -25,6 +25,8 @@ import { LessonQuestionLog } from '../../../../stage14/src/lessonWave/slotQuesti
 import type { EnrichedSense } from '../../../../stage14/src/types.js';
 import { crossWaveUnresolvedHeadwordIds } from '../../../../stage14/src/lessonWave/crossWaveReview.js';
 import { totalExposuresForHeadword, hasUnmetGraduationSignal, prioritizeByExposureAndSignals, applyExposureHold, heldReviewDue } from '../../../../stage14/src/lessonWave/exposurePriority.js';
+import { renderNuanceScale, toneBarClass } from '../nuanceScale.js';
+import { buildPrecheckItems, isPrecheckActive, offerPrecheck, onPrecheckAction, renderPrecheck } from './precheck.js';
 
 /** Keeps a Stage10 question only if it teaches one of this word's core senses (see
  * questionGuards.ts's linkToCoreSense). */
@@ -204,6 +206,8 @@ function buildWaveLessonSlotPlan(wave: WaveState, lessonIndexOverride?: number):
   const candidateRequest = curriculum.nextIntakeCandidates(wave, LESSON_BUDGET.questionsPerLesson, WAVE_CONFIG);
   const newCandidatePool = candidateRequest.filter((hid) => {
     if (app.deadCandidateWords.has(hid)) return false;
+    // Every sense skipped (level test or lesson pre-check): nothing left to introduce.
+    if (app.isFullySkipped(hid)) return false;
     const card = app.contentStore.getCard(hid);
     if (!card) return false; // not loaded yet this session -- NOT a content verdict, don't blacklist
     if (app.runtime.canGenerateAnyQuestion(hid, card)) return true;
@@ -366,6 +370,21 @@ export function startLesson(kind: LessonKindRequest = 'normal'): void {
     const built = buildWaveLessonSlotPlan(wave);
     if (!built) {
       toast('This wave is complete.');
+      return;
+    }
+    // Optional pre-check of this lesson's new words (see precheck.ts). Sure-and-right answers
+    // skip those senses; the lesson is then rebuilt so new-word slots go to words still taught.
+    const newWords = Array.from(new Set(built.slotPlan.slots.filter((s) => s.role === 'context_intro').map((s) => s.headwordId)))
+      .filter((h) => !app.taughtHeadwordIds.has(h) && !wave.introducedHeadwordIds.includes(h));
+    const precheckItems = buildPrecheckItems(newWords, Date.now() % 100000);
+    if (precheckItems.length > 0) {
+      offerPrecheck(precheckItems, (changed) => {
+        const rebuilt = changed ? buildWaveLessonSlotPlan(wave) : built;
+        if (rebuilt) startLessonWithPlan(rebuilt.plan, rebuilt.slotPlan);
+        else toast('This wave is complete.');
+        render();
+      });
+      render();
       return;
     }
     startLessonWithPlan(built.plan, built.slotPlan);
@@ -742,6 +761,10 @@ function renderWaveComplete(wave: WaveState): string {
 }
 
 export function renderStudy(main: HTMLElement): void {
+  if (isPrecheckActive()) {
+    renderPrecheck(main);
+    return;
+  }
   if (session) {
     renderActiveSession(main);
     return;
@@ -831,9 +854,10 @@ function renderWordIntro(pending: NonNullable<LessonSession['pendingIntro']>): s
   const collocations = sense.naturalCollocations.slice(0, 2);
   return `<div class="study-wrap">
     <div class="study-meta"><span>New word</span><button class="text-button" data-action="end-session">End session</button></div>
-    <section class="study-card">
+    <section class="study-card${toneBarClass(sense)}">
       <span class="eyebrow muted">${escapeHtml(spelling)}</span>
       <p class="definition" style="margin-top:14px">${escapeHtml(sense.coreGlossShort)}</p>
+      ${renderNuanceScale(sense, spelling)}
       ${sense.nuance ? `<div class="nuance" style="margin-top:14px"><span class="mini-label">NUANCE</span><p>${escapeHtml(sense.nuance)}</p></div>` : ''}
       ${sense.register.length > 0 ? `<div class="actions" style="margin-top:10px">${sense.register.map((r) => `<span class="pill">${escapeHtml(REGISTER_LABELS[r] ?? r)}</span>`).join('')}</div>` : ''}
       ${sense.tone ? `<div class="nuance" style="margin-top:14px"><span class="mini-label">TONE</span><p>${escapeHtml(sense.tone)}</p></div>` : ''}
@@ -971,6 +995,7 @@ function dismissIntroWithoutQuiz(): void {
 }
 
 export async function onStudyAction(action: string, target: HTMLElement): Promise<void> {
+  if (onPrecheckAction(action, target)) return;
   if (action === 'intro-know') {
     dismissIntro(true);
   } else if (action === 'intro-teach') {

@@ -21,19 +21,23 @@
     {
       "scenario": "B2 early",
       "part1": [
-        "B2/B2_1 vocabulary bare [word_to_definition]",
-        "B2/B2_3 nuance spark [synonym_meaning_discrimination]",
-        "B2/B2_2 collocation reluctant [collocation_discrimination]",
-        "B2/B2_2 vocabulary intimate [word_to_definition]",
-        "C1/C1_3 vocabulary incidence [word_to_definition]",
-        "C1/C1_2 nuance conspiracy [synonym_meaning_discrimination]",
-        "C1/C1_1 collocation yield [collocation_discrimination]",
-        "C1/C1_1 vocabulary mess [word_to_definition]",
-        "C2/C2_3 vocabulary equity [word_to_definition]",
-        "C2/C2_2 nuance skeptical [synonym_meaning_discrimination]",
-        "C2/C2_1 collocation drift [collocation_discrimination]",
-        "C2/C2_2 vocabulary loath [word_to_definition]"
+        "[anchor] B2/B2_1 nuance neglect [synonym_meaning_discrimination]",
+        "[anchor] B2/B2_3 nuance testimony [synonym_meaning_discrimination]",
+        "[anchor] B2/B2_2 nuance passionate [synonym_meaning_discrimination]",
+        "B2/B2_2 vocabulary trunk [word_to_definition]",
+        "[anchor] C1/C1_1 nuance diminish [synonym_meaning_discrimination]",
+        "[anchor] C1/C1_2 nuance prevalent [synonym_meaning_discrimination]",
+        "C1/C1_2 vocabulary pound [word_to_definition]",
+        "[anchor] C1/C1_3 nuance concise [synonym_meaning_discrimination]",
+        "[anchor] C2/C2_3 nuance pernicious [register_choice_discrimination]",
+        "C2/C2_2 vocabulary loath [word_to_definition]",
+        "[anchor] C2/C2_1 nuance tedious [synonym_meaning_discrimination]",
+        "[anchor] C2/C2_2 nuance reticent [register_choice_discrimination]"
       ],
+      "anchors": {
+        "part1": 9,
+        "part2": 3
+      },
       "part1CorrectByLevel": {
         "B2": 2,
         "C1": 1,
@@ -41,12 +45,12 @@
       },
       "part1Level": "B2",
       "part2": [
-        "B2/B2_2 vocabulary neat [word_to_definition]",
-        "B2/B2_1 nuance cease [synonym_meaning_discrimination]",
-        "B2/B2_3 collocation species [collocation_discrimination]",
-        "B2/B2_3 vocabulary crystal [word_to_definition]",
-        "B2/B2_1 nuance found [synonym_meaning_discrimination]",
-        "B2/B2_2 collocation site [collocation_choice]"
+        "[anchor] B2/B2_1 nuance divorce [synonym_meaning_discrimination]",
+        "B2/B2_1 collocation stain [collocation_discrimination]",
+        "B2/B2_3 nuance probe [synonym_meaning_discrimination]",
+        "[anchor] B2/B2_3 nuance accumulate [synonym_meaning_discrimination]",
+        "[anchor] B2/B2_2 nuance wealthy [synonym_meaning_discrimination]",
+        "B2/B2_2 vocabulary fleet [word_to_definition]"
       ],
       "part2Correct": 1,
       "band": "early",
@@ -66,19 +70,23 @@
     {
       "scenario": "C1 middle",
       "part1": [
-        "B2/B2_3 vocabulary evolution [word_to_definition]",
-        "B2/B2_2 nuance grain [synonym_meaning_discrimination]",
-        "B2/B2_1 collocation mercy [collocation_choice]",
-        "B2/B2_1 vocabulary refuse [word_to_definition]",
-        "C1/C1_1 vocabulary inappropriate [word_to_definition]",
-        "C1/C1_2 nuance counterpart [synonym_meaning_discrimination]",
-        "C1/C1_3 collocation calcium [collocation_discrimination]",
-        "C1/C1_1 vocabulary trunk [word_to_definition]",
-        "C2/C2_1 vocabulary horizontal [word_to_definition]",
-        "C2/C2_2 nuance cue [synonym_meaning_discrimination]",
-        "C2/C2_2 collocation dilute [collocation_discrimination]",
-        "C2/C2_3 vocabulary equity [word_to_definition]"
+        "B2/B2_1 vocabulary dumb [word_to_definition]",
+        "[anchor] B2/B2_1 nuance neglect [synonym_meaning_discrimination]",
+        "[anchor] B2/B2_3 nuance testimony [synonym_meaning_discrimination]",
+        "[anchor] B2/B2_2 nuance passionate [synonym_meaning_discrimination]",
+        "C1/C1_2 vocabulary temporal [word_to_definition]",
+        "[anchor] C1/C1_3 nuance concise [synonym_meaning_discrimination]",
+        "[anchor] C1/C1_2 nuance prevalent [synonym_meaning_discrimination]",
+        "[anchor] C1/C1_1 nuance diminish [synonym_meaning_discrimination]",
+        "[anchor] C2/C2_2 nuance reticent [register_choice_discrimination]",
+        "[anchor] C2/C2_3 nuance pernicious [register_choice_discrimination]",
+        "[anchor] C2/C2_1 nuance tedious [synonym_meaning_discrimination]",
+        "C2/C2_1 vocabulary mitigate [word_to_definition]"
       ],
+      "anchors": {
+        "part1": 9,
+        "part2": 3
+      },
       "part1CorrectByLevel": {
         "B2": 4,
         "C1": 3,
@@ -86,12 +94,12 @@
       },
       "part1Level": "C1",
       "part2": [
-        "C1/C1_1 vocabulary mess [word_to_definition]",
-        "C1/C1_2 nuance configuration [synonym_meaning_discrimination]",
-        "C1/C1_3 collocation resistant [collocation_discrimination]",
-        "C1/C1_2 vocabulary participation [word_to_definition]",
-        "C1/C1_3 nuance nitrogen [synonym_meaning_discrimination]",
-        "C1/C1_1 collocation lump [collocation_discrimination]"
+        "C1/C1_3 vocabulary incidence [word_to_definition]",
+        "[anchor] C1/C1_2 nuance unprecedented [synonym_meaning_discrimination]",
+        "[anchor] C1/C1_1 nuance scrutiny [synonym_meaning_discrimination]",
+        "C1/C1_1 collocation slab [collocation_discrimination]",
+        "C1/C1_2 nuance linguistic [synonym_meaning_discrimination]",
+        "[anchor] C1/C1_3 nuance undermine [synonym_meaning_discrimination]"
       ],
       "part2Correct": 4,
       "band": "middle",
@@ -111,19 +119,23 @@
     {
       "scenario": "C2 late",
       "part1": [
-        "B2/B2_3 vocabulary evolution [word_to_definition]",
-        "B2/B2_1 nuance dumb [synonym_meaning_discrimination]",
-        "B2/B2_2 collocation cough [collocation_discrimination]",
-        "B2/B2_1 vocabulary spite [word_to_definition]",
-        "C1/C1_2 vocabulary temporal [word_to_definition]",
-        "C1/C1_3 nuance tap [synonym_meaning_discrimination]",
-        "C1/C1_1 collocation yield [collocation_discrimination]",
-        "C1/C1_2 vocabulary pound [word_to_definition]",
-        "C2/C2_1 vocabulary bias [word_to_definition]",
-        "C2/C2_3 nuance nostalgia [synonym_meaning_discrimination]",
-        "C2/C2_2 collocation averse [collocation_discrimination]",
-        "C2/C2_2 vocabulary loath [word_to_definition]"
+        "[anchor] B2/B2_2 nuance passionate [synonym_meaning_discrimination]",
+        "[anchor] B2/B2_3 nuance testimony [synonym_meaning_discrimination]",
+        "[anchor] B2/B2_1 nuance neglect [synonym_meaning_discrimination]",
+        "B2/B2_3 vocabulary unwilling [word_to_definition]",
+        "C1/C1_1 vocabulary inappropriate [word_to_definition]",
+        "[anchor] C1/C1_3 nuance concise [synonym_meaning_discrimination]",
+        "[anchor] C1/C1_2 nuance prevalent [synonym_meaning_discrimination]",
+        "[anchor] C1/C1_1 nuance diminish [synonym_meaning_discrimination]",
+        "[anchor] C2/C2_3 nuance pernicious [register_choice_discrimination]",
+        "[anchor] C2/C2_2 nuance reticent [register_choice_discrimination]",
+        "[anchor] C2/C2_1 nuance tedious [synonym_meaning_discrimination]",
+        "C2/C2_2 vocabulary ambiguous [word_to_definition]"
       ],
+      "anchors": {
+        "part1": 9,
+        "part2": 3
+      },
       "part1CorrectByLevel": {
         "B2": 4,
         "C1": 4,
@@ -131,12 +143,12 @@
       },
       "part1Level": "C2",
       "part2": [
-        "C2/C2_2 vocabulary ambiguous [word_to_definition]",
-        "C2/C2_1 nuance allege [synonym_meaning_discrimination]",
         "C2/C2_2 collocation skeptical [collocation_discrimination]",
-        "C2/C2_3 vocabulary equity [word_to_definition]",
-        "C2/C2_3 nuance versatile [synonym_meaning_discrimination]",
-        "C2/C2_1 collocation echo [collocation_discrimination]"
+        "[anchor] C2/C2_2 nuance candid [synonym_meaning_discrimination]",
+        "C2/C2_3 nuance lexical [synonym_meaning_discrimination]",
+        "[anchor] C2/C2_3 nuance caveat [register_choice_discrimination]",
+        "C2/C2_1 vocabulary horizontal [word_to_definition]",
+        "[anchor] C2/C2_1 nuance discern [synonym_meaning_discrimination]"
       ],
       "part2Correct": 6,
       "band": "late",

@@ -75,7 +75,7 @@ function main(): void {
     const level = judgePart1(part1, part1Answers).level;
     const part2 = buildPart2(pool, level, part1, rand);
     const part2Answers = part2.map((_, k) => k < sc.part2Correct);
-    const result = scoreLevelTest(part1, part1Answers, part2Answers);
+    const result = scoreLevelTest(part1, part1Answers, part2Answers, part2);
     const skipped = skippedSenseIds(result.startTier, tierBySense);
 
     // The first chapter that still teaches something, and its first 4 words.
@@ -83,10 +83,11 @@ function main(): void {
     const firstWords = firstChapter ? Object.entries(firstChapter.senseIdsByHeadword as Record<string, string[]>).filter(([, ids]) => ids.some((id) => !skipped.has(id))).slice(0, 4).map(([h, ids]) => `${spelling(h)} (${tierBySense.get(ids.find((id) => !skipped.has(id))!)})`) : [];
     // A polysemous word whose basic sense is skipped but an advanced sense is kept.
     const split = Array.from(enrichment.values()).find((w) => w.coreSenses.some((s) => skipped.has(s.senseId)) && w.coreSenses.some((s) => !skipped.has(s.senseId)));
-    const describe = (items: LevelTestItem[]) => items.map((x) => `${x.level}/${x.tier} ${x.category} ${spelling(x.headwordId)} [${x.question.questionType}]`);
+    const describe = (items: LevelTestItem[]) => items.map((x) => `${x.anchor ? '[anchor] ' : ''}${x.level}/${x.tier} ${x.category} ${spelling(x.headwordId)} [${x.question.questionType}]`);
     return {
       scenario: sc.name,
       part1: describe(part1),
+      anchors: { part1: part1.filter((x) => x.anchor).length, part2: part2.filter((x) => x.anchor).length },
       part1CorrectByLevel: result.part1CorrectByLevel,
       part1Level: result.part1Level,
       part2: describe(part2),

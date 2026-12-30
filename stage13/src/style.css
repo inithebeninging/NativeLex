@@ -289,3 +289,27 @@ dialog::backdrop { background: var(--backdrop); backdrop-filter: blur(3px); }
 .level-meter .learned { background: var(--green-soft); }
 .level-meter .graduated { background: var(--green); }
 .level-skipped { font-size: 12px; margin: 0; }
+
+/* Level test / pre-check confidence buttons */
+.confidence-actions { margin-top: 8px; flex-wrap: wrap; }
+.precheck-list { margin: 14px 0 0; padding-left: 18px; line-height: 1.8; }
+
+/* Nuance intensity + type (only rendered for senses that carry the data) */
+.tone-bar { border-left: 4px solid var(--tone-color, var(--line)); padding-left: 14px; }
+.tone-neutral { --tone-color: #8a948f; }
+.tone-formal { --tone-color: #3f6fc4; }
+.tone-informal { --tone-color: #c98a1e; }
+.tone-positive { --tone-color: #2f9466; }
+.tone-negative { --tone-color: #8659bd; }
+.tone-offensive { --tone-color: #c94a3c; }
+.nuance-scale { margin-top: 12px; }
+.nuance-scale-head { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.tone-badge { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; color: #fff; background: var(--tone-color); }
+.intensity-gauge { font-size: 14px; letter-spacing: 1px; color: var(--ink); }
+.intensity-compare { margin-top: 10px; display: grid; gap: 4px; max-width: 320px; }
+.cmp-row { display: grid; grid-template-columns: 90px 1fr 16px; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); }
+.cmp-row.current { color: var(--ink); font-weight: 600; }
+.cmp-track { height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.cmp-fill { display: block; height: 100%; background: var(--muted); }
+.cmp-row.current .cmp-fill { background: var(--tone-color, var(--green)); }
+.cmp-word { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

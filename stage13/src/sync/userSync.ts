@@ -22,8 +22,10 @@ export interface UserSyncPayload {
   payloadVersion: number;
   /** Full local learner state: FSRS cards, graduation (Word Dex is derived from it), waves... */
   app: AppStateEnvelope;
-  levelTest: { hasTakenLevelTest: boolean; startTier: string; history: LevelTestAttempt[] };
-  /** Derived from startTier + content tiers; stored for reference, recomputed on download. */
+  /** precheckSkippedSenseIds is optional: absent in payloads written before lesson pre-checks. */
+  levelTest: { hasTakenLevelTest: boolean; startTier: string; history: LevelTestAttempt[]; precheckSkippedSenseIds?: string[] };
+  /** Derived from startTier + content tiers (plus pre-check skips); stored for reference,
+   * recomputed on download. */
   skippedSenseIds: string[];
 }
 

@@ -1,5 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { hasTakenLevelTest, loadLevelTestHistory, loadStartTier, saveLevelTestAttempt, LEVEL_TEST_KEYS } from '../storage/levelTestStore.js';
+import {
+  hasTakenLevelTest, loadLevelTestHistory, loadStartTier, saveLevelTestAttempt, LEVEL_TEST_KEYS,
+  addPrecheckSkips, clearPrecheckSkips, hasPrecheckSkipList, loadPrecheckSkips, restoreLevelTestState,
+} from '../storage/levelTestStore.js';
 
 function memoryStorage() {
   const m = new Map<string, string>();
@@ -22,7 +25,8 @@ describe('levelTestStore', () => {
     expect(loadStartTier(s)).toBe('C1_2');
     expect(loadLevelTestHistory(s).map((a) => a.startTier)).toEqual(['B2_1', 'C1_2']);
     expect(s.getItem('unrelated-fsrs-record')).toBe('keep');
-    expect([...s.m.keys()].sort()).toEqual([...Object.values(LEVEL_TEST_KEYS), 'unrelated-fsrs-record'].sort());
+    // A test attempt never writes the pre-check list.
+    expect([...s.m.keys()].sort()).toEqual([LEVEL_TEST_KEYS.taken, LEVEL_TEST_KEYS.startTier, LEVEL_TEST_KEYS.history, 'unrelated-fsrs-record'].sort());
   });
 
   it('ignores a corrupted start tier or history', () => {
@@ -31,5 +35,29 @@ describe('levelTestStore', () => {
     s.setItem(LEVEL_TEST_KEYS.history, '{not json');
     expect(loadStartTier(s)).toBe('B2_1');
     expect(loadLevelTestHistory(s)).toEqual([]);
+  });
+
+  it('pre-check skips: deduplicated, kept apart from the start tier, clearable', () => {
+    const s = memoryStorage();
+    expect(hasPrecheckSkipList(s)).toBe(false);
+    expect(loadPrecheckSkips(s)).toEqual([]);
+    addPrecheckSkips(['a', 'b'], s);
+    expect(addPrecheckSkips(['b', 'c'], s)).toEqual(['a', 'b', 'c']);
+    expect(loadStartTier(s)).toBe('B2_1');
+    clearPrecheckSkips(s);
+    expect(loadPrecheckSkips(s)).toEqual([]);
+    expect(hasPrecheckSkipList(s)).toBe(true);
+    s.setItem(LEVEL_TEST_KEYS.precheckSkips, '{bad');
+    expect(loadPrecheckSkips(s)).toEqual([]);
+  });
+
+  it('sync restore: an older payload without the pre-check list keeps this device\'s list; a newer one replaces it', () => {
+    const s = memoryStorage();
+    addPrecheckSkips(['local'], s);
+    restoreLevelTestState({ hasTakenLevelTest: true, startTier: 'C1_1', history: [] }, s);
+    expect(loadPrecheckSkips(s)).toEqual(['local']);
+    expect(loadStartTier(s)).toBe('C1_1');
+    restoreLevelTestState({ hasTakenLevelTest: true, startTier: 'C1_1', history: [], precheckSkippedSenseIds: ['remote'] }, s);
+    expect(loadPrecheckSkips(s)).toEqual(['remote']);
   });
 });

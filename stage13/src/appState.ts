@@ -26,7 +26,10 @@ import { graduationKey, startGraduation, recordGraduationEvent } from '../../sta
 import type { GraduationState, MasterySignalConfig } from '../../stage14/src/mastery/types.js';
 import { InMemoryExampleMemory } from '../../stage14/src/lessonWave/slotQuestions.js';
 import { skippedSenseIds, type LevelTestResult, type Tier } from '../../stage14/src/levelTest/levelTest.js';
-import { loadStartTier, saveLevelTestAttempt, hasTakenLevelTest, loadLevelTestHistory, restoreLevelTestState } from './storage/levelTestStore.js';
+import {
+  loadStartTier, saveLevelTestAttempt, hasTakenLevelTest, loadLevelTestHistory, restoreLevelTestState,
+  loadPrecheckSkips, addPrecheckSkips, clearPrecheckSkips, hasPrecheckSkipList,
+} from './storage/levelTestStore.js';
 import { USER_SYNC_PAYLOAD_VERSION, type UserSyncPayload } from './sync/userSync.js';
 
 export class RealClock implements Clock {
@@ -82,6 +85,8 @@ export class AppState {
    * tier. Skipping is per sense; lesson order itself is fixed by the tier-ordered chapters. */
   startTier: Tier = 'B2_1';
   skippedSenses = new Set<string>();
+  /** Senses skipped by a lesson pre-check (localStorage) -- unioned into skippedSenses. */
+  precheckSkipped = new Set<string>();
   /** The chapter each sense is taught in (manifest senseIdsByHeadword). */
   senseChapter = new Map<string, number>();
   /** Stage14 article content, keyed by articleId. */
@@ -195,6 +200,32 @@ export class AppState {
     const tiers = new Map<string, Tier>();
     for (const w of this.enrichment.values()) for (const s of w.coreSenses) if (s.tier) tiers.set(s.senseId, s.tier as Tier);
     this.skippedSenses = skippedSenseIds(this.startTier, tiers);
+    for (const id of this.precheckSkipped) this.skippedSenses.add(id);
+  }
+
+  /** True when the word has enrichment but every sense is skipped (level test or pre-check). */
+  isFullySkipped(headwordId: string): boolean {
+    const senses = this.enrichment.get(headwordId)?.coreSenses ?? [];
+    return senses.length > 0 && senses.every((s) => this.skippedSenses.has(s.senseId));
+  }
+
+  /** Lesson pre-check: skips these senses from now on. Like a level-test skip it only removes
+   * senses from lessons -- FSRS, graduation and Word Dex are untouched, and the wave in progress
+   * keeps running (a fully skipped word just stops being offered as a new word). */
+  applyPrecheckSkips(senseIds: readonly string[]): void {
+    if (senseIds.length === 0) return;
+    this.precheckSkipped = new Set(addPrecheckSkips(senseIds));
+    this.computeSkippedSenses();
+    this.applyChapterSlices();
+  }
+
+  /** Settings: brings every pre-check-skipped sense back into lessons. */
+  clearPrecheckSkips(): void {
+    clearPrecheckSkips();
+    this.precheckSkipped = new Set();
+    this.computeSkippedSenses();
+    this.applyChapterSlices();
+    if (!this.currentWave && this.currentChapterIndex < this.chapters.length) this.ensureWaveStarted(WAVE_TARGET_DEFAULT);
   }
 
   /** The senses of a word that lessons may teach and test now: reached in the curriculum (its
@@ -278,6 +309,7 @@ export class AppState {
     this.enrichment = enrichment;
     this.articles = articles;
     this.startTier = loadStartTier();
+    this.precheckSkipped = new Set(loadPrecheckSkips());
     this.computeSkippedSenses();
     this.applyChapterSlices();
 
@@ -368,7 +400,12 @@ export class AppState {
       payloadVersion: USER_SYNC_PAYLOAD_VERSION,
       // The time of the last real save, not "now", so "latest wins" compares actual changes.
       app: { ...envelope, lastSavedAtUtc: this.lastSavedAtUtc ?? envelope.lastSavedAtUtc },
-      levelTest: { hasTakenLevelTest: hasTakenLevelTest(), startTier: this.startTier, history: loadLevelTestHistory() },
+      levelTest: {
+        hasTakenLevelTest: hasTakenLevelTest(), startTier: this.startTier, history: loadLevelTestHistory(),
+        // Only once pre-check was used, so payloads (and sync fingerprints) of learners who never
+        // used it stay exactly as before.
+        ...(hasPrecheckSkipList() ? { precheckSkippedSenseIds: Array.from(this.precheckSkipped) } : {}),
+      },
       skippedSenseIds: Array.from(this.skippedSenses),
     };
   }
@@ -381,6 +418,7 @@ export class AppState {
     this.orch.advanceToLocalDate(this.localDateToday());
     restoreLevelTestState(payload.levelTest);
     this.startTier = loadStartTier();
+    this.precheckSkipped = new Set(loadPrecheckSkips());
     this.computeSkippedSenses();
     this.applyChapterSlices();
     await this.contentStore.ensureChaptersLoadedUpTo(this.currentChapterIndex);
