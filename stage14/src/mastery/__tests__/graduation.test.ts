@@ -171,3 +171,13 @@ describe('graduation: requires direct retrieval, delayed recall and 2 distinct d
     expect(state.firstExposureLocalDate).toBe('2026-01-01');
   });
 });
+
+describe('mastered by pre-check + deep check', () => {
+  it('counts as graduated with full progress, and later events keep it graduated', () => {
+    const state = { ...startGraduation('w1', 's1'), masteredByCheckLocalDate: '2027-01-01' };
+    expect(isGraduated(state, config)).toBe(true);
+    expect(graduationProgress(state, config)).toBe(1);
+    const after = recordGraduationEvent(state, { questionType: 'word_to_definition', correct: false, localDate: '2027-01-02' }, config);
+    expect(isGraduated(after, config)).toBe(true);
+  });
+});

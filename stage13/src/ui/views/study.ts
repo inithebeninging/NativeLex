@@ -154,8 +154,9 @@ interface LessonSession {
    * warmup. */
   introKnownAlready: Set<string>;
   /** Words this lesson's pre-check already asked about without skipping them: their intro opens
-   * on the teach screen, not on "Do you know this word?" (see precheck.ts). */
-  precheckTeachDirect: Set<string>;
+   * on the teach screen, not on "Do you know this word?", showing the sense they missed (null =
+   * the intro sense). See precheck.ts. */
+  precheckTeachDirect: Map<string, string | null>;
   /** Question types and example sentences already used in this lesson (Stage14 slotQuestions.ts). */
   questionLog: LessonQuestionLog;
   /** Indices into plan.items that were answered wrong or skipped -- re-asked ONCE each, appended
@@ -348,6 +349,31 @@ export function startLessonWithPlan(plan: LessonPlan | null, slotPlan: LessonSlo
   render();
 }
 
+/** The lesson without the slots of these words (pre-check skips / masteries). Nothing replaces
+ * them, so the lesson simply gets shorter. */
+function withoutHeadwords(built: { plan: LessonPlan; slotPlan: LessonSlotPlan }, removed: ReadonlySet<string>): { plan: LessonPlan; slotPlan: LessonSlotPlan } {
+  if (removed.size === 0) return built;
+  const keep = built.slotPlan.slots.map((s) => !removed.has(s.headwordId));
+  const items = built.plan.items.filter((_, i) => keep[i]);
+  return {
+    plan: { ...built.plan, items, targetQuestionCount: items.length, estimatedMinutes: Math.round((items.length * LESSON_BUDGET.secondsPerQuestionEstimate) / 60 * 10) / 10 },
+    slotPlan: { ...built.slotPlan, slots: built.slotPlan.slots.filter((_, i) => keep[i]) },
+  };
+}
+
+/** The pre-check took every new word out of the lesson: the lesson is recorded as done right
+ * away (no question to grade counts as passed) and its completion screen is shown. */
+function completeLessonNow(built: { plan: LessonPlan; slotPlan: LessonSlotPlan }): void {
+  session = {
+    plan: { ...built.plan, items: [], targetQuestionCount: 0 }, index: 0, question: null, card: null, shownAt: 0, graded: null, attemptCount: 1, hintUsed: false, correctCount: 0,
+    reassemblyPool: [], reassemblyChosen: [], kind: built.plan.kind, path: built.plan.path, slotPlan: { ...built.slotPlan, slots: [] }, completionRecorded: false, pendingIntro: null, introShown: new Set(), introKnownAlready: new Set(), precheckTeachDirect: takePrecheckTeachDirect(), questionLog: new LessonQuestionLog(),
+    wrongOrSkippedIndices: [], retriesAppended: false, retryStartIndex: null, lessonPassed: null, recapOnlyIndices: new Set(),
+    countsTowardWave: true,
+  };
+  finalizeLessonCompletion();
+  render();
+}
+
 /** "학습된 레슨은 개인이 선택하면 재학습할 수 있도록": voluntarily redo a SPECIFIC already-completed
  * lesson number, for practice -- works whether `wave` is still in_progress (replaying an
  * earlier lesson mid-wave) or already 'completed' (replaying from the Wave Complete screen).
@@ -375,16 +401,17 @@ export function startLesson(kind: LessonKindRequest = 'normal'): void {
       toast('This wave is complete.');
       return;
     }
-    // Optional pre-check of this lesson's new words (see precheck.ts). Sure-and-right answers
-    // skip those senses; the lesson is then rebuilt so new-word slots go to words still taught.
+    // Optional pre-check of this lesson's new words (see precheck.ts). Words it takes out of the
+    // lesson (skipped or mastered) lose their slots -- no other word is pulled in to fill them --
+    // and when it takes out every one of them the lesson completes at once.
     const newWords = Array.from(new Set(built.slotPlan.slots.filter((s) => s.role === 'context_intro').map((s) => s.headwordId)))
       .filter((h) => !app.taughtHeadwordIds.has(h) && !wave.introducedHeadwordIds.includes(h));
     const precheckItems = buildPrecheckItems(newWords, Date.now() % 100000);
     if (precheckItems.length > 0) {
-      offerPrecheck(precheckItems, (changed) => {
-        const rebuilt = changed ? buildWaveLessonSlotPlan(wave) : built;
-        if (rebuilt) startLessonWithPlan(rebuilt.plan, rebuilt.slotPlan);
-        else toast('This wave is complete.');
+      offerPrecheck(precheckItems, (outcome) => {
+        const kept = withoutHeadwords(built, outcome.removedHeadwordIds);
+        if (outcome.completeLesson || kept.plan.items.length === 0) completeLessonNow(kept);
+        else startLessonWithPlan(kept.plan, kept.slotPlan);
         render();
       });
       render();
@@ -515,9 +542,11 @@ function loadCurrentQuestion(): void {
   // role's pool is new-candidates-only) just falls through to a normal question below.
   const newToWave = slot?.role === 'context_intro' && !app.currentWave?.introducedHeadwordIds.includes(item.headwordId);
   if ((newToWave || !app.taughtHeadwordIds.has(item.headwordId)) && !session.introShown.has(item.headwordId)) {
-    const sense = app.introSense(item.headwordId);
+    const teachDirect = session.precheckTeachDirect.has(item.headwordId);
+    const missedSenseId = session.precheckTeachDirect.get(item.headwordId) ?? null;
+    const sense = (missedSenseId ? app.enrichment.get(item.headwordId)?.coreSenses.find((s) => s.senseId === missedSenseId) : undefined) ?? app.introSense(item.headwordId);
     if (sense) {
-      session.pendingIntro = { headwordId: item.headwordId, card, sense, stage: session.precheckTeachDirect.has(item.headwordId) ? 'reveal' : 'ask', thenAsk: slot?.role !== 'context_intro' };
+      session.pendingIntro = { headwordId: item.headwordId, card, sense, stage: teachDirect ? 'reveal' : 'ask', thenAsk: slot?.role !== 'context_intro' };
       session.question = null;
       session.card = card;
       return;
@@ -754,6 +783,72 @@ function renderWaveIntro(wave: WaveState): string {
     ${renderLessonReplayPicker(wave, lesson - 1)}`;
 }
 
+/** Which level (tier) each chapter belongs to: the tier most of its senses have. Chapters follow
+ * the tier order, so each level is a run of consecutive chapters. */
+function chapterLevels(): Map<number, string> {
+  const tierOf = new Map<string, string>();
+  for (const w of app.enrichment.values()) for (const s of w.coreSenses) if (s.tier) tierOf.set(s.senseId, s.tier);
+  const out = new Map<number, string>();
+  for (const c of app.manifest.chapters) {
+    const counts = new Map<string, number>();
+    for (const ids of Object.values(c.senseIdsByHeadword ?? {})) for (const id of ids) {
+      const t = tierOf.get(id);
+      if (t) counts.set(t, (counts.get(t) ?? 0) + 1);
+    }
+    const top = [...counts.entries()].sort((a, b) => b[1] - a[1])[0];
+    out.set(c.chapterIndex, top ? top[0] : 'Other');
+  }
+  return out;
+}
+
+/** The level the learner opened on the Study screen (null = only the level list is shown). */
+let openLevel: string | null = null;
+
+function chapterDone(chapterIndex: number): boolean {
+  const chapter = app.chapters[chapterIndex];
+  return !!chapter && curriculum.isChapterComplete(chapter, app.waves, true);
+}
+
+/** Levels as a short list; only the opened level shows its chapters and their waves. */
+function renderLevels(displayChapterIndex: number): string {
+  const levels = chapterLevels();
+  const order: string[] = [];
+  const chaptersByLevel = new Map<string, number[]>();
+  for (const c of app.chapters) {
+    const level = levels.get(c.chapterIndex) ?? 'Other';
+    if (!chaptersByLevel.has(level)) {
+      chaptersByLevel.set(level, []);
+      order.push(level);
+    }
+    chaptersByLevel.get(level)!.push(c.chapterIndex);
+  }
+  const currentLevel = levels.get(displayChapterIndex) ?? null;
+  const rows = order.map((level) => {
+    const chapters = chaptersByLevel.get(level)!;
+    const done = chapters.filter((i) => chapterDone(i)).length;
+    const status = done === chapters.length ? 'done' : level === currentLevel ? 'current' : '';
+    const isOpen = openLevel === level;
+    return `<button class="level-row ${status}${isOpen ? ' open' : ''}" data-action="${isOpen ? 'close-level' : 'open-level'}" data-level="${escapeHtml(level)}" aria-expanded="${isOpen}">
+      <strong>${escapeHtml(level)}</strong><span class="muted">${done}/${chapters.length} chapters${level === currentLevel ? ' · you are here' : ''}</span><span class="level-caret">${isOpen ? '−' : '+'}</span></button>
+      ${isOpen ? renderLevelDetail(chapters, displayChapterIndex) : ''}`;
+  });
+  return `<div class="panel" style="margin-top:14px"><div class="section-head"><h2>Levels</h2></div><div class="level-list">${rows.join('')}</div></div>`;
+}
+
+function renderLevelDetail(chapterIndices: number[], displayChapterIndex: number): string {
+  const blocks = chapterIndices.map((ci) => {
+    const waves = app.waves.filter((w) => w.chapterIndex === ci).sort((a, b) => a.waveIndex - b.waveIndex);
+    const waveLines = waves.map((w) => {
+      const status = w.status === 'completed' ? 'Done · 12 of 12 lessons' : `In progress · Lesson ${currentLessonIndex(w)} of 12`;
+      const replay = w.status === 'completed' ? ` <button class="text-button" data-action="replay-lesson" data-wave-id="${escapeHtml(w.waveId)}" data-lesson="1">Redo lesson 1</button>` : '';
+      return `<li>Wave ${w.waveIndex + 1} <span class="muted">${status}</span>${replay}</li>`;
+    });
+    const note = waves.length > 0 ? '' : ci < displayChapterIndex || chapterDone(ci) ? '<li class="muted">Nothing left to learn here</li>' : ci === displayChapterIndex ? '<li class="muted">Next up</li>' : '<li class="muted">Not started yet</li>';
+    return `<div class="level-chapter${ci === displayChapterIndex ? ' current' : ''}"><strong>Chapter ${ci + 1}</strong>${chapterDone(ci) ? ` <span class="muted">· done</span>` : ''}<ul>${waveLines.join('')}${note}</ul></div>`;
+  });
+  return `<div class="level-detail">${blocks.join('')}</div>`;
+}
+
 function renderWaveComplete(wave: WaveState): string {
   const article = [...app.articles.values()].find((a) => isArticleUnlocked(a, app.waves) && a.unlockChapterIndex === wave.chapterIndex);
   return `<div class="panel"><div class="section-head"><h2>Wave complete -- all 12 lessons done</h2>${icon('check')}</div>
@@ -792,9 +887,9 @@ export function renderStudy(main: HTMLElement): void {
 
   main.innerHTML = `<div class="study-wrap">
     <span class="eyebrow muted">YOUR CURRICULUM</span>
-    <h1 style="margin-top:10px">Chapter ${displayChapterIndex + 1} of ${app.chapters.length}</h1>
-    <div class="chapter-strip">${app.chapters.map((c, i) => `<span class="chapter-pill ${i < displayChapterIndex ? 'done' : i === displayChapterIndex ? 'current' : ''}">${i + 1}</span>`).join('')}</div>
+    <h1 style="margin-top:10px">${escapeHtml(chapterLevels().get(displayChapterIndex) ?? '')} · Chapter ${displayChapterIndex + 1} of ${app.chapters.length}</h1>
     ${wave ? renderWaveIntro(wave) : lastCompleted ? renderWaveComplete(lastCompleted) : `<div class="panel"><p class="muted">Ready to start a new wave in this chapter.</p><div class="form-grid" style="max-width:260px"><label class="field">New words this wave<input id="wave-target" type="number" min="${WAVE_TARGET_MIN}" max="${WAVE_TARGET_MAX}" value="${WAVE_TARGET_DEFAULT}"></label></div><button class="button" data-action="start-wave" style="margin-top:14px">Start wave</button></div>`}
+    ${renderLevels(displayChapterIndex)}
   </div>`;
 }
 
@@ -879,7 +974,9 @@ function renderActiveSession(main: HTMLElement): void {
   if (session.index >= session.plan.items.length) {
     const total = session.plan.items.length;
     const passed = session.lessonPassed ?? true;
-    main.innerHTML = passed
+    main.innerHTML = total === 0
+      ? `<div class="study-wrap result"><span class="eyebrow muted">LESSON COMPLETE</span><div class="result-big">${icon('check')}</div><h1>You already knew this lesson's words.</h1><p class="muted">The pre-check took every new word out of this lesson, so it counts as done. Mastered words are in your Word Dex.</p><div class="actions" style="justify-content:center;margin-top:20px"><button class="button" data-action="end-session">Back to Study</button></div></div>`
+      : passed
       ? `<div class="study-wrap result"><span class="eyebrow muted">LESSON COMPLETE</span><div class="result-big">${session.correctCount}/${total}</div><h1>Nicely done.</h1><p class="muted">Your progress is saved. Confirmed words stay confirmed; unconfirmed words simply continue next time -- a lesson ending never marks a word mastered on its own.</p><div class="actions" style="justify-content:center;margin-top:20px"><button class="button" data-action="end-session">Back to Study</button></div><div style="margin-top:24px;text-align:left">${renderPhraseOfDayCard()}</div></div>`
       : `<div class="study-wrap result"><span class="eyebrow muted">LESSON NOT PASSED</span><div class="result-big">${session.correctCount}/${total}</div><h1>Let's try this one again.</h1><p class="muted">You got under half right this time. Nothing you got right is lost -- it just needs one more pass before this lesson moves the wave forward. Start the lesson again whenever you're ready.</p><div class="actions" style="justify-content:center;margin-top:20px"><button class="button" data-action="end-session">Back to Study</button></div><div style="margin-top:24px;text-align:left">${renderPhraseOfDayCard()}</div></div>`;
     return;
@@ -1031,6 +1128,9 @@ export async function onStudyAction(action: string, target: HTMLElement): Promis
     // button. Now it says plainly why, instead of looking stuck.
     if (!started) toast("You've worked through every chapter in this pool -- there's no next wave to start yet.");
     await app.persist();
+    render();
+  } else if (action === 'open-level' || action === 'close-level') {
+    openLevel = action === 'open-level' ? (target.dataset.level ?? null) : null;
     render();
   } else if (action === 'replay-lesson') {
     const waveId = target.dataset.waveId;

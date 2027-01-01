@@ -33,7 +33,19 @@ export function isLikelyKnown(tier: Tier | undefined, startTier: Tier, maxTiersA
   return t >= 0 && t <= tierIndex(startTier) + maxTiersAboveStart;
 }
 
+/** True when this answer counts as a pass: right and rated "sure". Used for the deep check too. */
+export function isSurePass(a: { correct: boolean; confidence: Confidence }): boolean {
+  return a.correct && a.confidence === 'sure';
+}
+
+/** True when every offered word was answered and every answer skips its sense. Only then does the
+ * lesson go on to the deep check (another sense or a collocation of each word) instead of
+ * skipping the words straight away. */
+export function allPrecheckPassed(answers: readonly PrecheckAnswer[], offeredCount: number, startTier: Tier): boolean {
+  return offeredCount > 0 && answers.length === offeredCount && precheckSkippedSenses(answers, startTier).length === offeredCount;
+}
+
 /** The sense ids a finished pre-check skips. */
 export function precheckSkippedSenses(answers: readonly PrecheckAnswer[], startTier: Tier): string[] {
-  return answers.filter((a) => a.correct && a.confidence === 'sure' && isLikelyKnown(a.tier, startTier)).map((a) => a.senseId);
+  return answers.filter((a) => isSurePass(a) && isLikelyKnown(a.tier, startTier)).map((a) => a.senseId);
 }

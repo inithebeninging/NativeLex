@@ -82,6 +82,10 @@ export interface GraduationState {
    * layer's "3회 미만 노출 ... 우선 출제" / "과다 노출 감쇠" signals (see lessonWave/exposurePriority.ts)
    * read this; it is never a graduation bar itself. */
   totalExposures: number;
+  /** Local date this sense was marked mastered by a lesson pre-check plus its deep check (a sure
+   * right answer on the word, then on another sense or a collocation of it). Optional: absent in
+   * every older save and for every sense mastered the normal way. */
+  masteredByCheckLocalDate?: string;
 }
 
 export interface GraduationEvent {

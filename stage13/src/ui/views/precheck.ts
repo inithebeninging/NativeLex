@@ -1,17 +1,26 @@
 /** Lesson pre-check: an optional quick check, offered when a lesson starts, of the lesson's new
  * words. One multiple-choice question per word (the level test's question pool, peek-only) plus a
- * Sure / Not sure / Guessed rating. A sure right answer on a sense the learner very likely knows
- * at their start tier skips that sense (stage14 levelTest/precheck.ts); the lesson is then built
- * again without it. Nothing here records a learning event: FSRS, graduation, question history
- * and Word Dex are untouched -- only the pre-check skip list changes (app.applyPrecheckSkips).
+ * Sure / Not sure / Guessed rating. Nothing here records an FSRS card or question history.
+ *
+ * Outcome (stage14 levelTest/precheck.ts decides what passes):
+ *  - Some words passed (right + Sure): those senses are skipped as before, and the words' slots
+ *    are dropped from this lesson. No new word is pulled in to fill them.
+ *  - Every word passed: nothing is skipped yet. A deep check follows -- per word, a question on
+ *    another of its senses or, failing that, a collocation of it. A sure right answer there marks
+ *    the word mastered (app.markMasteredByCheck: graduated, so shown in the Word Dex, and skipped
+ *    from lessons). A word with no such question falls back to the plain pre-check skip. If every
+ *    word ends up mastered or skipped, the lesson completes at once.
+ *  - A word answered but not passed (in the pre-check or the deep check) goes straight to the
+ *    teach screen in the lesson -- for the sense it missed -- without "Do you know this word?".
  */
 import { app } from '../../appState.js';
 import { escapeHtml } from '../dom.js';
 import { render } from '../renderLoop.js';
-import type { GeneratedQuestion } from '../../../../stage10/src/types.js';
+import type { Card, GeneratedQuestion } from '../../../../stage10/src/types.js';
+import type { EnrichedSense } from '../../../../stage14/src/types.js';
 import type { LevelTestCategory } from '../../../../stage14/src/lessonWave/slotQuestions.js';
 import { CONFIDENCES, isCorrectChoice, type Confidence, type Tier } from '../../../../stage14/src/levelTest/levelTest.js';
-import { isLikelyKnown, PRECHECK_CONFIG, precheckSkippedSenses, type PrecheckAnswer } from '../../../../stage14/src/levelTest/precheck.js';
+import { allPrecheckPassed, isLikelyKnown, isSurePass, PRECHECK_CONFIG, precheckSkippedSenses, type PrecheckAnswer } from '../../../../stage14/src/levelTest/precheck.js';
 import { CONFIDENCE_BUTTONS, levelTestResolver } from './levelTest.js';
 
 interface PrecheckItem {
@@ -22,31 +31,59 @@ interface PrecheckItem {
   question: GeneratedQuestion;
 }
 
+interface DeepAnswer {
+  headwordId: string;
+  senseId: string;
+  passed: boolean;
+}
+
+/** What happened to each offered word, for the result screen. */
+type WordOutcome = 'skipped' | 'mastered' | 'teach' | 'not_asked';
+
+/** What the lesson does with the pre-check: drop these words' slots, send these words straight to
+ * the teach screen (for this sense, or the intro sense when null), or complete right away. */
+export interface PrecheckOutcome {
+  removedHeadwordIds: Set<string>;
+  teachDirect: Map<string, string | null>;
+  completeLesson: boolean;
+}
+
 interface PrecheckState {
-  stage: 'offer' | 'question' | 'result';
+  stage: 'offer' | 'question' | 'deep' | 'result';
   items: PrecheckItem[];
   index: number;
   chosen: string | null;
   answers: PrecheckAnswer[];
-  skipped: string[];
-  /** Starts the lesson; `changed` is true when senses were skipped, so the plan is rebuilt. */
-  onDone: (changed: boolean) => void;
+  deepItems: PrecheckItem[];
+  deepAnswers: DeepAnswer[];
+  outcomes: Map<string, WordOutcome>;
+  outcome: PrecheckOutcome | null;
+  onDone: (outcome: PrecheckOutcome) => void;
 }
 
 const CATEGORY_ORDER: readonly LevelTestCategory[] = ['vocabulary', 'nuance', 'collocation'];
+const NO_OUTCOME: PrecheckOutcome = { removedHeadwordIds: new Set(), teachDirect: new Map(), completeLesson: false };
 
 let state: PrecheckState | null = null;
 
-/** Words answered in the last pre-check but not skipped (not right-and-sure). The learner has
- * already been asked about them, so the lesson's intro goes straight to the teach screen instead
- * of asking "Do you know this word?" again. Handed to the lesson once, by takePrecheckTeachDirect. */
-let teachDirect = new Set<string>();
+/** Words to send straight to the teach screen, handed to the next lesson once by
+ * takePrecheckTeachDirect, so the list never reaches a later lesson. */
+let teachDirect = new Map<string, string | null>();
 
-/** Returns the words to teach directly and clears the list, so it never reaches a later lesson. */
-export function takePrecheckTeachDirect(): Set<string> {
+/** Returns the words to teach directly (headwordId -> sense to teach, null for the intro sense)
+ * and clears the list. */
+export function takePrecheckTeachDirect(): Map<string, string | null> {
   const out = teachDirect;
-  teachDirect = new Set();
+  teachDirect = new Map();
   return out;
+}
+
+function questionFor(headwordId: string, card: Card, sense: EnrichedSense, categories: readonly LevelTestCategory[], seed: number): GeneratedQuestion | null {
+  for (const category of categories) {
+    const q = levelTestResolver.levelTestQuestion(headwordId, card, sense, category, seed);
+    if (q) return q;
+  }
+  return null;
 }
 
 /** One question per new word whose intro sense could be skipped at all (likely known at the
@@ -60,14 +97,28 @@ export function buildPrecheckItems(headwordIds: readonly string[], seed: number)
     if (!sense || !card) continue;
     const tier = sense.tier as Tier | undefined;
     if (!isLikelyKnown(tier, app.startTier)) continue;
-    let question: GeneratedQuestion | null = null;
-    for (const category of CATEGORY_ORDER) {
-      question = levelTestResolver.levelTestQuestion(headwordId, card, sense, category, seed);
-      if (question) break;
-    }
+    const question = questionFor(headwordId, card, sense, CATEGORY_ORDER, seed);
     if (question) items.push({ headwordId, senseId: sense.senseId, tier, spelling: card.word.spelling, question });
   }
   return items;
+}
+
+/** The deep-check question for a word that passed the pre-check: another, not-skipped sense of
+ * it first (any category), else a collocation question on the sense already checked. Null when
+ * the word has neither -- it then falls back to the plain pre-check skip. */
+function buildDeepItem(item: PrecheckItem, seed: number): PrecheckItem | null {
+  const card = app.contentStore.getCard(item.headwordId);
+  const senses = app.enrichment.get(item.headwordId)?.coreSenses ?? [];
+  if (!card) return null;
+  for (const sense of senses) {
+    if (sense.senseId === item.senseId || app.skippedSenses.has(sense.senseId)) continue;
+    const q = questionFor(item.headwordId, card, sense, CATEGORY_ORDER, seed);
+    if (q) return { ...item, senseId: sense.senseId, tier: sense.tier as Tier | undefined, question: q };
+  }
+  const checked = senses.find((s) => s.senseId === item.senseId);
+  const q = checked ? questionFor(item.headwordId, card, checked, ['collocation'], seed + 1) : null;
+  // A collocation question only counts as "deeper" when the pre-check did not already ask one.
+  return q && q.questionType !== item.question.questionType ? { ...item, question: q } : null;
 }
 
 export function isPrecheckActive(): boolean {
@@ -75,26 +126,83 @@ export function isPrecheckActive(): boolean {
 }
 
 /** Shows the offer screen; the learner may start the check or go straight to the lesson. */
-export function offerPrecheck(items: PrecheckItem[], onDone: (changed: boolean) => void): void {
-  state = { stage: 'offer', items, index: 0, chosen: null, answers: [], skipped: [], onDone };
-  teachDirect = new Set();
+export function offerPrecheck(items: PrecheckItem[], onDone: (outcome: PrecheckOutcome) => void): void {
+  state = { stage: 'offer', items, index: 0, chosen: null, answers: [], deepItems: [], deepAnswers: [], outcomes: new Map(), outcome: null, onDone };
+  teachDirect = new Map();
 }
 
-function finish(): void {
+/** After the last pre-check answer (or "skip the rest"): either starts the deep check or settles. */
+function finishPrecheck(): void {
   if (!state) return;
-  const skipped = precheckSkippedSenses(state.answers, app.startTier);
-  app.applyPrecheckSkips(skipped);
-  state = { ...state, stage: 'result', skipped };
+  if (allPrecheckPassed(state.answers, state.items.length, app.startTier)) {
+    const seed = Date.now() % 100000;
+    const deepItems = state.items.map((it) => buildDeepItem(it, seed)).filter((d): d is PrecheckItem => d !== null);
+    if (deepItems.length > 0) {
+      state = { ...state, stage: 'deep', deepItems, index: 0, chosen: null };
+      return;
+    }
+  }
+  settle();
+}
+
+/** Applies the results and shows the result screen. */
+function settle(): void {
+  if (!state) return;
+  const removed = new Set<string>();
+  const teach = new Map<string, string | null>();
+  const outcomes = new Map<string, WordOutcome>();
+  if (state.stage === 'deep') {
+    // Every word passed the pre-check. Deep-checked words are mastered or taught; words with no
+    // deep question fall back to the plain pre-check skip.
+    const deep = new Map(state.deepAnswers.map((d) => [d.headwordId, d]));
+    const deepAsked = new Set(state.deepItems.map((d) => d.headwordId));
+    const fallbackSkips: string[] = [];
+    for (const it of state.items) {
+      const d = deep.get(it.headwordId);
+      if (d?.passed) {
+        app.markMasteredByCheck(it.headwordId);
+        removed.add(it.headwordId);
+        outcomes.set(it.headwordId, 'mastered');
+      } else if (d) {
+        teach.set(it.headwordId, d.senseId);
+        outcomes.set(it.headwordId, 'teach');
+      } else if (deepAsked.has(it.headwordId)) {
+        // "Skip the rest" during the deep check: nothing is decided for this word.
+        outcomes.set(it.headwordId, 'not_asked');
+      } else {
+        fallbackSkips.push(it.senseId);
+        removed.add(it.headwordId);
+        outcomes.set(it.headwordId, 'skipped');
+      }
+    }
+    app.applyPrecheckSkips(fallbackSkips);
+  } else {
+    const answered = new Set(state.answers.map((a) => a.senseId));
+    const skipped = new Set(precheckSkippedSenses(state.answers, app.startTier));
+    app.applyPrecheckSkips([...skipped]);
+    for (const it of state.items) {
+      if (skipped.has(it.senseId)) {
+        removed.add(it.headwordId);
+        outcomes.set(it.headwordId, 'skipped');
+      } else if (answered.has(it.senseId)) {
+        teach.set(it.headwordId, null);
+        outcomes.set(it.headwordId, 'teach');
+      } else {
+        outcomes.set(it.headwordId, 'not_asked');
+      }
+    }
+  }
+  const completeLesson = state.items.length > 0 && state.items.every((it) => removed.has(it.headwordId));
+  teachDirect = teach;
+  state = { ...state, stage: 'result', outcomes, outcome: { removedHeadwordIds: removed, teachDirect: teach, completeLesson } };
   app.persist().catch(() => undefined);
 }
 
 function close(): void {
   if (!state) return;
-  const { onDone, skipped, answers, items } = state;
-  const skippedSet = new Set(skipped);
-  teachDirect = new Set(items.filter((it) => answers.some((a) => a.senseId === it.senseId) && !skippedSet.has(it.senseId)).map((it) => it.headwordId));
+  const { onDone, outcome } = state;
   state = null;
-  onDone(skipped.length > 0);
+  onDone(outcome ?? NO_OUTCOME);
 }
 
 /** Handles precheck-* actions; returns true when it handled one. */
@@ -104,24 +212,39 @@ export function onPrecheckAction(action: string, target: HTMLElement): boolean {
     state = { ...state, stage: 'question' };
   } else if (action === 'precheck-skip' || action === 'precheck-continue') {
     // "Skip the rest" mid-check still applies what was already answered.
-    if (state.stage === 'question' && state.answers.length > 0) finish();
+    if (state.stage === 'question' && state.answers.length > 0) finishPrecheck();
+    if (state.stage === 'deep') settle();
     close();
     return true;
-  } else if (action === 'precheck-choose' && state.stage === 'question' && !state.chosen) {
+  } else if (action === 'precheck-choose' && (state.stage === 'question' || state.stage === 'deep') && !state.chosen) {
     state = { ...state, chosen: target.dataset.option ?? null };
   } else if (action === 'precheck-confidence' && state.chosen) {
     const confidence = target.dataset.confidence as Confidence | undefined;
     if (!confidence || !CONFIDENCES.includes(confidence)) return true;
-    const item = state.items[state.index]!;
-    state.answers.push({ senseId: item.senseId, tier: item.tier, correct: isCorrectChoice(item.question, state.chosen), confidence });
-    state = { ...state, chosen: null, index: state.index + 1 };
-    if (state.index >= state.items.length) finish();
+    if (state.stage === 'deep') {
+      const item = state.deepItems[state.index]!;
+      state.deepAnswers.push({ headwordId: item.headwordId, senseId: item.senseId, passed: isSurePass({ correct: isCorrectChoice(item.question, state.chosen), confidence }) });
+      state = { ...state, chosen: null, index: state.index + 1 };
+      if (state.index >= state.deepItems.length) settle();
+    } else {
+      const item = state.items[state.index]!;
+      state.answers.push({ senseId: item.senseId, tier: item.tier, correct: isCorrectChoice(item.question, state.chosen), confidence });
+      state = { ...state, chosen: null, index: state.index + 1 };
+      if (state.index >= state.items.length) finishPrecheck();
+    }
   } else {
     return true;
   }
   render();
   return true;
 }
+
+const OUTCOME_LABELS: Record<WordOutcome, string> = {
+  mastered: 'mastered -- added to your Word Dex',
+  skipped: 'already known -- skipped',
+  teach: 'taught in this lesson',
+  not_asked: 'in this lesson as usual',
+};
 
 export function renderPrecheck(main: HTMLElement): void {
   if (!state) return;
@@ -138,24 +261,34 @@ export function renderPrecheck(main: HTMLElement): void {
     return;
   }
   if (state.stage === 'result') {
-    const skipped = new Set(state.skipped);
+    const outcome = state.outcome;
+    const gone = outcome?.removedHeadwordIds.size ?? 0;
+    const mastered = [...state.outcomes.values()].filter((o) => o === 'mastered').length;
+    const heading = outcome?.completeLesson
+      ? 'Lesson complete -- you knew them all'
+      : gone > 0
+        ? `${gone} word${gone === 1 ? '' : 's'} out of this lesson`
+        : 'All words stay in the lesson';
     main.innerHTML = `<div class="study-wrap" data-testid="precheck-result">
       <span class="eyebrow muted">PRE-CHECK</span>
-      <h1 style="margin-top:10px">${skipped.size > 0 ? `${skipped.size} skipped as known` : 'All words stay in the lesson'}</h1>
+      <h1 style="margin-top:10px">${heading}</h1>
       <ul class="precheck-list">${state.items
-        .map((it) => `<li><strong>${escapeHtml(it.spelling)}</strong> <span class="muted">${skipped.has(it.senseId) ? 'already known -- skipped' : 'taught in this lesson'}</span></li>`)
+        .map((it) => `<li><strong>${escapeHtml(it.spelling)}</strong> <span class="muted">${OUTCOME_LABELS[state!.outcomes.get(it.headwordId) ?? 'not_asked']}</span></li>`)
         .join('')}</ul>
-      <p class="muted">Skipped words can be brought back from Settings.</p>
-      <div class="actions" style="margin-top:16px"><button class="button" data-action="precheck-continue">Continue to the lesson</button></div>
+      <p class="muted">${mastered > 0 ? 'Mastered words stay in your Word Dex. ' : ''}Skipped words can be brought back from Settings.</p>
+      <div class="actions" style="margin-top:16px"><button class="button" data-action="precheck-continue">${outcome?.completeLesson ? 'Finish the lesson' : 'Continue to the lesson'}</button></div>
     </div>`;
     return;
   }
-  const item = state.items[state.index];
+  const deep = state.stage === 'deep';
+  const list = deep ? state.deepItems : state.items;
+  const item = list[state.index];
   if (!item) return;
   const q = item.question;
   const chosen = state.chosen;
-  main.innerHTML = `<div class="study-wrap" data-testid="precheck-question">
-    <div class="study-meta"><span>Pre-check · ${state.index + 1}/${state.items.length}</span><button class="text-button" data-action="precheck-skip">Skip the rest</button></div>
+  main.innerHTML = `<div class="study-wrap" data-testid="${deep ? 'precheck-deep' : 'precheck-question'}">
+    <div class="study-meta"><span>${deep ? 'Deep check' : 'Pre-check'} · ${state.index + 1}/${list.length}</span><button class="text-button" data-action="precheck-skip">Skip the rest</button></div>
+    ${deep && state.index === 0 ? `<p class="muted">You knew every word. One more each -- another meaning or a collocation -- and a sure right answer marks the word mastered.</p>` : ''}
     <section class="study-card">
       <p class="definition" style="margin-top:4px">${escapeHtml(q.prompt)}</p>
       <div class="mcq-options">${(q.options ?? [])

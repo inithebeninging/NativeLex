@@ -218,6 +218,25 @@ export class AppState {
     this.applyChapterSlices();
   }
 
+  /** Pre-check + deep check passed: every core sense of the word is recorded as mastered (so the
+   * Word Dex shows it mastered) and skipped from lessons, like any pre-check skip. No FSRS card is
+   * written; the existing graduation and skip lists only gain entries. */
+  markMasteredByCheck(headwordId: string): void {
+    const senses = this.enrichment.get(headwordId)?.coreSenses ?? [];
+    if (senses.length === 0) return;
+    const today = this.localDateToday();
+    for (const s of senses) {
+      const state = this.graduationFor(headwordId, s.senseId);
+      this.graduation.set(graduationKey(headwordId, s.senseId), {
+        ...state,
+        masteredByCheckLocalDate: state.masteredByCheckLocalDate ?? today,
+        firstExposureLocalDate: state.firstExposureLocalDate ?? today,
+        totalExposures: Math.max(1, state.totalExposures),
+      });
+    }
+    this.applyPrecheckSkips(senses.map((s) => s.senseId));
+  }
+
   /** Settings: brings every pre-check-skipped sense back into lessons. */
   clearPrecheckSkips(): void {
     clearPrecheckSkips();

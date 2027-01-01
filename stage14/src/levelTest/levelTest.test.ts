@@ -7,7 +7,7 @@ import {
   tierIndex, TIERS, type LevelTestAnswer, type LevelTestItem, type Tier,
 } from './levelTest.js';
 import { LEVEL_TEST_ANCHORS } from './anchors.js';
-import { isLikelyKnown, precheckSkippedSenses, type PrecheckAnswer } from './precheck.js';
+import { allPrecheckPassed, isLikelyKnown, isSurePass, precheckSkippedSenses, type PrecheckAnswer } from './precheck.js';
 import { loadAllEnrichment } from '../enrichmentLoader.js';
 
 const q = (id: string): GeneratedQuestion =>
@@ -230,5 +230,20 @@ describe('lesson pre-check', () => {
     expect(isLikelyKnown('C2_1', 'C1_1')).toBe(false);
     expect(isLikelyKnown('B2_1', 'C2_3')).toBe(true);
     expect(isLikelyKnown(undefined, 'B2_1')).toBe(false);
+  });
+});
+
+describe('lesson pre-check: all passed -> deep check', () => {
+  const sure = (senseId: string): PrecheckAnswer => ({ senseId, tier: 'B2_1', correct: true, confidence: 'sure' });
+  it('needs every offered word answered and skipped', () => {
+    expect(allPrecheckPassed([sure('a'), sure('b')], 2, 'B2_1')).toBe(true);
+    expect(allPrecheckPassed([sure('a')], 2, 'B2_1')).toBe(false); // "skip the rest" after one
+    expect(allPrecheckPassed([sure('a'), { ...sure('b'), confidence: 'unsure' }], 2, 'B2_1')).toBe(false);
+    expect(allPrecheckPassed([], 0, 'B2_1')).toBe(false);
+  });
+  it('a deep-check answer passes only when right and sure', () => {
+    expect(isSurePass({ correct: true, confidence: 'sure' })).toBe(true);
+    expect(isSurePass({ correct: true, confidence: 'guess' })).toBe(false);
+    expect(isSurePass({ correct: false, confidence: 'sure' })).toBe(false);
   });
 });

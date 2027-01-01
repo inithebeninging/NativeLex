@@ -107,6 +107,7 @@ export function recordGraduationEvent(state: GraduationState, event: GraduationE
  * GraduationState as a statistic. All three signals only ever move forward, so a sense that has
  * graduated stays graduated ("진행도는 보존된다"). */
 export function isGraduated(state: GraduationState, config: MasterySignalConfig): boolean {
+  if (state.masteredByCheckLocalDate) return true;
   return (
     state.directRetrievalSuccess &&
     state.delayedRecallSuccess &&
@@ -115,6 +116,7 @@ export function isGraduated(state: GraduationState, config: MasterySignalConfig)
 }
 
 export function graduationProgress(state: GraduationState, config: MasterySignalConfig): number {
+  if (state.masteredByCheckLocalDate) return 1;
   const parts = [
     state.directRetrievalSuccess ? 1 : 0,
     state.delayedRecallSuccess ? 1 : 0,
