@@ -135,3 +135,23 @@ describe('QuestionRuntime: real generation + grading against the real Pilot50 bu
     });
   });
 });
+
+describe('QuestionRuntime practice mode (unlocked-level practice lessons)', () => {
+  it('grades and explains answers but records nothing in Stage11/12', () => {
+    const orch = makeOrch();
+    const runtime = new QuestionRuntime(orch, () => bundle, 4);
+    runtime.practiceMode = true;
+    const card = bundle.cards[firstCardId]!;
+    const asked = runtime.askNext(firstCardId, card);
+    if (asked.factoryResult.status === 'no_question_available') throw new Error('expected a question');
+    const question = asked.factoryResult.question;
+    const graded = runtime.submitAnswer(question, card, question.acceptedAnswers[0]!, 1, false, 1000);
+    expect(graded.evaluation.correct).toBe(true);
+    expect(graded.feedback.correctAnswer).toBe(question.correctAnswer);
+    expect(graded.orchestratorResult.applied).toBe(false);
+    runtime.submitSkip(question, 500);
+    runtime.submitSelfRating(question, 4, null, 500);
+    expect(orch.stage11.intensive.get(firstCardId)?.exposures ?? 0).toBe(0);
+    expect(orch.stage11.fsrs.dueCards(new Date('2030-01-01T00:00:00Z')).length).toBe(0);
+  });
+});

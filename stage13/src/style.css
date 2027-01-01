@@ -330,3 +330,10 @@ dialog::backdrop { background: var(--backdrop); backdrop-filter: blur(3px); }
 .due-banner > div { display: flex; flex-direction: column; min-width: 0; flex: 1; }
 .due-banner .muted { font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .due-banner .button { margin-left: auto; flex-shrink: 0; }
+
+/* Study: practice lessons of unlocked levels */
+.practice-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 4px; }
+.lesson-chips { display: flex; flex-wrap: wrap; gap: 4px; }
+.lesson-chip { min-width: 30px; height: 30px; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: inherit; font: inherit; font-size: 13px; cursor: pointer; }
+.lesson-chip:hover { border-color: var(--accent); }
+.due-banner[data-testid="path-suggestion"] .muted { white-space: normal; }

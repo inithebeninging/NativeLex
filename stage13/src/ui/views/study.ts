@@ -2,7 +2,7 @@
  * and grading REAL answers through QuestionRuntime (Stage10 evaluator/feedback + Stage11/12
  * FSRS/mastery/confusion). No mock content anywhere in this file.
  */
-import { app, meetsReadinessBar, WAVE_TARGET_DEFAULT, WAVE_TARGET_MIN, WAVE_TARGET_MAX, LESSON_BUDGET, WAVE_CONFIG } from '../../appState.js';
+import { app, meetsReadinessBar, WAVE_TARGET_DEFAULT, WAVE_TARGET_MIN, WAVE_TARGET_MAX, LESSON_BUDGET, WAVE_CONFIG, WAVE_WORD_CAP } from '../../appState.js';
 import * as curriculum from '../../../../stage12/src/curriculum.js';
 import type { LessonPlan, LessonPlanItem, WaveState } from '../../../../stage12/src/types.js';
 import type { Card, GeneratedQuestion } from '../../../../stage10/src/types.js';
@@ -13,7 +13,7 @@ import { icon } from '../icons.js';
 import { render } from '../renderLoop.js';
 import { assignLessonSlots, type SlotAssignmentInputs } from '../../../../stage14/src/lessonWave/slotAssignment.js';
 import { guaranteeCollocationSlot, type CollocationTier } from '../../../../stage14/src/lessonWave/collocationGuarantee.js';
-import { currentLessonIndex, lessonPhaseFor as waveLessonPhase, isWaveLessonsComplete, predictedLastNewWordLesson as lessonPacingPredict } from '../../../../stage14/src/lessonWave/lessonPacing.js';
+import { currentLessonIndex, lessonPhaseFor as waveLessonPhase, isWaveLessonsComplete, newWordCapacity, predictedLastNewWordLesson as lessonPacingPredict } from '../../../../stage14/src/lessonWave/lessonPacing.js';
 import type { LessonSlotPlan, SlotAssignment } from '../../../../stage14/src/lessonWave/types.js';
 import { WAVE_CORE_LESSONS, WAVE_TOTAL_LESSONS } from '../../../../stage14/src/lessonWave/types.js';
 import { linkToCoreSense } from '../../../../stage14/src/generators/questionGuards.js';
@@ -22,7 +22,7 @@ import { isArticleUnlocked } from '../../../../stage14/src/articles/articleUnloc
 import { isGraduated } from '../../../../stage14/src/mastery/graduation.js';
 import { createSlotQuestionResolver, isMultiSentenceReassembly } from '../../../../stage14/src/lessonWave/slotQuestions.js';
 import { renderPhraseOfDayCard } from './phraseOfDayCard.js';
-import { LessonQuestionLog } from '../../../../stage14/src/lessonWave/slotQuestions.js';
+import { InMemoryExampleMemory, LessonQuestionLog } from '../../../../stage14/src/lessonWave/slotQuestions.js';
 import type { EnrichedSense } from '../../../../stage14/src/types.js';
 import { crossWaveUnresolvedHeadwordIds } from '../../../../stage14/src/lessonWave/crossWaveReview.js';
 import { totalExposuresForHeadword, hasUnmetGraduationSignal, prioritizeByExposureAndSignals, applyExposureHold, heldReviewDue } from '../../../../stage14/src/lessonWave/exposurePriority.js';
@@ -185,6 +185,12 @@ interface LessonSession {
    * answering replay questions still feeds real FSRS/graduation signals either way, since that's
    * genuinely useful practice, just never double-counts toward the 12-lesson budget. */
   countsTowardWave: boolean;
+  /** A practice lesson of an unlocked level: answers are graded and explained but nothing is
+   * recorded (no FSRS, mastery, Word Dex, wave/chapter progress, taught or example history). */
+  practice: boolean;
+  /** Practice only: a throwaway copy of the example memory, so repeats are still avoided inside
+   * the lesson without touching the saved one. */
+  practiceMemory: InMemoryExampleMemory | null;
 }
 
 let session: LessonSession | null = null;
@@ -335,12 +341,15 @@ function buildRawLessonPlan(kind: LessonKindRequest): LessonPlan | null {
   return null;
 }
 
-export function startLessonWithPlan(plan: LessonPlan | null, slotPlan: LessonSlotPlan | null = null, countsTowardWave = true): void {
+export function startLessonWithPlan(plan: LessonPlan | null, slotPlan: LessonSlotPlan | null = null, countsTowardWave = true, practice = false): void {
+  if (!practice) app.practiceChapter = null;
+  app.runtime.practiceMode = practice;
   if (!plan || plan.items.length === 0) {
     toast('No lesson could be built right now.');
     return;
   }
   session = {
+    practice, practiceMemory: practice ? new InMemoryExampleMemory(app.exampleMemory.entries()) : null,
     plan, index: 0, question: null, card: null, shownAt: 0, graded: null, attemptCount: 1, hintUsed: false, correctCount: 0,
     reassemblyPool: [], reassemblyChosen: [], kind: plan.kind, path: plan.path, slotPlan, completionRecorded: false, pendingIntro: null, introShown: new Set(), introKnownAlready: new Set(), precheckTeachDirect: takePrecheckTeachDirect(), questionLog: new LessonQuestionLog(),
     wrongOrSkippedIndices: [], retriesAppended: false, retryStartIndex: null, lessonPassed: null, recapOnlyIndices: new Set(),
@@ -348,6 +357,32 @@ export function startLessonWithPlan(plan: LessonPlan | null, slotPlan: LessonSlo
   };
   loadCurrentQuestion();
   render();
+}
+
+/** A practice lesson (level-test unlock): lesson `lessonIndex` of the `part`-th wave-sized slice
+ * of a chapter, built on a throwaway wave that is never saved -- as if the lessons before it had
+ * been played. Nothing it does is recorded (see LessonSession.practice). */
+async function startPracticeLesson(chapterIndex: number, part: number, lessonIndex: number): Promise<void> {
+  const chapter = app.chapters[chapterIndex];
+  if (!chapter || !app.isChapterOpenForPractice(chapterIndex) || !(lessonIndex >= 1 && lessonIndex <= WAVE_TOTAL_LESSONS)) return;
+  await app.contentStore.ensureChaptersLoadedUpTo(chapterIndex);
+  const words = chapter.headwordIds.slice(part * WAVE_WORD_CAP, (part + 1) * WAVE_WORD_CAP);
+  if (words.length === 0) return;
+  const base = curriculum.startWave('pilot50', { chapterIndex, headwordIds: words }, part, WAVE_WORD_CAP, new Set(), WAVE_CONFIG, app.clock);
+  const wave: WaveState = {
+    ...base,
+    waveId: `practice:${base.waveId}`,
+    lessonsCompleted: lessonIndex - 1,
+    introducedHeadwordIds: base.candidateHeadwordIds.slice(0, newWordCapacity(Math.min(lessonIndex - 1, WAVE_CORE_LESSONS))),
+  };
+  app.practiceChapter = chapterIndex;
+  const built = buildWaveLessonSlotPlan(wave, lessonIndex);
+  if (!built || built.plan.items.length === 0) {
+    app.practiceChapter = null;
+    toast('This practice lesson could not be built right now.');
+    return;
+  }
+  startLessonWithPlan(built.plan, built.slotPlan, false, true);
 }
 
 /** The lesson without the slots of these words (pre-check skips / masteries). Nothing replaces
@@ -369,7 +404,7 @@ function completeLessonNow(built: { plan: LessonPlan; slotPlan: LessonSlotPlan }
     plan: { ...built.plan, items: [], targetQuestionCount: 0 }, index: 0, question: null, card: null, shownAt: 0, graded: null, attemptCount: 1, hintUsed: false, correctCount: 0,
     reassemblyPool: [], reassemblyChosen: [], kind: built.plan.kind, path: built.plan.path, slotPlan: { ...built.slotPlan, slots: [] }, completionRecorded: false, pendingIntro: null, introShown: new Set(), introKnownAlready: new Set(), precheckTeachDirect: takePrecheckTeachDirect(), questionLog: new LessonQuestionLog(),
     wrongOrSkippedIndices: [], retriesAppended: false, retryStartIndex: null, lessonPassed: null, recapOnlyIndices: new Set(),
-    countsTowardWave: true,
+    countsTowardWave: true, practice: false, practiceMemory: null,
   };
   finalizeLessonCompletion();
   render();
@@ -448,6 +483,10 @@ function collocationTier(headwordId: string): CollocationTier {
 /** Records the question about to be shown: question history (what askNext used to do), the
  * lesson's type/example log, and the word's used-example memory (persisted). */
 function recordServedQuestion(q: GeneratedQuestion): void {
+  if (session?.practice) {
+    slotResolver.recordServed(q, session.questionLog, session.practiceMemory!);
+    return;
+  }
   app.runtime.recordServed(q.headwordId, q);
   if (session) slotResolver.recordServed(q, session.questionLog, app.exampleMemory);
 }
@@ -457,7 +496,7 @@ function resolveSlotQuestion(headwordId: string, card: Card, slot: SlotAssignmen
   const seed = Math.floor(Math.random() * 1_000_000);
   // A plan item with no slot (non-wave lessons) is a plain review question.
   const effective: SlotAssignment = slot ?? { headwordId, role: 'cumulative_review' } as SlotAssignment;
-  return slotResolver.resolveSlotQuestion(effective, card, seed, session.questionLog, app.exampleMemory, session.introKnownAlready.has(headwordId));
+  return slotResolver.resolveSlotQuestion(effective, card, seed, session.questionLog, session.practiceMemory ?? app.exampleMemory, session.introKnownAlready.has(headwordId));
 }
 
 /** "틀린문제 혹은 체크하고 넘어간(skip한) 문제는 각 레슨에서 한번 더 재출제 (마지막에)": appends one
@@ -499,6 +538,7 @@ function finalizeLessonCompletion(): void {
   const passed = accuracy > 0.5;
   session.completionRecorded = true;
   session.lessonPassed = passed;
+  if (session.practice) return; // practice records nothing, not even daily progress
   app.orch.completeLesson();
   if (session.slotPlan && session.countsTowardWave && passed) {
     // The lesson's own wave: lessons 11-12 run on a wave that already completed at lesson 10 (and
@@ -515,7 +555,7 @@ function finalizeLessonCompletion(): void {
       app.recordLastLessonIntroduced(wave.waveId, introducedThisLesson);
     }
   }
-  app.persist().catch(() => undefined);
+  if (!session?.practice) app.persist().catch(() => undefined);
 }
 
 function loadCurrentQuestion(): void {
@@ -576,7 +616,7 @@ function loadCurrentQuestion(): void {
 
   // A genuine (non-fallback) production prompt was just asked -- never re-ask this exact word to
   // produce again this wave once it has had its turn.
-  if (slot?.role === 'conditional_production' && !slot.isFallback && session.plan.waveId) {
+  if (slot?.role === 'conditional_production' && !slot.isFallback && session.plan.waveId && !session.practice) {
     app.markProduced(session.plan.waveId, item.headwordId);
   }
 
@@ -589,7 +629,7 @@ function loadCurrentQuestion(): void {
   }
 
   // Wave bookkeeping: this word has now genuinely been shown in the current wave.
-  const wave = app.currentWave;
+  const wave = session.practice ? null : app.currentWave;
   if (wave && wave.candidateHeadwordIds.includes(item.headwordId)) {
     app.updateWave(curriculum.recordIntroduced(wave, [item.headwordId]));
   }
@@ -610,6 +650,7 @@ function loadCurrentQuestion(): void {
  * graduates, and keeps being re-exposed past the old bar, past 17 exposures, and past its wave's
  * own end, until it genuinely does. */
 function afterGrading(headwordId: string, senseId: string | null, questionType: string, correct: boolean, responseTimeMs?: number): void {
+  if (session?.practice) return;
   app.recordGraduation(headwordId, senseId, questionType, correct, responseTimeMs);
   // Feeds cumulative_review's 'long_term_or_wrong' source (see buildWaveLessonSlotPlan).
   if (!correct) app.recordWrongAnswer(headwordId);
@@ -631,7 +672,7 @@ function submitTyped(value: string): void {
   if (correct) session.correctCount++;
   else session.wrongOrSkippedIndices.push(session.index);
   afterGrading(session.question.headwordId, session.question.senseId, session.question.questionType, correct, responseTimeMs);
-  app.persist().catch(() => undefined);
+  if (!session?.practice) app.persist().catch(() => undefined);
   // First-try-correct, no hint used: skip the feedback panel and "Next" click entirely and move
   // straight on -- only a wrong answer, a retry, or a hint-assisted answer needs the explanation
   // (including the nuance-type comparisonExplanation renderFeedback already shows) and an
@@ -659,7 +700,7 @@ function submitSkip(): void {
   app.runtime.submitSkip(session.question, responseTimeMs);
   session.wrongOrSkippedIndices.push(session.index);
   afterGrading(session.question.headwordId, session.question.senseId, session.question.questionType, false, responseTimeMs);
-  app.persist().catch(() => undefined);
+  if (!session?.practice) app.persist().catch(() => undefined);
   nextQuestion();
 }
 
@@ -670,7 +711,7 @@ function submitSelfRating(rating: 1 | 2 | 3 | 4): void {
   if (session.graded.evaluation.correct) session.correctCount++;
   else session.wrongOrSkippedIndices.push(session.index);
   afterGrading(session.question.headwordId, session.question.senseId, session.question.questionType, session.graded.evaluation.correct, responseTimeMs);
-  app.persist().catch(() => undefined);
+  if (!session?.practice) app.persist().catch(() => undefined);
   render();
 }
 
@@ -700,6 +741,8 @@ function nextQuestion(): void {
 
 function endSession(): void {
   session = null;
+  app.practiceChapter = null;
+  app.runtime.practiceMode = false;
   render();
 }
 
@@ -802,22 +845,8 @@ function renderWaveIntro(wave: WaveState): string {
     ${renderLessonReplayPicker(wave, lesson - 1)}`;
 }
 
-/** Which level (tier) each chapter belongs to: the tier most of its senses have. Chapters follow
- * the tier order, so each level is a run of consecutive chapters. */
 function chapterLevels(): Map<number, string> {
-  const tierOf = new Map<string, string>();
-  for (const w of app.enrichment.values()) for (const s of w.coreSenses) if (s.tier) tierOf.set(s.senseId, s.tier);
-  const out = new Map<number, string>();
-  for (const c of app.manifest.chapters) {
-    const counts = new Map<string, number>();
-    for (const ids of Object.values(c.senseIdsByHeadword ?? {})) for (const id of ids) {
-      const t = tierOf.get(id);
-      if (t) counts.set(t, (counts.get(t) ?? 0) + 1);
-    }
-    const top = [...counts.entries()].sort((a, b) => b[1] - a[1])[0];
-    out.set(c.chapterIndex, top ? top[0] : 'Other');
-  }
-  return out;
+  return app.chapterLevels();
 }
 
 /** The level the learner opened on the Study screen (null = only the level list is shown). */
@@ -854,7 +883,21 @@ function renderLevels(displayChapterIndex: number): string {
   return `<div class="panel" style="margin-top:14px"><div class="section-head"><h2>Levels</h2></div><div class="level-list">${rows.join('')}</div></div>`;
 }
 
+/** Practice lessons of a chapter (level-test unlock): per wave-sized part of the chapter, its 12
+ * lessons, playable any time. Practice records nothing. */
+function renderPracticeLessons(ci: number): string {
+  const words = app.chapters[ci]?.headwordIds.length ?? 0;
+  const parts = Math.max(1, Math.ceil(words / WAVE_WORD_CAP));
+  return Array.from({ length: parts }, (_, part) => {
+    const buttons = Array.from({ length: WAVE_TOTAL_LESSONS }, (_, i) => i + 1)
+      .map((l) => `<button class="lesson-chip" data-action="start-practice" data-chapter="${ci}" data-part="${part}" data-lesson="${l}" title="Practice lesson ${l}${l > WAVE_CORE_LESSONS ? ' (review)' : ''}">${l}</button>`)
+      .join('');
+    return `<li class="practice-row"><span class="muted">${parts > 1 ? `Wave ${part + 1} practice` : 'Practice'}</span><span class="lesson-chips">${buttons}</span></li>`;
+  }).join('');
+}
+
 function renderLevelDetail(chapterIndices: number[], displayChapterIndex: number): string {
+  const levels = chapterLevels();
   const blocks = chapterIndices.map((ci) => {
     const waves = app.waves.filter((w) => w.chapterIndex === ci).sort((a, b) => a.waveIndex - b.waveIndex);
     const waveLines = waves.map((w) => {
@@ -870,7 +913,9 @@ function renderLevelDetail(chapterIndices: number[], displayChapterIndex: number
       return `<li>Wave ${w.waveIndex + 1} <span class="muted">${status}</span>${button}</li>`;
     });
     const note = waves.length > 0 ? '' : ci < displayChapterIndex || chapterDone(ci) ? '<li class="muted">Nothing left to learn here</li>' : ci === displayChapterIndex ? '<li class="muted">Next up</li>' : '<li class="muted">Not started yet</li>';
-    return `<div class="level-chapter${ci === displayChapterIndex ? ' current' : ''}"><strong>Chapter ${ci + 1}</strong>${chapterDone(ci) ? ` <span class="muted">· done</span>` : ''}<ul>${waveLines.join('')}${note}</ul></div>`;
+    const open = app.isChapterOpenForPractice(ci, levels);
+    const practice = open ? renderPracticeLessons(ci) : '<li class="muted">Locked -- above your level for now</li>';
+    return `<div class="level-chapter${ci === displayChapterIndex ? ' current' : ''}"><strong>Chapter ${ci + 1}</strong>${chapterDone(ci) ? ` <span class="muted">· done</span>` : ''}<ul>${waveLines.join('')}${note}${practice}</ul></div>`;
   });
   return `<div class="level-detail">${blocks.join('')}</div>`;
 }
@@ -894,6 +939,19 @@ function renderWaveComplete(wave: WaveState): string {
 export function dueWordPreview(headwordIds: readonly string[], spellingOf: (h: string) => string | undefined, max = 5): string {
   const words = headwordIds.map(spellingOf).filter((w): w is string => !!w);
   return words.slice(0, max).join(', ') + (words.length > max ? '…' : '');
+}
+
+/** Set when the learner taps "Not now" on the path suggestion (this visit only). */
+let pathSuggestionDismissed = false;
+
+/** The level test's suggestion -- never forced -- to start the main path at the learner's level. */
+function renderPathSuggestion(): string {
+  if (pathSuggestionDismissed) return '';
+  const levels = chapterLevels();
+  const target = app.suggestedPathStart(levels);
+  if (target === null) return '';
+  const level = escapeHtml(levels.get(target) ?? app.startTier);
+  return `<div class="due-banner" data-testid="path-suggestion">${icon('layers')}<div><strong>Your level test says ${level}</strong><span class="muted">Suggested: start your path at ${level} (chapter ${target + 1}). Levels up to ${level} stay open for practice either way.</span></div><button class="button small" data-action="move-path" data-chapter="${target}">Start at ${level}</button><button class="text-button" data-action="dismiss-path-suggestion">Not now</button></div>`;
 }
 
 /** Study's due-review banner (the old separate Review page): FSRS-due cards across everything
@@ -935,6 +993,7 @@ export function renderStudy(main: HTMLElement): void {
   main.innerHTML = `<div class="study-wrap">
     <span class="eyebrow muted">YOUR CURRICULUM</span>
     <h1 style="margin-top:10px">${escapeHtml(chapterLevels().get(displayChapterIndex) ?? '')} · Chapter ${displayChapterIndex + 1} of ${app.chapters.length}</h1>
+    ${renderPathSuggestion()}
     ${renderDueBanner()}
     ${wave ? renderWaveIntro(wave) : lastCompleted ? renderWaveComplete(lastCompleted) : `<div class="panel"><p class="muted">Ready to start a new wave in this chapter.</p><div class="form-grid" style="max-width:260px"><label class="field">New words this wave<input id="wave-target" type="number" min="${WAVE_TARGET_MIN}" max="${WAVE_TARGET_MAX}" value="${WAVE_TARGET_DEFAULT}"></label></div><button class="button" data-action="start-wave" style="margin-top:14px">Start wave</button></div>`}
     ${renderLevels(displayChapterIndex)}
@@ -1022,7 +1081,9 @@ function renderActiveSession(main: HTMLElement): void {
   if (session.index >= session.plan.items.length) {
     const total = session.plan.items.length;
     const passed = session.lessonPassed ?? true;
-    main.innerHTML = total === 0
+    main.innerHTML = session.practice
+      ? `<div class="study-wrap result"><span class="eyebrow muted">PRACTICE DONE</span><div class="result-big">${session.correctCount}/${total}</div><h1>Good practice.</h1><p class="muted">Practice lessons are just for you: nothing here is recorded as learned, and your path, reviews and Word Dex are unchanged.</p><div class="actions" style="justify-content:center;margin-top:20px"><button class="button" data-action="end-session">Back to Study</button></div></div>`
+      : total === 0
       ? `<div class="study-wrap result"><span class="eyebrow muted">LESSON COMPLETE</span><div class="result-big">${icon('check')}</div><h1>You already knew this lesson's words.</h1><p class="muted">The pre-check took every new word out of this lesson, so it counts as done. Mastered words are in your Word Dex.</p><div class="actions" style="justify-content:center;margin-top:20px"><button class="button" data-action="end-session">Back to Study</button></div></div>`
       : passed
       ? `<div class="study-wrap result"><span class="eyebrow muted">LESSON COMPLETE</span><div class="result-big">${session.correctCount}/${total}</div><h1>Nicely done.</h1><p class="muted">Your progress is saved. Confirmed words stay confirmed; unconfirmed words simply continue next time -- a lesson ending never marks a word mastered on its own.</p><div class="actions" style="justify-content:center;margin-top:20px"><button class="button" data-action="end-session">Back to Study</button></div><div style="margin-top:24px;text-align:left">${renderPhraseOfDayCard()}</div></div>`
@@ -1084,7 +1145,7 @@ function renderActiveSession(main: HTMLElement): void {
             ? slotLabel[slotRole]
             : undefined;
   main.innerHTML = `<div class="study-wrap">
-    <div class="study-meta"><span>${session.path === 'review' ? 'Review' : session.kind === 'wave_comprehensive_review' ? 'Wave review' : session.kind === 'chapter_cumulative_review' ? 'Chapter review' : slotHeading ? `Lesson ${session.slotPlan?.lessonIndex} -- ${slotHeading}` : 'Lesson'}${session.retryStartIndex !== null && session.index >= session.retryStartIndex ? ' · Second try' : ''}</span><button class="text-button" data-action="end-session">End session</button></div>
+    <div class="study-meta"><span>${session.path === 'review' ? 'Review' : session.kind === 'wave_comprehensive_review' ? 'Wave review' : session.kind === 'chapter_cumulative_review' ? 'Chapter review' : slotHeading ? `${session.practice ? 'Practice · ' : ''}Lesson ${session.slotPlan?.lessonIndex} -- ${slotHeading}` : session.practice ? 'Practice' : 'Lesson'}${session.retryStartIndex !== null && session.index >= session.retryStartIndex ? ' · Second try' : ''}</span><button class="text-button" data-action="end-session">End session</button></div>
     <progress value="${session.index}" max="${session.plan.items.length}"></progress>
     <div class="study-meta"><span>${session.index + 1} of ${session.plan.items.length}</span><span class="pill">${escapeHtml(q.questionType)}</span></div>
     <section class="study-card">
@@ -1099,6 +1160,7 @@ function renderActiveSession(main: HTMLElement): void {
 
 function markIntroShown(headwordId: string): void {
   session?.introShown.add(headwordId);
+  if (session?.practice) return;
   app.taughtHeadwordIds.add(headwordId);
   const wave = app.currentWave;
   if (wave?.candidateHeadwordIds.includes(headwordId)) app.updateWave(curriculum.recordIntroduced(wave, [headwordId]));
@@ -1179,6 +1241,15 @@ export async function onStudyAction(action: string, target: HTMLElement): Promis
     // button. Now it says plainly why, instead of looking stuck.
     if (!started) toast("You've worked through every chapter in this pool -- there's no next wave to start yet.");
     await app.persist();
+    render();
+  } else if (action === 'start-practice') {
+    await startPracticeLesson(Number(target.dataset.chapter), Number(target.dataset.part), Number(target.dataset.lesson));
+  } else if (action === 'move-path') {
+    const moved = await app.movePathStart(Number(target.dataset.chapter));
+    if (!moved) toast('Finish or reset the wave in progress first -- your progress there is kept.');
+    render();
+  } else if (action === 'dismiss-path-suggestion') {
+    pathSuggestionDismissed = true;
     render();
   } else if (action === 'open-level' || action === 'close-level') {
     openLevel = action === 'open-level' ? (target.dataset.level ?? null) : null;

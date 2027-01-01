@@ -27,7 +27,7 @@ import type { Article } from '../../stage14/src/articles/types.js';
 import { graduationKey, startGraduation, recordGraduationEvent } from '../../stage14/src/mastery/graduation.js';
 import type { GraduationState, MasterySignalConfig } from '../../stage14/src/mastery/types.js';
 import { InMemoryExampleMemory } from '../../stage14/src/lessonWave/slotQuestions.js';
-import { type LevelTestResult, type Tier } from '../../stage14/src/levelTest/levelTest.js';
+import { tierIndex, type LevelTestResult, type Tier } from '../../stage14/src/levelTest/levelTest.js';
 import {
   loadStartTier, saveLevelTestAttempt, hasTakenLevelTest, loadLevelTestHistory, restoreLevelTestState,
   loadPrecheckSkips, addPrecheckSkips, clearPrecheckSkips, hasPrecheckSkipList,
@@ -195,12 +195,69 @@ export class AppState {
   get currentChapterIndex(): number {
     const inProgress = this.waves.find((w) => w.status === 'in_progress');
     if (inProgress) return inProgress.chapterIndex;
-    for (let i = 0; i < this.chapters.length; i++) {
+    for (let i = Math.min(this.pathStartChapterIndex, this.chapters.length); i < this.chapters.length; i++) {
       // A chapter whose every sense the level test skipped has nothing left to teach.
       if (this.chapters[i]!.headwordIds.length === 0) continue;
       if (!curriculum.isChapterComplete(this.chapters[i]!, this.waves, true)) return i;
     }
     return this.chapters.length;
+  }
+
+  /** Where the main path starts. 0 = chapter 1; the learner may move it to the first chapter of
+   * their level-test level (suggested, never forced -- see movePathStart). Chapters before it
+   * are not completed, just outside the main path (still open for practice). Saved in the
+   * envelope as an optional field. */
+  pathStartChapterIndex = 0;
+
+  /** The chapter of the practice lesson being played, in memory only: lets that lesson use its
+   * chapter's senses even when the chapter lies beyond the main path. */
+  practiceChapter: number | null = null;
+
+  /** Each chapter's level: the tier most of its senses have (chapters follow tier order). */
+  chapterLevels(): Map<number, string> {
+    const tierOf = new Map<string, string>();
+    for (const w of this.enrichment.values()) for (const s of w.coreSenses) if (s.tier) tierOf.set(s.senseId, s.tier);
+    const out = new Map<number, string>();
+    for (const c of this.manifest.chapters) {
+      const counts = new Map<string, number>();
+      for (const ids of Object.values(c.senseIdsByHeadword ?? {})) for (const id of ids) {
+        const t = tierOf.get(id);
+        if (t) counts.set(t, (counts.get(t) ?? 0) + 1);
+      }
+      const top = [...counts.entries()].sort((x, y) => y[1] - x[1])[0];
+      out.set(c.chapterIndex, top ? top[0] : 'Other');
+    }
+    return out;
+  }
+
+  /** Level test unlock: every chapter up to and including the learner's level (plus anything up
+   * to the main path's current chapter) can be played any time as practice. Practice records
+   * nothing, so it never marks a lesson or word as learned. */
+  isChapterOpenForPractice(chapterIndex: number, levels: Map<number, string> = this.chapterLevels()): boolean {
+    if (chapterIndex <= this.currentChapterIndex) return true;
+    const t = tierIndex((levels.get(chapterIndex) ?? '') as Tier);
+    return t >= 0 && t <= tierIndex(this.startTier);
+  }
+
+  /** The first chapter of the learner's level-test level, when the main path is still before it
+   * (the suggestion to start there); null otherwise. */
+  suggestedPathStart(levels: Map<number, string> = this.chapterLevels()): number | null {
+    const first = this.manifest.chapters.find((c) => levels.get(c.chapterIndex) === this.startTier)?.chapterIndex;
+    if (first === undefined || first <= this.currentChapterIndex || this.pathStartChapterIndex >= first) return null;
+    return first;
+  }
+
+  /** Moves the main path's start (the learner's choice). Refused while the wave in progress has
+   * real progress (finish or reset it first); an untouched wave in progress is dropped. */
+  async movePathStart(chapterIndex: number): Promise<boolean> {
+    const wave = this.currentWave;
+    if (wave && (wave.lessonsCompleted > 0 || wave.introducedHeadwordIds.length > 0)) return false;
+    if (wave) this.resetCurrentWave();
+    this.pathStartChapterIndex = Math.max(0, Math.min(chapterIndex, this.chapters.length));
+    await this.contentStore.ensureChaptersLoadedUpTo(this.currentChapterIndex);
+    if (!this.currentWave && this.currentChapterIndex < this.chapters.length) this.ensureWaveStarted(WAVE_TARGET_DEFAULT);
+    await this.persist();
+    return true;
   }
 
   /** Chapter slices for the scheduler: each chapter keeps only the words that still have an
@@ -287,7 +344,7 @@ export class AppState {
    * chapter is the current one or earlier) and not skipped by the level test. */
   activeSenses(headwordId: string): WordEnrichment['coreSenses'] {
     const senses = this.enrichment.get(headwordId)?.coreSenses ?? [];
-    const reached = this.currentChapterIndex;
+    const reached = Math.max(this.currentChapterIndex, this.practiceChapter ?? -1);
     return senses.filter((s) => !this.skippedSenses.has(s.senseId) && (this.senseChapter.get(s.senseId) ?? 0) <= reached);
   }
 
@@ -305,7 +362,7 @@ export class AppState {
    * this chapter teaches, else its first active sense. */
   introSense(headwordId: string): WordEnrichment['coreSenses'][number] | undefined {
     const active = this.activeSenses(headwordId);
-    const chapter = this.currentChapterIndex;
+    const chapter = this.practiceChapter ?? this.currentChapterIndex;
     return active.find((s) => this.senseChapter.get(s.senseId) === chapter) ?? active[0];
   }
 
@@ -411,12 +468,14 @@ export class AppState {
     const producedThisWave = Array.from(this.producedThisWave.entries()).map(([waveId, set]) => ({ waveId, headwordIds: Array.from(set) }));
     const graduation = Array.from(this.graduation.values()).map((state) => ({ headwordId: state.headwordId, state }));
     const lastLessonIntroducedByWave = Array.from(this.lastLessonIntroducedByWave.entries()).map(([waveId, headwordIds]) => ({ waveId, headwordIds }));
-    return serializeAppState(
+    const envelope = serializeAppState(
       this.orch, this.waves, this.lexiconEntries, this.settings, this.clock.now().toISOString(),
       producedThisWave, graduation, lastLessonIntroducedByWave, this.recentlyWrongHeadwordIds,
       Array.from(this.taughtHeadwordIds),
       this.exampleMemory.entries().map(([headwordId, keys]) => ({ headwordId, keys }))
     );
+    // Only when moved, so saves (and sync fingerprints) of everyone else stay exactly as before.
+    return this.pathStartChapterIndex > 0 ? { ...envelope, pathStartChapterIndex: this.pathStartChapterIndex } : envelope;
   }
 
   /** Replaces the in-memory learner state with a saved envelope (boot, backup restore, sync
@@ -424,6 +483,7 @@ export class AppState {
   applyEnvelope(envelope: AppStateEnvelope | null | undefined): void {
     if (envelope) this.settings = envelope.settings;
     this.lastSavedAtUtc = envelope?.lastSavedAtUtc ?? null;
+    this.pathStartChapterIndex = envelope?.pathStartChapterIndex ?? 0;
     const restored = buildOrchestratorFromEnvelope(this.clock, this.options, envelope ?? undefined);
     this.orch = restored.orch;
     this.waves = restored.waves.map((w) => withCoreLessonCap(w, this.clock));

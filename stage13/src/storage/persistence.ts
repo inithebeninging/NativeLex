@@ -83,6 +83,9 @@ export interface AppStateEnvelope {
   /** Per word, the example sentences already shown in questions, oldest first (Stage14
    * slotQuestions.ts uses it to give each question a different example). Absent means none yet. */
   usedExampleKeysByWord?: Array<{ headwordId: string; keys: string[] }>;
+  /** Where the main path starts (chapter index), when the learner moved it to their level-test
+   * level. Absent means chapter 1 (0). */
+  pathStartChapterIndex?: number;
 }
 
 export function serializeAppState(

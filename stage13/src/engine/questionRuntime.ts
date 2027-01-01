@@ -65,9 +65,14 @@ export type QuestionFilter = (q: GeneratedQuestion) => GeneratedQuestion | null;
 const keepAll: QuestionFilter = (q) => q;
 const FILTER_RETRY_SEEDS = 6;
 const NO_QUESTION: FactoryResult = { status: 'no_question_available', reason: 'every generated question was rejected by the question filter' };
+/** What a practice-mode answer reports instead of the orchestrator's result: nothing was applied. */
+const NOT_RECORDED = { applied: false } as unknown as ReturnType<SessionOrchestrator['recordAnswer']>;
 
 export class QuestionRuntime {
   private readonly history = new Map<string, QuestionHistory>(); // per headwordId
+  /** Practice lessons (unlocked levels): answers are graded and explained but never recorded --
+   * no FSRS, mastery or confusion update. Set by study.ts for the practice session only. */
+  practiceMode = false;
   private readonly lastServed = new Map<string, GeneratedQuestion[]>();
 
   constructor(
@@ -262,7 +267,7 @@ export class QuestionRuntime {
     });
     const event: LearningEvent = { ...stage10Event, answerMode: question.answerMode };
 
-    const orchestratorResult = this.orch.recordAnswer(event.questionId, event, question.sentenceId ?? null, {});
+    const orchestratorResult = this.practiceMode ? NOT_RECORDED : this.orch.recordAnswer(event.questionId, event, question.sentenceId ?? null, {});
 
     let feedbackTier: GradedAnswer['feedbackTier'] = 'first_mistake';
     let comparisonExplanation: string | null = null;
@@ -301,7 +306,7 @@ export class QuestionRuntime {
       errorType: null,
     });
     const event: LearningEvent = { ...stage10Event, answerMode: question.answerMode };
-    const orchestratorResult = this.orch.recordAnswer(event.questionId, event, question.sentenceId ?? null, {});
+    const orchestratorResult = this.practiceMode ? NOT_RECORDED : this.orch.recordAnswer(event.questionId, event, question.sentenceId ?? null, {});
     const feedback: Feedback = {
       correct: selfRating >= 3,
       userAnswer: userAnswer ?? '',
@@ -331,7 +336,7 @@ export class QuestionRuntime {
       errorType: null,
     });
     const event: LearningEvent = { ...stage10Event, answerMode: question.answerMode };
-    const orchestratorResult = this.orch.recordAnswer(event.questionId, event, question.sentenceId ?? null, {});
+    const orchestratorResult = this.practiceMode ? NOT_RECORDED : this.orch.recordAnswer(event.questionId, event, question.sentenceId ?? null, {});
     const feedback: Feedback = {
       correct: false, userAnswer: '', correctAnswer: question.correctAnswer,
       englishDefinition: null, pos: null, exampleSentence: null, note: null,
