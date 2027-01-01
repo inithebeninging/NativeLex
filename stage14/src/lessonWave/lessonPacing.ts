@@ -55,6 +55,15 @@ export function predictedLastNewWordLesson(poolSize: number): number {
   return 1 + Math.ceil((poolSize - FIRST_LESSON_NEW_WORD_COUNT) / STANDARD_NEW_WORD_COUNT);
 }
 
+/** How many new words lessons 1..`lessons` can introduce under the pacing above (4 in lesson 1,
+ * then 2 per lesson): 22 for the 10 word-introducing lessons of a wave. A wave must never claim
+ * more candidate words than this, or the extra ones would never be taught (lessons 11-12 are
+ * review-only). */
+export function newWordCapacity(lessons: number = WAVE_CORE_LESSONS): number {
+  if (lessons <= 0) return 0;
+  return FIRST_LESSON_NEW_WORD_COUNT + STANDARD_NEW_WORD_COUNT * (lessons - 1);
+}
+
 /** The role template for a lesson, given its sequence position and the real phase already
  * decided for it (see lessonPhase -- pool-exhaustion-driven, not lesson-number-driven).
  * new_and_cumulative lessons introduce new words (context_intro, independent of the other slots

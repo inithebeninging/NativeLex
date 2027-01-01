@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { WaveState } from '../../../../stage12/src/types.js';
-import { currentLessonIndex, hasUnintroducedWords, isWaveLessonsComplete, lessonPhase, lessonPhaseFor, slotRolesForLesson } from '../lessonPacing.js';
+import { currentLessonIndex, hasUnintroducedWords, isWaveLessonsComplete, lessonPhase, lessonPhaseFor, newWordCapacity, slotRolesForLesson } from '../lessonPacing.js';
 import { LESSON_SLOT_COUNT, type SlotRole } from '../types.js';
 
 function fakeWave(overrides: Partial<WaveState> = {}): WaveState {
@@ -112,5 +112,13 @@ describe('lessons 11-12 of a wave are review-only', () => {
     expect(lessonPhaseFor(wave, 11)).toBe('review_only');
     expect(lessonPhaseFor(wave, 12)).toBe('review_only');
     expect(slotRolesForLesson(11, lessonPhaseFor(wave, 11))).not.toContain('context_intro');
+  });
+});
+
+describe('newWordCapacity', () => {
+  it('lessons 1-10 can introduce 4 + 2x9 = 22 words', () => {
+    expect(newWordCapacity()).toBe(22);
+    expect(newWordCapacity(1)).toBe(4);
+    expect(newWordCapacity(0)).toBe(0);
   });
 });

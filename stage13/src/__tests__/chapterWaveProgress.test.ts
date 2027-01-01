@@ -153,3 +153,29 @@ describe('wave completes at lesson 10; lessons 11-12 are optional reviews', () =
     expect(withCoreLessonCap(done, app.clock)).toBe(done);
   });
 });
+
+describe('wave size is capped at what lessons 1-10 can teach (22 words)', () => {
+  it('a big chapter splits into several waves of at most 22 words, in order, with nothing lost', async () => {
+    const { WAVE_WORD_CAP, WAVE_TARGET_MAX, WAVE_TARGET_DEFAULT } = await import('../appState.js');
+    expect(WAVE_WORD_CAP).toBe(22);
+    expect(WAVE_TARGET_MAX).toBe(22);
+    expect(WAVE_TARGET_DEFAULT).toBe(22);
+    const words = Array.from({ length: 50 }, (_, i) => `w${i}`);
+    const app = makeApp([{ chapterIndex: 0, headwordIds: words }]);
+    const complete = (id: string) => {
+      app.waves = app.waves.map((w) => (w.waveId === id ? { ...w, lessonsCompleted: 10, status: 'completed' as const, completedAtUtc: app.clock.now().toISOString() } : w));
+    };
+    const w1 = app.ensureWaveStarted(30)!; // asks for more than the cap
+    expect(w1.candidateHeadwordIds).toEqual(words.slice(0, 22));
+    expect(w1.targetNewWordCount).toBe(22);
+    expect(w1.candidatePoolSize).toBe(22);
+    complete(w1.waveId);
+    expect(app.currentChapterIndex).toBe(0);
+    const w2 = app.ensureWaveStarted(22)!;
+    expect(w2.chapterIndex).toBe(0);
+    expect(w2.candidateHeadwordIds).toEqual(words.slice(22, 44));
+    complete(w2.waveId);
+    const w3 = app.ensureWaveStarted(22)!;
+    expect(w3.candidateHeadwordIds).toEqual(words.slice(44));
+  });
+});

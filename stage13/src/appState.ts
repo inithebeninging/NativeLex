@@ -6,6 +6,7 @@ import type { Clock, LexiconEntry, ReadinessState, WaveState } from '../../stage
 import { SessionOrchestrator, type SessionOrchestratorOptions } from '../../stage12/src/sessionOrchestrator.js';
 import * as curriculum from '../../stage12/src/curriculum.js';
 import { WAVE_CORE_LESSONS } from '../../stage14/src/lessonWave/types.js';
+import { newWordCapacity } from '../../stage14/src/lessonWave/lessonPacing.js';
 import type { ChapterSlice, WaveConfig } from '../../stage12/src/curriculum.js';
 import { ContentStore, type ContentManifest } from './engine/browserContentLoader.js';
 import { buildOrchestratorConfig, buildAdaptiveWeightConfig, buildReviewQueueConfig } from './engine/browserConfigLoader.js';
@@ -62,13 +63,17 @@ export const WAVE_CONFIG: WaveConfig = {
   waveNewIntakeTaperStartRatio: 0.6,
 };
 export const LESSON_BUDGET = { questionsPerLesson: 10, secondsPerQuestionEstimate: 18 };
+/** Most words one wave can hold: what lessons 1-10 can introduce (4 + 2*9 = 22, from
+ * lessonPacing.newWordCapacity). ensureWaveStarted never gives a wave more candidates than this,
+ * so a bigger chapter simply gets more waves instead of words that are never taught. */
+export const WAVE_WORD_CAP = newWordCapacity(WAVE_CORE_LESSONS);
 export const WAVE_TARGET_MIN = 5;
-export const WAVE_TARGET_MAX = 30;
+export const WAVE_TARGET_MAX = WAVE_WORD_CAP;
 /** 웨이브당 22단어: 첫 레슨에 4개, 이후 레슨마다 2개씩 (4 + 2*9 = 22) -- lessonPacing.slotRolesForLesson와
- * 일치해야 한다. 단어 도입은 일차(날짜)가 아니라 레슨 단위로 진행되며, 단어 풀이 소진될 때까지 계속된다
- * (lessonPacing.lessonPhase 참고). 챕터 크기(prepare_assets.mjs의 CHAPTER_SIZE)도 22로 맞춰 한 웨이브가
- * 한 챕터에서 전부 공급받도록 한다. */
-export const WAVE_TARGET_DEFAULT = 22;
+ * 일치해야 한다. 단어 도입은 일차(날짜)가 아니라 레슨 단위로 진행된다 (lessonPacing.lessonPhaseFor 참고).
+ * 지금은 챕터 크기(prepare_assets.mjs의 CHAPTER_SIZE)도 22라서 한 챕터가 한 웨이브에 들어가지만,
+ * 챕터가 커지면 WAVE_WORD_CAP 때문에 웨이브가 여러 개로 나뉜다. */
+export const WAVE_TARGET_DEFAULT = WAVE_WORD_CAP;
 
 export class AppState {
   clock = new RealClock();
@@ -371,7 +376,11 @@ export class AppState {
     const remaining = chapter.headwordIds.filter((h) => !assigned.has(h));
     if (remaining.length === 0) return null;
     const waveIndex = this.waves.filter((w) => w.chapterIndex === chapter.chapterIndex).length;
-    const wave = curriculum.startWave('pilot50', chapter, waveIndex, targetNewWordCount, assigned, WAVE_CONFIG, this.clock);
+    const started = curriculum.startWave('pilot50', chapter, waveIndex, Math.min(targetNewWordCount, WAVE_WORD_CAP), assigned, WAVE_CONFIG, this.clock);
+    // Stage12 sizes the candidate pool as target x candidateMultiplier; cap it at what lessons
+    // 1-10 can teach, leaving the rest of the chapter for its next wave.
+    const candidateHeadwordIds = started.candidateHeadwordIds.slice(0, WAVE_WORD_CAP);
+    const wave: WaveState = { ...started, candidateHeadwordIds, candidatePoolSize: Math.min(started.candidatePoolSize, WAVE_WORD_CAP) };
     this.waves = [...this.waves, wave];
     return wave;
   }
