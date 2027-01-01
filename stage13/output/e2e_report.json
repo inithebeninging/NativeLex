@@ -58,7 +58,7 @@
     {
       "name": "[desktop] Answered at least 1 real question with real feedback",
       "ok": true,
-      "detail": "answered=5"
+      "detail": "answered=7"
     },
     {
       "name": "[desktop] Used the Skip control at least once",
@@ -68,7 +68,7 @@
     {
       "name": "[desktop] No more than the intentional cap of repeats back-to-back (dedup fix)",
       "ok": true,
-      "detail": "words=?,?,?,?,?,rider,?,?,?,?,?,building,?,?"
+      "detail": "words=?,?,?,?,?,rider,?,?,?,?,?,?,?,?,?,?"
     },
     {
       "name": "[desktop] Lesson reached a completion screen",
@@ -78,7 +78,7 @@
     {
       "name": "[desktop] Completion screen shows a real pass/fail outcome (LESSON COMPLETE or LESSON NOT PASSED)",
       "ok": true,
-      "detail": "got \"LESSON COMPLETE\""
+      "detail": "got \"LESSON NOT PASSED\""
     },
     {
       "name": "[desktop] A wrong/skipped question was re-asked as a \"Second try\" before the lesson ended",
@@ -188,7 +188,7 @@
     {
       "name": "[mobile] Answered at least 1 real question with real feedback",
       "ok": true,
-      "detail": "answered=8"
+      "detail": "answered=7"
     },
     {
       "name": "[mobile] Used the Skip control at least once",

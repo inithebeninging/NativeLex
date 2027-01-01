@@ -35,4 +35,24 @@ export function markPracticeDone(key: string, store: KeyValueStorage | null = st
 
 export function clearPracticeDone(store: KeyValueStorage | null = storage()): void {
   store?.setItem(PRACTICE_DONE_KEY, JSON.stringify([]));
+  store?.setItem(PRACTICE_WORDS_KEY, JSON.stringify([]));
+}
+
+/** The target words of finished practice lessons, for the Word Dex (this device only). */
+export const PRACTICE_WORDS_KEY = 'practiceLessonWords';
+
+export function loadPracticeWords(store: KeyValueStorage | null = storage()): Set<string> {
+  try {
+    const raw = JSON.parse(store?.getItem(PRACTICE_WORDS_KEY) ?? '[]');
+    return new Set(Array.isArray(raw) ? raw.filter((k): k is string => typeof k === 'string') : []);
+  } catch {
+    return new Set();
+  }
+}
+
+export function addPracticeWords(headwordIds: readonly string[], store: KeyValueStorage | null = storage()): void {
+  const words = loadPracticeWords(store);
+  const before = words.size;
+  for (const h of headwordIds) words.add(h);
+  if (words.size !== before) store?.setItem(PRACTICE_WORDS_KEY, JSON.stringify([...words]));
 }

@@ -16,6 +16,7 @@ import { icon } from '../icons.js';
 import { render } from '../renderLoop.js';
 import { speakText } from './study.js';
 import { registerPills, renderNuanceScale, toneBarClass } from '../nuanceScale.js';
+import { loadPracticeWords } from '../../storage/practiceStore.js';
 import { dexTab, onPhraseDexAction, renderPhraseTab, setDexTab } from './phraseDex.js';
 
 /** The Words / Phrases switch -- only when the phrase set loaded (else the Dex looks as before). */
@@ -48,9 +49,16 @@ interface DexCardInfo {
   mastered: boolean;
 }
 
+/** The Word Dex's words: every word with a recorded exposure, plus the target words of lessons
+ * the learner studied -- words introduced in main-path lessons (taught) and in finished practice
+ * lessons. Pure, so it is unit-testable. */
+export function dexHeadwordIds(graduation: ReadonlyMap<string, GraduationState>, taught: Iterable<string>, practiceWords: Iterable<string>): string[] {
+  return Array.from(new Set([...everShownHeadwordIds(graduation), ...taught, ...practiceWords]));
+}
+
 function dexCards(): DexCardInfo[] {
   const senseIds = realSenseIdsByHeadword();
-  return everShownHeadwordIds(app.graduation)
+  return dexHeadwordIds(app.graduation, app.taughtHeadwordIds, loadPracticeWords())
     .map((headwordId) => {
       const card = app.contentStore.getCard(headwordId);
       const mastered = isHeadwordFullyGraduated(headwordId, app.graduation, app.masterySignalConfig, senseIds.get(headwordId));

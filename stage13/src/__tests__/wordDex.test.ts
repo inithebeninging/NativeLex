@@ -41,3 +41,12 @@ describe('everShownHeadwordIds (Word Dex card enumeration -- not manually saved)
     expect(everShownHeadwordIds(new Map())).toEqual([]);
   });
 });
+
+describe('dexHeadwordIds: lesson target words join the Word Dex', () => {
+  it('adds words introduced in lessons (taught) and finished practice lessons, once each', async () => {
+    const { dexHeadwordIds } = await import('../ui/views/wordDex.js');
+    const graduation = new Map([['a::s', withExposures(startGraduation('a', 's'), 1)]]);
+    expect(dexHeadwordIds(graduation, new Set(['a', 'b']), ['c', 'b']).sort()).toEqual(['a', 'b', 'c']);
+    expect(dexHeadwordIds(new Map(), [], [])).toEqual([]);
+  });
+});

@@ -359,3 +359,13 @@ dialog::backdrop { background: var(--backdrop); backdrop-filter: blur(3px); }
 /* Light tint of the sense's tone colour (lesson intro + Word Dex) */
 .tone-tint { background: color-mix(in srgb, var(--tone-color) 6%, var(--card-bg)); }
 .lesson-chip.done { background: var(--green); border-color: var(--green); color: var(--card-bg); font-weight: 600; }
+
+/* Lesson intro: the word's other meanings (polysemy) */
+.other-senses { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); display: grid; gap: 8px; }
+.other-sense { padding: 8px 12px; border-radius: 8px; font-size: 15px; line-height: 1.45; }
+.other-sense .tone-badge { font-size: 11px; padding: 1px 8px; margin-left: 4px; }
+.other-sense-pos { font-size: 12px; font-style: italic; }
+
+/* Sentence building (typed): the word bank */
+.word-bank { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
+.word-chip { padding: 6px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--card-bg); font-size: 16px; }

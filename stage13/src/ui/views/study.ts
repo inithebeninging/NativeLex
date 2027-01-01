@@ -23,13 +23,14 @@ import { isGraduated } from '../../../../stage14/src/mastery/graduation.js';
 import { createSlotQuestionResolver, isMultiSentenceReassembly } from '../../../../stage14/src/lessonWave/slotQuestions.js';
 import { renderPhraseOfDayCard } from './phraseOfDayCard.js';
 import { openPhrasePractice } from './phraseDex.js';
-import { loadPracticeDone, markPracticeDone, practiceLessonKey } from '../../storage/practiceStore.js';
+import { addPracticeWords, loadPracticeDone, markPracticeDone, practiceLessonKey } from '../../storage/practiceStore.js';
 import { navigateTo } from '../router.js';
 import { InMemoryExampleMemory, LessonQuestionLog } from '../../../../stage14/src/lessonWave/slotQuestions.js';
 import type { EnrichedSense } from '../../../../stage14/src/types.js';
 import { crossWaveUnresolvedHeadwordIds } from '../../../../stage14/src/lessonWave/crossWaveReview.js';
 import { totalExposuresForHeadword, hasUnmetGraduationSignal, prioritizeByExposureAndSignals, applyExposureHold, heldReviewDue } from '../../../../stage14/src/lessonWave/exposurePriority.js';
-import { registerPills, renderNuanceScale, toneBarClass } from '../nuanceScale.js';
+import { NUANCE_TONE_LABELS, registerPills, renderNuanceScale, toneBarClass } from '../nuanceScale.js';
+import { displayTone } from '../../../../stage14/src/nuance/displayTone.js';
 import { buildPrecheckItems, isPrecheckActive, offerPrecheck, onPrecheckAction, renderPrecheck, takePrecheckTeachDirect } from './precheck.js';
 
 /** Keeps a Stage10 question only if it teaches one of this word's core senses (see
@@ -388,16 +389,14 @@ async function startPracticeLesson(chapterIndex: number, part: number, lessonInd
     return;
   }
   currentPracticeKey = practiceLessonKey(chapterIndex, part, lessonIndex);
-  // First-time study gets a pre-check: every word of this practice lesson the learner hasn't been
-  // taught (up to its cap); a practice lesson already finished has none. Words that stay still
-  // get their word introduction.
+  // First-time study gets a pre-check on this practice lesson's own new words (its context_intro
+  // slots) that the learner hasn't been taught; a practice lesson already finished has none.
+  // Words that stay still get their word introduction.
   if (loadPracticeDone().has(currentPracticeKey)) {
     startLessonWithPlan(built.plan, built.slotPlan, false, true);
     return;
   }
-  const untaught = Array.from(new Set(built.slotPlan.slots
-    .slice().sort((a, b) => Number(b.role === 'context_intro') - Number(a.role === 'context_intro'))
-    .map((sl) => sl.headwordId)))
+  const untaught = Array.from(new Set(built.slotPlan.slots.filter((sl) => sl.role === 'context_intro').map((sl) => sl.headwordId)))
     .filter((h) => !app.taughtHeadwordIds.has(h));
   const precheckItems = buildPrecheckItems(untaught, Date.now() % 100000);
   if (precheckItems.length > 0) {
@@ -573,7 +572,11 @@ function finalizeLessonCompletion(): void {
   session.lessonPassed = passed;
   if (session.practice) {
     // Practice records nothing (not even daily progress) -- only the "done" mark of a passed one.
-    if (passed && currentPracticeKey) markPracticeDone(currentPracticeKey);
+    if (passed && currentPracticeKey) {
+      markPracticeDone(currentPracticeKey);
+      // Its target words (the words it introduced) join the Word Dex as studying cards.
+      addPracticeWords(Array.from(session.introShown));
+    }
     return;
   }
   app.orch.completeLesson();
@@ -622,7 +625,10 @@ function loadCurrentQuestion(): void {
   // whose word is somehow already introduced (defensive -- shouldn't normally happen, this
   // role's pool is new-candidates-only) just falls through to a normal question below.
   const newToWave = slot?.role === 'context_intro' && !app.currentWave?.introducedHeadwordIds.includes(item.headwordId);
-  if ((newToWave || !app.taughtHeadwordIds.has(item.headwordId)) && !session.introShown.has(item.headwordId)) {
+  // A practice lesson introduces only its own new words (its context_intro slots): words of the
+  // lessons before it count as already introduced there, as on the main path.
+  const needsIntro = session.practice ? slot?.role === 'context_intro' : newToWave || !app.taughtHeadwordIds.has(item.headwordId);
+  if (needsIntro && !session.introShown.has(item.headwordId)) {
     const teachDirect = session.precheckTeachDirect.has(item.headwordId);
     const missedSenseId = session.precheckTeachDirect.get(item.headwordId) ?? null;
     const sense = (missedSenseId ? app.enrichment.get(item.headwordId)?.coreSenses.find((s) => s.senseId === missedSenseId) : undefined) ?? app.introSense(item.headwordId);
@@ -811,9 +817,13 @@ function renderQuestionBody(q: GeneratedQuestion, graded: GradedAnswer | null): 
     }).join('')}</div>`;
   }
   if (q.answerMode === 'reassembly' && session) {
-    return listening + `<div class="mcq-options" id="reassembly-pool">${session.reassemblyPool.map((w, i) => `<button class="mcq-option" data-action="reassembly-pick" data-index="${i}" ${graded ? 'disabled' : ''}>${escapeHtml(w)}</button>`).join('')}</div>
-      <p class="muted">Your sentence: <strong>${escapeHtml(session.reassemblyChosen.join(' '))}</strong></p>
-      <div class="actions"><button class="button secondary small" data-action="reassembly-clear" ${graded ? 'disabled' : ''}>Clear</button>${graded ? '' : '<button class="button small" data-action="reassembly-submit">Check sentence</button>'}</div>`;
+    // Sentence building is typed: the words are shown as a word bank (the prompt lists them too)
+    // and the learner types the whole sentence. Graded as before (reassembly: case and
+    // punctuation ignored).
+    return listening + `<div class="word-bank" aria-label="Words to use">${session.reassemblyPool.map((w) => `<span class="word-chip">${escapeHtml(w)}</span>`).join('')}</div>
+      <p class="muted" style="margin-top:10px">Type the sentence using all of these words.</p>
+      <div class="type-answer"><input id="typed-answer" type="text" placeholder="Type the sentence" autocomplete="off" ${graded ? 'disabled' : ''} value="${escapeHtml(graded?.evaluation.normalizedUser ?? '')}"></div>
+      ${graded ? '' : '<div class="actions" style="margin-top:14px"><button class="button" data-action="typed-submit">Check sentence</button></div>'}`;
   }
   if (q.answerMode === 'self_assessment') {
     return listening + `<p class="muted">Listen, then rate how well you understood it yourself -- this one can't be auto-graded.</p>
@@ -1062,6 +1072,20 @@ function highlightWord(text: string, forms: readonly string[]): string {
 }
 
 
+/** A word with several meanings: every other meaning, each with its tone colour, under the one
+ * being taught -- so the learner sees the whole word, not just this sense. */
+function renderOtherSenses(headwordId: string, currentSenseId: string): string {
+  const others = (app.enrichment.get(headwordId)?.coreSenses ?? []).filter((s) => s.senseId !== currentSenseId);
+  if (others.length === 0) return '';
+  return `<div class="other-senses" data-testid="other-senses">
+    <span class="mini-label">ALSO MEANS (${others.length})</span>
+    ${others.map((s) => {
+      const tone = displayTone(s);
+      return `<div class="other-sense${toneBarClass(s)}">${s.pos ? `<span class="muted other-sense-pos">${escapeHtml(s.pos)}</span> ` : ''}${escapeHtml(s.coreGlossShort)}${tone ? ` <span class="tone-badge tone-${tone}">${NUANCE_TONE_LABELS[tone]}</span>` : ''}</div>`;
+    }).join('')}
+  </div>`;
+}
+
 function renderWordIntro(pending: NonNullable<LessonSession['pendingIntro']>): string {
   const { card, sense, stage } = pending;
   const spelling = card.word.spelling;
@@ -1107,6 +1131,7 @@ function renderWordIntro(pending: NonNullable<LessonSession['pendingIntro']>): s
       ${registerPills(sense)}
       ${sense.tone ? `<div class="nuance" style="margin-top:14px"><span class="mini-label">TONE</span><p>${escapeHtml(sense.tone)}</p></div>` : ''}
       ${collocations.length > 0 ? `<div class="nuance" style="margin-top:14px"><span class="mini-label">COLLOCATIONS</span><p>${collocations.map((c) => escapeHtml(c.phrase)).join(' · ')}</p></div>` : ''}
+      ${renderOtherSenses(pending.headwordId, sense.senseId)}
     </section>
     <div class="actions" style="margin-top:18px;justify-content:flex-end"><button class="button" data-action="intro-continue">Continue</button></div>
   </div>`;
@@ -1190,7 +1215,7 @@ function renderActiveSession(main: HTMLElement): void {
     <div class="study-meta"><span>${session.index + 1} of ${session.plan.items.length}</span><span class="pill">${escapeHtml(q.questionType)}</span></div>
     <section class="study-card">
       ${!graded && (q.answerMode.startsWith('typed') || answerIsTarget(q, targetForms(card))) ? '' : `<span class="eyebrow muted">${escapeHtml(card.word.spelling)}</span>`}
-      <p class="definition" style="margin-top:14px">${escapeHtml(q.prompt)}</p>
+      <p class="definition" style="margin-top:14px">${escapeHtml(q.answerMode === 'reassembly' ? '다음 단어들을 올바른 순서로 입력해 문장을 완성하세요.' : q.prompt)}</p>
       ${renderQuestionBody(q, graded)}
     </section>
     ${graded ? renderFeedback(graded) : `<div class="actions" style="margin-top:18px"><button class="text-button" data-action="skip-question">Skip -- don't show me the answer</button></div>`}

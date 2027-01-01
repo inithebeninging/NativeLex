@@ -20,3 +20,16 @@ describe('practice lesson done marks', () => {
     expect(loadPracticeDone(s).size).toBe(0);
   });
 });
+
+describe('finished practice lessons add their target words', () => {
+  it('collects words once and clears with the done marks', async () => {
+    const { addPracticeWords, loadPracticeWords } = await import('../storage/practiceStore.js');
+    const m = new Map<string, string>();
+    const s = { getItem: (k: string) => m.get(k) ?? null, setItem: (k: string, v: string) => void m.set(k, v) };
+    addPracticeWords(['a', 'b'], s);
+    addPracticeWords(['b', 'c'], s);
+    expect([...loadPracticeWords(s)].sort()).toEqual(['a', 'b', 'c']);
+    clearPracticeDone(s);
+    expect(loadPracticeWords(s).size).toBe(0);
+  });
+});
