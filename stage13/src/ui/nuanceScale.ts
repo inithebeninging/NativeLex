@@ -69,3 +69,20 @@ export function renderNuanceScale(sense: EnrichedSense, spelling: string): strin
     ${compare}
   </div>`;
 }
+
+/** Just the tone badge ('' without a tone) -- the word card's first page. */
+export function toneBadge(sense: EnrichedSense): string {
+  const tone = displayTone(sense);
+  return tone ? `<span class="tone-badge tone-${tone}">${NUANCE_TONE_LABELS[tone]}</span>` : '';
+}
+
+/** Intensity gauge + compare-with word chips ('' without either) -- the word card's second page. */
+export function intensityAndCompare(sense: EnrichedSense): string {
+  const gauge = sense.intensity
+    ? `<span class="intensity-gauge" aria-label="Intensity ${sense.intensity} of ${MAX_INTENSITY}"><span class="mini-label">INTENSITY</span> <span aria-hidden="true">${intensityGauge(sense.intensity)}</span></span>`
+    : '';
+  const compare = (sense.compareWith ?? []).length > 0
+    ? `<div class="compare-chips"><span class="mini-label">COMPARE WITH</span>${sense.compareWith!.map((w) => `<span class="word-chip">${escapeHtml(w)}</span>`).join('')}</div>`
+    : '';
+  return gauge || compare ? `<div class="nuance-scale">${gauge ? `<div class="nuance-scale-head">${gauge}</div>` : ''}${compare}</div>` : '';
+}

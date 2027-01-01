@@ -17,6 +17,7 @@ import { render } from '../renderLoop.js';
 import { speakText } from './study.js';
 import { registerPills, renderNuanceScale, toneBarClass } from '../nuanceScale.js';
 import { loadPracticeWords } from '../../storage/practiceStore.js';
+import { sensesInDisplayOrder } from '../../../../stage14/src/nuance/senseDisplay.js';
 import { dexTab, onPhraseDexAction, renderPhraseTab, setDexTab } from './phraseDex.js';
 
 /** The Words / Phrases switch -- only when the phrase set loaded (else the Dex looks as before). */
@@ -82,7 +83,7 @@ function renderDetail(headwordId: string): string {
   return `<div class="panel" style="margin-top:16px">
     <div class="section-head"><h2>${escapeHtml(spelling)}</h2><button class="text-button" data-action="dex-close">Close</button></div>
     <div class="actions" style="margin:10px 0 18px"><button class="icon-button" data-action="speak" data-text="${escapeHtml(spelling)}" aria-label="Play pronunciation">${icon('sound')}</button></div>
-    ${enrichment.coreSenses
+    ${sensesInDisplayOrder(enrichment.coreSenses)
       .map(
         (sense, i) => `<div class="${i > 0 ? 'nuance' : ''}${toneBarClass(sense)}" style="${i > 0 ? 'margin-top:18px;padding-top:18px;border-top:1px solid var(--line)' : ''}">
         <p class="definition">${escapeHtml(sense.coreGlossShort)}</p>

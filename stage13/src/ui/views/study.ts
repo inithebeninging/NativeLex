@@ -29,7 +29,8 @@ import { InMemoryExampleMemory, LessonQuestionLog } from '../../../../stage14/sr
 import type { EnrichedSense } from '../../../../stage14/src/types.js';
 import { crossWaveUnresolvedHeadwordIds } from '../../../../stage14/src/lessonWave/crossWaveReview.js';
 import { totalExposuresForHeadword, hasUnmetGraduationSignal, prioritizeByExposureAndSignals, applyExposureHold, heldReviewDue } from '../../../../stage14/src/lessonWave/exposurePriority.js';
-import { NUANCE_TONE_LABELS, registerPills, renderNuanceScale, toneBarClass } from '../nuanceScale.js';
+import { intensityAndCompare, NUANCE_TONE_LABELS, registerPills, toneBadge, toneBarClass } from '../nuanceScale.js';
+import { findCollocation, hasDeepCard, sensesInDisplayOrder } from '../../../../stage14/src/nuance/senseDisplay.js';
 import { displayTone } from '../../../../stage14/src/nuance/displayTone.js';
 import { buildPrecheckItems, isPrecheckActive, offerPrecheck, onPrecheckAction, renderPrecheck, takePrecheckTeachDirect } from './precheck.js';
 
@@ -153,7 +154,9 @@ interface LessonSession {
    * question, no grading (see dismissIntroWithoutQuiz). */
   /** fromPrecheck: the pre-check already asked about this word, so its intro still opens on the
    * example sentence but with only "Continue" (no second "Do you know this word?"). */
-  pendingIntro: { headwordId: string; card: Card; sense: EnrichedSense; stage: 'ask' | 'reveal' | 'recap'; thenAsk: boolean; fromPrecheck?: boolean } | null;
+  /** 'reveal' is the word card's first page (core), 'deep' its second (nuance & deep) -- shown
+   * only when the sense has something for it (hasDeepCard). */
+  pendingIntro: { headwordId: string; card: Card; sense: EnrichedSense; stage: 'ask' | 'reveal' | 'deep' | 'recap'; thenAsk: boolean; fromPrecheck?: boolean } | null;
   /** headwordIds whose intro was already shown in THIS session, so no intro can ever loop. */
   introShown: Set<string>;
   /** headwordIds the learner marked "I already know this word" during THIS lesson's intro --
@@ -834,13 +837,23 @@ function renderQuestionBody(q: GeneratedQuestion, graded: GradedAnswer | null): 
     ${graded ? '' : '<div class="actions" style="margin-top:14px"><button class="button" data-action="typed-submit">Check</button></div>'}`;
 }
 
+/** The feedback example, with the word and (after answering, so no spoiler) its collocation. */
+function feedbackExampleHtml(graded: GradedAnswer): string {
+  const text = graded.feedback.exampleSentence ?? '';
+  const h = graded.question.headwordId;
+  const card = app.contentStore.getCard(h);
+  const forms = card ? [card.word.spelling, ...card.word.inflections_and_derivatives.map((i) => i.spelling)] : [];
+  const collocations = (app.enrichment.get(h)?.coreSenses ?? []).flatMap((s) => s.naturalCollocations.map((c) => c.phrase));
+  return highlightWithCollocation(text, forms, collocations);
+}
+
 function renderFeedback(graded: GradedAnswer): string {
   const tierLabel = { first_mistake: 'FEEDBACK', repeated_confusion: 'LOOK CLOSELY -- A FAMILIAR MIX-UP', persistent_confusion: 'FOCUSED COMPARISON' }[graded.feedbackTier];
   return `<div class="feedback-tier ${graded.evaluation.correct ? '' : 'incorrect'}">
     <span class="mini-label">${graded.evaluation.correct ? 'CORRECT' : tierLabel}</span>
     <p style="margin:10px 0 0"><strong>${escapeHtml(graded.feedback.correctAnswer)}</strong>${graded.feedback.pos ? ` · ${escapeHtml(graded.feedback.pos)}` : ''}</p>
     ${graded.feedback.englishDefinition ? `<p class="muted" style="margin:6px 0 0">${escapeHtml(graded.feedback.englishDefinition)}</p>` : ''}
-    ${graded.feedback.exampleSentence && graded.feedbackTier !== 'first_mistake' ? `<blockquote class="example" style="font-size:17px">${escapeHtml(graded.feedback.exampleSentence)}</blockquote>` : ''}
+    ${graded.feedback.exampleSentence && graded.feedbackTier !== 'first_mistake' ? `<blockquote class="example" style="font-size:17px">${feedbackExampleHtml(graded)}</blockquote>` : ''}
     ${graded.comparisonExplanation ? `<div class="nuance" style="margin-top:14px"><span class="mini-label">COMPARISON</span><p>${escapeHtml(graded.comparisonExplanation)}</p></div>` : ''}
     ${graded.feedback.note ? `<p class="muted" style="margin-top:10px;font-size:13px">${escapeHtml(graded.feedback.note)}</p>` : ''}
   </div>`;
@@ -1072,10 +1085,24 @@ function highlightWord(text: string, forms: readonly string[]): string {
 }
 
 
+/** Like highlightWord, plus a soft highlight on a collocation of the word when the sentence holds
+ * one. Only for screens where the answer is already known (teach, recap, feedback) -- never in
+ * a question, so it can't give an answer away. */
+function highlightWithCollocation(text: string, forms: readonly string[], collocations: readonly string[]): string {
+  const c = findCollocation(text, collocations, forms);
+  if (!c) return highlightWord(text, forms);
+  return `${highlightWord(text.slice(0, c.start), [])}<span class="colloc-mark" title="Collocation">${highlightWord(text.slice(c.start, c.end), forms)}</span>${highlightWord(text.slice(c.end), [])}`;
+}
+
+/** The word's senses in display order (easier first; the data's order is not changed). */
+function displaySenses(headwordId: string): EnrichedSense[] {
+  return sensesInDisplayOrder(app.enrichment.get(headwordId)?.coreSenses ?? []);
+}
+
 /** A word with several meanings: every other meaning, each with its tone colour, under the one
  * being taught -- so the learner sees the whole word, not just this sense. */
 function renderOtherSenses(headwordId: string, currentSenseId: string): string {
-  const others = (app.enrichment.get(headwordId)?.coreSenses ?? []).filter((s) => s.senseId !== currentSenseId);
+  const others = displaySenses(headwordId).filter((s) => s.senseId !== currentSenseId);
   if (others.length === 0) return '';
   return `<div class="other-senses" data-testid="other-senses">
     <span class="mini-label">ALSO MEANS (${others.length})</span>
@@ -1115,25 +1142,44 @@ function renderWordIntro(pending: NonNullable<LessonSession['pendingIntro']>): s
       <section class="study-card">
         <span class="eyebrow muted">${escapeHtml(spelling)}</span>
         <div class="actions" style="margin:10px 0 18px"><button class="icon-button" data-action="speak" data-text="${escapeHtml(spelling)}" aria-label="Play pronunciation">${icon('sound')}</button></div>
-        ${example ? `<blockquote class="example" style="font-size:17px">${highlightWord(example.text, forms)}</blockquote>` : ''}
+        ${example ? `<blockquote class="example" style="font-size:17px">${highlightWithCollocation(example.text, forms, sense.naturalCollocations.map((c) => c.phrase))}</blockquote>` : ''}
       </section>
       <div class="actions" style="margin-top:18px;justify-content:flex-end"><button class="button" data-action="intro-recap-continue">Continue</button></div>
     </div>`;
   }
-  const collocations = sense.naturalCollocations.slice(0, 2);
-  return `<div class="study-wrap">
-    <div class="study-meta"><span>New word</span><button class="text-button" data-action="end-session">End session</button></div>
-    <section class="study-card${toneBarClass(sense)}">
-      <span class="eyebrow muted">${escapeHtml(spelling)}</span>
-      <p class="definition" style="margin-top:14px">${escapeHtml(sense.coreGlossShort)}</p>
-      ${renderNuanceScale(sense, spelling)}
+  const senses = displaySenses(pending.headwordId);
+  const others = senses.filter((s) => s.senseId !== sense.senseId);
+  const hasDeep = hasDeepCard(sense, others.length);
+  const pager = hasDeep ? `<span class="card-pager" aria-label="Page ${stage === 'deep' ? 2 : 1} of 2">${stage === 'deep' ? '2' : '1'}/2</span>` : '';
+  const meaningBadge = senses.length > 1 ? `<span class="pill meaning-badge" title="This word has ${senses.length} meanings">Meaning ${senses.findIndex((s) => s.senseId === sense.senseId) + 1}/${senses.length}</span>` : '';
+  const head = `<div class="word-card-head"><span class="word-card-headword">${escapeHtml(spelling)}</span>${sense.pos ? `<span class="muted word-card-pos">${escapeHtml(sense.pos)}</span>` : ''}${toneBadge(sense)}${meaningBadge}</div>`;
+  if (stage === 'deep') {
+    const collocations = sense.naturalCollocations.slice(0, 3);
+    return `<div class="study-wrap">
+    <div class="study-meta"><span>New word · Nuance &amp; more</span>${pager}<button class="text-button" data-action="end-session">End session</button></div>
+    <section class="study-card word-card${toneBarClass(sense)}" data-testid="word-card-deep">
+      ${head}
+      ${intensityAndCompare(sense)}
       ${sense.nuance ? `<div class="nuance" style="margin-top:14px"><span class="mini-label">NUANCE</span><p>${escapeHtml(sense.nuance)}</p></div>` : ''}
-      ${registerPills(sense)}
       ${sense.tone ? `<div class="nuance" style="margin-top:14px"><span class="mini-label">TONE</span><p>${escapeHtml(sense.tone)}</p></div>` : ''}
-      ${collocations.length > 0 ? `<div class="nuance" style="margin-top:14px"><span class="mini-label">COLLOCATIONS</span><p>${collocations.map((c) => escapeHtml(c.phrase)).join(' · ')}</p></div>` : ''}
+      ${registerPills(sense)}
+      ${collocations.length > 0 ? `<div class="nuance" style="margin-top:14px"><span class="mini-label">COLLOCATIONS</span><p>${collocations.map((c) => `<span class="colloc-mark">${escapeHtml(c.phrase)}</span>`).join(' · ')}</p></div>` : ''}
       ${renderOtherSenses(pending.headwordId, sense.senseId)}
     </section>
-    <div class="actions" style="margin-top:18px;justify-content:flex-end"><button class="button" data-action="intro-continue">Continue</button></div>
+    <div class="actions" style="margin-top:18px;justify-content:space-between"><button class="text-button" data-action="intro-prev-card">← Back</button><button class="button" data-action="intro-continue">Continue</button></div>
+  </div>`;
+  }
+  const example = sense.contextExamples[0];
+  return `<div class="study-wrap">
+    <div class="study-meta"><span>New word</span>${pager}<button class="text-button" data-action="end-session">End session</button></div>
+    <section class="study-card word-card word-card-core${toneBarClass(sense)}" data-testid="word-card-core">
+      ${head}
+      <p class="word-card-gloss">${escapeHtml(sense.coreGlossShort)}</p>
+      ${example ? `<blockquote class="example word-card-example">${highlightWithCollocation(example.text, forms, sense.naturalCollocations.map((c) => c.phrase))}</blockquote>` : ''}
+    </section>
+    <div class="actions" style="margin-top:18px;justify-content:flex-end">${hasDeep
+      ? '<button class="button" data-action="intro-next-card">Nuance &amp; compare →</button>'
+      : '<button class="button" data-action="intro-continue">Continue</button>'}</div>
   </div>`;
 }
 
@@ -1274,6 +1320,12 @@ export async function onStudyAction(action: string, target: HTMLElement): Promis
   if (action === 'intro-know') {
     dismissIntro(true);
   } else if (action === 'intro-teach') {
+    if (session?.pendingIntro) session.pendingIntro = { ...session.pendingIntro, stage: 'reveal' };
+    render();
+  } else if (action === 'intro-next-card') {
+    if (session?.pendingIntro) session.pendingIntro = { ...session.pendingIntro, stage: 'deep' };
+    render();
+  } else if (action === 'intro-prev-card') {
     if (session?.pendingIntro) session.pendingIntro = { ...session.pendingIntro, stage: 'reveal' };
     render();
   } else if (action === 'intro-continue') {

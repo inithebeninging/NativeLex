@@ -36,6 +36,11 @@ async function passIntroIfPresent(page, path) {
   } else {
     await page.click('[data-action="intro-teach"]', { timeout: 8000 });
     await page.waitForTimeout(200);
+    // The word card's second page (nuance & deep), when the word has one.
+    if (await page.locator('[data-action="intro-next-card"]').isVisible().catch(() => false)) {
+      await page.click('[data-action="intro-next-card"]', { timeout: 8000 });
+      await page.waitForTimeout(200);
+    }
     await page.click('[data-action="intro-continue"]', { timeout: 8000 });
     await page.waitForTimeout(200);
     await page.click('[data-action="intro-recap-continue"]', { timeout: 8000 });
