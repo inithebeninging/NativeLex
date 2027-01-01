@@ -149,7 +149,7 @@ export function renderArticle(main: HTMLElement): void {
       <span class="eyebrow muted">YOUR READING</span>
       <h1 style="margin-top:10px">Unlocked articles</h1>
       ${unlocked.length === 0
-        ? `<div class="panel"><p class="muted">Finish a wave's 12 lessons to unlock its first article. Nothing is unlocked yet -- keep going in Study.</p><a class="button" href="#study">${icon('layers')}Go to Study</a></div>`
+        ? `<div class="panel"><p class="muted">Finish a wave's 10 lessons to unlock its first article. Nothing is unlocked yet -- keep going in Study.</p><a class="button" href="#study">${icon('layers')}Go to Study</a></div>`
         : unlocked.map((a) => `<div class="panel"><div class="section-head"><h2>${escapeHtml(a.title)}</h2></div><p class="muted">Chapter ${a.unlockChapterIndex + 1} · ${articleMetaLine(a)}</p><a class="button lime" href="#article/${encodeURIComponent(a.articleId)}">${icon('book')}Read</a></div>`).join('')}
     </div>`;
     return;

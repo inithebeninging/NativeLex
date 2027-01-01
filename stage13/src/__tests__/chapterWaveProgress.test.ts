@@ -107,10 +107,10 @@ describe('"현재 웨이브 초기화" -- resetCurrentWave', () => {
   });
 });
 
-describe('WAVE_CONFIG stays the 12-lesson-budget completion mode this all depends on', () => {
-  it('is lesson_budget_exhausted at exactly 12', () => {
+describe('WAVE_CONFIG stays the lesson-budget completion mode this all depends on', () => {
+  it('is lesson_budget_exhausted at exactly 10 (lessons 11-12 are optional reviews)', () => {
     expect(WAVE_CONFIG.completion.mode).toBe('lesson_budget_exhausted');
-    expect(WAVE_CONFIG.completion.maxLessonsPerWaveSoftCap).toBe(12);
+    expect(WAVE_CONFIG.completion.maxLessonsPerWaveSoftCap).toBe(10);
   });
 });
 
@@ -125,5 +125,31 @@ describe('level test no longer changes lessons', () => {
     expect(app.chapters).toEqual(chapters);
     expect(app.currentWave?.waveId).toBe(wave.waveId);
     expect(app.currentWave?.candidateHeadwordIds).toEqual(['a', 'b', 'c', 'd']);
+  });
+});
+
+describe('wave completes at lesson 10; lessons 11-12 are optional reviews', () => {
+  it('a new wave completes once its 10th lesson is done', async () => {
+    const curriculum = await import('../../../stage12/src/curriculum.js');
+    const app = makeApp([{ chapterIndex: 0, headwordIds: ['a', 'b', 'c', 'd'] }]);
+    let wave = app.ensureWaveStarted(4)!;
+    for (let i = 0; i < 9; i++) wave = curriculum.completeWaveIfReady(curriculum.incrementLessonsCompleted(wave), app.clock);
+    expect(wave.status).toBe('in_progress');
+    wave = curriculum.completeWaveIfReady(curriculum.incrementLessonsCompleted(wave), app.clock);
+    expect(wave.lessonsCompleted).toBe(10);
+    expect(wave.status).toBe('completed');
+  });
+
+  it('a wave saved with the old 12-lesson cap moves to the 10-lesson cap on load', async () => {
+    const { withCoreLessonCap } = await import('../appState.js');
+    const app = makeApp([{ chapterIndex: 0, headwordIds: ['a', 'b'] }]);
+    const base = app.ensureWaveStarted(2)!;
+    const old = { ...base, completionCriteria: { ...base.completionCriteria, maxLessonsPerWaveSoftCap: 12 } };
+    expect(withCoreLessonCap({ ...old, lessonsCompleted: 10 }, app.clock).status).toBe('completed');
+    const mid = withCoreLessonCap({ ...old, lessonsCompleted: 5 }, app.clock);
+    expect(mid.status).toBe('in_progress');
+    expect(mid.completionCriteria.maxLessonsPerWaveSoftCap).toBe(10);
+    const done = { ...old, lessonsCompleted: 12, status: 'completed' as const };
+    expect(withCoreLessonCap(done, app.clock)).toBe(done);
   });
 });

@@ -15,6 +15,7 @@ import { assignLessonSlots, type SlotAssignmentInputs } from '../../../../stage1
 import { guaranteeCollocationSlot, type CollocationTier } from '../../../../stage14/src/lessonWave/collocationGuarantee.js';
 import { currentLessonIndex, lessonPhase as waveLessonPhase, isWaveLessonsComplete, predictedLastNewWordLesson as lessonPacingPredict } from '../../../../stage14/src/lessonWave/lessonPacing.js';
 import type { LessonSlotPlan, SlotAssignment } from '../../../../stage14/src/lessonWave/types.js';
+import { WAVE_CORE_LESSONS, WAVE_TOTAL_LESSONS } from '../../../../stage14/src/lessonWave/types.js';
 import { linkToCoreSense } from '../../../../stage14/src/generators/questionGuards.js';
 import { answerIsTarget, targetForms } from '../../../../stage10/src/generators/answerLeak.js';
 import { isArticleUnlocked } from '../../../../stage14/src/articles/articleUnlock.js';
@@ -762,6 +763,15 @@ function renderLessonReplayPicker(wave: WaveState, upToLesson: number): string {
   return `<div class="panel" style="margin-top:14px"><p class="muted" style="margin-bottom:10px">Redo any lesson you've already done, just for practice -- it won't change your wave progress.</p><div class="actions" style="flex-wrap:wrap">${buttons}</div></div>`;
 }
 
+/** Lessons 11-12 of the wave calendar, as optional reviews: played like a lesson replay, so they
+ * never change the wave's progress, and skipping them blocks nothing. */
+function renderOptionalReviews(wave: WaveState): string {
+  const buttons = Array.from({ length: WAVE_TOTAL_LESSONS - WAVE_CORE_LESSONS }, (_, i) => i + 1)
+    .map((n) => `<button class="button secondary small" data-action="replay-lesson" data-wave-id="${escapeHtml(wave.waveId)}" data-lesson="${WAVE_CORE_LESSONS + n}">Review ${n}</button>`)
+    .join('');
+  return `<div class="panel" style="margin-top:14px"><div class="section-head"><h2>Review</h2><span class="pill">Optional</span></div><p class="muted" style="margin-bottom:10px">Extra review of this wave's words. Skip it if you like -- the next wave is already open.</p><div class="actions" style="flex-wrap:wrap">${buttons}</div></div>`;
+}
+
 function renderWaveIntro(wave: WaveState): string {
   const confirmed = wave.confirmedHeadwordIds.length;
   const introduced = wave.introducedHeadwordIds.length;
@@ -772,10 +782,10 @@ function renderWaveIntro(wave: WaveState): string {
   // own comment) -- the CURRENT lesson's dot instead uses the real, pool-driven `phase` above,
   // never a fixed lesson number.
   const predictedLastNewWordLesson = lessonPacingPredict(wave.candidateHeadwordIds.length);
-  const lessonTrack = Array.from({ length: 12 }, (_, i) => i + 1)
+  const lessonTrack = Array.from({ length: WAVE_CORE_LESSONS }, (_, i) => i + 1)
     .map((l) => `<span class="dot ${l < lesson ? 'confirmed' : l === lesson ? 'introduced' : ''}" title="Lesson ${l}${l === lesson ? (phase === 'review_only' ? ' (review)' : '') : l > predictedLastNewWordLesson ? ' (review)' : ''}"></span>`)
     .join('');
-  return `<div class="panel"><div class="section-head"><h2>Chapter ${wave.chapterIndex + 1} · Wave ${wave.waveIndex + 1}</h2><span class="pill">Lesson ${lesson} of 12</span></div>
+  return `<div class="panel"><div class="section-head"><h2>Chapter ${wave.chapterIndex + 1} · Wave ${wave.waveIndex + 1}</h2><span class="pill">Lesson ${lesson} of ${WAVE_CORE_LESSONS}</span></div>
     <div class="wave-track">${lessonTrack}</div>
     <p class="muted">${phase === 'review_only' ? 'Review lesson -- no new words today, just consolidating what you already have.' : `${introduced} of ${wave.candidateHeadwordIds.length} candidate words introduced so far (${confirmed}/${target} confirmed).`}</p>
     <div class="actions"><button class="button" data-action="start-lesson">${icon('layers')}Start lesson (${LESSON_BUDGET.questionsPerLesson} questions, ~10 min)</button><button class="text-button" data-action="reset-wave-confirm">Reset this wave</button></div>
@@ -839,7 +849,7 @@ function renderLevelDetail(chapterIndices: number[], displayChapterIndex: number
   const blocks = chapterIndices.map((ci) => {
     const waves = app.waves.filter((w) => w.chapterIndex === ci).sort((a, b) => a.waveIndex - b.waveIndex);
     const waveLines = waves.map((w) => {
-      const status = w.status === 'completed' ? 'Done · 12 of 12 lessons' : `In progress · Lesson ${currentLessonIndex(w)} of 12`;
+      const status = w.status === 'completed' ? `Done · ${WAVE_CORE_LESSONS} of ${WAVE_CORE_LESSONS} lessons` : `In progress · Lesson ${currentLessonIndex(w)} of ${WAVE_CORE_LESSONS}`;
       const replay = w.status === 'completed' ? ` <button class="text-button" data-action="replay-lesson" data-wave-id="${escapeHtml(w.waveId)}" data-lesson="1">Redo lesson 1</button>` : '';
       return `<li>Wave ${w.waveIndex + 1} <span class="muted">${status}</span>${replay}</li>`;
     });
@@ -851,11 +861,12 @@ function renderLevelDetail(chapterIndices: number[], displayChapterIndex: number
 
 function renderWaveComplete(wave: WaveState): string {
   const article = [...app.articles.values()].find((a) => isArticleUnlocked(a, app.waves) && a.unlockChapterIndex === wave.chapterIndex);
-  return `<div class="panel"><div class="section-head"><h2>Wave complete -- all 12 lessons done</h2>${icon('check')}</div>
+  return `<div class="panel"><div class="section-head"><h2>Wave complete -- all ${WAVE_CORE_LESSONS} lessons done</h2>${icon('check')}</div>
     <p class="muted">${wave.confirmedHeadwordIds.length} of ${wave.targetNewWordCount} target words reached this wave's confirmation bar. Time Attack is now unlocked -- it's a timed challenge, not a requirement to move on.</p>
     ${article ? `<div class="capture-note" style="margin-top:14px"><blockquote>${icon('book')} "${escapeHtml(article.title)}" is now unlocked.</blockquote><a class="button lime" href="#article/${encodeURIComponent(article.articleId)}" style="margin-top:10px">Read it</a></div>` : ''}
     <div class="actions" style="margin-top:14px"><button class="button" data-action="start-wave-review">Comprehensive wave review</button><button class="button secondary" data-action="start-time-attack">${icon('lightning')}Time Attack</button><button class="button ghost" data-action="next-wave">Start next wave</button></div></div>
-    ${renderLessonReplayPicker(wave, 12)}`;
+    ${renderOptionalReviews(wave)}
+    ${renderLessonReplayPicker(wave, WAVE_CORE_LESSONS)}`;
 }
 
 export function renderStudy(main: HTMLElement): void {

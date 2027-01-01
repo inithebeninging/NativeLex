@@ -110,7 +110,7 @@ async function answerOneQuestion(page) {
 async function completeTodaysLesson(page, viewport, lessonIndex) {
   await page.waitForTimeout(350);
   const dayPill = await page.locator('.pill').first().textContent().catch(() => '');
-  step(`[${viewport}] lesson ${lessonIndex}: wave intro shows "Lesson ${lessonIndex} of 12"`, (dayPill ?? '').includes(`Lesson ${lessonIndex} of 12`), `got "${dayPill}"`);
+  step(`[${viewport}] lesson ${lessonIndex}: wave intro shows "Lesson ${lessonIndex} of 10"`, (dayPill ?? '').includes(`Lesson ${lessonIndex} of 10`), `got "${dayPill}"`);
 
   // Alternate which intro branch gets exercised per lesson, so both "I know this word"
   // (straight to deepening) and "Teach me" (reveal, then warmup) get real coverage across the
@@ -241,7 +241,7 @@ async function run() {
     let knowPathExercised = false;
     let teachPathExercised = false;
     let autoAdvanceObserved = false;
-    for (let lessonNum = 1; lessonNum <= 12; lessonNum++) {
+    for (let lessonNum = 1; lessonNum <= 10; lessonNum++) {
       const { slotRoles, introHandled, introPath, sawAutoAdvance } = await completeTodaysLesson(page, viewport.name, lessonNum);
       allSlotLabels.push(...slotRoles);
       if (introHandled && introPath === 'know') knowPathExercised = true;
@@ -249,7 +249,7 @@ async function run() {
       if (sawAutoAdvance) autoAdvanceObserved = true;
       if (lessonNum === 2) await verifyLessonReplayDoesNotAdvanceWave(page, viewport.name);
     }
-    step(`[${viewport.name}] no daily lock -- all 12 lessons completed back-to-back without any "come back tomorrow" block`, true);
+    step(`[${viewport.name}] no daily lock -- all 10 lessons completed back-to-back without any "come back tomorrow" block`, true);
     step(`[${viewport.name}] "I already know this word" intro path exercised on at least one lesson`, knowPathExercised);
     step(`[${viewport.name}] "Teach me" intro path exercised on at least one lesson`, teachPathExercised);
     step(`[${viewport.name}] first-try-correct answers auto-advance without a feedback panel or "Next" click`, autoAdvanceObserved);
@@ -275,7 +275,7 @@ async function run() {
 
     await page.waitForTimeout(500);
     const waveCompleteVisible = await page.locator('h2:has-text("Wave complete")').isVisible().catch(() => false);
-    step(`[${viewport.name}] wave shows "Wave complete" after exactly 12 lessons`, waveCompleteVisible);
+    step(`[${viewport.name}] wave shows "Wave complete" after exactly 10 lessons`, waveCompleteVisible);
 
     await page.click('a[href="#dex"]');
     await page.waitForTimeout(400);
@@ -376,7 +376,7 @@ async function run() {
       await nextWaveBtn.click();
       await page.waitForTimeout(400);
       step(`[${viewport.name}] "Start next wave" moves on to chapter 2's own fresh wave`, await page.locator('h1:has-text("Chapter 2")').isVisible().catch(() => false));
-      step(`[${viewport.name}] the new wave starts at lesson 1 of 12, not carried over from the old wave`, await page.locator('.pill:has-text("Lesson 1 of 12")').isVisible().catch(() => false));
+      step(`[${viewport.name}] the new wave starts at lesson 1 of 10, not carried over from the old wave`, await page.locator('.pill:has-text("Lesson 1 of 10")').isVisible().catch(() => false));
     } else {
       step(`[${viewport.name}] "Start next wave" button appears after wave completion`, false, 'button was never visible');
     }

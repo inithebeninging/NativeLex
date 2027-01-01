@@ -5,6 +5,7 @@
 import type { Clock, LexiconEntry, ReadinessState, WaveState } from '../../stage12/src/types.js';
 import { SessionOrchestrator, type SessionOrchestratorOptions } from '../../stage12/src/sessionOrchestrator.js';
 import * as curriculum from '../../stage12/src/curriculum.js';
+import { WAVE_CORE_LESSONS } from '../../stage14/src/lessonWave/types.js';
 import type { ChapterSlice, WaveConfig } from '../../stage12/src/curriculum.js';
 import { ContentStore, type ContentManifest } from './engine/browserContentLoader.js';
 import { buildOrchestratorConfig, buildAdaptiveWeightConfig, buildReviewQueueConfig } from './engine/browserConfigLoader.js';
@@ -38,16 +39,24 @@ export class RealClock implements Clock {
   }
 }
 
-/** Completion mode is 'lesson_budget_exhausted' at exactly 12, not 'either' -- this IS the
- * 12-lesson curriculum wave structure (see stage14/src/lessonWave/lessonPacing.ts:
- * WAVE_TOTAL_LESSONS). A wave's lesson index/phase is always wave.lessonsCompleted-derived (never
- * a calendar day), so the wave MUST complete at lesson 12 exactly, never earlier from
- * confirmation alone and never later from a soft cap -- otherwise Stage14's pool-driven
- * review-only phase and the article-unlock trigger (wave.status === 'completed') would drift out
- * of sync with this constant. */
+/** Completion mode is 'lesson_budget_exhausted' at exactly WAVE_CORE_LESSONS (10), not 'either':
+ * a wave completes when its 10th lesson is done (never earlier from confirmation alone), which
+ * opens the next wave and the article unlock (wave.status === 'completed'). Lessons 11-12 of the
+ * 12-lesson calendar (stage14 lessonPacing, WAVE_TOTAL_LESSONS) are the optional Review 1/2,
+ * played from the completed wave without moving progress. Waves saved when the cap was 12 are
+ * brought to 10 on load (withCoreLessonCap). */
+/** A wave in progress that was saved with the old 12-lesson cap gets the 10-lesson cap, and
+ * completes now if it already has 10 lessons done. Completed waves and all other fields stay as
+ * saved, so the stored shape is unchanged. */
+export function withCoreLessonCap(wave: WaveState, clock: Clock): WaveState {
+  const c = wave.completionCriteria;
+  if (wave.status !== 'in_progress' || c.mode !== 'lesson_budget_exhausted' || c.maxLessonsPerWaveSoftCap <= WAVE_CORE_LESSONS) return wave;
+  return curriculum.completeWaveIfReady({ ...wave, completionCriteria: { ...c, maxLessonsPerWaveSoftCap: WAVE_CORE_LESSONS } }, clock);
+}
+
 export const WAVE_CONFIG: WaveConfig = {
   candidateMultiplierDefault: 2.5,
-  completion: { mode: 'lesson_budget_exhausted', minReadinessForConfirmed: 'usage_ready', maxLessonsPerWaveSoftCap: 12 },
+  completion: { mode: 'lesson_budget_exhausted', minReadinessForConfirmed: 'usage_ready', maxLessonsPerWaveSoftCap: WAVE_CORE_LESSONS },
   waveNewIntakeTaperStartRatio: 0.6,
 };
 export const LESSON_BUDGET = { questionsPerLesson: 10, secondsPerQuestionEstimate: 18 };
@@ -406,7 +415,7 @@ export class AppState {
     this.lastSavedAtUtc = envelope?.lastSavedAtUtc ?? null;
     const restored = buildOrchestratorFromEnvelope(this.clock, this.options, envelope ?? undefined);
     this.orch = restored.orch;
-    this.waves = restored.waves;
+    this.waves = restored.waves.map((w) => withCoreLessonCap(w, this.clock));
     this.lexiconEntries = restored.lexiconEntries;
     this.producedThisWave = new Map(restored.producedThisWave.map((p) => [p.waveId, new Set(p.headwordIds)]));
     this.lastLessonIntroducedByWave = new Map(restored.lastLessonIntroducedByWave.map((p) => [p.waveId, p.headwordIds]));
