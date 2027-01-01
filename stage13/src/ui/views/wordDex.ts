@@ -14,8 +14,8 @@ import type { GraduationState } from '../../../../stage14/src/mastery/types.js';
 import { escapeHtml } from '../dom.js';
 import { icon } from '../icons.js';
 import { render } from '../renderLoop.js';
-import { speakText, REGISTER_LABELS } from './study.js';
-import { renderNuanceScale, toneBarClass } from '../nuanceScale.js';
+import { speakText } from './study.js';
+import { registerPills, renderNuanceScale, toneBarClass } from '../nuanceScale.js';
 import { dexTab, onPhraseDexAction, renderPhraseTab, setDexTab } from './phraseDex.js';
 
 /** The Words / Phrases switch -- only when the phrase set loaded (else the Dex looks as before). */
@@ -80,7 +80,7 @@ function renderDetail(headwordId: string): string {
         <p class="definition">${escapeHtml(sense.coreGlossShort)}</p>
         ${renderNuanceScale(sense, spelling)}
         ${sense.nuance ? `<div class="nuance" style="margin-top:10px"><span class="mini-label">NUANCE</span><p>${escapeHtml(sense.nuance)}</p></div>` : ''}
-        ${sense.register.length > 0 ? `<div class="actions" style="margin-top:10px">${sense.register.map((r) => `<span class="pill">${escapeHtml(REGISTER_LABELS[r] ?? r)}</span>`).join('')}</div>` : ''}
+        ${registerPills(sense)}
         ${sense.naturalCollocations.length > 0 ? `<div class="nuance" style="margin-top:10px"><span class="mini-label">COLLOCATIONS</span><p>${sense.naturalCollocations.map((c) => escapeHtml(c.phrase)).join(' · ')}</p></div>` : ''}
       </div>`
       )

@@ -15,6 +15,7 @@ import { loadEnrichmentMap } from './engine/browserEnrichmentLoader.js';
 import { loadArticlesMap } from './engine/browserArticleLoader.js';
 import { loadDailyPhrases } from './engine/browserPhraseLoader.js';
 import { clearSeenPhrases } from './storage/phraseStore.js';
+import { clearPracticeDone } from './storage/practiceStore.js';
 import type { DailyPhraseSet } from '../../stage14/src/phrases/phraseOfDay.js';
 import { loadMasterySignalConfig } from './engine/browserMasterySignalConfigLoader.js';
 import { IndexedDbStorageAdapter } from './storage/indexedDb.js';
@@ -327,6 +328,7 @@ export class AppState {
   async resetLearningProgress(): Promise<void> {
     const { settings, lexiconEntries } = this;
     clearSeenPhrases();
+    clearPracticeDone();
     this.applyEnvelope(undefined);
     this.settings = settings;
     this.lexiconEntries = lexiconEntries;

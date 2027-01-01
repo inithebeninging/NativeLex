@@ -302,6 +302,9 @@ dialog::backdrop { background: var(--backdrop); backdrop-filter: blur(3px); }
 .tone-positive { --tone-color: #2f9466; }
 .tone-negative { --tone-color: #8659bd; }
 .tone-offensive { --tone-color: #c94a3c; }
+.tone-academic { --tone-color: #2b7f9e; }
+.tone-official { --tone-color: #8a6a2f; }
+.tone-literature { --tone-color: #b0487f; }
 .nuance-scale { margin-top: 12px; }
 .nuance-scale-head { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
 .tone-badge { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; color: #fff; background: var(--tone-color); }
@@ -353,3 +356,6 @@ dialog::backdrop { background: var(--backdrop); backdrop-filter: blur(3px); }
 .dex-tab { border: 0; background: transparent; color: var(--muted); font: inherit; font-size: 14px; padding: 6px 14px; border-radius: 7px; cursor: pointer; }
 .dex-tab.active { background: var(--green-soft); color: var(--ink); font-weight: 600; }
 [data-testid="phrase-practice"] .mcq-option.correct:disabled, [data-testid="phrase-practice"] .mcq-option.incorrect:disabled { opacity: 1; }
+/* Light tint of the sense's tone colour (lesson intro + Word Dex) */
+.tone-tint { background: color-mix(in srgb, var(--tone-color) 6%, var(--card-bg)); }
+.lesson-chip.done { background: var(--green); border-color: var(--green); color: var(--card-bg); font-weight: 600; }

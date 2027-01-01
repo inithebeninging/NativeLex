@@ -23,12 +23,13 @@ import { isGraduated } from '../../../../stage14/src/mastery/graduation.js';
 import { createSlotQuestionResolver, isMultiSentenceReassembly } from '../../../../stage14/src/lessonWave/slotQuestions.js';
 import { renderPhraseOfDayCard } from './phraseOfDayCard.js';
 import { openPhrasePractice } from './phraseDex.js';
+import { loadPracticeDone, markPracticeDone, practiceLessonKey } from '../../storage/practiceStore.js';
 import { navigateTo } from '../router.js';
 import { InMemoryExampleMemory, LessonQuestionLog } from '../../../../stage14/src/lessonWave/slotQuestions.js';
 import type { EnrichedSense } from '../../../../stage14/src/types.js';
 import { crossWaveUnresolvedHeadwordIds } from '../../../../stage14/src/lessonWave/crossWaveReview.js';
 import { totalExposuresForHeadword, hasUnmetGraduationSignal, prioritizeByExposureAndSignals, applyExposureHold, heldReviewDue } from '../../../../stage14/src/lessonWave/exposurePriority.js';
-import { renderNuanceScale, toneBarClass } from '../nuanceScale.js';
+import { registerPills, renderNuanceScale, toneBarClass } from '../nuanceScale.js';
 import { buildPrecheckItems, isPrecheckActive, offerPrecheck, onPrecheckAction, renderPrecheck, takePrecheckTeachDirect } from './precheck.js';
 
 /** Keeps a Stage10 question only if it teaches one of this word's core senses (see
@@ -149,7 +150,9 @@ interface LessonSession {
    * definition/nuance/register/tone/collocation teach screen (only reached via "Teach me").
    * 'recap' = the sentence shown again, highlighted, ONE more time before moving on -- no
    * question, no grading (see dismissIntroWithoutQuiz). */
-  pendingIntro: { headwordId: string; card: Card; sense: EnrichedSense; stage: 'ask' | 'reveal' | 'recap'; thenAsk: boolean } | null;
+  /** fromPrecheck: the pre-check already asked about this word, so its intro still opens on the
+   * example sentence but with only "Continue" (no second "Do you know this word?"). */
+  pendingIntro: { headwordId: string; card: Card; sense: EnrichedSense; stage: 'ask' | 'reveal' | 'recap'; thenAsk: boolean; fromPrecheck?: boolean } | null;
   /** headwordIds whose intro was already shown in THIS session, so no intro can ever loop. */
   introShown: Set<string>;
   /** headwordIds the learner marked "I already know this word" during THIS lesson's intro --
@@ -384,9 +387,14 @@ async function startPracticeLesson(chapterIndex: number, part: number, lessonInd
     toast('This practice lesson could not be built right now.');
     return;
   }
+  currentPracticeKey = practiceLessonKey(chapterIndex, part, lessonIndex);
   // First-time study gets a pre-check: every word of this practice lesson the learner hasn't been
-  // taught (up to its cap). Practice records nothing, so this comes back on every visit; words
-  // that stay still get their word introduction.
+  // taught (up to its cap); a practice lesson already finished has none. Words that stay still
+  // get their word introduction.
+  if (loadPracticeDone().has(currentPracticeKey)) {
+    startLessonWithPlan(built.plan, built.slotPlan, false, true);
+    return;
+  }
   const untaught = Array.from(new Set(built.slotPlan.slots
     .slice().sort((a, b) => Number(b.role === 'context_intro') - Number(a.role === 'context_intro'))
     .map((sl) => sl.headwordId)))
@@ -563,7 +571,11 @@ function finalizeLessonCompletion(): void {
   const passed = accuracy > 0.5;
   session.completionRecorded = true;
   session.lessonPassed = passed;
-  if (session.practice) return; // practice records nothing, not even daily progress
+  if (session.practice) {
+    // Practice records nothing (not even daily progress) -- only the "done" mark of a passed one.
+    if (passed && currentPracticeKey) markPracticeDone(currentPracticeKey);
+    return;
+  }
   app.orch.completeLesson();
   if (session.slotPlan && session.countsTowardWave && passed) {
     // The lesson's own wave: lessons 11-12 run on a wave that already completed at lesson 10 (and
@@ -615,7 +627,7 @@ function loadCurrentQuestion(): void {
     const missedSenseId = session.precheckTeachDirect.get(item.headwordId) ?? null;
     const sense = (missedSenseId ? app.enrichment.get(item.headwordId)?.coreSenses.find((s) => s.senseId === missedSenseId) : undefined) ?? app.introSense(item.headwordId);
     if (sense) {
-      session.pendingIntro = { headwordId: item.headwordId, card, sense, stage: teachDirect ? 'reveal' : 'ask', thenAsk: slot?.role !== 'context_intro' };
+      session.pendingIntro = { headwordId: item.headwordId, card, sense, stage: 'ask', thenAsk: slot?.role !== 'context_intro', fromPrecheck: teachDirect };
       session.question = null;
       session.card = card;
       return;
@@ -766,6 +778,7 @@ function nextQuestion(): void {
 
 function endSession(): void {
   session = null;
+  currentPracticeKey = null;
   app.practiceChapter = null;
   app.runtime.practiceMode = false;
   render();
@@ -908,14 +921,21 @@ function renderLevels(displayChapterIndex: number): string {
   return `<div class="panel" style="margin-top:14px"><div class="section-head"><h2>Levels</h2></div><div class="level-list">${rows.join('')}</div></div>`;
 }
 
+/** The practice lesson being played (practiceLessonKey), so finishing it can mark it done. */
+let currentPracticeKey: string | null = null;
+
 /** Practice lessons of a chapter (level-test unlock): per wave-sized part of the chapter, its 12
  * lessons, playable any time. Practice records nothing. */
 function renderPracticeLessons(ci: number): string {
   const words = app.chapters[ci]?.headwordIds.length ?? 0;
   const parts = Math.max(1, Math.ceil(words / WAVE_WORD_CAP));
+  const done = loadPracticeDone();
   return Array.from({ length: parts }, (_, part) => {
     const buttons = Array.from({ length: WAVE_TOTAL_LESSONS }, (_, i) => i + 1)
-      .map((l) => `<button class="lesson-chip" data-action="start-practice" data-chapter="${ci}" data-part="${part}" data-lesson="${l}" title="Practice lesson ${l}${l > WAVE_CORE_LESSONS ? ' (review)' : ''}">${l}</button>`)
+      .map((l) => {
+        const isDone = done.has(practiceLessonKey(ci, part, l));
+        return `<button class="lesson-chip${isDone ? ' done' : ''}" data-action="start-practice" data-chapter="${ci}" data-part="${part}" data-lesson="${l}" title="Practice lesson ${l}${l > WAVE_CORE_LESSONS ? ' (review)' : ''}${isDone ? ' -- done' : ''}" aria-label="Practice lesson ${l}${isDone ? ', done' : ''}">${l}</button>`;
+      })
       .join('');
     return `<li class="practice-row"><span class="muted">${parts > 1 ? `Wave ${part + 1} practice` : 'Practice'}</span><span class="lesson-chips">${buttons}</span></li>`;
   }).join('');
@@ -1041,14 +1061,6 @@ function highlightWord(text: string, forms: readonly string[]): string {
   return escapeHtml(text);
 }
 
-export const REGISTER_LABELS: Record<string, string> = {
-  neutral: 'Neutral',
-  formal: 'Formal',
-  informal: 'Informal',
-  official: 'Official',
-  academic: 'Academic',
-  literature: 'Literature',
-};
 
 function renderWordIntro(pending: NonNullable<LessonSession['pendingIntro']>): string {
   const { card, sense, stage } = pending;
@@ -1062,12 +1074,14 @@ function renderWordIntro(pending: NonNullable<LessonSession['pendingIntro']>): s
         <span class="eyebrow muted">${escapeHtml(spelling)}</span>
         <div class="actions" style="margin:10px 0 18px"><button class="icon-button" data-action="speak" data-text="${escapeHtml(spelling)}" aria-label="Play pronunciation">${icon('sound')}</button></div>
         ${example ? `<blockquote class="example" style="font-size:17px">${highlightWord(example.text, forms)}</blockquote>` : ''}
-        <p class="muted" style="margin-top:14px">Do you know this word?</p>
+        ${pending.fromPrecheck ? '' : '<p class="muted" style="margin-top:14px">Do you know this word?</p>'}
       </section>
-      <div class="actions" style="margin-top:18px;justify-content:space-between">
+      ${pending.fromPrecheck
+        ? '<div class="actions" style="margin-top:18px;justify-content:flex-end"><button class="button" data-action="intro-teach">Continue</button></div>'
+        : `<div class="actions" style="margin-top:18px;justify-content:space-between">
         <button class="button secondary" data-action="intro-know">I know this word</button>
         <button class="button" data-action="intro-teach">Teach me</button>
-      </div>
+      </div>`}
     </div>`;
   }
   if (stage === 'recap') {
@@ -1090,7 +1104,7 @@ function renderWordIntro(pending: NonNullable<LessonSession['pendingIntro']>): s
       <p class="definition" style="margin-top:14px">${escapeHtml(sense.coreGlossShort)}</p>
       ${renderNuanceScale(sense, spelling)}
       ${sense.nuance ? `<div class="nuance" style="margin-top:14px"><span class="mini-label">NUANCE</span><p>${escapeHtml(sense.nuance)}</p></div>` : ''}
-      ${sense.register.length > 0 ? `<div class="actions" style="margin-top:10px">${sense.register.map((r) => `<span class="pill">${escapeHtml(REGISTER_LABELS[r] ?? r)}</span>`).join('')}</div>` : ''}
+      ${registerPills(sense)}
       ${sense.tone ? `<div class="nuance" style="margin-top:14px"><span class="mini-label">TONE</span><p>${escapeHtml(sense.tone)}</p></div>` : ''}
       ${collocations.length > 0 ? `<div class="nuance" style="margin-top:14px"><span class="mini-label">COLLOCATIONS</span><p>${collocations.map((c) => escapeHtml(c.phrase)).join(' · ')}</p></div>` : ''}
     </section>
@@ -1108,7 +1122,7 @@ function renderActiveSession(main: HTMLElement): void {
     const total = session.plan.items.length;
     const passed = session.lessonPassed ?? true;
     main.innerHTML = session.practice
-      ? `<div class="study-wrap result"><span class="eyebrow muted">PRACTICE DONE</span><div class="result-big">${session.correctCount}/${total}</div><h1>Good practice.</h1><p class="muted">Practice lessons are just for you: nothing here is recorded as learned, and your path, reviews and Word Dex are unchanged.</p><div class="actions" style="justify-content:center;margin-top:20px"><button class="button" data-action="end-session">Back to Study</button></div></div>`
+      ? `<div class="study-wrap result"><span class="eyebrow muted">PRACTICE DONE</span><div class="result-big">${session.correctCount}/${total}</div><h1>${passed ? 'Practice lesson done.' : 'Good practice.'}</h1><p class="muted">${passed ? 'It is now marked done in Levels. ' : 'Under half right this time, so it is not marked done yet -- try it again whenever you like. '}Practice is just for you: your path, reviews and Word Dex are unchanged.</p><div class="actions" style="justify-content:center;margin-top:20px"><button class="button" data-action="end-session">Back to Study</button></div></div>`
       : total === 0
       ? `<div class="study-wrap result"><span class="eyebrow muted">LESSON COMPLETE</span><div class="result-big">${icon('check')}</div><h1>You already knew this lesson's words.</h1><p class="muted">The pre-check took every new word out of this lesson, so it counts as done. Mastered words are in your Word Dex.</p><div class="actions" style="justify-content:center;margin-top:20px"><button class="button" data-action="end-session">Back to Study</button></div></div>`
       : passed

@@ -15,7 +15,7 @@ describe('nuance scale on word cards', () => {
   it('shows tone badge, colour bar class, 4/5 gauge and the group comparison', () => {
     const s = sense({ nuanceGroup: 'unwillingness', intensity: 4, nuanceTone: 'formal', compareWith: ['reluctant', 'unwilling'] });
     const html = renderNuanceScale(s, 'loath');
-    expect(toneBarClass(s)).toBe(' tone-bar tone-formal');
+    expect(toneBarClass(s)).toBe(' tone-bar tone-tint tone-formal');
     expect(html).toContain('tone-badge tone-formal');
     expect(html).toContain('4/5 ■■■■□');
     expect(html).toMatch(/reluctant[\s\S]*loath/); // mildest first
@@ -27,5 +27,11 @@ describe('nuance scale on word cards', () => {
     const out = applyNuanceScales(new Map([['h', { headwordId: 'h', spelling: 'h', coreSenses: [sense({ senseId: id })] } as never]]), NUANCE_SCALES);
     expect(out.get('h')!.coreSenses[0]!.intensity).toBeGreaterThan(0);
     expect(Object.keys(NUANCE_SCALES.groups)).toContain('embarrassment');
+  });
+
+  it('a real sense without the overlay still gets a colour from its connotation / register', () => {
+    const s = sense({ connotation: 'Negative: suggests something bad', register: ['formal'] } as Partial<EnrichedSense>);
+    expect(toneBarClass(s)).toBe(' tone-bar tone-tint tone-negative');
+    expect(renderNuanceScale(s, 'grim')).toContain('tone-badge tone-negative');
   });
 });

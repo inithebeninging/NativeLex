@@ -1,12 +1,25 @@
 /** Word-card nuance visuals: a nuance-type colour bar + badge, an intensity gauge (4/5 ■■■■□) and,
  * when the sense names words to compare with, a small intensity comparison bar for its group.
  * Every function returns '' for a sense without the data, so existing cards render unchanged. */
-import type { EnrichedSense, NuanceTone } from '../../../stage14/src/types.js';
+import type { EnrichedSense } from '../../../stage14/src/types.js';
 import { comparisonRows, intensityGauge, MAX_INTENSITY } from '../../../stage14/src/nuance/nuanceScale.js';
 import { NUANCE_SCALES } from '../engine/nuanceScales.js';
+import { displayTone, type DisplayTone } from '../../../stage14/src/nuance/displayTone.js';
 import { escapeHtml } from './dom.js';
 
-export const NUANCE_TONE_LABELS: Record<NuanceTone, string> = {
+export const REGISTER_LABELS: Record<string, string> = {
+  neutral: 'Neutral',
+  formal: 'Formal',
+  informal: 'Informal',
+  official: 'Official',
+  academic: 'Academic',
+  literature: 'Literature',
+};
+
+export const NUANCE_TONE_LABELS: Record<DisplayTone, string> = {
+  academic: 'Academic',
+  official: 'Official',
+  literature: 'Literary',
   neutral: 'Neutral',
   formal: 'Formal',
   informal: 'Informal',
@@ -15,14 +28,24 @@ export const NUANCE_TONE_LABELS: Record<NuanceTone, string> = {
   offensive: 'Offensive',
 };
 
-/** Class for the card's left colour bar ('' when the sense has no nuance type). */
+/** The sense's register pills, minus the one the tone badge already says (e.g. "Neutral"). */
+export function registerPills(sense: EnrichedSense): string {
+  const tone = displayTone(sense);
+  const shown = sense.register.filter((r) => r !== tone);
+  return shown.length > 0 ? `<div class="actions" style="margin-top:10px">${shown.map((r) => `<span class="pill">${escapeHtml(REGISTER_LABELS[r] ?? r)}</span>`).join('')}</div>` : '';
+}
+
+/** Class for the card's left colour bar + light tint ('' when the sense has no tone at all).
+ * The tone comes from displayTone: the editorial nuanceTone, else connotation/register. */
 export function toneBarClass(sense: EnrichedSense): string {
-  return sense.nuanceTone ? ` tone-bar tone-${sense.nuanceTone}` : '';
+  const tone = displayTone(sense);
+  return tone ? ` tone-bar tone-tint tone-${tone}` : '';
 }
 
 export function renderNuanceScale(sense: EnrichedSense, spelling: string): string {
-  if (!sense.nuanceTone && !sense.intensity) return '';
-  const badge = sense.nuanceTone ? `<span class="tone-badge tone-${sense.nuanceTone}">${NUANCE_TONE_LABELS[sense.nuanceTone]}</span>` : '';
+  const tone = displayTone(sense);
+  if (!tone && !sense.intensity) return '';
+  const badge = tone ? `<span class="tone-badge tone-${tone}">${NUANCE_TONE_LABELS[tone]}</span>` : '';
   const gauge = sense.intensity
     ? `<span class="intensity-gauge" aria-label="Intensity ${sense.intensity} of ${MAX_INTENSITY}"><span class="mini-label">INTENSITY</span> <span aria-hidden="true">${intensityGauge(sense.intensity)}</span></span>`
     : '';
