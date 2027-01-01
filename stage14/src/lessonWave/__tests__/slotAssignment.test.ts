@@ -143,11 +143,14 @@ describe('lesson 1 is longer: word introduction is independent, not carved out o
 });
 
 describe('"도입 단어는 일차가 아니라 레슨에 따라, 단어 풀이 소진될 때까지 도입" -- review phase is pool-driven, not lesson-number-driven', () => {
-  it('a wave with real supply left still introduces new words well past lesson 10 -- no hardcoded lesson-11 cutoff', () => {
-    const wave = fakeWave({ candidateHeadwordIds: ALL_CANDIDATES, introducedHeadwordIds: ['a', 'b', 'c'], lessonsCompleted: 10 });
-    const plan = assignLessonSlots(baseInputs({ wave, lessonIndex: 11 }));
-    expect(plan.phase).toBe('new_and_cumulative');
-    expect(plan.slots.filter((s) => s.role === 'context_intro')).toHaveLength(2);
+  it('a wave with real supply left introduces new words up to lesson 10; lessons 11-12 are review-only', () => {
+    const wave = fakeWave({ candidateHeadwordIds: ALL_CANDIDATES, introducedHeadwordIds: ['a', 'b', 'c'], lessonsCompleted: 9 });
+    const lesson10 = assignLessonSlots(baseInputs({ wave, lessonIndex: 10 }));
+    expect(lesson10.phase).toBe('new_and_cumulative');
+    expect(lesson10.slots.filter((s) => s.role === 'context_intro')).toHaveLength(2);
+    const lesson11 = assignLessonSlots(baseInputs({ wave: { ...wave, lessonsCompleted: 10 }, lessonIndex: 11 }));
+    expect(lesson11.phase).toBe('review_only');
+    expect(lesson11.slots.filter((s) => s.role === 'context_intro')).toHaveLength(0);
   });
 
   it('a smaller wave whose pool is already fully introduced goes review_only immediately, even at lesson 2', () => {

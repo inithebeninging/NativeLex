@@ -33,9 +33,11 @@ export type ReviewSource = 'recent_lesson' | 'weak_earlier' | 'long_term_or_wron
 export type DeepeningSubType = 'nuance' | 'novel_sentence' | 'synonym_discrimination' | 'collocation_discrimination';
 
 export const WAVE_TOTAL_LESSONS = 12;
-/** Lessons 1..10 are the wave's required lessons: completing lesson 10 completes the wave and
- * opens the next one. Lessons 11 and 12 (review-only under the default pacing) stay available as
- * the optional "Review 1" and "Review 2". */
+/** Structure: a chapter is made of waves (as many as its word pool needs -- a bigger chapter simply
+ * gets more waves), and a wave is WAVE_TOTAL_LESSONS (12) lessons. Lessons 1..WAVE_CORE_LESSONS
+ * (10) introduce the wave's words; finishing lesson 10 completes the wave for progress, so the
+ * next wave opens. Lessons 11 and 12 stay in the same wave as review-only lessons (never a new
+ * word -- see lessonPacing.lessonPhaseFor). */
 export const WAVE_CORE_LESSONS = 10;
 /** The standard lesson length (every lesson after the wave's 1st). The 1st lesson is longer (see
  * lessonPacing.slotRolesForLesson) since it introduces 4 new words instead of 2, added on top of

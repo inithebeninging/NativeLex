@@ -12,7 +12,7 @@
  * basic recognition question.
  */
 import type { WaveState } from '../../../stage12/src/types.js';
-import { lessonPhase, slotRolesForLesson } from './lessonPacing.js';
+import { lessonPhaseFor, slotRolesForLesson } from './lessonPacing.js';
 import { LESSON_SLOT_COUNT, type DeepeningSubType, type LessonSlotPlan, type ReviewSource, type SlotAssignment, type SlotRole } from './types.js';
 
 /** Fixed index -> sub-type mapping for the 4 deepening_discrimination slots -- there are always
@@ -134,7 +134,7 @@ function splitThreeWays(total: number): [number, number, number] {
 }
 
 export function assignLessonSlots(inputs: SlotAssignmentInputs): LessonSlotPlan {
-  const phase = lessonPhase(inputs.wave);
+  const phase = lessonPhaseFor(inputs.wave, inputs.lessonIndex);
   const baseRoles = slotRolesForLesson(inputs.lessonIndex, phase);
 
   // "매 레슨에 새로운 단어 주는거 맞는지 확인": a wave's new-candidate pool is capped by its chapter

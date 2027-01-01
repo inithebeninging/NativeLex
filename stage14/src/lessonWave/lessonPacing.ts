@@ -4,7 +4,7 @@
  * never mutated here), and any number of lessons can be completed in one sitting.
  */
 import type { WaveState } from '../../../stage12/src/types.js';
-import { WAVE_TOTAL_LESSONS, type SlotRole, type WaveLessonPhase } from './types.js';
+import { WAVE_CORE_LESSONS, WAVE_TOTAL_LESSONS, type SlotRole, type WaveLessonPhase } from './types.js';
 
 /** The index (1-indexed) of the wave's lesson about to be played, derived SOLELY from how many
  * of this wave's lessons have actually been completed -- never from elapsed calendar time. A
@@ -30,6 +30,12 @@ export function hasUnintroducedWords(wave: WaveState): boolean {
 
 export function lessonPhase(wave: WaveState): WaveLessonPhase {
   return hasUnintroducedWords(wave) ? 'new_and_cumulative' : 'review_only';
+}
+
+/** The phase of a given lesson of the wave: lessons after WAVE_CORE_LESSONS (11 and 12) are always
+ * review-only, whatever is left in the pool; earlier lessons follow lessonPhase. */
+export function lessonPhaseFor(wave: WaveState, lessonIndex: number): WaveLessonPhase {
+  return lessonIndex > WAVE_CORE_LESSONS ? 'review_only' : lessonPhase(wave);
 }
 
 /** 단어 도입(context_intro)은 독립된 학습 과정이다: 나머지 8개 슬롯(심화 4 + 복습 3 + 산출 1)의

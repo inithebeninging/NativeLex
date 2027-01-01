@@ -39,12 +39,14 @@ export class RealClock implements Clock {
   }
 }
 
-/** Completion mode is 'lesson_budget_exhausted' at exactly WAVE_CORE_LESSONS (10), not 'either':
- * a wave completes when its 10th lesson is done (never earlier from confirmation alone), which
- * opens the next wave and the article unlock (wave.status === 'completed'). Lessons 11-12 of the
- * 12-lesson calendar (stage14 lessonPacing, WAVE_TOTAL_LESSONS) are the optional Review 1/2,
- * played from the completed wave without moving progress. Waves saved when the cap was 12 are
- * brought to 10 on load (withCoreLessonCap). */
+/** Structure: a chapter is made of waves (as many as its words need), a wave is 12 lessons
+ * (stage14 WAVE_TOTAL_LESSONS). Completion mode is 'lesson_budget_exhausted' at exactly
+ * WAVE_CORE_LESSONS (10), not 'either': the wave counts as completed when its 10th lesson is done
+ * (never earlier from confirmation alone), which opens the next wave and the article unlock
+ * (wave.status === 'completed'). Lessons 11 and 12 are still lessons of the same wave --
+ * review-only, no new words -- and keep counting in wave.lessonsCompleted up to 12 (study.ts
+ * startWaveReviewLesson). Waves saved when the cap was 12 are brought to 10 on load
+ * (withCoreLessonCap). */
 /** A wave in progress that was saved with the old 12-lesson cap gets the 10-lesson cap, and
  * completes now if it already has 10 lessons done. Completed waves and all other fields stay as
  * saved, so the stored shape is unchanged. */

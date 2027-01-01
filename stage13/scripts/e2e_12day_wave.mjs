@@ -110,7 +110,7 @@ async function answerOneQuestion(page) {
 async function completeTodaysLesson(page, viewport, lessonIndex) {
   await page.waitForTimeout(350);
   const dayPill = await page.locator('.pill').first().textContent().catch(() => '');
-  step(`[${viewport}] lesson ${lessonIndex}: wave intro shows "Lesson ${lessonIndex} of 10"`, (dayPill ?? '').includes(`Lesson ${lessonIndex} of 10`), `got "${dayPill}"`);
+  step(`[${viewport}] lesson ${lessonIndex}: wave intro shows "Lesson ${lessonIndex} of 12"`, (dayPill ?? '').includes(`Lesson ${lessonIndex} of 12`), `got "${dayPill}"`);
 
   // Alternate which intro branch gets exercised per lesson, so both "I know this word"
   // (straight to deepening) and "Teach me" (reveal, then warmup) get real coverage across the
@@ -137,7 +137,8 @@ async function completeTodaysLesson(page, viewport, lessonIndex) {
     // screen) rather than relying on that attempt's own cleanup having run.
     await page.click('a[href="#study"]');
     await page.waitForTimeout(200);
-    await page.click('[data-action="start-lesson"]');
+    // Lessons 11-12 run on the wave already completed at lesson 10: their button is start-wave-lesson.
+    await page.locator('[data-action="start-lesson"], [data-action="start-wave-lesson"]').first().click();
     await page.waitForTimeout(400);
     if (await page.locator('[data-action="precheck-skip"]').isVisible().catch(() => false)) { await page.click('[data-action="precheck-skip"]'); await page.waitForTimeout(300); } // optional lesson pre-check
 
@@ -241,15 +242,20 @@ async function run() {
     let knowPathExercised = false;
     let teachPathExercised = false;
     let autoAdvanceObserved = false;
-    for (let lessonNum = 1; lessonNum <= 10; lessonNum++) {
+    for (let lessonNum = 1; lessonNum <= 12; lessonNum++) {
       const { slotRoles, introHandled, introPath, sawAutoAdvance } = await completeTodaysLesson(page, viewport.name, lessonNum);
       allSlotLabels.push(...slotRoles);
       if (introHandled && introPath === 'know') knowPathExercised = true;
       if (introHandled && introPath === 'teach') teachPathExercised = true;
       if (sawAutoAdvance) autoAdvanceObserved = true;
       if (lessonNum === 2) await verifyLessonReplayDoesNotAdvanceWave(page, viewport.name);
+      if (lessonNum === 10) {
+        await page.click('a[href="#study"]');
+        await page.waitForTimeout(300);
+        step(`[${viewport.name}] after lesson 10 the next wave is already open, with lesson 11 (review) still in this wave`, (await page.locator('[data-action="next-wave"]').isVisible().catch(() => false)) && (await page.locator('[data-action="start-wave-lesson"]').first().isVisible().catch(() => false)));
+      }
     }
-    step(`[${viewport.name}] no daily lock -- all 10 lessons completed back-to-back without any "come back tomorrow" block`, true);
+    step(`[${viewport.name}] no daily lock -- all 12 lessons completed back-to-back without any "come back tomorrow" block`, true);
     step(`[${viewport.name}] "I already know this word" intro path exercised on at least one lesson`, knowPathExercised);
     step(`[${viewport.name}] "Teach me" intro path exercised on at least one lesson`, teachPathExercised);
     step(`[${viewport.name}] first-try-correct answers auto-advance without a feedback panel or "Next" click`, autoAdvanceObserved);
@@ -275,7 +281,7 @@ async function run() {
 
     await page.waitForTimeout(500);
     const waveCompleteVisible = await page.locator('h2:has-text("Wave complete")').isVisible().catch(() => false);
-    step(`[${viewport.name}] wave shows "Wave complete" after exactly 10 lessons`, waveCompleteVisible);
+    step(`[${viewport.name}] wave shows "Wave complete" after all 12 lessons`, waveCompleteVisible);
 
     await page.click('a[href="#dex"]');
     await page.waitForTimeout(400);
@@ -376,7 +382,7 @@ async function run() {
       await nextWaveBtn.click();
       await page.waitForTimeout(400);
       step(`[${viewport.name}] "Start next wave" moves on to chapter 2's own fresh wave`, await page.locator('h1:has-text("Chapter 2")').isVisible().catch(() => false));
-      step(`[${viewport.name}] the new wave starts at lesson 1 of 10, not carried over from the old wave`, await page.locator('.pill:has-text("Lesson 1 of 10")').isVisible().catch(() => false));
+      step(`[${viewport.name}] the new wave starts at lesson 1 of 12, not carried over from the old wave`, await page.locator('.pill:has-text("Lesson 1 of 12")').isVisible().catch(() => false));
     } else {
       step(`[${viewport.name}] "Start next wave" button appears after wave completion`, false, 'button was never visible');
     }
