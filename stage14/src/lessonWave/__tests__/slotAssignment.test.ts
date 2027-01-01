@@ -47,12 +47,13 @@ function baseInputs(overrides: Partial<SlotAssignmentInputs> = {}): SlotAssignme
 }
 
 describe('assignLessonSlots on a new_and_cumulative lesson', () => {
-  it('produces exactly 10 slots in the documented role order', () => {
+  it('produces 10 slots plus one check per new word, in the documented role order', () => {
     const plan = assignLessonSlots(baseInputs());
-    expect(plan.slots).toHaveLength(10);
+    expect(plan.slots).toHaveLength(12);
     expect(plan.slots.map((s) => s.role)).toEqual([
       'context_intro', 'context_intro',
       'deepening_discrimination', 'deepening_discrimination', 'deepening_discrimination', 'deepening_discrimination',
+      'cumulative_review', 'cumulative_review', // today's words
       'cumulative_review', 'cumulative_review', 'cumulative_review',
       'conditional_production',
     ]);
@@ -135,10 +136,28 @@ describe('lesson 1 is longer: word introduction is independent, not carved out o
     expect(contextSlots.every((s) => !s.isFallback)).toBe(true);
   });
 
-  it('lesson 2 onward stays at the standard 10 slots with 2 context_intro', () => {
+  it('lesson 2 onward: the standard 10 slots with 2 context_intro, plus a check of each of those 2 words', () => {
     const plan = assignLessonSlots(baseInputs({ lessonIndex: 2 }));
-    expect(plan.slots).toHaveLength(10);
-    expect(plan.slots.filter((s) => s.role === 'context_intro')).toHaveLength(2);
+    expect(plan.slots).toHaveLength(12);
+    const intro = plan.slots.filter((s) => s.role === 'context_intro').map((s) => s.headwordId);
+    expect(intro).toHaveLength(2);
+    expect(plan.slots.filter((s) => s.reviewSource === 'today').map((s) => s.headwordId)).toEqual(intro);
+  });
+
+  it('"그날 배운 단어 + 이전 날 단어": today checks come after the intros and deepening, the rest stay on earlier words', () => {
+    const plan = assignLessonSlots(baseInputs({ lessonIndex: 3 }));
+    const roles = plan.slots.map((s) => s.reviewSource === 'today' ? 'today' : s.role);
+    expect(roles.indexOf('today')).toBeGreaterThan(roles.lastIndexOf('deepening_discrimination'));
+    const intro = new Set(plan.slots.filter((s) => s.role === 'context_intro').map((s) => s.headwordId));
+    const quiz = plan.slots.filter((s) => s.role !== 'context_intro');
+    const todayQuiz = quiz.filter((s) => intro.has(s.headwordId)).length;
+    expect(todayQuiz).toBeGreaterThanOrEqual(2);
+    expect(quiz.length - todayQuiz).toBeGreaterThanOrEqual(6); // earlier days' words
+  });
+
+  it('a wave\'s 1st lesson and review-only lessons get no extra today checks', () => {
+    expect(assignLessonSlots(baseInputs({ lessonIndex: 1 })).slots.some((s) => s.reviewSource === 'today')).toBe(false);
+    expect(assignLessonSlots(baseInputs({ wave: reviewOnlyWave() })).slots.some((s) => s.reviewSource === 'today')).toBe(false);
   });
 });
 
@@ -250,7 +269,7 @@ describe('deepening_discrimination slots are split across 4 real, distinct sub-t
 describe('cumulative_review slots are split across 3 real, distinct sources', () => {
   it('on a new_and_cumulative lesson (3 review slots), one slot each comes from recent_lesson, weak_earlier, long_term_or_wrong, drawing from their OWN distinct pool', () => {
     const plan = assignLessonSlots(baseInputs());
-    const reviewSlots = plan.slots.filter((s) => s.role === 'cumulative_review');
+    const reviewSlots = plan.slots.filter((s) => s.role === 'cumulative_review' && s.reviewSource !== 'today');
     expect(reviewSlots.map((s) => s.reviewSource)).toEqual(['recent_lesson', 'weak_earlier', 'long_term_or_wrong']);
     expect(reviewSlots[0]!.headwordId).toBe('rev1'); // reviewPoolRecentLesson
     expect(reviewSlots[1]!.headwordId).toBe('rev2'); // reviewPoolWeakEarlier
@@ -261,8 +280,8 @@ describe('cumulative_review slots are split across 3 real, distinct sources', ()
     const plan = assignLessonSlots(baseInputs({ wave: reviewOnlyWave() }));
     const reviewSlots = plan.slots.filter((s) => s.role === 'cumulative_review');
     expect(reviewSlots).toHaveLength(9);
-    const bySource = { recent_lesson: 0, weak_earlier: 0, long_term_or_wrong: 0 };
-    for (const s of reviewSlots) bySource[s.reviewSource!]++;
+    const bySource: Record<string, number> = { recent_lesson: 0, weak_earlier: 0, long_term_or_wrong: 0 };
+    for (const s of reviewSlots) bySource[s.reviewSource!] = (bySource[s.reviewSource!] ?? 0) + 1;
     expect(bySource).toEqual({ recent_lesson: 3, weak_earlier: 3, long_term_or_wrong: 3 });
   });
 });

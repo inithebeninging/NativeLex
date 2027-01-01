@@ -193,6 +193,11 @@ interface LessonStat {
   sameExampleTwiceInLesson: number;
   exampleReusedFromEarlierLesson: number;
   types: string[];
+  /** Questions by when their word was introduced (one lesson = one day here): this lesson (today),
+   * an earlier lesson of this wave, or an earlier wave. Intro slots (context_intro) are counted
+   * apart -- in the app a new word's first slot is its introduction, not a quiz. */
+  wordOrigin: { today: number; earlierThisWave: number; earlierWave: number; introSlots: number };
+  distinctWords: number;
 }
 
 /** Runs Pilot50's full 5-chapter/5-wave, 60-lesson curriculum continuously for one learner
@@ -242,6 +247,8 @@ function simulateContinuous(bundle: DataBundle, enrichment: Map<string, WordEnri
   };
   const resolver = createSlotQuestionResolver(env);
   const lessonStats: LessonStat[] = [];
+  /** headwordId -> global lesson number in which it was introduced. */
+  const introducedAtLesson = new Map<string, number>();
   const exposureCounts: Record<string, number> = {};
   const graduatedAtExposure: Record<string, number> = {};
   const productionContentSourceCounts: Record<string, number> = {};
@@ -326,6 +333,10 @@ function simulateContinuous(bundle: DataBundle, enrichment: Map<string, WordEnri
       const lessonLog = new LessonQuestionLog();
       let newWordsThisLesson = 0;
       let reusedExamples = 0;
+      const wordOrigin = { today: 0, earlierThisWave: 0, earlierWave: 0, introSlots: 0 };
+      const thisLessonGlobal = lessonsCompleted + 1;
+      const waveFirstLessonGlobal = thisLessonGlobal - wave.lessonsCompleted;
+      const wordsServed = new Set<string>();
       lastLessonIntroduced = Array.from(new Set(slotPlan.slots.filter((s) => s.role === 'context_intro').map((s) => s.headwordId)));
 
       for (let i = 0; i < slotPlan.slots.length; i++) {
@@ -346,6 +357,15 @@ function simulateContinuous(bundle: DataBundle, enrichment: Map<string, WordEnri
         void readiness;
         const question = resolver.resolveSlotQuestion(slot, card, seedForQ, lessonLog, exampleMemory);
         if (!question) continue;
+        if (!introducedAtLesson.has(slot.headwordId)) introducedAtLesson.set(slot.headwordId, thisLessonGlobal);
+        wordsServed.add(slot.headwordId);
+        if (slot.role === 'context_intro') wordOrigin.introSlots++;
+        else {
+          const at = introducedAtLesson.get(slot.headwordId)!;
+          if (at === thisLessonGlobal) wordOrigin.today++;
+          else if (at >= waveFirstLessonGlobal) wordOrigin.earlierThisWave++;
+          else wordOrigin.earlierWave++;
+        }
         const usedBefore = new Set(exampleMemory.used(slot.headwordId));
         resolver.recordServed(question, lessonLog, exampleMemory);
         const servedKey = lessonLog.served[lessonLog.served.length - 1]!.exampleKey;
@@ -435,6 +455,8 @@ function simulateContinuous(bundle: DataBundle, enrichment: Map<string, WordEnri
         sameExampleTwiceInLesson: keys.length - new Set(keys).size,
         exampleReusedFromEarlierLesson: reusedExamples,
         types: lessonLog.served.map((x) => x.questionType),
+        wordOrigin,
+        distinctWords: wordsServed.size,
       });
       orch.completeLesson();
       wave = curriculum.completeWaveIfReady(curriculum.incrementLessonsCompleted(wave), clock);
@@ -536,6 +558,28 @@ function summarizeRun(r: ContinuousSimResult, seed: number) {
   };
 }
 
+/** Share of quiz questions (intro slots excluded) on today's words vs words from earlier days,
+ * by lesson number, over every lesson after a wave's first. */
+function wordOriginSummary(stats: LessonStat[]) {
+  const share = (ls: LessonStat[]) => {
+    const t = ls.reduce((a, l) => ({ today: a.today + l.wordOrigin.today, wave: a.wave + l.wordOrigin.earlierThisWave, older: a.older + l.wordOrigin.earlierWave, intro: a.intro + l.wordOrigin.introSlots }), { today: 0, wave: 0, older: 0, intro: 0 });
+    const q = t.today + t.wave + t.older || 1;
+    const r = (n: number) => Math.round((n / q) * 1000) / 1000;
+    return { quizQuestions: t.today + t.wave + t.older, introSlots: t.intro, today: r(t.today), earlierDaysThisWave: r(t.wave), earlierWaves: r(t.older) };
+  };
+  const later = stats.filter((l) => l.lessonNum >= 2);
+  const byLesson: Record<string, ReturnType<typeof share>> = {};
+  for (let n = 1; n <= 12; n++) byLesson[`lesson${n}`] = share(stats.filter((l) => l.lessonNum === n));
+  return {
+    afterFirstLesson: share(later),
+    lessonsAfterFirstWithBothTodayAndEarlier: later.filter((l) => l.wordOrigin.today > 0 && l.wordOrigin.earlierThisWave + l.wordOrigin.earlierWave > 0).length,
+    lessonsAfterFirstWithNoTodayQuiz: later.filter((l) => l.wordOrigin.today === 0).length,
+    lessonsAfterFirst: later.length,
+    distinctWordsPerLesson: { min: Math.min(...stats.map((l) => l.distinctWords)), max: Math.max(...stats.map((l) => l.distinctWords)) },
+    byLesson,
+  };
+}
+
 /** Per-lesson rules the curriculum promises: 4 new words in a wave's first lesson and 2 in each
  * later one until the chapter's words run out, at least one collocation question, 7+ question
  * types, and no example sentence shown twice. */
@@ -558,6 +602,7 @@ function summarizeLessons(stats: LessonStat[]) {
     questionTypeShare: Object.fromEntries(Object.entries(typeCounts).sort((a, b) => b[1] - a[1]).map(([t, n]) => [t, Math.round((n / total) * 1000) / 1000])),
     distinctQuestionTypes: Object.keys(typeCounts).length,
     lessonsUnder7Types: stats.filter((l) => l.distinctTypes < 7).map((l) => ({ chapter: l.chapterIndex, lesson: l.lessonNum, types: l.types })),
+    questionWordOrigin: wordOriginSummary(stats),
   };
 }
 

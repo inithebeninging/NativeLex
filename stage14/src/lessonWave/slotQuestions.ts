@@ -304,6 +304,15 @@ export function createSlotQuestionResolver(env: SlotQuestionEnv) {
       };
       return [...senseProductionCandidates(headwordId, card, seed), typedInflection];
     }
+    // A word introduced earlier in this same lesson: an easy recognition check first.
+    if (slot.reviewSource === 'today') {
+      return [
+        (s) => forced(headwordId, card, 'context_meaning_choice', s),
+        (s) => forced(headwordId, card, 'word_to_definition', s),
+        (s) => adaptive(headwordId, card, priorityTypes(headwordId, null), s),
+        ...genericCandidates(headwordId, card),
+      ];
+    }
     // cumulative_review: adaptive review biased toward the word's missing signals.
     return [
       (s) => adaptive(headwordId, card, priorityTypes(headwordId, null), s),
@@ -396,7 +405,11 @@ export function createSlotQuestionResolver(env: SlotQuestionEnv) {
       const chunk = select([(s) => forced(headwordId, card, 'chunk_blank', s)], seed, headwordId, card, log, memory);
       if (chunk) return chunk;
     }
-    const q = select(candidatesFor(slot, headwordId, card, seed, introKnownAlready), seed, headwordId, card, log, memory);
+    // Today's check is extra: it never repeats an example already shown in this lesson -- no
+    // question at all beats a repeat (sentence-free types like word_to_definition still qualify).
+    const enrichmentForKey = env.enrichment(headwordId);
+    const freshInLesson = (x: GeneratedQuestion) => { const k = exampleKeyOf(x, card, enrichmentForKey); return k === null || !log.exampleKeys.has(k); };
+    const q = select(candidatesFor(slot, headwordId, card, seed, introKnownAlready), seed, headwordId, card, log, memory, slot.reviewSource === 'today' ? freshInLesson : undefined);
     // No production content at all: a plain review question instead (not production).
     if (!q && slot.role === 'conditional_production') return select([(s) => adaptive(headwordId, card, [], s)], seed, headwordId, card, log, memory);
     return q;

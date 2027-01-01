@@ -13,7 +13,7 @@
  */
 import type { WaveState } from '../../../stage12/src/types.js';
 import { lessonPhaseFor, slotRolesForLesson } from './lessonPacing.js';
-import { LESSON_SLOT_COUNT, type DeepeningSubType, type LessonSlotPlan, type ReviewSource, type SlotAssignment, type SlotRole } from './types.js';
+import { LESSON_SLOT_COUNT, TODAY_CHECKS_PER_NEW_WORD, type DeepeningSubType, type LessonSlotPlan, type ReviewSource, type SlotAssignment, type SlotRole } from './types.js';
 
 /** Fixed index -> sub-type mapping for the 4 deepening_discrimination slots -- there are always
  * exactly 4 per new_and_cumulative lesson (see lessonPacing.slotRolesForLesson), so no
@@ -229,9 +229,24 @@ export function assignLessonSlots(inputs: SlotAssignmentInputs): LessonSlotPlan 
     final.map((headwordId) => ({ headwordId, source, isFallback: usedFallback }))
   );
 
+  // Today's words: after the wave's 1st lesson (which already quizzes its own new words through
+  // the fallback pool), each word this lesson introduces gets a quiz later in the lesson, right
+  // after the deepening slots -- so a lesson mixes today's words with earlier days' words.
+  const todayChecks = inputs.lessonIndex >= 2 && phase !== 'review_only'
+    ? contextIntroFinal.flatMap((h) => Array.from({ length: TODAY_CHECKS_PER_NEW_WORD }, () => h))
+    : [];
+  for (const h of todayChecks) lessonCounts.set(h, (lessonCounts.get(h) ?? 0) + 1);
+
   const slots: SlotAssignment[] = [];
   let ci = 0, dp = 0, rv = 0;
+  let todayInserted = todayChecks.length === 0;
+  const insertToday = () => {
+    if (todayInserted) return;
+    todayInserted = true;
+    for (const headwordId of todayChecks) slots.push({ role: 'cumulative_review', headwordId, reviewSource: 'today', isFallback: false });
+  };
   for (const role of roles) {
+    if (role !== 'context_intro' && role !== 'deepening_discrimination') insertToday();
     if (role === 'context_intro') {
       slots.push({ role, headwordId: contextIntroFinal[ci] ?? 'unavailable', isFallback: false });
       ci++;
@@ -246,6 +261,7 @@ export function assignLessonSlots(inputs: SlotAssignmentInputs): LessonSlotPlan 
       slots.push({ role: 'conditional_production', headwordId: production.headwordId ?? 'unavailable', isFallback: production.isFallback });
     }
   }
+  insertToday();
 
   return { waveId: inputs.wave.waveId, lessonIndex: inputs.lessonIndex, phase, slots };
 }

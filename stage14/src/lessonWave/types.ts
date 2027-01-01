@@ -23,7 +23,13 @@ export type SlotRole = 'context_intro' | 'deepening_discrimination' | 'cumulativ
  * merged into one undifferentiated pool. 'recent_lesson': introduced in the immediately
  * preceding lesson. 'weak_earlier': unresolved/ungraduated from any earlier wave/range.
  * 'long_term_or_wrong': FSRS-overdue or recently answered wrong. */
-export type ReviewSource = 'recent_lesson' | 'weak_earlier' | 'long_term_or_wrong';
+export type ReviewSource = 'recent_lesson' | 'weak_earlier' | 'long_term_or_wrong' | 'today';
+
+/** "첫 레슨 이후에는 그날 배운 단어와 이전 날 배운 단어를 섞어서": from a wave's 2nd lesson on, each
+ * word introduced in the lesson also gets this many quiz slots later in the same lesson
+ * (cumulative_review, reviewSource 'today'), after the deepening slots -- added on top of the
+ * lesson's other slots, which keep quizzing earlier days' words. */
+export const TODAY_CHECKS_PER_NEW_WORD = 1;
 
 /** The 4 real, distinct sub-types a `deepening_discrimination` slot's question can be --
  * previously one undifferentiated rotation. 'nuance': register/impression fit.
@@ -67,5 +73,5 @@ export interface LessonSlotPlan {
   waveId: string;
   lessonIndex: number; // 1-12, pure sequence position within the wave -- never a calendar day
   phase: WaveLessonPhase;
-  slots: SlotAssignment[]; // length LESSON_SLOT_COUNT except the wave's 1st lesson (LESSON_SLOT_COUNT + 2), in role order
+  slots: SlotAssignment[]; // LESSON_SLOT_COUNT, +2 on the wave's 1st lesson, + today's checks (TODAY_CHECKS_PER_NEW_WORD per new word) from the 2nd lesson on; in role order
 }

@@ -1213,6 +1213,7 @@ function renderActiveSession(main: HTMLElement): void {
     conditional_production: 'Your turn to produce it',
   };
   const reviewSourceLabel: Record<string, string> = {
+    today: 'Check -- learned today',
     recent_lesson: 'Review -- just learned',
     weak_earlier: 'Review -- weak spot',
     long_term_or_wrong: 'Review -- long-term',
