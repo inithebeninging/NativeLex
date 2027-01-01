@@ -1,7 +1,7 @@
 import { icon } from './icons.js';
 
-export type Route = 'home' | 'study' | 'lexicon' | 'review' | 'article' | 'dex' | 'settings' | 'leveltest';
-export const ROUTES: Route[] = ['home', 'study', 'lexicon', 'review', 'article', 'dex', 'settings', 'leveltest'];
+export type Route = 'home' | 'study' | 'lexicon' | 'article' | 'dex' | 'settings' | 'leveltest';
+export const ROUTES: Route[] = ['home', 'study', 'lexicon', 'article', 'dex', 'settings', 'leveltest'];
 
 /** 'article' is the only route with an optional id segment (#article/<articleId>) -- everything
  * after the first '/' is the id, read separately via currentArticleId() rather than cluttering
@@ -9,6 +9,8 @@ export const ROUTES: Route[] = ['home', 'study', 'lexicon', 'review', 'article',
 export function currentRoute(): Route {
   const next = location.hash.slice(1).split('?')[0] ?? '';
   const base = next.split('/')[0] ?? '';
+  // The old separate Review page now lives on the Study screen (due-review banner).
+  if (base === 'review') return 'study';
   return (ROUTES as string[]).includes(base) ? (base as Route) : 'home';
 }
 
@@ -26,7 +28,6 @@ const TABS: Array<[Route, string, string]> = [
   ['home', 'home', 'Home'],
   ['study', 'layers', 'Study'],
   ['lexicon', 'collect', 'My Lexicon'],
-  ['review', 'repeat', 'Review'],
   ['article', 'book', 'Articles'],
   ['dex', 'grid', 'Word Dex'],
   ['settings', 'settings', 'Settings'],

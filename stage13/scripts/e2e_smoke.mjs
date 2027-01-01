@@ -242,9 +242,21 @@ async function run() {
     }
     await page.goto(`${baseUrl}#lexicon`, { waitUntil: 'networkidle' });
 
-    await page.click('a[href="#review"]');
+    // The separate Review page moved onto Study: the nav has no Review tab and old #review links land on Study.
+    step(`[${viewport.name}] no separate Review tab in the navigation`, (await page.locator('a.nav-link[href="#review"]').count()) === 0);
+    await page.goto(`${baseUrl}#review`, { waitUntil: 'networkidle' });
     await page.waitForTimeout(300);
-    step(`[${viewport.name}] Review route loads`, await page.locator('h1').first().isVisible());
+    step(`[${viewport.name}] old #review link opens Study`, await page.locator('h1:has-text("Chapter")').first().isVisible().catch(() => false));
+    const dueBanner = page.locator('[data-testid="due-banner"]');
+    if (await dueBanner.isVisible().catch(() => false)) {
+      step(`[${viewport.name}] due-review banner shows real words, never internal ids`, !/kaikki::/.test((await dueBanner.textContent()) ?? ''));
+      await dueBanner.locator('[data-action="start-review-lesson"]').click();
+      await page.waitForTimeout(300);
+      step(`[${viewport.name}] "Review now" starts a review session`, (await page.locator('.study-meta span').first().textContent().catch(() => ''))?.startsWith('Review') ?? false);
+      await page.locator('[data-action="end-session"]').first().click().catch(() => undefined);
+    } else {
+      console.log(`[${viewport.name}] (info) no FSRS card due yet -- banner correctly hidden`);
+    }
 
     await page.click('a[href="#dex"]');
     await page.waitForTimeout(300);

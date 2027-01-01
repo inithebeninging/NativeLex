@@ -167,7 +167,7 @@ export function renderArticle(main: HTMLElement): void {
     <p class="muted" style="font-size:13px">${articleMetaLine(article)}</p>
     <p class="muted" style="font-size:13px">Highlighted words are from your vocabulary. <strong>Underlined</strong> ones you haven't learned yet -- tap any of them to save it with this exact sentence as context.</p>
     <section class="study-card" style="line-height:1.7">${renderHighlightedText(article)}</section>
-    <div class="actions" style="margin-top:16px"><a class="button secondary" href="#review">${icon('repeat')}Review these words</a></div>
+    <div class="actions" style="margin-top:16px"><a class="button secondary" href="#study">${icon('repeat')}Review these words</a></div>
     ${renderQuiz(article)}
     ${renderFreeProduction(article)}
   </div>`;

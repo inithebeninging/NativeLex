@@ -889,6 +889,22 @@ function renderWaveComplete(wave: WaveState): string {
     ${renderLessonReplayPicker(wave, Math.min(wave.lessonsCompleted, WAVE_TOTAL_LESSONS))}`;
 }
 
+/** "bell, commit, rumor…": the due words by their real spelling (never an internal headword id),
+ * at most `max` of them. Words with no known spelling are left out of the preview. */
+export function dueWordPreview(headwordIds: readonly string[], spellingOf: (h: string) => string | undefined, max = 5): string {
+  const words = headwordIds.map(spellingOf).filter((w): w is string => !!w);
+  return words.slice(0, max).join(', ') + (words.length > max ? '…' : '');
+}
+
+/** Study's due-review banner (the old separate Review page): FSRS-due cards across everything
+ * studied, whatever the wave or chapter. "Review now" runs a session of only those cards. */
+function renderDueBanner(): string {
+  const due = app.orch.stage11.fsrs.dueCards(app.clock.now());
+  if (due.length === 0) return '';
+  const preview = dueWordPreview(due.map((c) => c.headwordId), (h) => app.enrichment.get(h)?.spelling ?? app.contentStore.getCard(h)?.word.spelling);
+  return `<div class="due-banner" data-testid="due-banner">${icon('repeat')}<div><strong>${due.length} ${due.length === 1 ? 'card' : 'cards'} due</strong>${preview ? `<span class="muted">${escapeHtml(preview)}</span>` : ''}</div><button class="button small" data-action="start-review-lesson">Review now</button></div>`;
+}
+
 export function renderStudy(main: HTMLElement): void {
   if (isPrecheckActive()) {
     renderPrecheck(main);
@@ -919,6 +935,7 @@ export function renderStudy(main: HTMLElement): void {
   main.innerHTML = `<div class="study-wrap">
     <span class="eyebrow muted">YOUR CURRICULUM</span>
     <h1 style="margin-top:10px">${escapeHtml(chapterLevels().get(displayChapterIndex) ?? '')} · Chapter ${displayChapterIndex + 1} of ${app.chapters.length}</h1>
+    ${renderDueBanner()}
     ${wave ? renderWaveIntro(wave) : lastCompleted ? renderWaveComplete(lastCompleted) : `<div class="panel"><p class="muted">Ready to start a new wave in this chapter.</p><div class="form-grid" style="max-width:260px"><label class="field">New words this wave<input id="wave-target" type="number" min="${WAVE_TARGET_MIN}" max="${WAVE_TARGET_MAX}" value="${WAVE_TARGET_DEFAULT}"></label></div><button class="button" data-action="start-wave" style="margin-top:14px">Start wave</button></div>`}
     ${renderLevels(displayChapterIndex)}
   </div>`;

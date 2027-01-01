@@ -8,9 +8,8 @@ import { setRenderFn } from './ui/renderLoop.js';
 import { toast, closeDialog, escapeHtml } from './ui/dom.js';
 import { applyTheme, nextTheme } from './ui/theme.js';
 import { renderHome } from './ui/views/home.js';
-import { renderStudy, onStudyAction, startLesson, dueReviewCount } from './ui/views/study.js';
+import { renderStudy, onStudyAction, startLesson } from './ui/views/study.js';
 import { renderLexicon, onLexiconAction, handleLexiconFormSubmit, onLexiconFilterChange } from './ui/views/lexicon.js';
-import { renderReview } from './ui/views/review.js';
 import { renderArticle, onArticleAction } from './ui/views/article.js';
 import { renderWordDex, onWordDexAction } from './ui/views/wordDex.js';
 import { renderSettings, onSettingsAction, handleRestoreFile, confirmRestore, initSyncStatus, handleAuthSubmit } from './ui/views/settings.js';
@@ -21,14 +20,12 @@ const main = document.querySelector<HTMLElement>('#main')!;
 
 async function renderRoute(): Promise<void> {
   const route = currentRoute();
-  const due = dueReviewCount();
   const dailyBadge = app.orch && !hasReachedDailyGoal(app.orch.dailyProgress) ? app.orch.dailyProgress.dailyLessonGoal - app.orch.dailyProgress.lessonsCompletedToday : undefined;
-  renderNav(route, { review: due || undefined, study: dailyBadge });
+  renderNav(route, { study: dailyBadge });
 
   if (route === 'home') renderHome(main);
   else if (route === 'study') renderStudy(main);
   else if (route === 'lexicon') await renderLexicon(main);
-  else if (route === 'review') renderReview(main);
   else if (route === 'article') renderArticle(main);
   else if (route === 'dex') await renderWordDex(main);
   else if (route === 'settings') renderSettings(main);

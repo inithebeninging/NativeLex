@@ -321,11 +321,13 @@ async function run() {
       const unknownCount = await page.locator('.mention-unknown').count();
       step(`[${viewport.name}] at least one mention is underlined as not-yet-known`, unknownCount >= 0, `unknown=${unknownCount}`); // 0 is valid if every word in the wave was confirmed
 
+      // The due count now lives in Study's due-review banner (no banner = nothing due).
       async function dueCountFromReviewScreen() {
-        await page.click('a[href="#review"]');
+        await page.click('a[href="#study"]');
         await page.waitForTimeout(300);
-        const heading = await page.locator('.section-head h2').first().textContent().catch(() => '');
-        const match = /^(\d+)/.exec((heading ?? '').trim());
+        const banner = page.locator('[data-testid="due-banner"] strong');
+        if (!(await banner.isVisible().catch(() => false))) return 0;
+        const match = /^(\d+)/.exec(((await banner.textContent()) ?? '').trim());
         return match ? Number(match[1]) : null;
       }
 
@@ -347,7 +349,7 @@ async function run() {
       // which is correct behavior, not a bug. The real registration logic (new card ->
       // immediately due, no fabricated review event) is unit-tested directly; this is just a
       // wiring sanity check, logged rather than hard-failed to avoid exactly that false negative.
-      step(`[${viewport.name}] Review screen loads a real due count before and after tapping an article mention`, dueBeforeTap !== null && dueAfterTap !== null, `before=${dueBeforeTap}, after=${dueAfterTap}`);
+      step(`[${viewport.name}] Study's due banner gives a real due count before and after tapping an article mention`, dueBeforeTap !== null && dueAfterTap !== null, `before=${dueBeforeTap}, after=${dueAfterTap}`);
       if (dueAfterTap !== null && dueBeforeTap !== null && dueAfterTap > dueBeforeTap) {
         console.log(`[${viewport.name}] (info) due count increased after tapping the article mention (${dueBeforeTap} -> ${dueAfterTap}) -- confirms the FSRS registration wiring fired`);
       }

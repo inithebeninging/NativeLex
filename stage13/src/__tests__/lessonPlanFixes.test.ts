@@ -52,3 +52,13 @@ describe('weightedShuffleWithinBands (unlearned-word weighting)', () => {
     expect(out.map((i) => i.headwordId).sort()).toEqual(['a', 'b', 'c', 'd']);
   });
 });
+
+describe('dueWordPreview (Study due-review banner)', () => {
+  it('shows real spellings, never internal ids, and caps the list', async () => {
+    const { dueWordPreview } = await import('../ui/views/study.js');
+    const spelling: Record<string, string> = { 'kaikki::aaa::0': 'bell', 'kaikki::bbb::0': 'commit' };
+    expect(dueWordPreview(['kaikki::aaa::0', 'kaikki::bbb::0', 'kaikki::zzz::0'], (h) => spelling[h])).toBe('bell, commit');
+    const many = Array.from({ length: 7 }, (_, i) => `id${i}`);
+    expect(dueWordPreview(many, (h) => `w${h.slice(2)}`)).toBe('w0, w1, w2, w3, w4…');
+  });
+});

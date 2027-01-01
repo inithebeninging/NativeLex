@@ -323,3 +323,10 @@ dialog::backdrop { background: var(--backdrop); backdrop-filter: blur(3px); }
 .level-detail { display: flex; flex-direction: column; gap: 10px; padding: 4px 4px 8px 14px; }
 .level-chapter ul { margin: 4px 0 0; padding-left: 18px; font-size: 14px; }
 .level-chapter.current strong { color: var(--green); }
+
+/* Study: due-review banner ("N cards due -- Review now") */
+.due-banner { display: flex; align-items: center; gap: 12px; margin: 14px 0; padding: 10px 14px; border: 1px solid var(--line); border-radius: 10px; }
+.due-banner > svg { width: 20px; height: 20px; flex-shrink: 0; }
+.due-banner > div { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+.due-banner .muted { font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.due-banner .button { margin-left: auto; flex-shrink: 0; }
