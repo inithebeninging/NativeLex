@@ -16,6 +16,14 @@ import { icon } from '../icons.js';
 import { render } from '../renderLoop.js';
 import { speakText, REGISTER_LABELS } from './study.js';
 import { renderNuanceScale, toneBarClass } from '../nuanceScale.js';
+import { dexTab, onPhraseDexAction, renderPhraseTab, setDexTab } from './phraseDex.js';
+
+/** The Words / Phrases switch -- only when the phrase set loaded (else the Dex looks as before). */
+function renderDexTabs(): string {
+  if (!app.dailyPhrases) return '';
+  const tab = (id: 'words' | 'phrases', label: string) => `<button class="dex-tab${dexTab() === id ? ' active' : ''}" data-action="dex-tab" data-tab="${id}" aria-pressed="${dexTab() === id}">${label}</button>`;
+  return `<div class="dex-tabs" role="group" aria-label="Word Dex sections">${tab('words', 'Words')}${tab('phrases', 'Phrases')}</div>`;
+}
 
 let openHeadwordId: string | null = null;
 
@@ -84,10 +92,21 @@ export async function renderWordDex(main: HTMLElement): Promise<void> {
   await ensureAllChaptersLoadedForMatching();
   const cards = dexCards();
 
+  if (app.dailyPhrases && dexTab() === 'phrases') {
+    main.innerHTML = `<div class="study-wrap">
+      <span class="eyebrow muted">YOUR COLLECTION</span>
+      <h1 style="margin-top:10px">Word Dex</h1>
+      ${renderDexTabs()}
+      ${renderPhraseTab()}
+    </div>`;
+    return;
+  }
+
   if (cards.length === 0) {
     main.innerHTML = `<div class="study-wrap">
       <span class="eyebrow muted">YOUR COLLECTION</span>
       <h1 style="margin-top:10px">Word Dex</h1>
+      ${renderDexTabs()}
       <p class="muted">Words you've studied will show up here as cards. Start a lesson to begin filling it in.</p>
     </div>`;
     return;
@@ -97,6 +116,7 @@ export async function renderWordDex(main: HTMLElement): Promise<void> {
   main.innerHTML = `<div class="study-wrap">
     <span class="eyebrow muted">YOUR COLLECTION</span>
     <h1 style="margin-top:10px">Word Dex</h1>
+    ${renderDexTabs()}
     <p class="muted">${masteredCount} of ${cards.length} studied words fully mastered -- tap a mastered card to see everything about it.</p>
     <div class="dex-grid">${cards.map(renderCard).join('')}</div>
     ${openHeadwordId ? renderDetail(openHeadwordId) : ''}
@@ -104,7 +124,14 @@ export async function renderWordDex(main: HTMLElement): Promise<void> {
 }
 
 export async function onWordDexAction(action: string, target: HTMLElement): Promise<void> {
-  if (action === 'dex-open') {
+  if (onPhraseDexAction(action, target)) {
+    render();
+    return;
+  }
+  if (action === 'dex-tab') {
+    setDexTab(target.dataset.tab === 'phrases' ? 'phrases' : 'words');
+    render();
+  } else if (action === 'dex-open') {
     openHeadwordId = target.dataset.headword ?? null;
     render();
   } else if (action === 'dex-close') {

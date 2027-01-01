@@ -14,6 +14,7 @@ import { QuestionRuntime } from './engine/questionRuntime.js';
 import { loadEnrichmentMap } from './engine/browserEnrichmentLoader.js';
 import { loadArticlesMap } from './engine/browserArticleLoader.js';
 import { loadDailyPhrases } from './engine/browserPhraseLoader.js';
+import { clearSeenPhrases } from './storage/phraseStore.js';
 import type { DailyPhraseSet } from '../../stage14/src/phrases/phraseOfDay.js';
 import { loadMasterySignalConfig } from './engine/browserMasterySignalConfigLoader.js';
 import { IndexedDbStorageAdapter } from './storage/indexedDb.js';
@@ -325,6 +326,7 @@ export class AppState {
    * the learner's own lexicon entries, and the level-test result. */
   async resetLearningProgress(): Promise<void> {
     const { settings, lexiconEntries } = this;
+    clearSeenPhrases();
     this.applyEnvelope(undefined);
     this.settings = settings;
     this.lexiconEntries = lexiconEntries;

@@ -16,6 +16,8 @@ export interface DailyPhrase {
   exampleSource: string;
   list: string;
   listRank: number;
+  /** Optional editorial tone. Only 'negative' is used (rose colour); absent in today's data. */
+  tone?: 'negative';
 }
 
 export interface DailyPhraseSet {

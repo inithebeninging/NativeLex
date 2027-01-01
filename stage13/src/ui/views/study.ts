@@ -22,6 +22,8 @@ import { isArticleUnlocked } from '../../../../stage14/src/articles/articleUnloc
 import { isGraduated } from '../../../../stage14/src/mastery/graduation.js';
 import { createSlotQuestionResolver, isMultiSentenceReassembly } from '../../../../stage14/src/lessonWave/slotQuestions.js';
 import { renderPhraseOfDayCard } from './phraseOfDayCard.js';
+import { openPhrasePractice } from './phraseDex.js';
+import { navigateTo } from '../router.js';
 import { InMemoryExampleMemory, LessonQuestionLog } from '../../../../stage14/src/lessonWave/slotQuestions.js';
 import type { EnrichedSense } from '../../../../stage14/src/types.js';
 import { crossWaveUnresolvedHeadwordIds } from '../../../../stage14/src/lessonWave/crossWaveReview.js';
@@ -995,6 +997,7 @@ export function renderStudy(main: HTMLElement): void {
     <h1 style="margin-top:10px">${escapeHtml(chapterLevels().get(displayChapterIndex) ?? '')} · Chapter ${displayChapterIndex + 1} of ${app.chapters.length}</h1>
     ${renderPathSuggestion()}
     ${renderDueBanner()}
+    ${app.dailyPhrases ? `<div class="actions" style="margin:-4px 0 14px;justify-content:flex-end"><button class="text-button" data-action="practice-phrases">Practice phrases</button></div>` : ''}
     ${wave ? renderWaveIntro(wave) : lastCompleted ? renderWaveComplete(lastCompleted) : `<div class="panel"><p class="muted">Ready to start a new wave in this chapter.</p><div class="form-grid" style="max-width:260px"><label class="field">New words this wave<input id="wave-target" type="number" min="${WAVE_TARGET_MIN}" max="${WAVE_TARGET_MAX}" value="${WAVE_TARGET_DEFAULT}"></label></div><button class="button" data-action="start-wave" style="margin-top:14px">Start wave</button></div>`}
     ${renderLevels(displayChapterIndex)}
   </div>`;
@@ -1242,6 +1245,9 @@ export async function onStudyAction(action: string, target: HTMLElement): Promis
     if (!started) toast("You've worked through every chapter in this pool -- there's no next wave to start yet.");
     await app.persist();
     render();
+  } else if (action === 'practice-phrases') {
+    if (!openPhrasePractice()) toast('Meet a phrase on Home first -- then you can practise it here.');
+    navigateTo('dex');
   } else if (action === 'start-practice') {
     await startPracticeLesson(Number(target.dataset.chapter), Number(target.dataset.part), Number(target.dataset.lesson));
   } else if (action === 'move-path') {
