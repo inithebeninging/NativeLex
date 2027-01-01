@@ -384,6 +384,24 @@ async function startPracticeLesson(chapterIndex: number, part: number, lessonInd
     toast('This practice lesson could not be built right now.');
     return;
   }
+  // First-time study gets a pre-check: every word of this practice lesson the learner hasn't been
+  // taught (up to its cap). Practice records nothing, so this comes back on every visit; words
+  // that stay still get their word introduction.
+  const untaught = Array.from(new Set(built.slotPlan.slots
+    .slice().sort((a, b) => Number(b.role === 'context_intro') - Number(a.role === 'context_intro'))
+    .map((sl) => sl.headwordId)))
+    .filter((h) => !app.taughtHeadwordIds.has(h));
+  const precheckItems = buildPrecheckItems(untaught, Date.now() % 100000);
+  if (precheckItems.length > 0) {
+    offerPrecheck(precheckItems, (outcome) => {
+      const kept = withoutHeadwords(built, outcome.removedHeadwordIds);
+      if (outcome.completeLesson || kept.plan.items.length === 0) completeLessonNow(kept, true);
+      else startLessonWithPlan(kept.plan, kept.slotPlan, false, true);
+      render();
+    }, false);
+    render();
+    return;
+  }
   startLessonWithPlan(built.plan, built.slotPlan, false, true);
 }
 
@@ -401,12 +419,14 @@ function withoutHeadwords(built: { plan: LessonPlan; slotPlan: LessonSlotPlan },
 
 /** The pre-check took every new word out of the lesson: the lesson is recorded as done right
  * away (no question to grade counts as passed) and its completion screen is shown. */
-function completeLessonNow(built: { plan: LessonPlan; slotPlan: LessonSlotPlan }): void {
+function completeLessonNow(built: { plan: LessonPlan; slotPlan: LessonSlotPlan }, practice = false): void {
+  app.runtime.practiceMode = practice;
+  if (!practice) app.practiceChapter = null;
   session = {
     plan: { ...built.plan, items: [], targetQuestionCount: 0 }, index: 0, question: null, card: null, shownAt: 0, graded: null, attemptCount: 1, hintUsed: false, correctCount: 0,
     reassemblyPool: [], reassemblyChosen: [], kind: built.plan.kind, path: built.plan.path, slotPlan: { ...built.slotPlan, slots: [] }, completionRecorded: false, pendingIntro: null, introShown: new Set(), introKnownAlready: new Set(), precheckTeachDirect: takePrecheckTeachDirect(), questionLog: new LessonQuestionLog(),
     wrongOrSkippedIndices: [], retriesAppended: false, retryStartIndex: null, lessonPassed: null, recapOnlyIndices: new Set(),
-    countsTowardWave: true, practice: false, practiceMemory: null,
+    countsTowardWave: !practice, practice, practiceMemory: practice ? new InMemoryExampleMemory() : null,
   };
   finalizeLessonCompletion();
   render();
@@ -419,6 +439,7 @@ function completeLessonNow(built: { plan: LessonPlan; slotPlan: LessonSlotPlan }
  * countsTowardWave on LessonSession) -- answering its questions still updates real FSRS/
  * graduation state, since that's genuine practice, just doesn't double-count progress. */
 export function startLessonReplay(wave: WaveState, lessonIndex: number): void {
+  app.practiceChapter = null;
   const built = buildWaveLessonSlotPlan(wave, lessonIndex);
   if (!built) {
     toast('This lesson could not be rebuilt for replay right now.');
@@ -428,6 +449,8 @@ export function startLessonReplay(wave: WaveState, lessonIndex: number): void {
 }
 
 export function startLesson(kind: LessonKindRequest = 'normal'): void {
+  app.practiceChapter = null; // a practice lesson left mid-way (e.g. during its pre-check) is over
+  app.runtime.practiceMode = false;
   if (kind === 'normal') {
     const wave = app.currentWave;
     if (!wave) {

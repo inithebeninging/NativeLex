@@ -68,7 +68,7 @@
     {
       "name": "[desktop] No more than the intentional cap of repeats back-to-back (dedup fix)",
       "ok": true,
-      "detail": "words=?,?,?,?,?,rider,?,?,?,?,?,?,?,?,?"
+      "detail": "words=?,?,?,?,?,rider,?,?,?,?,?,?,?,?,?,?,?"
     },
     {
       "name": "[desktop] Lesson reached a completion screen",
@@ -78,7 +78,7 @@
     {
       "name": "[desktop] Completion screen shows a real pass/fail outcome (LESSON COMPLETE or LESSON NOT PASSED)",
       "ok": true,
-      "detail": "got \"LESSON NOT PASSED\""
+      "detail": "got \"LESSON COMPLETE\""
     },
     {
       "name": "[desktop] A wrong/skipped question was re-asked as a \"Second try\" before the lesson ended",
@@ -198,7 +198,7 @@
     {
       "name": "[mobile] No more than the intentional cap of repeats back-to-back (dedup fix)",
       "ok": true,
-      "detail": "words=?,?,?,?,?,rider,?,?,?,?,?,?,?,?,?,?,?"
+      "detail": "words=?,?,?,?,?,rider,?,?,?,?,?,?,?,?,?,?"
     },
     {
       "name": "[mobile] Lesson reached a completion screen",

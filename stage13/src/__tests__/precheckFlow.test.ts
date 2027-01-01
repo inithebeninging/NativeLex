@@ -47,9 +47,9 @@ function answer(option: 'ok' | 'no', confidence: 'sure' | 'unsure' | 'guess'): v
   onPrecheckAction('precheck-choose', el({ option }));
   onPrecheckAction('precheck-confidence', el({ confidence }));
 }
-function run(words: string[], answers: Array<['ok' | 'no', 'sure' | 'unsure' | 'guess']>, deep: Array<['ok' | 'no', 'sure' | 'unsure' | 'guess']> = []): Outcome {
+function run(words: string[], answers: Array<['ok' | 'no', 'sure' | 'unsure' | 'guess']>, deep: Array<['ok' | 'no', 'sure' | 'unsure' | 'guess']> = [], record = true): Outcome {
   let outcome: Outcome | null = null;
-  offerPrecheck(buildPrecheckItems(words, 1), (o) => (outcome = o));
+  offerPrecheck(buildPrecheckItems(words, 1), (o) => (outcome = o), record);
   onPrecheckAction('precheck-start', el());
   for (const [o, c] of answers) answer(o, c);
   for (const [o, c] of deep) answer(o, c);
@@ -61,6 +61,7 @@ function run(words: string[], answers: Array<['ok' | 'no', 'sure' | 'unsure' | '
 beforeEach(() => {
   fake.app.applyPrecheckSkips.mockClear();
   fake.app.markMasteredByCheck.mockClear();
+  fake.app.persist.mockClear();
 });
 
 describe('lesson pre-check flow', () => {
@@ -112,5 +113,14 @@ describe('lesson pre-check flow', () => {
     expect(outcome!.removedHeadwordIds.size).toBe(0);
     expect(outcome!.completeLesson).toBe(false);
     expect(fake.app.applyPrecheckSkips).not.toHaveBeenCalled();
+  });
+
+  it('practice lesson (record=false): same outcome, but nothing is marked, skipped or saved', () => {
+    const o = run(['w1', 'w2', 'w3'], [['ok', 'sure'], ['ok', 'sure'], ['ok', 'sure']], [['ok', 'sure'], ['ok', 'unsure']], false);
+    expect([...o.removedHeadwordIds].sort()).toEqual(['w1', 'w3']);
+    expect(o.teachDirect.get('w2')).toBe('w2s1');
+    expect(fake.app.markMasteredByCheck).not.toHaveBeenCalled();
+    expect(fake.app.applyPrecheckSkips).not.toHaveBeenCalled();
+    expect(fake.app.persist).not.toHaveBeenCalled();
   });
 });

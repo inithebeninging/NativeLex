@@ -59,6 +59,9 @@ interface PrecheckState {
   outcomes: Map<string, WordOutcome>;
   outcome: PrecheckOutcome | null;
   onDone: (outcome: PrecheckOutcome) => void;
+  /** False for a practice lesson: the check only shapes that lesson -- nothing is marked
+   * mastered, skipped or saved. */
+  record: boolean;
 }
 
 const CATEGORY_ORDER: readonly LevelTestCategory[] = ['vocabulary', 'nuance', 'collocation'];
@@ -126,8 +129,8 @@ export function isPrecheckActive(): boolean {
 }
 
 /** Shows the offer screen; the learner may start the check or go straight to the lesson. */
-export function offerPrecheck(items: PrecheckItem[], onDone: (outcome: PrecheckOutcome) => void): void {
-  state = { stage: 'offer', items, index: 0, chosen: null, answers: [], deepItems: [], deepAnswers: [], outcomes: new Map(), outcome: null, onDone };
+export function offerPrecheck(items: PrecheckItem[], onDone: (outcome: PrecheckOutcome) => void, record = true): void {
+  state = { stage: 'offer', items, index: 0, chosen: null, answers: [], deepItems: [], deepAnswers: [], outcomes: new Map(), outcome: null, onDone, record };
   teachDirect = new Map();
 }
 
@@ -160,7 +163,7 @@ function settle(): void {
     for (const it of state.items) {
       const d = deep.get(it.headwordId);
       if (d?.passed) {
-        app.markMasteredByCheck(it.headwordId);
+        if (state.record) app.markMasteredByCheck(it.headwordId);
         removed.add(it.headwordId);
         outcomes.set(it.headwordId, 'mastered');
       } else if (d) {
@@ -175,11 +178,11 @@ function settle(): void {
         outcomes.set(it.headwordId, 'skipped');
       }
     }
-    app.applyPrecheckSkips(fallbackSkips);
+    if (state.record) app.applyPrecheckSkips(fallbackSkips);
   } else {
     const answered = new Set(state.answers.map((a) => a.senseId));
     const skipped = new Set(precheckSkippedSenses(state.answers, app.startTier));
-    app.applyPrecheckSkips([...skipped]);
+    if (state.record) app.applyPrecheckSkips([...skipped]);
     for (const it of state.items) {
       if (skipped.has(it.senseId)) {
         removed.add(it.headwordId);
@@ -195,7 +198,7 @@ function settle(): void {
   const completeLesson = state.items.length > 0 && state.items.every((it) => removed.has(it.headwordId));
   teachDirect = teach;
   state = { ...state, stage: 'result', outcomes, outcome: { removedHeadwordIds: removed, teachDirect: teach, completeLesson } };
-  app.persist().catch(() => undefined);
+  if (state.record) app.persist().catch(() => undefined);
 }
 
 function close(): void {
@@ -265,7 +268,7 @@ export function renderPrecheck(main: HTMLElement): void {
     const gone = outcome?.removedHeadwordIds.size ?? 0;
     const mastered = [...state.outcomes.values()].filter((o) => o === 'mastered').length;
     const heading = outcome?.completeLesson
-      ? 'Lesson complete -- you knew them all'
+      ? (state.record ? 'Lesson complete -- you knew them all' : 'Practice complete -- you knew them all')
       : gone > 0
         ? `${gone} word${gone === 1 ? '' : 's'} out of this lesson`
         : 'All words stay in the lesson';
@@ -275,7 +278,7 @@ export function renderPrecheck(main: HTMLElement): void {
       <ul class="precheck-list">${state.items
         .map((it) => `<li><strong>${escapeHtml(it.spelling)}</strong> <span class="muted">${OUTCOME_LABELS[state!.outcomes.get(it.headwordId) ?? 'not_asked']}</span></li>`)
         .join('')}</ul>
-      <p class="muted">${mastered > 0 ? 'Mastered words stay in your Word Dex. ' : ''}Skipped words can be brought back from Settings.</p>
+      <p class="muted">${!state.record ? 'Practice lesson: known words just leave this practice -- nothing is recorded.' : `${mastered > 0 ? 'Mastered words stay in your Word Dex. ' : ''}Skipped words can be brought back from Settings.`}</p>
       <div class="actions" style="margin-top:16px"><button class="button" data-action="precheck-continue">${outcome?.completeLesson ? 'Finish the lesson' : 'Continue to the lesson'}</button></div>
     </div>`;
     return;
