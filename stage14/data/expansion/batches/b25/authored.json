@@ -1,183 +1,1397 @@
 [
-{"w": "gently", "x": "Taught: in a soft, careful way, without force. 'Gradually' (a gently sloping hill) is close.",
- "s": [
-  {"i": 2, "g": "softly and carefully, without using force", "r": ["neutral"], "c": "Positive.", "t": "Everyday.", "n": "handle / hold / touch / speak gently.",
-   "col": ["Handle your parakeet gently", "said gently", "stirred gently"], "ex": [[4, "don't squeeze the bird"], [9, "a soft voice"], [1, "split a match"], [0, "leaves in the wind"]],
-   "d": [
-    {"o": "roughly", "sh": "Both describe how you touch or handle something.", "di": "Gently means softly and carefully; roughly means with force and without care.", "ec": ["Hold the baby gently.", "He pushed the door roughly."], "b": "sem", "r": "Holding a newborn baby must be done softly and carefully.", "bf": ["Hold the newborn baby ____ and support her head with your hand.", "gently"], "ad": ["quickly", "loudly"]}
-   ]}
- ]},
-{"w": "veteran", "x": "Taught: someone who served in the armed forces (war veteran), and someone with long experience (a seasoned veteran).",
- "s": [
-  {"i": 2, "g": "a person who has served in the armed forces, especially in a war", "r": ["neutral"], "c": "Neutral; respectful.", "t": "Military and news.", "n": "a war / military / Vietnam veteran.",
-   "col": ["war veteran", "military veteran", "Vietnam veteran"], "ex": [[2, "Vietnam"], [12, "a double amputee"], [18, "a compost business"]],
-   "d": [
-    {"o": "recruit", "sh": "Both are people in the army.", "di": "A veteran has served for years or in a war; a recruit has just joined.", "ec": ["The veterans marched on Remembrance Day.", "The new recruits began training."], "b": "sem", "r": "An old man who fought in a war decades ago is a veteran.", "bf": ["My grandfather is a war ____ who fought in Korea in the 1950s.", "veteran"], "ad": ["general", "civilian"]}
-   ]},
-  {"i": 3, "g": "a person with a lot of experience in a job or activity", "r": ["neutral"], "c": "Positive.", "t": "Work and sport.", "n": "a seasoned / long-time veteran; a veteran journalist / actor (adj.).",
-   "col": ["seasoned veteran", "long-time veteran", "veteran tracker"], "ex": [[7, "making pizzas since the 80s"], [4, "unperturbed"], [1, "finding a child"]],
-   "d": [
-    {"o": "newcomer", "sh": "Both describe how long someone has done something.", "di": "A veteran has done it for a long time; a newcomer has only just started.", "ec": ["She's a veteran of 30 marathons.", "He's a newcomer to the team."], "b": "sem", "r": "A reporter with 40 years' experience is very experienced.", "bf": ["After forty years in the job, she is a ____ of television news.", "veteran"], "ad": ["student", "beginner"]}
-   ]}
- ]},
-{"w": "dramatically", "x": "Taught: suddenly and by a large amount. 'In a theatrical way' is close.",
- "s": [
-  {"i": 0, "g": "suddenly and by a large amount", "r": ["neutral"], "c": "Neutral; emphatic.", "t": "News and everyday.", "n": "increase / rise / fall / improve / change dramatically.",
-   "col": ["improved dramatically", "increased dramatically", "dramatically increase"], "ex": [[0, "health"], [5, "a number"], [2, "light pollution"], [6, "getting worse fast"]],
-   "d": [
-    {"o": "slightly", "sh": "Both describe how much something changes.", "di": "Dramatically means by a very large amount; slightly means by a small amount.", "ec": ["Prices rose dramatically.", "Prices rose slightly."], "b": "sem", "r": "House prices doubling in two years rose by a huge amount.", "bf": ["House prices rose ____ last year, almost doubling in some cities.", "dramatically"], "ad": ["hardly", "rarely"]}
-   ]}
- ]},
-{"w": "audit", "x": "Taught: an official check of a company's financial records (noun); verb 'audit' is close. 'Attend a class without credit' (AmE) is rare.",
- "s": [
-  {"i": 0, "g": "an official examination of a company's financial records to check they are correct", "r": ["formal"], "c": "Neutral.", "t": "Business and finance.", "n": "a financial / independent / tax audit; carry out an audit; auditor.",
-   "col": ["independent audit", "financial audit"], "ex": [[4, "found discrepancies"], [2, "irregularities"], [1, "assets evaluation"]],
-   "d": [
-    {"o": "advertisement", "sh": "Both are things a company can pay for.", "di": "An audit checks a company's accounts; an advertisement promotes its products.", "ec": ["The audit found errors in the accounts.", "The advertisement was on TV."], "b": "sem", "r": "Accountants checking a company's financial records do an audit.", "bf": ["An independent ____ of the company's accounts found that two million dollars was missing.", "audit"], "ad": ["interview", "election"]}
-   ]}
- ]},
-{"w": "compute", "x": "Single WordNet sense.",
- "s": [
-  {"i": 0, "g": "to calculate an amount or number, especially using a computer", "r": ["formal"], "c": "Neutral.", "t": "Technical.", "n": "compute the probability / cost / average.",
-   "col": ["compute the probability"], "ex": [[2, "equipment failure"]],
-   "d": [
-    {"o": "estimate", "sh": "Both are ways of finding a number.", "di": "To compute is to calculate exactly; to estimate is to guess roughly.", "ec": ["The program computes the exact cost.", "I estimate it will cost about $50."], "b": "sem", "r": "Software calculating the exact distance computes it.", "bf": ["The software can ____ the exact distance between any two cities in seconds.", "compute"], "ad": ["guess", "forget"]},
-    {"o": "work out", "sh": "Both mean calculate.", "di": "Compute is formal and technical; work out is everyday.", "ec": ["The system computes interest daily.", "Can you work out the bill?"], "b": "reg", "r": "A technical manual about software uses the formal verb.", "sc": ["A technical manual explains that the program automatically calculates each user's average score.", "compute", "'Compute' is formal and technical; 'work out' is everyday."], "ad": ["estimate"]}
-   ]}
- ]},
-{"w": "missile", "x": "Taught: a flying weapon with explosives (a rocket weapon). 'Thrown object' is close.",
- "s": [
-  {"i": 0, "g": "a flying weapon that carries explosives and can be aimed at a distant target", "r": ["neutral"], "c": "Negative; danger.", "t": "Military and news.", "n": "launch / fire a missile; missile program / silo / defence.",
-   "col": ["missile program", "launch the missile", "surface-to-surface missile"], "ex": [[2, "400 million dollars"], [0, "prepared to launch"], [8, "a torpedo"]],
-   "d": [
-    {"o": "tank", "sh": "Both are military weapons.", "di": "A missile flies through the air to a target; a tank is a heavy vehicle that moves on the ground.", "ec": ["The missile hit the target 500 km away.", "The tank crossed the river."], "b": "sem", "r": "A weapon fired 1,000 km across the sea flies through the air.", "bf": ["The country tested a ____ that can fly over 1,000 kilometres before hitting its target.", "missile"], "ad": ["helmet", "soldier"]}
-   ]}
- ]},
-{"w": "grin", "x": "Taught: a big wide smile (noun and verb). Idiom: grin and bear it (accept something unpleasant).",
- "s": [
-  {"i": 0, "g": "a wide smile that shows your teeth", "r": ["neutral"], "c": "Usually positive.", "t": "Everyday and stories.", "n": "a big / wide / cheeky grin; a grin on your face; grin and bear it.",
-   "col": ["big grin", "charming grin", "crooked grin"], "ex": [[1, "on his face"], [4, "a charming one"], [7, "a crooked one"], [5, "accept it"]],
-   "d": [
-    {"o": "frown", "sh": "Both are expressions on your face.", "di": "A grin is a big happy smile; a frown is a look of worry or anger.", "ec": ["He had a big grin on his face.", "She looked at me with a frown."], "b": "sem", "r": "Getting the best present makes a child smile widely.", "bf": ["When he opened his birthday present, a huge ____ spread across his face.", "grin"], "ad": ["tear", "yawn"]}
-   ]}
- ]},
-{"w": "stimulate", "x": "Taught: encourage something to grow or happen (stimulate growth / conversation), and make someone interested or excited. The WordNet senses share these ideas.",
- "s": [
-  {"i": 4, "g": "to make something grow, develop or happen more", "r": ["formal"], "c": "Positive.", "t": "Economics and science.", "n": "stimulate growth / the economy / research / the appetite / conversation.",
-   "col": ["stimulate dynamic economic growth", "stimulate the appetite", "stimulate research", "stimulate conversation"], "ex": [[0, "producing energy"], [1, "ask questions"], [5, "spicy food"], [10, "new findings"]],
-   "d": [
-    {"o": "discourage", "sh": "Both describe an effect on an activity.", "di": "To stimulate something is to make it grow or happen more; to discourage it is to make it less likely.", "ec": ["Low taxes stimulate investment.", "High taxes discourage investment."], "b": "sem", "r": "Lower interest rates help the economy grow.", "bf": ["The bank cut interest rates to ____ the economy and create more jobs.", "stimulate"], "ad": ["damage", "measure"]}
-   ]}
- ]},
-{"w": "scan", "x": "Taught: an image of the inside of the body (MRI / CT scan), and read or look quickly (scan a QR code / a page). Other senses are close.",
- "s": [
-  {"i": 1, "g": "a medical test that produces an image of the inside of the body", "r": ["neutral"], "c": "Neutral.", "t": "Medical.", "n": "an MRI / CT / brain scan; have a scan.",
-   "col": ["MRI scan", "brain scan", "CT scan"], "ex": [[2, "nervous the first time"], [12, "routine brain scan"], [9, "more detail"]],
-   "d": [
-    {"o": "injection", "sh": "Both are things done to patients in hospital.", "di": "A scan takes a picture of the inside of the body; an injection puts medicine in with a needle.", "ec": ["The scan showed a broken bone.", "The nurse gave him an injection."], "b": "sem", "r": "A picture of the baby inside the mother's body is a scan.", "bf": ["The ultrasound ____ showed that the baby was healthy and growing well.", "scan"], "ad": ["operation", "bandage"]}
-   ]},
-  {"i": 3, "g": "to look at something quickly, or read it with a machine (e.g. a QR code)", "r": ["neutral"], "c": "Neutral.", "t": "Everyday and technology.", "n": "scan a page / the room / a QR code / a document.",
-   "col": ["Scan the QR code"], "ex": [[0, "with your phone"]],
-   "d": [
-    {"o": "study", "sh": "Both are ways of reading a text.", "di": "To scan is to look quickly for key information; to study is to read carefully in detail.", "ec": ["I scanned the list for my name.", "I studied the report carefully."], "b": "sem", "r": "Quickly looking down the results list for your name is scanning.", "bf": ["I quickly ____ned the list of exam results, looking for my name.", "scan"], "ad": ["write", "translate"]}
-   ]}
- ]},
-{"w": "supplement", "x": "Taught: add something extra to make it enough (verb), and something added, such as a vitamin pill (noun). Publication senses are close.",
- "s": [
-  {"i": 3, "g": "to add something to make it bigger or better, or to make up for what is missing", "r": ["formal"], "c": "Neutral.", "t": "Everyday and formal.", "n": "supplement your income / diet (with).",
-   "col": ["supplement my income", "supplement their income"], "ex": [[0, "an easy way"], [7, "musicians teaching"], [4, "paternity leave"]],
-   "d": [
-    {"o": "replace", "sh": "Both describe adding something to an existing thing.", "di": "To supplement something is to add to it; to replace it is to take it away and use something else instead.", "ec": ["She supplements her salary by tutoring.", "She replaced her old job with a new one."], "b": "sem", "r": "A teacher doing extra work at weekends adds to her salary.", "bf": ["She works in a café at weekends to ____ her teacher's salary.", "supplement"], "ad": ["spend", "lose"]}
-   ]},
-  {"i": 1, "g": "something added to your diet, such as vitamins, to improve health", "r": ["neutral"], "c": "Neutral.", "t": "Health.", "n": "dietary / vitamin / iron supplement.",
-   "col": ["dietary supplement"], "ex": [[2, "belladonna"]],
-   "d": [
-    {"o": "prescription", "sh": "Both are related to medicines and health.", "di": "A supplement is something extra you take to improve your diet; a prescription is a doctor's order for medicine.", "ec": ["She takes a vitamin D supplement.", "The doctor wrote a prescription."], "b": "sem", "r": "Taking vitamin pills in winter adds to your diet.", "bf": ["Many people take a vitamin D ____ in winter, when there is little sunlight.", "supplement"], "ad": ["vaccine", "bandage"]}
-   ]}
- ]},
-{"w": "inappropriate", "x": "Taught: not suitable or acceptable for a situation. The two WordNet senses share this idea.",
- "s": [
-  {"i": 0, "g": "not suitable or acceptable for a particular situation", "r": ["formal"], "c": "Negative.", "t": "Everyday and work.", "n": "inappropriate behaviour / comments / clothes / questions; inappropriate for (children).",
-   "col": ["very inappropriate", "inappropriate questions"], "ex": [[1, "what Tom said"], [6, "when drunk"], [7, "what you're wearing"], [5, "hope I didn't"]],
-   "d": [
-    {"o": "suitable", "sh": "Both describe whether something fits a situation.", "di": "Inappropriate means not suitable; suitable means right for the situation.", "ec": ["Shorts are inappropriate for a funeral.", "This film is suitable for children."], "b": "sem", "r": "Jokes about death at a funeral are not acceptable.", "bf": ["His jokes were completely ____ at a funeral, and people looked shocked.", "inappropriate"], "ad": ["polite", "formal"]}
-   ]}
- ]},
-{"w": "circulate", "x": "Taught: spread from person to person (rumours / reports circulate), and move around a system (blood / water / air circulates).",
- "s": [
-  {"i": 0, "g": "(of news, rumours etc.) to spread from person to person", "r": ["formal"], "c": "Neutral.", "t": "News and everyday.", "n": "rumours / reports circulate; circulate widely.",
-   "col": ["began to circulate", "started to circulate"], "ex": [[5, "unverified reports"], [0, "rumours in town"]],
-   "d": [
-    {"o": "disappear", "sh": "Both describe what happens to a story over time.", "di": "To circulate is to spread around; to disappear is to go away.", "ec": ["Rumours circulated about the actor.", "The rumours soon disappeared."], "b": "sem", "r": "Rumours spreading on social media move from person to person.", "bf": ["Rumours began to ____ on social media that the singer was getting married.", "circulate"], "ad": ["vote", "shout"]}
-   ]},
-  {"i": 3, "g": "to move around continuously through a system or space", "r": ["formal"], "c": "Neutral.", "t": "Science and home.", "n": "blood / air / water circulates; circulation.",
-   "col": ["water to circulate"], "ex": [[2, "dishwasher space"]],
-   "d": [
-    {"o": "leak", "sh": "Both describe how a liquid moves.", "di": "To circulate is to move around inside a system; to leak is to escape through a hole.", "ec": ["Blood circulates around the body.", "Water leaked from the pipe."], "b": "sem", "r": "The heart pumps blood around the body.", "bf": ["The heart pumps blood so that it can ____ around the whole body.", "circulate"], "ad": ["freeze", "boil"]}
-   ]}
- ]},
-{"w": "equivalence", "x": "Taught: the state of being equal in value or meaning. The WordNet senses share this idea.",
- "s": [
-  {"i": 0, "g": "the state of being equal in value, meaning or effect", "r": ["academic"], "c": "Neutral.", "t": "Academic and legal.", "n": "legal / translation / semantic equivalence; equivalence between A and B.",
-   "col": ["legal equivalence", "translation equivalence", "denote equivalence"], "ex": [[7, "digital signatures"], [3, "what does it involve?"], [0, "the tilde"]],
-   "d": [
-    {"o": "contrast", "sh": "Both describe a relationship between two things.", "di": "Equivalence means they are equal; a contrast means they are clearly different.", "ec": ["There is equivalence between the two degrees.", "There is a sharp contrast between rich and poor."], "b": "sem", "r": "A law treating online and paper documents as equal creates equality of value.", "bf": ["The new law gives ____ to online and paper documents, so both are legally the same.", "equivalence"], "ad": ["priority", "access"]}
-   ]}
- ]},
-{"w": "instructional", "x": "Single WordNet sense.",
- "s": [
-  {"i": 0, "g": "used for teaching or giving instructions", "r": ["formal"], "c": "Neutral.", "t": "Education.", "n": "instructional video / materials / design.",
-   "col": ["instructional materials", "instructional video"], "ex": [[3, "adapted by teachers"], [0, "a satirical one"]],
-   "d": [
-    {"o": "entertaining", "sh": "Both describe the purpose of a video.", "di": "Instructional means made to teach; entertaining means made for fun.", "ec": ["an instructional video on first aid", "an entertaining comedy video"], "b": "sem", "r": "A video showing step by step how to change a tyre teaches.", "bf": ["The company made a short ____ video showing workers how to use the new machine safely.", "instructional"], "ad": ["musical", "funny"]}
-   ]}
- ]},
-{"w": "postgraduate", "x": "Taught: relating to study after a first degree (postgraduate student / degree). AmE often 'graduate'.",
- "s": [
-  {"i": 0, "g": "relating to study done after a first university degree", "r": ["formal"], "c": "Neutral.", "t": "University.", "n": "postgraduate degree / student / study / research (AmE: graduate).",
-   "col": ["postgraduate degree", "postgraduate student", "postgraduate level"], "ex": [[0, "study at that level"], [2, "more demanding"], [4, "highly selective"], [6, "funding"]],
-   "d": [
-    {"o": "undergraduate", "sh": "Both describe levels of university study.", "di": "Undergraduate is study for a first degree; postgraduate is study after it (master's, PhD).", "ec": ["She's an undergraduate studying history.", "He's doing a postgraduate degree in law."], "b": "sem", "r": "A master's degree after a bachelor's is study after the first degree.", "bf": ["After her bachelor's degree, she began a ____ course leading to a master's in economics.", "postgraduate"], "ad": ["primary", "secondary"]}
-   ]}
- ]},
-{"w": "marrow", "x": "Taught: bone marrow (soft tissue inside bones). The vegetable (BrE) and 'to the marrow' (deeply) are close.",
- "s": [
-  {"i": 0, "g": "the soft substance inside bones, where blood cells are made", "r": ["academic"], "c": "Neutral.", "t": "Medical and biology.", "n": "bone marrow; bone marrow transplant / donor; chilled to the marrow.",
-   "col": ["bone marrow"], "ex": [[5, "blood cells made"], [3, "donating it"], [0, "stem cells"], [4, "cold to the bone"]],
-   "d": [
-    {"o": "muscle", "sh": "Both are body tissues.", "di": "Marrow is soft tissue inside bones that makes blood cells; muscle is tissue that makes the body move.", "ec": ["Blood cells form in the bone marrow.", "Exercise builds muscle."], "b": "sem", "r": "A transplant to help a leukaemia patient make blood cells uses bone marrow.", "bf": ["The leukaemia patient needed a bone ____ transplant from a matching donor.", "marrow"], "ad": ["skin", "tooth"]}
-   ]}
- ]},
-{"w": "connotation", "x": "Taught: a feeling or idea a word suggests in addition to its basic meaning. The logic sense is technical.",
- "s": [
-  {"i": 1, "g": "a feeling or idea that a word suggests in addition to its basic meaning", "r": ["academic"], "c": "Neutral.", "t": "Language and literature.", "n": "a negative / positive connotation; have connotations of...",
-   "col": ["negative connotation"], "ex": [[0, "this word"], [9, "politicians used it"], [8, "labels"]],
-   "d": [
-    {"o": "definition", "sh": "Both relate to word meaning.", "di": "A definition is the basic dictionary meaning; a connotation is the extra feeling a word suggests.", "ec": ["'Home' has a connotation of warmth.", "The definition of 'home' is 'where you live'."], "b": "sem", "r": "'Cheap' suggesting low quality, not just low price, is an extra feeling.", "bf": ["'Cheap' has a negative ____: it suggests poor quality, not just a low price.", "connotation"], "ad": ["spelling", "pronunciation"]}
-   ]}
- ]},
-{"w": "scripture", "x": "Single WordNet sense.",
- "s": [
-  {"i": 0, "g": "the holy writings of a religion", "r": ["formal"], "c": "Neutral; respectful.", "t": "Religion.", "n": "holy / sacred scripture; the scriptures.",
-   "col": ["holy scripture", "sacred scripture"], "ex": [[0, "the Quran"], [8, "a preacher quoted it"], [6, "they believed it"]],
-   "d": [
-    {"o": "novel", "sh": "Both are kinds of books or writing.", "di": "Scripture is the holy writing of a religion; a novel is a long fictional story.", "ec": ["The priest read from scripture.", "She's reading a crime novel."], "b": "sem", "r": "The priest reading holy writings in church reads scripture.", "bf": ["During the service, the priest read a passage from holy ____.", "scripture"], "ad": ["newspaper", "diary"]}
-   ]}
- ]},
-{"w": "syllabus", "x": "Single WordNet sense.",
- "s": [
-  {"i": 0, "g": "a list of the topics in a course of study", "r": ["neutral"], "c": "Neutral.", "t": "Education.", "n": "on the syllabus; the school syllabus; read the syllabus.",
-   "col": ["school syllabus", "on the syllabus", "read the syllabus"], "ex": [[5, "war poetry on it"], [0, "parents complained"], [2, "first lecture"], [6, "students don't read it"]],
-   "d": [
-    {"o": "timetable", "sh": "Both are documents students get at school.", "di": "A syllabus lists the topics of a course; a timetable shows when classes happen.", "ec": ["Shakespeare is on the syllabus.", "Check the timetable for Monday's classes."], "b": "sem", "r": "The list of books to study this year is the syllabus.", "bf": ["Two Shakespeare plays are on the English ____ this year.", "syllabus"], "ad": ["menu", "calendar"]}
-   ]}
- ]},
-{"w": "denominator", "x": "Taught: the bottom number in a fraction. Idiom: the lowest common denominator (what appeals to the most people, often low quality).",
- "s": [
-  {"i": 0, "g": "the number below the line in a fraction (the 4 in ¾)", "r": ["academic"], "c": "Neutral.", "t": "Mathematics.", "n": "common / lowest common denominator; idiom: appeal to the lowest common denominator.",
-   "col": ["common denominator", "denominator of 1"], "ex": [[0, "a half and a third"], [1, "equal to the numerator"], [3, "find the lowest"], [6, "appealing to the masses"]],
-   "d": [
-    {"o": "numerator", "sh": "Both are parts of a fraction.", "di": "The denominator is the bottom number; the numerator is the top number.", "ec": ["In 3/8, the denominator is 8.", "In 3/8, the numerator is 3."], "b": "sem", "r": "In 2/5, the bottom number 5 is the denominator.", "bf": ["In the fraction 2/5, the number 5 is the ____.", "denominator"], "ad": ["decimal", "percentage"]}
-   ]}
- ]}
+{
+"w": "gently",
+"x": "Taught: in a soft, careful way, without force. 'Gradually' (a gently sloping hill) is close.",
+"s": [
+{
+"i": 2,
+"g": "softly and carefully, without using force",
+"r": [
+"neutral"
+],
+"c": "Positive.",
+"t": "Everyday.",
+"n": "handle / hold / touch / speak gently.",
+"col": [
+"Handle your parakeet gently",
+"said gently",
+"stirred gently"
+],
+"ex": [
+[
+4,
+"don't squeeze the bird"
+],
+[
+9,
+"a soft voice"
+],
+[
+1,
+"split a match"
+],
+[
+0,
+"leaves in the wind"
+]
+],
+"d": [
+{
+"o": "roughly",
+"sh": "Both describe how you touch or handle something.",
+"di": "Gently means softly and carefully; roughly means with force and without care.",
+"ec": [
+"Hold the baby gently.",
+"He pushed the door roughly."
+],
+"b": "sem",
+"r": "Holding a newborn baby must be done softly and carefully.",
+"bf": [
+"Hold the newborn baby ____ and support her head with your hand.",
+"gently"
+],
+"ad": [
+"quickly",
+"loudly"
+]
+}
+]
+}
+]
+},
+{
+"w": "veteran",
+"x": "Taught: someone who served in the armed forces (war veteran), and someone with long experience (a seasoned veteran).",
+"s": [
+{
+"i": 2,
+"g": "a person who has served in the armed forces, especially in a war",
+"r": [
+"neutral"
+],
+"c": "Neutral; respectful.",
+"t": "Military and news.",
+"n": "a war / military / Vietnam veteran.",
+"col": [
+"war veteran",
+"military veteran",
+"Vietnam veteran"
+],
+"ex": [
+[
+2,
+"Vietnam"
+],
+[
+12,
+"a double amputee"
+],
+[
+18,
+"a compost business"
+]
+],
+"d": [
+{
+"o": "recruit",
+"sh": "Both are people in the army.",
+"di": "A veteran has served for years or in a war; a recruit has just joined.",
+"ec": [
+"The veterans marched on Remembrance Day.",
+"The new recruits began training."
+],
+"b": "sem",
+"r": "An old man who fought in a war decades ago is a veteran.",
+"bf": [
+"My grandfather is a war ____ who fought in Korea in the 1950s.",
+"veteran"
+],
+"ad": [
+"general",
+"civilian"
+]
+}
+]
+},
+{
+"i": 3,
+"g": "a person with a lot of experience in a job or activity",
+"r": [
+"neutral"
+],
+"c": "Positive.",
+"t": "Work and sport.",
+"n": "a seasoned / long-time veteran; a veteran journalist / actor (adj.).",
+"col": [
+"seasoned veteran",
+"long-time veteran",
+"veteran tracker"
+],
+"ex": [
+[
+7,
+"making pizzas since the 80s"
+],
+[
+4,
+"unperturbed"
+],
+[
+1,
+"finding a child"
+]
+],
+"d": [
+{
+"o": "newcomer",
+"sh": "Both describe how long someone has done something.",
+"di": "A veteran has done it for a long time; a newcomer has only just started.",
+"ec": [
+"She's a veteran of 30 marathons.",
+"He's a newcomer to the team."
+],
+"b": "sem",
+"r": "A reporter with 40 years' experience is very experienced.",
+"bf": [
+"After forty years in the job, she is a ____ of television news.",
+"veteran"
+],
+"ad": [
+"student",
+"beginner"
+]
+}
+]
+}
+]
+},
+{
+"w": "dramatically",
+"x": "Taught: suddenly and by a large amount. 'In a theatrical way' is close.",
+"s": [
+{
+"i": 0,
+"g": "suddenly and by a large amount",
+"r": [
+"neutral"
+],
+"c": "Neutral; emphatic.",
+"t": "News and everyday.",
+"n": "increase / rise / fall / improve / change dramatically.",
+"col": [
+"improved dramatically",
+"increased dramatically",
+"dramatically increase"
+],
+"ex": [
+[
+0,
+"health"
+],
+[
+5,
+"a number"
+],
+[
+2,
+"light pollution"
+],
+[
+6,
+"getting worse fast"
+]
+],
+"d": [
+{
+"o": "slightly",
+"sh": "Both describe how much something changes.",
+"di": "Dramatically means by a very large amount; slightly means by a small amount.",
+"ec": [
+"Prices rose dramatically.",
+"Prices rose slightly."
+],
+"b": "sem",
+"r": "House prices doubling in two years rose by a huge amount.",
+"bf": [
+"House prices rose ____ last year, almost doubling in some cities.",
+"dramatically"
+],
+"ad": [
+"hardly",
+"rarely"
+]
+}
+]
+}
+]
+},
+{
+"w": "audit",
+"x": "Taught: an official check of a company's financial records (noun); verb 'audit' is close. 'Attend a class without credit' (AmE) is rare.",
+"s": [
+{
+"i": 0,
+"g": "an official examination of a company's financial records to check they are correct",
+"r": [
+"formal"
+],
+"c": "Neutral.",
+"t": "Business and finance.",
+"n": "a financial / independent / tax audit; carry out an audit; auditor.",
+"col": [
+"independent audit",
+"financial audit"
+],
+"ex": [
+[
+4,
+"found discrepancies"
+],
+[
+2,
+"irregularities"
+],
+[
+1,
+"assets evaluation"
+]
+],
+"d": [
+{
+"o": "advertisement",
+"sh": "Both are things a company can pay for.",
+"di": "An audit checks a company's accounts; an advertisement promotes its products.",
+"ec": [
+"The audit found errors in the accounts.",
+"The advertisement was on TV."
+],
+"b": "sem",
+"r": "Accountants checking a company's financial records do an audit.",
+"bf": [
+"An independent ____ of the company's accounts found that two million dollars was missing.",
+"audit"
+],
+"ad": [
+"interview",
+"election"
+]
+}
+]
+}
+]
+},
+{
+"w": "compute",
+"x": "Single WordNet sense.",
+"s": [
+{
+"i": 0,
+"g": "to calculate an amount or number, especially using a computer",
+"r": [
+"formal"
+],
+"c": "Neutral.",
+"t": "Technical.",
+"n": "compute the probability / cost / average.",
+"col": [
+"compute the probability"
+],
+"ex": [
+[
+2,
+"equipment failure"
+]
+],
+"d": [
+{
+"o": "estimate",
+"sh": "Both are ways of finding a number.",
+"di": "To compute is to calculate exactly; to estimate is to guess roughly.",
+"ec": [
+"The program computes the exact cost.",
+"I estimate it will cost about $50."
+],
+"b": "sem",
+"r": "Software calculating the exact distance computes it.",
+"bf": [
+"The software can ____ the exact distance between any two cities in seconds.",
+"compute"
+],
+"ad": [
+"guess",
+"forget"
+]
+},
+{
+"o": "work out",
+"sh": "Both mean calculate.",
+"di": "Compute is formal and technical; work out is everyday.",
+"ec": [
+"The system computes interest daily.",
+"Can you work out the bill?"
+],
+"b": "reg",
+"r": "A technical manual about software uses the formal verb.",
+"sc": [
+"A technical manual explains that the program automatically calculates each user's average score.",
+"compute",
+"'Compute' is formal and technical; 'work out' is everyday."
+],
+"ad": [
+"estimate"
+]
+}
+]
+}
+]
+},
+{
+"w": "missile",
+"x": "Taught: a flying weapon with explosives (a rocket weapon). 'Thrown object' is close.",
+"s": [
+{
+"i": 0,
+"g": "a flying weapon that carries explosives and can be aimed at a distant target",
+"r": [
+"neutral"
+],
+"c": "Negative; danger.",
+"t": "Military and news.",
+"n": "launch / fire a missile; missile program / silo / defence.",
+"col": [
+"missile program",
+"launch the missile",
+"surface-to-surface missile"
+],
+"ex": [
+[
+2,
+"400 million dollars"
+],
+[
+0,
+"prepared to launch"
+],
+[
+8,
+"a torpedo"
+]
+],
+"d": [
+{
+"o": "tank",
+"sh": "Both are military weapons.",
+"di": "A missile flies through the air to a target; a tank is a heavy vehicle that moves on the ground.",
+"ec": [
+"The missile hit the target 500 km away.",
+"The tank crossed the river."
+],
+"b": "sem",
+"r": "A weapon fired 1,000 km across the sea flies through the air.",
+"bf": [
+"The country tested a ____ that can fly over 1,000 kilometres before hitting its target.",
+"missile"
+],
+"ad": [
+"helmet",
+"soldier"
+]
+}
+]
+}
+]
+},
+{
+"w": "grin",
+"x": "Taught: a big wide smile (noun and verb). Idiom: grin and bear it (accept something unpleasant).",
+"s": [
+{
+"i": 0,
+"g": "a wide smile that shows your teeth",
+"r": [
+"neutral"
+],
+"c": "Usually positive.",
+"t": "Everyday and stories.",
+"n": "a big / wide / cheeky grin; a grin on your face; grin and bear it.",
+"col": [
+"big grin",
+"charming grin",
+"crooked grin"
+],
+"ex": [
+[
+1,
+"on his face"
+],
+[
+4,
+"a charming one"
+],
+[
+7,
+"a crooked one"
+],
+[
+5,
+"accept it"
+]
+],
+"d": [
+{
+"o": "frown",
+"sh": "Both are expressions on your face.",
+"di": "A grin is a big happy smile; a frown is a look of worry or anger.",
+"ec": [
+"He had a big grin on his face.",
+"She looked at me with a frown."
+],
+"b": "sem",
+"r": "Getting the best present makes a child smile widely.",
+"bf": [
+"When he opened his birthday present, a huge ____ spread across his face.",
+"grin"
+],
+"ad": [
+"tear",
+"yawn"
+]
+}
+]
+}
+]
+},
+{
+"w": "stimulate",
+"x": "Taught: encourage something to grow or happen (stimulate growth / conversation), and make someone interested or excited. The WordNet senses share these ideas.",
+"s": [
+{
+"i": 4,
+"g": "to make something grow, develop or happen more",
+"r": [
+"formal"
+],
+"c": "Positive.",
+"t": "Economics and science.",
+"n": "stimulate growth / the economy / research / the appetite / conversation.",
+"col": [
+"stimulate dynamic economic growth",
+"stimulate the appetite",
+"stimulate research",
+"stimulate conversation"
+],
+"ex": [
+[
+0,
+"producing energy"
+],
+[
+1,
+"ask questions"
+],
+[
+5,
+"spicy food"
+],
+[
+10,
+"new findings"
+]
+],
+"d": [
+{
+"o": "discourage",
+"sh": "Both describe an effect on an activity.",
+"di": "To stimulate something is to make it grow or happen more; to discourage it is to make it less likely.",
+"ec": [
+"Low taxes stimulate investment.",
+"High taxes discourage investment."
+],
+"b": "sem",
+"r": "Lower interest rates help the economy grow.",
+"bf": [
+"The bank cut interest rates to ____ the economy and create more jobs.",
+"stimulate"
+],
+"ad": [
+"damage",
+"measure"
+]
+}
+]
+}
+]
+},
+{
+"w": "scan",
+"x": "Taught: an image of the inside of the body (MRI / CT scan), and read or look quickly (scan a QR code / a page). Other senses are close.",
+"s": [
+{
+"i": 1,
+"g": "a medical test that produces an image of the inside of the body",
+"r": [
+"neutral"
+],
+"c": "Neutral.",
+"t": "Medical.",
+"n": "an MRI / CT / brain scan; have a scan.",
+"col": [
+"MRI scan",
+"brain scan",
+"CT scan"
+],
+"ex": [
+[
+2,
+"nervous the first time"
+],
+[
+12,
+"routine brain scan"
+],
+[
+9,
+"more detail"
+]
+],
+"d": [
+{
+"o": "injection",
+"sh": "Both are things done to patients in hospital.",
+"di": "A scan takes a picture of the inside of the body; an injection puts medicine in with a needle.",
+"ec": [
+"The scan showed a broken bone.",
+"The nurse gave him an injection."
+],
+"b": "sem",
+"r": "A picture of the baby inside the mother's body is a scan.",
+"bf": [
+"The ultrasound ____ showed that the baby was healthy and growing well.",
+"scan"
+],
+"ad": [
+"operation",
+"bandage"
+]
+}
+],
+"edx": [
+[
+"The scan revealed a tiny fracture that the initial examination had missed.",
+"Polysemy sentence for this sense: a medical image"
+]
+]
+},
+{
+"i": 3,
+"g": "to look at something quickly, or read it with a machine (e.g. a QR code)",
+"r": [
+"neutral"
+],
+"c": "Neutral.",
+"t": "Everyday and technology.",
+"n": "scan a page / the room / a QR code / a document.",
+"col": [
+"Scan the QR code"
+],
+"ex": [
+[
+0,
+"with your phone"
+]
+],
+"d": [
+{
+"o": "study",
+"sh": "Both are ways of reading a text.",
+"di": "To scan is to look quickly for key information; to study is to read carefully in detail.",
+"ec": [
+"I scanned the list for my name.",
+"I studied the report carefully."
+],
+"b": "sem",
+"r": "Quickly looking down the results list for your name is scanning.",
+"bf": [
+"I quickly ____ned the list of exam results, looking for my name.",
+"scan"
+],
+"ad": [
+"write",
+"translate"
+]
+}
+],
+"edx": [
+[
+"Scan the QR code beside the entrance to download the exhibition guide.",
+"Collocation | Scan the QR code — to look at something quickly, or read it with a machine (e.g. a QR code)"
+],
+[
+"Can you scan this receipt and send me a copy before lunch?",
+"Common usage | Can you scan this receipt and — to look at something quickly, or read it with a machine (e.g. a QR code)"
+],
+[
+"I had barely enough time to scan the headlines before my train arrived.",
+"Nuance | time to scan the headlines before — to look at something quickly, or read it with a machine (e.g. a QR code)"
+],
+[
+"Volunteers will scan each ticket twice to prevent anyone from entering under another name.",
+"Additional context | Volunteers will scan each ticket twice — to look at something quickly, or read it with a machine (e.g. a QR code)"
+]
+]
+}
+]
+},
+{
+"w": "supplement",
+"x": "Taught: add something extra to make it enough (verb), and something added, such as a vitamin pill (noun). Publication senses are close.",
+"s": [
+{
+"i": 3,
+"g": "to add something to make it bigger or better, or to make up for what is missing",
+"r": [
+"formal"
+],
+"c": "Neutral.",
+"t": "Everyday and formal.",
+"n": "supplement your income / diet (with).",
+"col": [
+"supplement my income",
+"supplement their income"
+],
+"ex": [
+[
+0,
+"an easy way"
+],
+[
+7,
+"musicians teaching"
+],
+[
+4,
+"paternity leave"
+]
+],
+"d": [
+{
+"o": "replace",
+"sh": "Both describe adding something to an existing thing.",
+"di": "To supplement something is to add to it; to replace it is to take it away and use something else instead.",
+"ec": [
+"She supplements her salary by tutoring.",
+"She replaced her old job with a new one."
+],
+"b": "sem",
+"r": "A teacher doing extra work at weekends adds to her salary.",
+"bf": [
+"She works in a café at weekends to ____ her teacher's salary.",
+"supplement"
+],
+"ad": [
+"spend",
+"lose"
+]
+}
+]
+},
+{
+"i": 1,
+"g": "something added to your diet, such as vitamins, to improve health",
+"r": [
+"neutral"
+],
+"c": "Neutral.",
+"t": "Health.",
+"n": "dietary / vitamin / iron supplement.",
+"col": [
+"dietary supplement"
+],
+"ex": [
+[
+2,
+"belladonna"
+]
+],
+"d": [
+{
+"o": "prescription",
+"sh": "Both are related to medicines and health.",
+"di": "A supplement is something extra you take to improve your diet; a prescription is a doctor's order for medicine.",
+"ec": [
+"She takes a vitamin D supplement.",
+"The doctor wrote a prescription."
+],
+"b": "sem",
+"r": "Taking vitamin pills in winter adds to your diet.",
+"bf": [
+"Many people take a vitamin D ____ in winter, when there is little sunlight.",
+"supplement"
+],
+"ad": [
+"vaccine",
+"bandage"
+]
+}
+],
+"edx": [
+[
+"The company markets the powder as a dietary supplement for people following restrictive diets.",
+"Collocation | dietary supplement — something added to your diet, such as vitamins, to improve health"
+],
+[
+"Do you take an iron supplement with breakfast or later in the day?",
+"Common usage | an iron supplement with breakfast or — something added to your diet, such as vitamins, to improve health"
+],
+[
+"Despite its pharmaceutical packaging, the product is sold as a supplement rather than a medicine.",
+"Nuance | as a supplement rather than a — something added to your diet, such as vitamins, to improve health"
+],
+[
+"The survey asked participants to record every vitamin supplement they took during the winter.",
+"Additional context | every vitamin supplement they took during — something added to your diet, such as vitamins, to improve health"
+]
+]
+}
+]
+},
+{
+"w": "inappropriate",
+"x": "Taught: not suitable or acceptable for a situation. The two WordNet senses share this idea.",
+"s": [
+{
+"i": 0,
+"g": "not suitable or acceptable for a particular situation",
+"r": [
+"formal"
+],
+"c": "Negative.",
+"t": "Everyday and work.",
+"n": "inappropriate behaviour / comments / clothes / questions; inappropriate for (children).",
+"col": [
+"very inappropriate",
+"inappropriate questions"
+],
+"ex": [
+[
+1,
+"what Tom said"
+],
+[
+6,
+"when drunk"
+],
+[
+7,
+"what you're wearing"
+],
+[
+5,
+"hope I didn't"
+]
+],
+"d": [
+{
+"o": "suitable",
+"sh": "Both describe whether something fits a situation.",
+"di": "Inappropriate means not suitable; suitable means right for the situation.",
+"ec": [
+"Shorts are inappropriate for a funeral.",
+"This film is suitable for children."
+],
+"b": "sem",
+"r": "Jokes about death at a funeral are not acceptable.",
+"bf": [
+"His jokes were completely ____ at a funeral, and people looked shocked.",
+"inappropriate"
+],
+"ad": [
+"polite",
+"formal"
+]
+}
+]
+}
+]
+},
+{
+"w": "circulate",
+"x": "Taught: spread from person to person (rumours / reports circulate), and move around a system (blood / water / air circulates).",
+"s": [
+{
+"i": 0,
+"g": "(of news, rumours etc.) to spread from person to person",
+"r": [
+"formal"
+],
+"c": "Neutral.",
+"t": "News and everyday.",
+"n": "rumours / reports circulate; circulate widely.",
+"col": [
+"began to circulate",
+"started to circulate"
+],
+"ex": [
+[
+5,
+"unverified reports"
+],
+[
+0,
+"rumours in town"
+]
+],
+"d": [
+{
+"o": "disappear",
+"sh": "Both describe what happens to a story over time.",
+"di": "To circulate is to spread around; to disappear is to go away.",
+"ec": [
+"Rumours circulated about the actor.",
+"The rumours soon disappeared."
+],
+"b": "sem",
+"r": "Rumours spreading on social media move from person to person.",
+"bf": [
+"Rumours began to ____ on social media that the singer was getting married.",
+"circulate"
+],
+"ad": [
+"vote",
+"shout"
+]
+}
+],
+"edx": [
+[
+"Rumors of a merger began to circulate shortly before the markets closed.",
+"Collocation | began to circulate — (of news, rumours etc.) to spread from person to person"
+],
+[
+"How did that story manage to circulate so quickly around the office?",
+"Common usage | manage to circulate so quickly around — (of news, rumours etc.) to spread from person to person"
+],
+[
+"By the time the correction appeared, three contradictory versions continued to circulate online.",
+"Nuance | continued to circulate online — (of news, rumours etc.) to spread from person to person"
+]
+]
+},
+{
+"i": 3,
+"g": "to move around continuously through a system or space",
+"r": [
+"formal"
+],
+"c": "Neutral.",
+"t": "Science and home.",
+"n": "blood / air / water circulates; circulation.",
+"col": [
+"water to circulate"
+],
+"ex": [
+[
+2,
+"dishwasher space"
+]
+],
+"d": [
+{
+"o": "leak",
+"sh": "Both describe how a liquid moves.",
+"di": "To circulate is to move around inside a system; to leak is to escape through a hole.",
+"ec": [
+"Blood circulates around the body.",
+"Water leaked from the pipe."
+],
+"b": "sem",
+"r": "The heart pumps blood around the body.",
+"bf": [
+"The heart pumps blood so that it can ____ around the whole body.",
+"circulate"
+],
+"ad": [
+"freeze",
+"boil"
+]
+}
+],
+"edx": [
+[
+"The pump allows hot water to circulate through every radiator in the building.",
+"Collocation | water to circulate — to move around continuously through a system or space"
+],
+[
+"Leave a gap behind the fridge so air can circulate freely around it.",
+"Common usage | air can circulate freely around it — to move around continuously through a system or space"
+],
+[
+"The fans merely circulate warm air around the room without actually cooling it.",
+"Nuance | fans merely circulate warm air around — to move around continuously through a system or space"
+],
+[
+"A network of tiny channels lets fluid circulate beneath the surface of the panel.",
+"Additional context | lets fluid circulate beneath the surface — to move around continuously through a system or space"
+],
+[
+"The vents allow cool air to circulate beneath the raised floor.",
+"Polysemy sentence for this sense: physical movement through a system"
+]
+]
+}
+]
+},
+{
+"w": "equivalence",
+"x": "Taught: the state of being equal in value or meaning. The WordNet senses share this idea.",
+"s": [
+{
+"i": 0,
+"g": "the state of being equal in value, meaning or effect",
+"r": [
+"academic"
+],
+"c": "Neutral.",
+"t": "Academic and legal.",
+"n": "legal / translation / semantic equivalence; equivalence between A and B.",
+"col": [
+"legal equivalence",
+"translation equivalence",
+"denote equivalence"
+],
+"ex": [
+[
+7,
+"digital signatures"
+],
+[
+3,
+"what does it involve?"
+],
+[
+0,
+"the tilde"
+]
+],
+"d": [
+{
+"o": "contrast",
+"sh": "Both describe a relationship between two things.",
+"di": "Equivalence means they are equal; a contrast means they are clearly different.",
+"ec": [
+"There is equivalence between the two degrees.",
+"There is a sharp contrast between rich and poor."
+],
+"b": "sem",
+"r": "A law treating online and paper documents as equal creates equality of value.",
+"bf": [
+"The new law gives ____ to online and paper documents, so both are legally the same.",
+"equivalence"
+],
+"ad": [
+"priority",
+"access"
+]
+}
+]
+}
+]
+},
+{
+"w": "instructional",
+"x": "Single WordNet sense.",
+"s": [
+{
+"i": 0,
+"g": "used for teaching or giving instructions",
+"r": [
+"formal"
+],
+"c": "Neutral.",
+"t": "Education.",
+"n": "instructional video / materials / design.",
+"col": [
+"instructional materials",
+"instructional video"
+],
+"ex": [
+[
+3,
+"adapted by teachers"
+],
+[
+0,
+"a satirical one"
+]
+],
+"d": [
+{
+"o": "entertaining",
+"sh": "Both describe the purpose of a video.",
+"di": "Instructional means made to teach; entertaining means made for fun.",
+"ec": [
+"an instructional video on first aid",
+"an entertaining comedy video"
+],
+"b": "sem",
+"r": "A video showing step by step how to change a tyre teaches.",
+"bf": [
+"The company made a short ____ video showing workers how to use the new machine safely.",
+"instructional"
+],
+"ad": [
+"musical",
+"funny"
+]
+}
+]
+}
+]
+},
+{
+"w": "postgraduate",
+"x": "Taught: relating to study after a first degree (postgraduate student / degree). AmE often 'graduate'.",
+"s": [
+{
+"i": 0,
+"g": "relating to study done after a first university degree",
+"r": [
+"formal"
+],
+"c": "Neutral.",
+"t": "University.",
+"n": "postgraduate degree / student / study / research (AmE: graduate).",
+"col": [
+"postgraduate degree",
+"postgraduate student",
+"postgraduate level"
+],
+"ex": [
+[
+0,
+"study at that level"
+],
+[
+2,
+"more demanding"
+],
+[
+4,
+"highly selective"
+],
+[
+6,
+"funding"
+]
+],
+"d": [
+{
+"o": "undergraduate",
+"sh": "Both describe levels of university study.",
+"di": "Undergraduate is study for a first degree; postgraduate is study after it (master's, PhD).",
+"ec": [
+"She's an undergraduate studying history.",
+"He's doing a postgraduate degree in law."
+],
+"b": "sem",
+"r": "A master's degree after a bachelor's is study after the first degree.",
+"bf": [
+"After her bachelor's degree, she began a ____ course leading to a master's in economics.",
+"postgraduate"
+],
+"ad": [
+"primary",
+"secondary"
+]
+}
+]
+}
+]
+},
+{
+"w": "marrow",
+"x": "Taught: bone marrow (soft tissue inside bones). The vegetable (BrE) and 'to the marrow' (deeply) are close.",
+"s": [
+{
+"i": 0,
+"g": "the soft substance inside bones, where blood cells are made",
+"r": [
+"academic"
+],
+"c": "Neutral.",
+"t": "Medical and biology.",
+"n": "bone marrow; bone marrow transplant / donor; chilled to the marrow.",
+"col": [
+"bone marrow"
+],
+"ex": [
+[
+5,
+"blood cells made"
+],
+[
+3,
+"donating it"
+],
+[
+0,
+"stem cells"
+],
+[
+4,
+"cold to the bone"
+]
+],
+"d": [
+{
+"o": "muscle",
+"sh": "Both are body tissues.",
+"di": "Marrow is soft tissue inside bones that makes blood cells; muscle is tissue that makes the body move.",
+"ec": [
+"Blood cells form in the bone marrow.",
+"Exercise builds muscle."
+],
+"b": "sem",
+"r": "A transplant to help a leukaemia patient make blood cells uses bone marrow.",
+"bf": [
+"The leukaemia patient needed a bone ____ transplant from a matching donor.",
+"marrow"
+],
+"ad": [
+"skin",
+"tooth"
+]
+}
+]
+}
+]
+},
+{
+"w": "connotation",
+"x": "Taught: a feeling or idea a word suggests in addition to its basic meaning. The logic sense is technical.",
+"s": [
+{
+"i": 1,
+"g": "a feeling or idea that a word suggests in addition to its basic meaning",
+"r": [
+"academic"
+],
+"c": "Neutral.",
+"t": "Language and literature.",
+"n": "a negative / positive connotation; have connotations of...",
+"col": [
+"negative connotation"
+],
+"ex": [
+[
+0,
+"this word"
+],
+[
+9,
+"politicians used it"
+],
+[
+8,
+"labels"
+]
+],
+"d": [
+{
+"o": "definition",
+"sh": "Both relate to word meaning.",
+"di": "A definition is the basic dictionary meaning; a connotation is the extra feeling a word suggests.",
+"ec": [
+"'Home' has a connotation of warmth.",
+"The definition of 'home' is 'where you live'."
+],
+"b": "sem",
+"r": "'Cheap' suggesting low quality, not just low price, is an extra feeling.",
+"bf": [
+"'Cheap' has a negative ____: it suggests poor quality, not just a low price.",
+"connotation"
+],
+"ad": [
+"spelling",
+"pronunciation"
+]
+}
+]
+}
+]
+},
+{
+"w": "scripture",
+"x": "Single WordNet sense.",
+"s": [
+{
+"i": 0,
+"g": "the holy writings of a religion",
+"r": [
+"formal"
+],
+"c": "Neutral; respectful.",
+"t": "Religion.",
+"n": "holy / sacred scripture; the scriptures.",
+"col": [
+"holy scripture",
+"sacred scripture"
+],
+"ex": [
+[
+0,
+"the Quran"
+],
+[
+8,
+"a preacher quoted it"
+],
+[
+6,
+"they believed it"
+]
+],
+"d": [
+{
+"o": "novel",
+"sh": "Both are kinds of books or writing.",
+"di": "Scripture is the holy writing of a religion; a novel is a long fictional story.",
+"ec": [
+"The priest read from scripture.",
+"She's reading a crime novel."
+],
+"b": "sem",
+"r": "The priest reading holy writings in church reads scripture.",
+"bf": [
+"During the service, the priest read a passage from holy ____.",
+"scripture"
+],
+"ad": [
+"newspaper",
+"diary"
+]
+}
+]
+}
+]
+},
+{
+"w": "syllabus",
+"x": "Single WordNet sense.",
+"s": [
+{
+"i": 0,
+"g": "a list of the topics in a course of study",
+"r": [
+"neutral"
+],
+"c": "Neutral.",
+"t": "Education.",
+"n": "on the syllabus; the school syllabus; read the syllabus.",
+"col": [
+"school syllabus",
+"on the syllabus",
+"read the syllabus"
+],
+"ex": [
+[
+5,
+"war poetry on it"
+],
+[
+0,
+"parents complained"
+],
+[
+2,
+"first lecture"
+],
+[
+6,
+"students don't read it"
+]
+],
+"d": [
+{
+"o": "timetable",
+"sh": "Both are documents students get at school.",
+"di": "A syllabus lists the topics of a course; a timetable shows when classes happen.",
+"ec": [
+"Shakespeare is on the syllabus.",
+"Check the timetable for Monday's classes."
+],
+"b": "sem",
+"r": "The list of books to study this year is the syllabus.",
+"bf": [
+"Two Shakespeare plays are on the English ____ this year.",
+"syllabus"
+],
+"ad": [
+"menu",
+"calendar"
+]
+}
+]
+}
+]
+},
+{
+"w": "denominator",
+"x": "Taught: the bottom number in a fraction. Idiom: the lowest common denominator (what appeals to the most people, often low quality).",
+"s": [
+{
+"i": 0,
+"g": "the number below the line in a fraction (the 4 in ¾)",
+"r": [
+"academic"
+],
+"c": "Neutral.",
+"t": "Mathematics.",
+"n": "common / lowest common denominator; idiom: appeal to the lowest common denominator.",
+"col": [
+"common denominator",
+"denominator of 1"
+],
+"ex": [
+[
+0,
+"a half and a third"
+],
+[
+1,
+"equal to the numerator"
+],
+[
+3,
+"find the lowest"
+],
+[
+6,
+"appealing to the masses"
+]
+],
+"d": [
+{
+"o": "numerator",
+"sh": "Both are parts of a fraction.",
+"di": "The denominator is the bottom number; the numerator is the top number.",
+"ec": [
+"In 3/8, the denominator is 8.",
+"In 3/8, the numerator is 3."
+],
+"b": "sem",
+"r": "In 2/5, the bottom number 5 is the denominator.",
+"bf": [
+"In the fraction 2/5, the number 5 is the ____.",
+"denominator"
+],
+"ad": [
+"decimal",
+"percentage"
+]
+}
+]
+}
+]
+}
 ]

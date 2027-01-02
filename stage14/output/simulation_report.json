@@ -1,5 +1,5 @@
 {
-  "measuredAtUtc": "2027-01-02T06:10:42.619Z",
+  "measuredAtUtc": "2027-01-02T14:27:29.753Z",
   "note": "The learner is simulated (answer correctness drawn per-profile from a seeded RNG); every question, generator, FSRS update, mastery update, and Stage14 policy decision (lesson pacing, slot assignment, graduation-priority, cross-wave review) is real across all 5 chapters/waves/60 lessons -- nothing about the ENGINE is mocked, only the human answering it. The SAME orchestrator/clock/graduation state carries forward across every wave, exactly as continued real app usage would. Each profile below is run across multiple independent seeds (never a single run reported as representative).",
   "seedsPerProfile": 5,
   "perProfile": [
@@ -28,7 +28,7 @@
       "productionCandidateSenseIdTotal": 0,
       "nonGraduationCauseBreakdownTotal": {
         "delayed_recall": 191,
-        "deepening_diversity": 168,
+        "deepening_diversity": 169,
         "direct_retrieval": 47
       },
       "runs": [
@@ -117,8 +117,8 @@
             "sameExampleTwiceInOneLesson": 2,
             "exampleReusedFromEarlierLessonRate": 0.056,
             "questionTypeShare": {
-              "synonym_meaning_discrimination": 0.226,
-              "context_blank": 0.224,
+              "context_blank": 0.226,
+              "synonym_meaning_discrimination": 0.224,
               "collocation_recall": 0.134,
               "definition_to_word": 0.117,
               "inflection_blank": 0.084,
@@ -284,7 +284,7 @@
           "unmasteredResidualCount": 52,
           "nonGraduationCauseBreakdown": {
             "delayed_recall": 41,
-            "deepening_diversity": 30,
+            "deepening_diversity": 31,
             "direct_retrieval": 14
           },
           "productionContentSourceCounts": {
@@ -352,8 +352,8 @@
             "sameExampleTwiceInOneLesson": 2,
             "exampleReusedFromEarlierLessonRate": 0.053,
             "questionTypeShare": {
-              "context_blank": 0.234,
-              "synonym_meaning_discrimination": 0.22,
+              "context_blank": 0.235,
+              "synonym_meaning_discrimination": 0.219,
               "collocation_recall": 0.132,
               "definition_to_word": 0.117,
               "inflection_blank": 0.084,
@@ -587,8 +587,8 @@
             "sameExampleTwiceInOneLesson": 2,
             "exampleReusedFromEarlierLessonRate": 0.047,
             "questionTypeShare": {
-              "context_blank": 0.23,
-              "synonym_meaning_discrimination": 0.224,
+              "context_blank": 0.231,
+              "synonym_meaning_discrimination": 0.223,
               "collocation_recall": 0.142,
               "definition_to_word": 0.111,
               "inflection_blank": 0.084,
@@ -840,8 +840,8 @@
             "sameExampleTwiceInOneLesson": 2,
             "exampleReusedFromEarlierLessonRate": 0.047,
             "questionTypeShare": {
-              "context_blank": 0.237,
-              "synonym_meaning_discrimination": 0.221,
+              "context_blank": 0.238,
+              "synonym_meaning_discrimination": 0.22,
               "collocation_recall": 0.141,
               "definition_to_word": 0.11,
               "inflection_blank": 0.084,
@@ -1075,8 +1075,8 @@
             "sameExampleTwiceInOneLesson": 2,
             "exampleReusedFromEarlierLessonRate": 0.054,
             "questionTypeShare": {
-              "context_blank": 0.231,
-              "synonym_meaning_discrimination": 0.221,
+              "context_blank": 0.233,
+              "synonym_meaning_discrimination": 0.22,
               "collocation_recall": 0.134,
               "definition_to_word": 0.118,
               "inflection_blank": 0.084,
@@ -1273,7 +1273,7 @@
           "unmasteredResidualCount": 63,
           "nonGraduationCauseBreakdown": {
             "delayed_recall": 46,
-            "deepening_diversity": 49,
+            "deepening_diversity": 50,
             "direct_retrieval": 20
           },
           "productionContentSourceCounts": {
@@ -1341,8 +1341,8 @@
             "sameExampleTwiceInOneLesson": 2,
             "exampleReusedFromEarlierLessonRate": 0.056,
             "questionTypeShare": {
-              "context_blank": 0.233,
-              "synonym_meaning_discrimination": 0.22,
+              "context_blank": 0.234,
+              "synonym_meaning_discrimination": 0.219,
               "collocation_recall": 0.136,
               "definition_to_word": 0.116,
               "inflection_blank": 0.084,
@@ -1629,8 +1629,8 @@
             "sameExampleTwiceInOneLesson": 2,
             "exampleReusedFromEarlierLessonRate": 0.063,
             "questionTypeShare": {
-              "context_blank": 0.23,
-              "synonym_meaning_discrimination": 0.223,
+              "context_blank": 0.231,
+              "synonym_meaning_discrimination": 0.221,
               "collocation_recall": 0.132,
               "definition_to_word": 0.118,
               "inflection_blank": 0.084,
@@ -1883,8 +1883,8 @@
             "sameExampleTwiceInOneLesson": 2,
             "exampleReusedFromEarlierLessonRate": 0.052,
             "questionTypeShare": {
-              "context_blank": 0.23,
-              "synonym_meaning_discrimination": 0.227,
+              "context_blank": 0.231,
+              "synonym_meaning_discrimination": 0.226,
               "collocation_recall": 0.142,
               "definition_to_word": 0.11,
               "inflection_blank": 0.084,
@@ -2103,7 +2103,7 @@
           "unmasteredResidualCount": 70,
           "nonGraduationCauseBreakdown": {
             "delayed_recall": 52,
-            "deepening_diversity": 57,
+            "deepening_diversity": 56,
             "direct_retrieval": 16
           },
           "productionContentSourceCounts": {
@@ -2171,8 +2171,8 @@
             "sameExampleTwiceInOneLesson": 2,
             "exampleReusedFromEarlierLessonRate": 0.057,
             "questionTypeShare": {
-              "context_blank": 0.23,
-              "synonym_meaning_discrimination": 0.223,
+              "context_blank": 0.231,
+              "synonym_meaning_discrimination": 0.221,
               "collocation_recall": 0.139,
               "definition_to_word": 0.114,
               "inflection_blank": 0.082,
@@ -2425,8 +2425,8 @@
             "sameExampleTwiceInOneLesson": 2,
             "exampleReusedFromEarlierLessonRate": 0.058,
             "questionTypeShare": {
-              "context_blank": 0.234,
-              "synonym_meaning_discrimination": 0.224,
+              "context_blank": 0.235,
+              "synonym_meaning_discrimination": 0.223,
               "collocation_recall": 0.132,
               "definition_to_word": 0.118,
               "inflection_blank": 0.084,
@@ -2638,7 +2638,7 @@
       "productionCandidateSenseIdTotal": 0,
       "nonGraduationCauseBreakdownTotal": {
         "delayed_recall": 345,
-        "deepening_diversity": 404,
+        "deepening_diversity": 403,
         "direct_retrieval": 187
       },
       "runs": [
@@ -2659,7 +2659,7 @@
           "unmasteredResidualCount": 97,
           "nonGraduationCauseBreakdown": {
             "delayed_recall": 69,
-            "deepening_diversity": 87,
+            "deepening_diversity": 86,
             "direct_retrieval": 37
           },
           "productionContentSourceCounts": {
@@ -2727,8 +2727,8 @@
             "sameExampleTwiceInOneLesson": 2,
             "exampleReusedFromEarlierLessonRate": 0.061,
             "questionTypeShare": {
-              "context_blank": 0.233,
-              "synonym_meaning_discrimination": 0.223,
+              "context_blank": 0.234,
+              "synonym_meaning_discrimination": 0.221,
               "collocation_recall": 0.136,
               "definition_to_word": 0.116,
               "inflection_blank": 0.084,
@@ -2985,7 +2985,7 @@
           "nonGraduationCauseBreakdown": {
             "delayed_recall": 72,
             "direct_retrieval": 40,
-            "deepening_diversity": 78
+            "deepening_diversity": 77
           },
           "productionContentSourceCounts": {
             "collocation_recall": 29,
@@ -3052,8 +3052,8 @@
             "sameExampleTwiceInOneLesson": 2,
             "exampleReusedFromEarlierLessonRate": 0.058,
             "questionTypeShare": {
-              "context_blank": 0.231,
-              "synonym_meaning_discrimination": 0.226,
+              "context_blank": 0.233,
+              "synonym_meaning_discrimination": 0.224,
               "collocation_recall": 0.127,
               "definition_to_word": 0.123,
               "inflection_blank": 0.084,
@@ -3342,8 +3342,8 @@
             "sameExampleTwiceInOneLesson": 2,
             "exampleReusedFromEarlierLessonRate": 0.061,
             "questionTypeShare": {
-              "context_blank": 0.23,
-              "synonym_meaning_discrimination": 0.223,
+              "context_blank": 0.231,
+              "synonym_meaning_discrimination": 0.221,
               "collocation_recall": 0.135,
               "definition_to_word": 0.117,
               "inflection_blank": 0.084,
@@ -3526,7 +3526,7 @@
           "unmasteredResidualCount": 93,
           "nonGraduationCauseBreakdown": {
             "delayed_recall": 68,
-            "deepening_diversity": 75,
+            "deepening_diversity": 76,
             "direct_retrieval": 40
           },
           "productionContentSourceCounts": {
@@ -3594,8 +3594,8 @@
             "sameExampleTwiceInOneLesson": 2,
             "exampleReusedFromEarlierLessonRate": 0.06,
             "questionTypeShare": {
-              "synonym_meaning_discrimination": 0.23,
-              "context_blank": 0.228,
+              "context_blank": 0.23,
+              "synonym_meaning_discrimination": 0.228,
               "collocation_recall": 0.131,
               "definition_to_word": 0.118,
               "inflection_blank": 0.084,
@@ -3937,8 +3937,8 @@
             "sameExampleTwiceInOneLesson": 2,
             "exampleReusedFromEarlierLessonRate": 0.058,
             "questionTypeShare": {
-              "context_blank": 0.23,
-              "synonym_meaning_discrimination": 0.227,
+              "context_blank": 0.231,
+              "synonym_meaning_discrimination": 0.226,
               "collocation_recall": 0.134,
               "definition_to_word": 0.117,
               "inflection_blank": 0.084,
