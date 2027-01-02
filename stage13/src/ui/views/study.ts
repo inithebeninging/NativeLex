@@ -12,6 +12,7 @@ import { escapeHtml, toast, openDialog, closeDialog, closeButton } from '../dom.
 import { icon } from '../icons.js';
 import { render } from '../renderLoop.js';
 import { assignLessonSlots, type SlotAssignmentInputs } from '../../../../stage14/src/lessonWave/slotAssignment.js';
+import { wordsByLesson } from '../../../../stage14/src/lessonWave/waveLessonWords.js';
 import { guaranteeCollocationSlot, type CollocationTier } from '../../../../stage14/src/lessonWave/collocationGuarantee.js';
 import { currentLessonIndex, lessonPhaseFor as waveLessonPhase, isWaveLessonsComplete, newWordCapacity, predictedLastNewWordLesson as lessonPacingPredict } from '../../../../stage14/src/lessonWave/lessonPacing.js';
 import type { LessonSlotPlan, SlotAssignment } from '../../../../stage14/src/lessonWave/types.js';
@@ -223,7 +224,11 @@ function buildWaveLessonSlotPlan(wave: WaveState, lessonIndexOverride?: number):
   if (lessonIndexOverride === undefined && isWaveLessonsComplete(wave)) return null;
 
   const lessonIndex = lessonIndexOverride ?? currentLessonIndex(wave);
-  const candidateRequest = curriculum.nextIntakeCandidates(wave, LESSON_BUDGET.questionsPerLesson, WAVE_CONFIG);
+  // A lesson that already introduced words (a failed lesson started again, or an earlier lesson
+  // replayed) is played with those same words -- never with fresh words from the pool, which
+  // would pile extra words onto this lesson number.
+  const ownWords = wordsByLesson(wave).get(lessonIndex) ?? [];
+  const candidateRequest = ownWords.length > 0 ? ownWords : curriculum.nextIntakeCandidates(wave, LESSON_BUDGET.questionsPerLesson, WAVE_CONFIG);
   const newCandidatePool = candidateRequest.filter((hid) => {
     if (app.deadCandidateWords.has(hid)) return false;
     // Every sense skipped (level test or lesson pre-check): nothing left to introduce.
@@ -298,6 +303,8 @@ function buildWaveLessonSlotPlan(wave: WaveState, lessonIndexOverride?: number):
     reviewPoolLongTermOrWrong,
     enrichedHeadwordIds: new Set(app.enrichment.keys()),
     alreadyProducedThisWave: app.producedSetForWave(wave.waveId),
+    // New-word assignment stays fixed; each play shuffles question order and review picks.
+    shuffleSeed: String(Math.floor(Math.random() * 1_000_000_000)),
   };
   const slotPlan = guaranteeCollocationSlot(assignLessonSlots(inputs), collocationTier, introducedPoolPrioritized);
   const items: LessonPlanItem[] = slotPlan.slots.map((s) => ({ headwordId: s.headwordId, group: s.role, priorityScore: 50 }));
@@ -1215,6 +1222,7 @@ function renderActiveSession(main: HTMLElement): void {
   const reviewSourceLabel: Record<string, string> = {
     today: 'Check -- learned today',
     recent_lesson: 'Review -- just learned',
+    earlier_lesson: 'Review -- earlier lesson',
     weak_earlier: 'Review -- weak spot',
     long_term_or_wrong: 'Review -- long-term',
   };
@@ -1241,7 +1249,7 @@ function renderActiveSession(main: HTMLElement): void {
       ? collocationHeading
       : slotRole === 'cumulative_review'
       ? currentSlot?.reviewSource
-        ? reviewSourceLabel[currentSlot.reviewSource]
+        ? `${reviewSourceLabel[currentSlot.reviewSource]}${currentSlot.fromLesson ? ` (lesson ${currentSlot.fromLesson} word)` : ''}`
         : 'Review'
       : slotRole === 'context_intro'
         ? session.introKnownAlready.has(currentSlot?.headwordId ?? '')

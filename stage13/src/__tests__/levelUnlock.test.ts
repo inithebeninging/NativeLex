@@ -24,6 +24,14 @@ describe('level test unlock', () => {
     expect([0, 1, 2, 3].map((i) => makeApp('B2_1').isChapterOpenForPractice(i))).toEqual([true, true, false, false]);
   });
 
+  it('articles: chapters open by the level test (not the current one), and chapters behind the path', async () => {
+    const app = makeApp('C1_1');
+    expect([0, 1, 2, 3].map((i) => app.isChapterArticleOpen(i, true))).toEqual([false, true, true, false]);
+    expect([0, 1, 2, 3].map((i) => app.isChapterArticleOpen(i, false))).toEqual([false, false, false, false]);
+    expect(await app.movePathStart(2)).toBe(true);
+    expect([0, 1, 2, 3].map((i) => app.isChapterArticleOpen(i, false))).toEqual([true, true, false, false]);
+  });
+
   it('suggests (never forces) starting the path at the test level', async () => {
     const app = makeApp('C1_1');
     expect(app.currentChapterIndex).toBe(0); // the path still starts at chapter 1

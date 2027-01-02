@@ -1,7 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { WaveState } from '../../../../stage12/src/types.js';
-import { currentLessonIndex, hasUnintroducedWords, isWaveLessonsComplete, lessonPhase, lessonPhaseFor, newWordCapacity, slotRolesForLesson } from '../lessonPacing.js';
-import { LESSON_SLOT_COUNT, type SlotRole } from '../types.js';
+import { currentLessonIndex, hasUnintroducedWords, isWaveLessonsComplete, lessonPhase, lessonPhaseFor, newWordCapacity } from '../lessonPacing.js';
 
 function fakeWave(overrides: Partial<WaveState> = {}): WaveState {
   return {
@@ -75,43 +74,12 @@ describe('"도입 단어는 일차가 아니라 레슨에 따라, 단어 풀이 
   });
 });
 
-describe('slotRolesForLesson', () => {
-  it('new_and_cumulative, lesson 1: 4 context_intro, 4 deepening, 3 review, 1 production -- 12 slots', () => {
-    const roles = slotRolesForLesson(1, 'new_and_cumulative');
-    expect(roles).toHaveLength(LESSON_SLOT_COUNT + 2);
-    expect(roles.slice(0, 4)).toEqual(['context_intro', 'context_intro', 'context_intro', 'context_intro']);
-    expect(roles.slice(4, 8)).toEqual(['deepening_discrimination', 'deepening_discrimination', 'deepening_discrimination', 'deepening_discrimination']);
-    expect(roles.slice(8, 11)).toEqual(['cumulative_review', 'cumulative_review', 'cumulative_review']);
-    expect(roles[11]).toBe('conditional_production');
-  });
-
-  it('new_and_cumulative, any later lesson: 2 context_intro, 4 deepening, 3 review, 1 production -- 10 slots', () => {
-    const roles = slotRolesForLesson(7, 'new_and_cumulative');
-    expect(roles).toHaveLength(LESSON_SLOT_COUNT);
-    expect(roles.slice(0, 2)).toEqual(['context_intro', 'context_intro']);
-    expect(roles.slice(2, 6)).toEqual(['deepening_discrimination', 'deepening_discrimination', 'deepening_discrimination', 'deepening_discrimination']);
-    expect(roles.slice(6, 9)).toEqual(['cumulative_review', 'cumulative_review', 'cumulative_review']);
-    expect(roles[9]).toBe('conditional_production');
-  });
-
-  it('review_only: all remaining slots cumulative_review, last slot production -- no context_intro at any lesson index, including lesson 1', () => {
-    for (const lessonIndex of [1, 3, 11]) {
-      const roles = slotRolesForLesson(lessonIndex, 'review_only');
-      expect(roles).toHaveLength(LESSON_SLOT_COUNT);
-      expect(roles.slice(0, 9).every((r: SlotRole) => r === 'cumulative_review')).toBe(true);
-      expect(roles[9]).toBe('conditional_production');
-      expect(roles).not.toContain('context_intro');
-    }
-  });
-});
-
 describe('lessons 11-12 of a wave are review-only', () => {
   it('never introduce new words, even with words left in the pool; lessons 1-10 follow the pool', () => {
     const wave = fakeWave({ candidateHeadwordIds: ['a', 'b'], introducedHeadwordIds: [] });
     expect(lessonPhaseFor(wave, 10)).toBe('new_and_cumulative');
     expect(lessonPhaseFor(wave, 11)).toBe('review_only');
     expect(lessonPhaseFor(wave, 12)).toBe('review_only');
-    expect(slotRolesForLesson(11, lessonPhaseFor(wave, 11))).not.toContain('context_intro');
   });
 });
 

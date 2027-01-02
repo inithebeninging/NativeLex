@@ -87,6 +87,11 @@ export const PRODUCTION_QUESTION_TYPES = new Set<string>(['collocation_recall', 
 
 type Candidate = (seed: number) => GeneratedQuestion | null;
 
+/** Review slots prefer deepening types while they make up at most this share of the lesson's
+ * questions so far; measured in the simulation this puts deepening types at about 54% of
+ * lesson questions (was about 30%). */
+export const DEEPENING_SHARE_CAP = 0.7;
+
 const SEED_TRIES = 3;
 const SEED_STEP = 7919;
 
@@ -272,6 +277,13 @@ export function createSlotQuestionResolver(env: SlotQuestionEnv) {
   const GENERIC_TYPES: QuestionType[] = ['context_meaning_choice', 'context_blank', 'collocation_choice', 'chunk_blank', 'inflection_blank', 'spelling_confusion', 'sentence_reassembly', 'word_to_definition'];
   const genericCandidates = (headwordId: string, card: Card): Candidate[] => GENERIC_TYPES.map((t) => (s: number) => forced(headwordId, card, t, s));
 
+  /** Keeps only questions of a deepening type (masterySignals deepening_types). */
+  const isDeepening = (type: string) => env.masterySignalConfig.deepeningTypes.has(type);
+  const deepeningOnly = (cs: Candidate[]): Candidate[] => cs.map((c) => (s: number) => { const q = c(s); return q && isDeepening(q.questionType) ? q : null; });
+
+  const deepeningReviewCandidates = (headwordId: string, card: Card, seed: number): Candidate[] =>
+    deepeningOnly([...senseDeepeningCandidates(headwordId, card, seed), (s) => forced(headwordId, card, 'context_blank', s), (s) => forced(headwordId, card, 'context_meaning_choice', s)]);
+
   function candidatesFor(slot: SlotAssignment, headwordId: string, card: Card, seed: number, introKnownAlready: boolean): Candidate[] {
     if (slot.role === 'context_intro') {
       return [
@@ -313,8 +325,10 @@ export function createSlotQuestionResolver(env: SlotQuestionEnv) {
         ...genericCandidates(headwordId, card),
       ];
     }
-    // cumulative_review: adaptive review biased toward the word's missing signals.
+    // cumulative_review: deepening-type questions first when the word has them (nuance, synonym,
+    // context, collocation framings), then adaptive review biased toward its missing signals.
     return [
+      ...deepeningReviewCandidates(headwordId, card, seed),
       (s) => adaptive(headwordId, card, priorityTypes(headwordId, null), s),
       ...senseDeepeningCandidates(headwordId, card, seed),
       ...genericCandidates(headwordId, card),
@@ -399,16 +413,30 @@ export function createSlotQuestionResolver(env: SlotQuestionEnv) {
 
   function resolveSlotQuestion(slot: SlotAssignment, card: Card, seed: number, log: LessonQuestionLog, memory: ExampleMemory, introKnownAlready = false): GeneratedQuestion | null {
     const headwordId = slot.headwordId;
+    const enrichmentForKey = env.enrichment(headwordId);
+    const freshInLesson = (x: GeneratedQuestion) => { const k = exampleKeyOf(x, card, enrichmentForKey); return k === null || !log.exampleKeys.has(k); };
     if (slot.requiresCollocation) {
-      const strong = select(collocationCandidates(headwordId, card, seed), seed, headwordId, card, log, memory);
-      if (strong) return strong;
-      const chunk = select([(s) => forced(headwordId, card, 'chunk_blank', s)], seed, headwordId, card, log, memory);
-      if (chunk) return chunk;
+      // A word can have 2 questions in a lesson: a sentence not shown yet in this lesson first
+      // (collocation, then chunk), and only then one already shown.
+      const collocation = () => collocationCandidates(headwordId, card, seed);
+      const chunk = (): Candidate[] => [(s) => forced(headwordId, card, 'chunk_blank', s)];
+      for (const accept of [freshInLesson, undefined]) {
+        const q = select(collocation(), seed, headwordId, card, log, memory, accept) ?? select(chunk(), seed, headwordId, card, log, memory, accept);
+        if (q) return q;
+      }
+    }
+    // A review (today's check included) takes a deepening-type question whenever the word has one
+    // on a sentence not yet shown in this lesson, even if that type already appeared in the lesson.
+    const deepServed = log.served.filter((x) => isDeepening(x.questionType)).length;
+    if (slot.role === 'cumulative_review' && (deepServed + 1) / (log.served.length + 1) <= DEEPENING_SHARE_CAP) {
+      // Today's check stays an easy one: only the context types (meaning in context, context blank).
+      const easyContext: Candidate[] = [(s) => forced(headwordId, card, 'context_meaning_choice', s), (s) => forced(headwordId, card, 'context_blank', s)];
+      const deepening = slot.reviewSource === 'today' ? deepeningOnly(easyContext) : deepeningReviewCandidates(headwordId, card, seed);
+      const q = select(deepening, seed, headwordId, card, log, memory, freshInLesson);
+      if (q) return q;
     }
     // Today's check is extra: it never repeats an example already shown in this lesson -- no
     // question at all beats a repeat (sentence-free types like word_to_definition still qualify).
-    const enrichmentForKey = env.enrichment(headwordId);
-    const freshInLesson = (x: GeneratedQuestion) => { const k = exampleKeyOf(x, card, enrichmentForKey); return k === null || !log.exampleKeys.has(k); };
     const q = select(candidatesFor(slot, headwordId, card, seed, introKnownAlready), seed, headwordId, card, log, memory, slot.reviewSource === 'today' ? freshInLesson : undefined);
     // No production content at all: a plain review question instead (not production).
     if (!q && slot.role === 'conditional_production') return select([(s) => adaptive(headwordId, card, [], s)], seed, headwordId, card, log, memory);

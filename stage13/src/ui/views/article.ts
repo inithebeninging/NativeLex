@@ -17,6 +17,10 @@ import { isArticleUnlocked } from '../../../../stage14/src/articles/articleUnloc
 import { estimatedReadingMinutes, wordCount } from '../../../../stage14/src/articles/articleMetrics.js';
 import type { Article } from '../../../../stage14/src/articles/types.js';
 
+/** Unlocked by finishing a wave of its chapter, or open because its chapter's lessons are (level
+ * test / a chapter the path has moved past). */
+const articleOpen = (a: Article): boolean => isArticleUnlocked(a, app.waves) || app.isChapterArticleOpen(a.unlockChapterIndex);
+
 /** "제목·출처·단어 수·예상 시간을 표시하라": one line of real metadata shown wherever an article
  * is presented, list or detail -- source is labeled honestly (a found excerpt vs a newly written
  * piece), word count/reading time are derived live from the real text (see articleMetrics.ts),
@@ -144,7 +148,7 @@ export function renderArticle(main: HTMLElement): void {
   const id = currentArticleId();
 
   if (!id) {
-    const unlocked = [...app.articles.values()].filter((a) => isArticleUnlocked(a, app.waves));
+    const unlocked = [...app.articles.values()].filter(articleOpen);
     main.innerHTML = `<div class="study-wrap">
       <span class="eyebrow muted">YOUR READING</span>
       <h1 style="margin-top:10px">Unlocked articles</h1>
@@ -156,7 +160,7 @@ export function renderArticle(main: HTMLElement): void {
   }
 
   const article = app.articles.get(id);
-  if (!article || !isArticleUnlocked(article, app.waves)) {
+  if (!article || !articleOpen(article)) {
     main.innerHTML = `<div class="study-wrap"><h1>Not available yet</h1><p class="muted">This article isn't unlocked for you yet.</p><a class="button" href="#article">${icon('book')}Back to articles</a></div>`;
     return;
   }

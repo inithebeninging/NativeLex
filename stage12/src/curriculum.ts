@@ -82,8 +82,14 @@ export function nextIntakeCandidates(wave: WaveState, count: number, config: Wav
 
 export function recordIntroduced(wave: WaveState, headwordIds: string[]): WaveState {
   const set = new Set(wave.introducedHeadwordIds);
-  for (const h of headwordIds) set.add(h);
-  return { ...wave, introducedHeadwordIds: Array.from(set) };
+  const fresh = headwordIds.filter((h) => !set.has(h));
+  if (fresh.length === 0) return wave;
+  for (const h of fresh) set.add(h);
+  // The lesson being played is the one after the last completed.
+  const lesson = wave.lessonsCompleted + 1;
+  const introducedAtLesson = { ...(wave.introducedAtLesson ?? {}) };
+  for (const h of fresh) introducedAtLesson[h] = lesson;
+  return { ...wave, introducedHeadwordIds: Array.from(set), introducedAtLesson };
 }
 
 export function recordConfirmed(wave: WaveState, headwordId: string): WaveState {

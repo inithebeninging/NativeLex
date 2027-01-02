@@ -23,13 +23,29 @@ export type SlotRole = 'context_intro' | 'deepening_discrimination' | 'cumulativ
  * merged into one undifferentiated pool. 'recent_lesson': introduced in the immediately
  * preceding lesson. 'weak_earlier': unresolved/ungraduated from any earlier wave/range.
  * 'long_term_or_wrong': FSRS-overdue or recently answered wrong. */
-export type ReviewSource = 'recent_lesson' | 'weak_earlier' | 'long_term_or_wrong' | 'today';
+export type ReviewSource = 'recent_lesson' | 'weak_earlier' | 'long_term_or_wrong' | 'today' | 'earlier_lesson';
 
-/** "첫 레슨 이후에는 그날 배운 단어와 이전 날 배운 단어를 섞어서": from a wave's 2nd lesson on, each
- * word introduced in the lesson also gets this many quiz slots later in the same lesson
- * (cumulative_review, reviewSource 'today'), after the deepening slots -- added on top of the
- * lesson's other slots, which keep quizzing earlier days' words. */
-export const TODAY_CHECKS_PER_NEW_WORD = 1;
+/** The 12-slot lesson layout ("12문제 구성"). Every wave lesson has 12 slots:
+ *  - lesson 1: its 4 new words (intro) + 2 questions on each of them
+ *  - lessons 2-10: 2 new words (intro) + 2 questions on each + 6 questions on earlier lessons'
+ *    words: lesson 2 -> lesson 1 x6; lesson 3 -> lesson 2 x2, lesson 1 x4; lesson N>=4 ->
+ *    lesson N-1 x2, lesson N-2 x2, lessons 1..N-3 x2 (a group with no lesson hands its share to
+ *    the oldest group that exists)
+ *  - review lessons 11-12: 2 questions each on the words of lessons 8, 9, 10 (the last three
+ *    lessons that introduced words), then 6 on words drawn at random from the whole wave
+ * One collocation question is still pinned in every lesson (collocationGuarantee.ts). */
+export const LESSON_LAYOUT = {
+  slotsPerLesson: 12,
+  questionsPerNewWord: 2,
+  /** Earlier-lesson questions in lessons 2-10: [previous lesson, the one before, all older]. */
+  earlierLessonShares: [2, 2, 2] as const,
+  /** Review lessons: questions for each of the last three word lessons, then random ones. */
+  reviewPerRecentLesson: 2,
+  reviewRecentLessons: 3,
+  reviewRandomQuestions: 6,
+  /** Questions per word per lesson (introductions do not count). */
+  maxQuestionsPerWord: 2,
+} as const;
 
 /** The 4 real, distinct sub-types a `deepening_discrimination` slot's question can be --
  * previously one undifferentiated rotation. 'nuance': register/impression fit.
@@ -48,7 +64,7 @@ export const WAVE_CORE_LESSONS = 10;
 /** The standard lesson length (every lesson after the wave's 1st). The 1st lesson is longer (see
  * lessonPacing.slotRolesForLesson) since it introduces 4 new words instead of 2, added on top of
  * this same fixed 8-slot core. */
-export const LESSON_SLOT_COUNT = 10;
+export const LESSON_SLOT_COUNT = 12;
 
 export interface SlotAssignment {
   role: SlotRole;
@@ -56,6 +72,9 @@ export interface SlotAssignment {
   /** Only set when role === 'cumulative_review' -- which of the 3 real sources this slot's word
    * came from. */
   reviewSource?: ReviewSource;
+  /** The wave lesson that introduced this slot's word (for the label, e.g. "lesson 2 word");
+   * unset for this lesson's new words and words from outside the wave. */
+  fromLesson?: number;
   /** Only set when role === 'deepening_discrimination' -- which of the 4 real sub-types this
    * slot should ask. */
   deepeningSubType?: DeepeningSubType;
@@ -73,5 +92,5 @@ export interface LessonSlotPlan {
   waveId: string;
   lessonIndex: number; // 1-12, pure sequence position within the wave -- never a calendar day
   phase: WaveLessonPhase;
-  slots: SlotAssignment[]; // LESSON_SLOT_COUNT, +2 on the wave's 1st lesson, + today's checks (TODAY_CHECKS_PER_NEW_WORD per new word) from the 2nd lesson on; in role order
+  slots: SlotAssignment[]; // LESSON_SLOT_COUNT (see LESSON_LAYOUT): introductions first, then the questions
 }

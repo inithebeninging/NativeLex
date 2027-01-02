@@ -1,5 +1,5 @@
 {
-  "measuredAtUtc": "2027-01-01T16:26:27.548Z",
+  "measuredAtUtc": "2027-01-02T06:10:42.619Z",
   "note": "The learner is simulated (answer correctness drawn per-profile from a seeded RNG); every question, generator, FSRS update, mastery update, and Stage14 policy decision (lesson pacing, slot assignment, graduation-priority, cross-wave review) is real across all 5 chapters/waves/60 lessons -- nothing about the ENGINE is mocked, only the human answering it. The SAME orchestrator/clock/graduation state carries forward across every wave, exactly as continued real app usage would. Each profile below is run across multiple independent seeds (never a single run reported as representative).",
   "seedsPerProfile": 5,
   "perProfile": [
@@ -13,23 +13,23 @@
         1124
       ],
       "graduationRate": {
-        "mean": 0.272,
-        "min": 0.229,
-        "max": 0.312,
-        "stddevAcrossSeeds": 0.03
+        "mean": 0.521,
+        "min": 0.514,
+        "max": 0.532,
+        "stddevAcrossSeeds": 0.007
       },
       "exposureStddev": {
-        "mean": 0.66,
-        "min": 0.62,
-        "max": 0.72
+        "mean": 0.94,
+        "min": 0.94,
+        "max": 0.94
       },
       "productionTargetMismatchTotal": 0,
       "productionRealSenseIdTotal": 300,
       "productionCandidateSenseIdTotal": 0,
       "nonGraduationCauseBreakdownTotal": {
-        "delayed_recall": 200,
-        "deepening_diversity": 332,
-        "direct_retrieval": 22
+        "delayed_recall": 191,
+        "deepening_diversity": 168,
+        "direct_retrieval": 47
       },
       "runs": [
         {
@@ -38,26 +38,27 @@
           "wavesCompleted": 5,
           "lessonsCompleted": 60,
           "wordsIntroduced": 109,
-          "averageExposuresPerWord": 6.41,
-          "exposureStddev": 0.62,
-          "maxExposuresForAnyWord": 8,
-          "minExposuresForAnyWord": 5,
-          "wordsGraduated": 32,
-          "graduationRate": 0.294,
-          "earlyGraduations": 32,
+          "averageExposuresPerWord": 6.59,
+          "exposureStddev": 0.94,
+          "maxExposuresForAnyWord": 13,
+          "minExposuresForAnyWord": 4,
+          "wordsGraduated": 56,
+          "graduationRate": 0.514,
+          "earlyGraduations": 56,
           "earlyGraduationRate": 1,
-          "unmasteredResidualCount": 77,
+          "unmasteredResidualCount": 53,
           "nonGraduationCauseBreakdown": {
-            "delayed_recall": 39,
-            "deepening_diversity": 64,
-            "direct_retrieval": 4
+            "delayed_recall": 37,
+            "deepening_diversity": 35,
+            "direct_retrieval": 7
           },
           "productionContentSourceCounts": {
-            "collocation_recall": 34,
-            "definition_to_word": 26
+            "collocation_recall": 32,
+            "definition_to_word": 23,
+            "inflection_blank": 5
           },
-          "directProductionRate": 0.567,
-          "totalSlotsAnswered": 699,
+          "directProductionRate": 0.533,
+          "totalSlotsAnswered": 718,
           "productionTargetMismatchCount": 0,
           "productionTargetMismatches": [],
           "productionRealSenseIdCount": 60,
@@ -103,156 +104,137 @@
               ]
             },
             "questionsPerLesson": {
-              "min": 10,
+              "min": 11,
               "max": 12
             },
             "distinctTypesPerLesson": {
-              "min": 6,
-              "mean": 8.7,
-              "lessonsWith7Plus": 59
+              "min": 7,
+              "mean": 7.5,
+              "lessonsWith7Plus": 60
             },
             "lessonsWithCollocationQuestion": 60,
             "lessonsWithOnlyChunkBlankForCollocation": 0,
-            "sameExampleTwiceInOneLesson": 0,
-            "exampleReusedFromEarlierLessonRate": 0.05,
+            "sameExampleTwiceInOneLesson": 2,
+            "exampleReusedFromEarlierLessonRate": 0.056,
             "questionTypeShare": {
-              "definition_to_word": 0.192,
-              "collocation_recall": 0.149,
-              "context_blank": 0.14,
-              "inflection_blank": 0.104,
-              "synonym_meaning_discrimination": 0.099,
-              "sentence_reassembly": 0.084,
-              "chunk_blank": 0.049,
-              "spelling_confusion": 0.043,
-              "collocation_choice": 0.036,
-              "listening_dictation": 0.033,
-              "register_choice_discrimination": 0.024,
-              "collocation_discrimination": 0.013,
-              "preposition_blank": 0.011,
-              "impression_choice_discrimination": 0.01,
+              "synonym_meaning_discrimination": 0.226,
+              "context_blank": 0.224,
+              "collocation_recall": 0.134,
+              "definition_to_word": 0.117,
+              "inflection_blank": 0.084,
+              "sentence_reassembly": 0.047,
+              "register_choice_discrimination": 0.039,
+              "listening_dictation": 0.029,
+              "chunk_blank": 0.026,
+              "preposition_blank": 0.022,
+              "spelling_confusion": 0.015,
+              "collocation_choice": 0.013,
+              "impression_choice_discrimination": 0.013,
               "error_fix_choice": 0.007,
-              "word_to_definition": 0.006
+              "word_to_definition": 0.003,
+              "collocation_discrimination": 0.001
             },
             "distinctQuestionTypes": 16,
-            "lessonsUnder7Types": [
-              {
-                "chapter": 4,
-                "lesson": 3,
-                "types": [
-                  "context_blank",
-                  "definition_to_word",
-                  "synonym_meaning_discrimination",
-                  "inflection_blank",
-                  "sentence_reassembly",
-                  "collocation_recall",
-                  "definition_to_word",
-                  "definition_to_word",
-                  "context_blank",
-                  "context_blank",
-                  "inflection_blank",
-                  "definition_to_word"
-                ]
-              }
-            ],
+            "lessonsUnder7Types": [],
             "questionWordOrigin": {
               "afterFirstLesson": {
-                "quizQuestions": 549,
+                "quizQuestions": 568,
                 "introSlots": 90,
-                "today": 0.162,
-                "earlierDaysThisWave": 0.811,
-                "earlierWaves": 0.027
+                "today": 0.31,
+                "earlierDaysThisWave": 0.68,
+                "earlierWaves": 0.011
               },
               "lessonsAfterFirstWithBothTodayAndEarlier": 45,
               "lessonsAfterFirstWithNoTodayQuiz": 10,
               "lessonsAfterFirst": 55,
               "distinctWordsPerLesson": {
                 "min": 4,
-                "max": 9
+                "max": 12
               },
               "byLesson": {
                 "lesson1": {
                   "quizQuestions": 40,
                   "introSlots": 20,
-                  "today": 0.2,
+                  "today": 1,
                   "earlierDaysThisWave": 0,
-                  "earlierWaves": 0.8
+                  "earlierWaves": 0
                 },
                 "lesson2": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 49,
                   "introSlots": 10,
-                  "today": 0.22,
-                  "earlierDaysThisWave": 0.76,
-                  "earlierWaves": 0.02
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.612,
+                  "earlierWaves": 0
                 },
                 "lesson3": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson4": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson5": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson6": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson7": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson8": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.18,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0.02
+                  "today": 0.36,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0.04
                 },
                 "lesson9": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.78,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.58,
                   "earlierWaves": 0.02
                 },
                 "lesson10": {
                   "quizQuestions": 49,
                   "introSlots": 10,
-                  "today": 0.184,
-                  "earlierDaysThisWave": 0.796,
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.592,
                   "earlierWaves": 0.02
                 },
                 "lesson11": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 60,
                   "introSlots": 0,
                   "today": 0,
-                  "earlierDaysThisWave": 0.92,
-                  "earlierWaves": 0.08
+                  "earlierDaysThisWave": 0.983,
+                  "earlierWaves": 0.017
                 },
                 "lesson12": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 60,
                   "introSlots": 0,
                   "today": 0,
-                  "earlierDaysThisWave": 0.86,
-                  "earlierWaves": 0.14
+                  "earlierDaysThisWave": 0.983,
+                  "earlierWaves": 0.017
                 }
               }
             }
@@ -261,27 +243,27 @@
             {
               "chapter": 0,
               "words": 22,
-              "graduated": 5
+              "graduated": 7
             },
             {
               "chapter": 1,
               "words": 22,
-              "graduated": 7
+              "graduated": 10
             },
             {
               "chapter": 2,
               "words": 22,
-              "graduated": 8
+              "graduated": 14
             },
             {
               "chapter": 3,
               "words": 22,
-              "graduated": 6
+              "graduated": 14
             },
             {
               "chapter": 4,
               "words": 22,
-              "graduated": 6
+              "graduated": 12
             }
           ]
         },
@@ -291,26 +273,27 @@
           "wavesCompleted": 5,
           "lessonsCompleted": 60,
           "wordsIntroduced": 109,
-          "averageExposuresPerWord": 6.41,
-          "exposureStddev": 0.68,
-          "maxExposuresForAnyWord": 9,
-          "minExposuresForAnyWord": 5,
-          "wordsGraduated": 34,
-          "graduationRate": 0.312,
-          "earlyGraduations": 34,
+          "averageExposuresPerWord": 6.59,
+          "exposureStddev": 0.94,
+          "maxExposuresForAnyWord": 13,
+          "minExposuresForAnyWord": 4,
+          "wordsGraduated": 57,
+          "graduationRate": 0.523,
+          "earlyGraduations": 57,
           "earlyGraduationRate": 1,
-          "unmasteredResidualCount": 75,
+          "unmasteredResidualCount": 52,
           "nonGraduationCauseBreakdown": {
-            "delayed_recall": 39,
-            "deepening_diversity": 67,
-            "direct_retrieval": 4
+            "delayed_recall": 41,
+            "deepening_diversity": 30,
+            "direct_retrieval": 14
           },
           "productionContentSourceCounts": {
-            "collocation_recall": 29,
-            "definition_to_word": 31
+            "collocation_recall": 33,
+            "definition_to_word": 23,
+            "inflection_blank": 4
           },
-          "directProductionRate": 0.483,
-          "totalSlotsAnswered": 699,
+          "directProductionRate": 0.55,
+          "totalSlotsAnswered": 718,
           "productionTargetMismatchCount": 0,
           "productionTargetMismatches": [],
           "productionRealSenseIdCount": 60,
@@ -356,156 +339,137 @@
               ]
             },
             "questionsPerLesson": {
-              "min": 10,
+              "min": 11,
               "max": 12
             },
             "distinctTypesPerLesson": {
-              "min": 6,
-              "mean": 8.7,
-              "lessonsWith7Plus": 59
+              "min": 7,
+              "mean": 7.5,
+              "lessonsWith7Plus": 60
             },
             "lessonsWithCollocationQuestion": 60,
             "lessonsWithOnlyChunkBlankForCollocation": 0,
-            "sameExampleTwiceInOneLesson": 0,
-            "exampleReusedFromEarlierLessonRate": 0.047,
+            "sameExampleTwiceInOneLesson": 2,
+            "exampleReusedFromEarlierLessonRate": 0.053,
             "questionTypeShare": {
-              "definition_to_word": 0.199,
-              "collocation_recall": 0.139,
-              "context_blank": 0.133,
-              "inflection_blank": 0.114,
-              "synonym_meaning_discrimination": 0.096,
-              "sentence_reassembly": 0.086,
-              "spelling_confusion": 0.049,
-              "chunk_blank": 0.047,
-              "collocation_choice": 0.039,
-              "register_choice_discrimination": 0.034,
-              "listening_dictation": 0.024,
-              "error_fix_choice": 0.01,
-              "collocation_discrimination": 0.01,
-              "impression_choice_discrimination": 0.01,
-              "preposition_blank": 0.009,
-              "word_to_definition": 0.001
+              "context_blank": 0.234,
+              "synonym_meaning_discrimination": 0.22,
+              "collocation_recall": 0.132,
+              "definition_to_word": 0.117,
+              "inflection_blank": 0.084,
+              "sentence_reassembly": 0.047,
+              "register_choice_discrimination": 0.038,
+              "listening_dictation": 0.028,
+              "chunk_blank": 0.026,
+              "preposition_blank": 0.019,
+              "impression_choice_discrimination": 0.015,
+              "spelling_confusion": 0.014,
+              "collocation_choice": 0.013,
+              "error_fix_choice": 0.008,
+              "word_to_definition": 0.003,
+              "collocation_discrimination": 0.001
             },
             "distinctQuestionTypes": 16,
-            "lessonsUnder7Types": [
-              {
-                "chapter": 4,
-                "lesson": 3,
-                "types": [
-                  "context_blank",
-                  "definition_to_word",
-                  "synonym_meaning_discrimination",
-                  "inflection_blank",
-                  "sentence_reassembly",
-                  "collocation_recall",
-                  "definition_to_word",
-                  "definition_to_word",
-                  "synonym_meaning_discrimination",
-                  "context_blank",
-                  "definition_to_word",
-                  "definition_to_word"
-                ]
-              }
-            ],
+            "lessonsUnder7Types": [],
             "questionWordOrigin": {
               "afterFirstLesson": {
-                "quizQuestions": 549,
+                "quizQuestions": 568,
                 "introSlots": 90,
-                "today": 0.162,
-                "earlierDaysThisWave": 0.809,
-                "earlierWaves": 0.029
+                "today": 0.31,
+                "earlierDaysThisWave": 0.68,
+                "earlierWaves": 0.011
               },
               "lessonsAfterFirstWithBothTodayAndEarlier": 45,
               "lessonsAfterFirstWithNoTodayQuiz": 10,
               "lessonsAfterFirst": 55,
               "distinctWordsPerLesson": {
                 "min": 4,
-                "max": 9
+                "max": 12
               },
               "byLesson": {
                 "lesson1": {
                   "quizQuestions": 40,
                   "introSlots": 20,
-                  "today": 0.2,
+                  "today": 1,
                   "earlierDaysThisWave": 0,
-                  "earlierWaves": 0.8
+                  "earlierWaves": 0
                 },
                 "lesson2": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 49,
                   "introSlots": 10,
-                  "today": 0.22,
-                  "earlierDaysThisWave": 0.74,
-                  "earlierWaves": 0.04
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.612,
+                  "earlierWaves": 0
                 },
                 "lesson3": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson4": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson5": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson6": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson7": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson8": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.18,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0.02
+                  "today": 0.36,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0.04
                 },
                 "lesson9": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.78,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.58,
                   "earlierWaves": 0.02
                 },
                 "lesson10": {
                   "quizQuestions": 49,
                   "introSlots": 10,
-                  "today": 0.184,
-                  "earlierDaysThisWave": 0.816,
-                  "earlierWaves": 0
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.592,
+                  "earlierWaves": 0.02
                 },
                 "lesson11": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 60,
                   "introSlots": 0,
                   "today": 0,
-                  "earlierDaysThisWave": 0.96,
-                  "earlierWaves": 0.04
+                  "earlierDaysThisWave": 0.983,
+                  "earlierWaves": 0.017
                 },
                 "lesson12": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 60,
                   "introSlots": 0,
                   "today": 0,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0.2
+                  "earlierDaysThisWave": 0.983,
+                  "earlierWaves": 0.017
                 }
               }
             }
@@ -514,27 +478,27 @@
             {
               "chapter": 0,
               "words": 22,
-              "graduated": 5
+              "graduated": 6
             },
             {
               "chapter": 1,
               "words": 22,
-              "graduated": 6
+              "graduated": 11
             },
             {
               "chapter": 2,
               "words": 22,
-              "graduated": 9
+              "graduated": 14
             },
             {
               "chapter": 3,
               "words": 22,
-              "graduated": 7
+              "graduated": 13
             },
             {
               "chapter": 4,
               "words": 22,
-              "graduated": 7
+              "graduated": 14
             }
           ]
         },
@@ -544,26 +508,27 @@
           "wavesCompleted": 5,
           "lessonsCompleted": 60,
           "wordsIntroduced": 109,
-          "averageExposuresPerWord": 6.41,
-          "exposureStddev": 0.62,
-          "maxExposuresForAnyWord": 8,
-          "minExposuresForAnyWord": 5,
-          "wordsGraduated": 27,
-          "graduationRate": 0.248,
-          "earlyGraduations": 27,
+          "averageExposuresPerWord": 6.59,
+          "exposureStddev": 0.94,
+          "maxExposuresForAnyWord": 13,
+          "minExposuresForAnyWord": 4,
+          "wordsGraduated": 57,
+          "graduationRate": 0.523,
+          "earlyGraduations": 57,
           "earlyGraduationRate": 1,
-          "unmasteredResidualCount": 82,
+          "unmasteredResidualCount": 52,
           "nonGraduationCauseBreakdown": {
             "delayed_recall": 37,
-            "deepening_diversity": 66,
-            "direct_retrieval": 2
+            "deepening_diversity": 34,
+            "direct_retrieval": 7
           },
           "productionContentSourceCounts": {
-            "collocation_recall": 36,
-            "definition_to_word": 24
+            "collocation_recall": 39,
+            "definition_to_word": 18,
+            "inflection_blank": 3
           },
-          "directProductionRate": 0.6,
-          "totalSlotsAnswered": 699,
+          "directProductionRate": 0.65,
+          "totalSlotsAnswered": 718,
           "productionTargetMismatchCount": 0,
           "productionTargetMismatches": [],
           "productionRealSenseIdCount": 60,
@@ -609,190 +574,155 @@
               ]
             },
             "questionsPerLesson": {
-              "min": 10,
+              "min": 11,
               "max": 12
             },
             "distinctTypesPerLesson": {
               "min": 6,
-              "mean": 8.6,
-              "lessonsWith7Plus": 57
+              "mean": 7.5,
+              "lessonsWith7Plus": 59
             },
             "lessonsWithCollocationQuestion": 60,
             "lessonsWithOnlyChunkBlankForCollocation": 0,
-            "sameExampleTwiceInOneLesson": 0,
+            "sameExampleTwiceInOneLesson": 2,
             "exampleReusedFromEarlierLessonRate": 0.047,
             "questionTypeShare": {
-              "definition_to_word": 0.202,
-              "collocation_recall": 0.152,
-              "context_blank": 0.127,
-              "inflection_blank": 0.116,
-              "synonym_meaning_discrimination": 0.096,
-              "sentence_reassembly": 0.086,
-              "chunk_blank": 0.052,
-              "spelling_confusion": 0.044,
-              "register_choice_discrimination": 0.031,
-              "collocation_choice": 0.03,
-              "listening_dictation": 0.026,
-              "preposition_blank": 0.011,
-              "collocation_discrimination": 0.01,
-              "impression_choice_discrimination": 0.01,
-              "error_fix_choice": 0.004,
-              "word_to_definition": 0.003
+              "context_blank": 0.23,
+              "synonym_meaning_discrimination": 0.224,
+              "collocation_recall": 0.142,
+              "definition_to_word": 0.111,
+              "inflection_blank": 0.084,
+              "sentence_reassembly": 0.043,
+              "register_choice_discrimination": 0.038,
+              "chunk_blank": 0.026,
+              "listening_dictation": 0.022,
+              "spelling_confusion": 0.019,
+              "preposition_blank": 0.018,
+              "collocation_choice": 0.014,
+              "impression_choice_discrimination": 0.014,
+              "error_fix_choice": 0.01,
+              "word_to_definition": 0.004
             },
-            "distinctQuestionTypes": 16,
+            "distinctQuestionTypes": 15,
             "lessonsUnder7Types": [
               {
-                "chapter": 2,
-                "lesson": 11,
-                "types": [
-                  "synonym_meaning_discrimination",
-                  "context_blank",
-                  "definition_to_word",
-                  "inflection_blank",
-                  "sentence_reassembly",
-                  "collocation_recall",
-                  "inflection_blank",
-                  "synonym_meaning_discrimination",
-                  "collocation_recall",
-                  "definition_to_word"
-                ]
-              },
-              {
-                "chapter": 4,
-                "lesson": 3,
-                "types": [
-                  "context_blank",
-                  "definition_to_word",
-                  "synonym_meaning_discrimination",
-                  "inflection_blank",
-                  "sentence_reassembly",
-                  "collocation_recall",
-                  "definition_to_word",
-                  "definition_to_word",
-                  "context_blank",
-                  "context_blank",
-                  "inflection_blank",
-                  "definition_to_word"
-                ]
-              },
-              {
-                "chapter": 4,
-                "lesson": 9,
+                "chapter": 1,
+                "lesson": 12,
                 "types": [
                   "context_blank",
                   "synonym_meaning_discrimination",
+                  "impression_choice_discrimination",
                   "definition_to_word",
-                  "sentence_reassembly",
                   "inflection_blank",
+                  "synonym_meaning_discrimination",
                   "collocation_recall",
-                  "definition_to_word",
-                  "context_blank",
-                  "inflection_blank",
-                  "context_blank",
-                  "inflection_blank",
+                  "synonym_meaning_discrimination",
+                  "synonym_meaning_discrimination",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall",
                   "definition_to_word"
                 ]
               }
             ],
             "questionWordOrigin": {
               "afterFirstLesson": {
-                "quizQuestions": 549,
+                "quizQuestions": 568,
                 "introSlots": 90,
-                "today": 0.162,
-                "earlierDaysThisWave": 0.814,
-                "earlierWaves": 0.024
+                "today": 0.31,
+                "earlierDaysThisWave": 0.68,
+                "earlierWaves": 0.011
               },
               "lessonsAfterFirstWithBothTodayAndEarlier": 45,
               "lessonsAfterFirstWithNoTodayQuiz": 10,
               "lessonsAfterFirst": 55,
               "distinctWordsPerLesson": {
                 "min": 4,
-                "max": 9
+                "max": 12
               },
               "byLesson": {
                 "lesson1": {
                   "quizQuestions": 40,
                   "introSlots": 20,
-                  "today": 0.2,
+                  "today": 1,
                   "earlierDaysThisWave": 0,
-                  "earlierWaves": 0.8
+                  "earlierWaves": 0
                 },
                 "lesson2": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 49,
                   "introSlots": 10,
-                  "today": 0.22,
-                  "earlierDaysThisWave": 0.76,
-                  "earlierWaves": 0.02
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.612,
+                  "earlierWaves": 0
                 },
                 "lesson3": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson4": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson5": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson6": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson7": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson8": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.18,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0.02
+                  "today": 0.36,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0.04
                 },
                 "lesson9": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.58,
+                  "earlierWaves": 0.02
                 },
                 "lesson10": {
                   "quizQuestions": 49,
                   "introSlots": 10,
-                  "today": 0.184,
-                  "earlierDaysThisWave": 0.816,
-                  "earlierWaves": 0
-                },
-                "lesson11": {
-                  "quizQuestions": 50,
-                  "introSlots": 0,
-                  "today": 0,
-                  "earlierDaysThisWave": 0.98,
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.592,
                   "earlierWaves": 0.02
                 },
-                "lesson12": {
-                  "quizQuestions": 50,
+                "lesson11": {
+                  "quizQuestions": 60,
                   "introSlots": 0,
                   "today": 0,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0.2
+                  "earlierDaysThisWave": 0.983,
+                  "earlierWaves": 0.017
+                },
+                "lesson12": {
+                  "quizQuestions": 60,
+                  "introSlots": 0,
+                  "today": 0,
+                  "earlierDaysThisWave": 0.983,
+                  "earlierWaves": 0.017
                 }
               }
             }
@@ -801,27 +731,27 @@
             {
               "chapter": 0,
               "words": 22,
-              "graduated": 5
+              "graduated": 7
             },
             {
               "chapter": 1,
               "words": 22,
-              "graduated": 7
+              "graduated": 13
             },
             {
               "chapter": 2,
               "words": 22,
-              "graduated": 4
+              "graduated": 11
             },
             {
               "chapter": 3,
               "words": 22,
-              "graduated": 7
+              "graduated": 14
             },
             {
               "chapter": 4,
               "words": 22,
-              "graduated": 4
+              "graduated": 13
             }
           ]
         },
@@ -831,26 +761,27 @@
           "wavesCompleted": 5,
           "lessonsCompleted": 60,
           "wordsIntroduced": 109,
-          "averageExposuresPerWord": 6.41,
-          "exposureStddev": 0.72,
-          "maxExposuresForAnyWord": 8,
-          "minExposuresForAnyWord": 5,
-          "wordsGraduated": 25,
-          "graduationRate": 0.229,
-          "earlyGraduations": 25,
+          "averageExposuresPerWord": 6.59,
+          "exposureStddev": 0.94,
+          "maxExposuresForAnyWord": 13,
+          "minExposuresForAnyWord": 4,
+          "wordsGraduated": 56,
+          "graduationRate": 0.514,
+          "earlyGraduations": 56,
           "earlyGraduationRate": 1,
-          "unmasteredResidualCount": 84,
+          "unmasteredResidualCount": 53,
           "nonGraduationCauseBreakdown": {
-            "delayed_recall": 41,
-            "deepening_diversity": 71,
-            "direct_retrieval": 6
+            "delayed_recall": 40,
+            "deepening_diversity": 34,
+            "direct_retrieval": 12
           },
           "productionContentSourceCounts": {
-            "collocation_recall": 38,
-            "definition_to_word": 22
+            "collocation_recall": 39,
+            "definition_to_word": 18,
+            "inflection_blank": 3
           },
-          "directProductionRate": 0.633,
-          "totalSlotsAnswered": 699,
+          "directProductionRate": 0.65,
+          "totalSlotsAnswered": 718,
           "productionTargetMismatchCount": 0,
           "productionTargetMismatches": [],
           "productionRealSenseIdCount": 60,
@@ -896,172 +827,137 @@
               ]
             },
             "questionsPerLesson": {
-              "min": 10,
+              "min": 11,
               "max": 12
             },
             "distinctTypesPerLesson": {
-              "min": 6,
-              "mean": 8.7,
-              "lessonsWith7Plus": 58
+              "min": 7,
+              "mean": 7.5,
+              "lessonsWith7Plus": 60
             },
             "lessonsWithCollocationQuestion": 60,
             "lessonsWithOnlyChunkBlankForCollocation": 0,
-            "sameExampleTwiceInOneLesson": 0,
-            "exampleReusedFromEarlierLessonRate": 0.049,
+            "sameExampleTwiceInOneLesson": 2,
+            "exampleReusedFromEarlierLessonRate": 0.047,
             "questionTypeShare": {
-              "definition_to_word": 0.182,
-              "collocation_recall": 0.152,
-              "context_blank": 0.132,
-              "inflection_blank": 0.112,
-              "synonym_meaning_discrimination": 0.099,
-              "sentence_reassembly": 0.089,
-              "spelling_confusion": 0.05,
-              "chunk_blank": 0.046,
-              "collocation_choice": 0.04,
-              "register_choice_discrimination": 0.033,
-              "listening_dictation": 0.03,
-              "preposition_blank": 0.01,
-              "collocation_discrimination": 0.01,
-              "impression_choice_discrimination": 0.009,
-              "error_fix_choice": 0.007,
+              "context_blank": 0.237,
+              "synonym_meaning_discrimination": 0.221,
+              "collocation_recall": 0.141,
+              "definition_to_word": 0.11,
+              "inflection_blank": 0.084,
+              "sentence_reassembly": 0.045,
+              "register_choice_discrimination": 0.036,
+              "listening_dictation": 0.029,
+              "chunk_blank": 0.025,
+              "preposition_blank": 0.017,
+              "spelling_confusion": 0.015,
+              "impression_choice_discrimination": 0.015,
+              "collocation_choice": 0.014,
+              "error_fix_choice": 0.008,
+              "collocation_discrimination": 0.001,
               "word_to_definition": 0.001
             },
             "distinctQuestionTypes": 16,
-            "lessonsUnder7Types": [
-              {
-                "chapter": 2,
-                "lesson": 11,
-                "types": [
-                  "synonym_meaning_discrimination",
-                  "context_blank",
-                  "definition_to_word",
-                  "inflection_blank",
-                  "sentence_reassembly",
-                  "collocation_recall",
-                  "sentence_reassembly",
-                  "definition_to_word",
-                  "collocation_recall",
-                  "definition_to_word"
-                ]
-              },
-              {
-                "chapter": 4,
-                "lesson": 3,
-                "types": [
-                  "context_blank",
-                  "definition_to_word",
-                  "synonym_meaning_discrimination",
-                  "inflection_blank",
-                  "sentence_reassembly",
-                  "collocation_recall",
-                  "definition_to_word",
-                  "definition_to_word",
-                  "synonym_meaning_discrimination",
-                  "context_blank",
-                  "inflection_blank",
-                  "definition_to_word"
-                ]
-              }
-            ],
+            "lessonsUnder7Types": [],
             "questionWordOrigin": {
               "afterFirstLesson": {
-                "quizQuestions": 549,
+                "quizQuestions": 568,
                 "introSlots": 90,
-                "today": 0.162,
-                "earlierDaysThisWave": 0.812,
-                "earlierWaves": 0.026
+                "today": 0.31,
+                "earlierDaysThisWave": 0.68,
+                "earlierWaves": 0.011
               },
               "lessonsAfterFirstWithBothTodayAndEarlier": 45,
               "lessonsAfterFirstWithNoTodayQuiz": 10,
               "lessonsAfterFirst": 55,
               "distinctWordsPerLesson": {
                 "min": 4,
-                "max": 9
+                "max": 12
               },
               "byLesson": {
                 "lesson1": {
                   "quizQuestions": 40,
                   "introSlots": 20,
-                  "today": 0.2,
+                  "today": 1,
                   "earlierDaysThisWave": 0,
-                  "earlierWaves": 0.8
+                  "earlierWaves": 0
                 },
                 "lesson2": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 49,
                   "introSlots": 10,
-                  "today": 0.22,
-                  "earlierDaysThisWave": 0.74,
-                  "earlierWaves": 0.04
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.612,
+                  "earlierWaves": 0
                 },
                 "lesson3": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson4": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson5": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson6": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.78,
-                  "earlierWaves": 0.02
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0
                 },
                 "lesson7": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.78,
-                  "earlierWaves": 0.02
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0
                 },
                 "lesson8": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.18,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0.02
+                  "today": 0.36,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0.04
                 },
                 "lesson9": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.58,
+                  "earlierWaves": 0.02
                 },
                 "lesson10": {
                   "quizQuestions": 49,
                   "introSlots": 10,
-                  "today": 0.184,
-                  "earlierDaysThisWave": 0.816,
-                  "earlierWaves": 0
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.592,
+                  "earlierWaves": 0.02
                 },
                 "lesson11": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 60,
                   "introSlots": 0,
                   "today": 0,
-                  "earlierDaysThisWave": 0.94,
-                  "earlierWaves": 0.06
+                  "earlierDaysThisWave": 0.983,
+                  "earlierWaves": 0.017
                 },
                 "lesson12": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 60,
                   "introSlots": 0,
                   "today": 0,
-                  "earlierDaysThisWave": 0.88,
-                  "earlierWaves": 0.12
+                  "earlierDaysThisWave": 0.983,
+                  "earlierWaves": 0.017
                 }
               }
             }
@@ -1070,27 +966,27 @@
             {
               "chapter": 0,
               "words": 22,
-              "graduated": 4
+              "graduated": 6
             },
             {
               "chapter": 1,
               "words": 22,
-              "graduated": 6
+              "graduated": 13
             },
             {
               "chapter": 2,
               "words": 22,
-              "graduated": 6
+              "graduated": 13
             },
             {
               "chapter": 3,
               "words": 22,
-              "graduated": 3
+              "graduated": 11
             },
             {
               "chapter": 4,
               "words": 22,
-              "graduated": 6
+              "graduated": 14
             }
           ]
         },
@@ -1100,26 +996,27 @@
           "wavesCompleted": 5,
           "lessonsCompleted": 60,
           "wordsIntroduced": 109,
-          "averageExposuresPerWord": 6.41,
-          "exposureStddev": 0.64,
-          "maxExposuresForAnyWord": 8,
-          "minExposuresForAnyWord": 5,
-          "wordsGraduated": 30,
-          "graduationRate": 0.275,
-          "earlyGraduations": 30,
+          "averageExposuresPerWord": 6.59,
+          "exposureStddev": 0.94,
+          "maxExposuresForAnyWord": 13,
+          "minExposuresForAnyWord": 4,
+          "wordsGraduated": 58,
+          "graduationRate": 0.532,
+          "earlyGraduations": 58,
           "earlyGraduationRate": 1,
-          "unmasteredResidualCount": 79,
+          "unmasteredResidualCount": 51,
           "nonGraduationCauseBreakdown": {
-            "delayed_recall": 44,
-            "deepening_diversity": 64,
-            "direct_retrieval": 6
+            "delayed_recall": 36,
+            "deepening_diversity": 35,
+            "direct_retrieval": 7
           },
           "productionContentSourceCounts": {
             "collocation_recall": 34,
-            "definition_to_word": 26
+            "definition_to_word": 24,
+            "inflection_blank": 2
           },
           "directProductionRate": 0.567,
-          "totalSlotsAnswered": 699,
+          "totalSlotsAnswered": 718,
           "productionTargetMismatchCount": 0,
           "productionTargetMismatches": [],
           "productionRealSenseIdCount": 60,
@@ -1165,172 +1062,137 @@
               ]
             },
             "questionsPerLesson": {
-              "min": 10,
+              "min": 11,
               "max": 12
             },
             "distinctTypesPerLesson": {
-              "min": 6,
-              "mean": 8.6,
-              "lessonsWith7Plus": 58
+              "min": 7,
+              "mean": 7.5,
+              "lessonsWith7Plus": 60
             },
             "lessonsWithCollocationQuestion": 60,
             "lessonsWithOnlyChunkBlankForCollocation": 0,
-            "sameExampleTwiceInOneLesson": 0,
-            "exampleReusedFromEarlierLessonRate": 0.044,
+            "sameExampleTwiceInOneLesson": 2,
+            "exampleReusedFromEarlierLessonRate": 0.054,
             "questionTypeShare": {
-              "definition_to_word": 0.189,
-              "collocation_recall": 0.146,
-              "context_blank": 0.133,
-              "inflection_blank": 0.116,
-              "synonym_meaning_discrimination": 0.103,
-              "sentence_reassembly": 0.086,
-              "chunk_blank": 0.052,
-              "spelling_confusion": 0.046,
-              "collocation_choice": 0.036,
-              "register_choice_discrimination": 0.029,
-              "listening_dictation": 0.024,
-              "collocation_discrimination": 0.011,
-              "impression_choice_discrimination": 0.01,
-              "preposition_blank": 0.009,
+              "context_blank": 0.231,
+              "synonym_meaning_discrimination": 0.221,
+              "collocation_recall": 0.134,
+              "definition_to_word": 0.118,
+              "inflection_blank": 0.084,
+              "sentence_reassembly": 0.042,
+              "register_choice_discrimination": 0.039,
+              "listening_dictation": 0.031,
+              "chunk_blank": 0.026,
+              "preposition_blank": 0.022,
+              "spelling_confusion": 0.015,
+              "impression_choice_discrimination": 0.014,
+              "collocation_choice": 0.011,
               "error_fix_choice": 0.007,
-              "word_to_definition": 0.004
+              "word_to_definition": 0.003,
+              "collocation_discrimination": 0.001
             },
             "distinctQuestionTypes": 16,
-            "lessonsUnder7Types": [
-              {
-                "chapter": 2,
-                "lesson": 11,
-                "types": [
-                  "synonym_meaning_discrimination",
-                  "context_blank",
-                  "definition_to_word",
-                  "inflection_blank",
-                  "sentence_reassembly",
-                  "collocation_recall",
-                  "definition_to_word",
-                  "synonym_meaning_discrimination",
-                  "collocation_recall",
-                  "definition_to_word"
-                ]
-              },
-              {
-                "chapter": 4,
-                "lesson": 3,
-                "types": [
-                  "context_blank",
-                  "definition_to_word",
-                  "synonym_meaning_discrimination",
-                  "inflection_blank",
-                  "sentence_reassembly",
-                  "collocation_recall",
-                  "definition_to_word",
-                  "definition_to_word",
-                  "synonym_meaning_discrimination",
-                  "synonym_meaning_discrimination",
-                  "inflection_blank",
-                  "definition_to_word"
-                ]
-              }
-            ],
+            "lessonsUnder7Types": [],
             "questionWordOrigin": {
               "afterFirstLesson": {
-                "quizQuestions": 549,
+                "quizQuestions": 568,
                 "introSlots": 90,
-                "today": 0.162,
-                "earlierDaysThisWave": 0.809,
-                "earlierWaves": 0.029
+                "today": 0.31,
+                "earlierDaysThisWave": 0.68,
+                "earlierWaves": 0.011
               },
               "lessonsAfterFirstWithBothTodayAndEarlier": 45,
               "lessonsAfterFirstWithNoTodayQuiz": 10,
               "lessonsAfterFirst": 55,
               "distinctWordsPerLesson": {
                 "min": 4,
-                "max": 9
+                "max": 12
               },
               "byLesson": {
                 "lesson1": {
                   "quizQuestions": 40,
                   "introSlots": 20,
-                  "today": 0.2,
+                  "today": 1,
                   "earlierDaysThisWave": 0,
-                  "earlierWaves": 0.8
+                  "earlierWaves": 0
                 },
                 "lesson2": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 49,
                   "introSlots": 10,
-                  "today": 0.22,
-                  "earlierDaysThisWave": 0.76,
-                  "earlierWaves": 0.02
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.612,
+                  "earlierWaves": 0
                 },
                 "lesson3": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson4": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.78,
-                  "earlierWaves": 0.02
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0
                 },
                 "lesson5": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson6": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson7": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson8": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.18,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0.02
+                  "today": 0.36,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0.04
                 },
                 "lesson9": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.78,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.58,
                   "earlierWaves": 0.02
                 },
                 "lesson10": {
                   "quizQuestions": 49,
                   "introSlots": 10,
-                  "today": 0.184,
-                  "earlierDaysThisWave": 0.816,
-                  "earlierWaves": 0
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.592,
+                  "earlierWaves": 0.02
                 },
                 "lesson11": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 60,
                   "introSlots": 0,
                   "today": 0,
-                  "earlierDaysThisWave": 0.94,
-                  "earlierWaves": 0.06
+                  "earlierDaysThisWave": 0.983,
+                  "earlierWaves": 0.017
                 },
                 "lesson12": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 60,
                   "introSlots": 0,
                   "today": 0,
-                  "earlierDaysThisWave": 0.82,
-                  "earlierWaves": 0.18
+                  "earlierDaysThisWave": 0.983,
+                  "earlierWaves": 0.017
                 }
               }
             }
@@ -1339,27 +1201,27 @@
             {
               "chapter": 0,
               "words": 22,
-              "graduated": 6
+              "graduated": 9
             },
             {
               "chapter": 1,
               "words": 22,
-              "graduated": 3
+              "graduated": 10
             },
             {
               "chapter": 2,
               "words": 22,
-              "graduated": 8
+              "graduated": 14
             },
             {
               "chapter": 3,
               "words": 22,
-              "graduated": 5
+              "graduated": 13
             },
             {
               "chapter": 4,
               "words": 22,
-              "graduated": 8
+              "graduated": 13
             }
           ]
         }
@@ -1375,23 +1237,23 @@
         1901
       ],
       "graduationRate": {
-        "mean": 0.14,
-        "min": 0.101,
-        "max": 0.165,
-        "stddevAcrossSeeds": 0.021
+        "mean": 0.389,
+        "min": 0.312,
+        "max": 0.431,
+        "stddevAcrossSeeds": 0.047
       },
       "exposureStddev": {
-        "mean": 0.71,
-        "min": 0.67,
-        "max": 0.74
+        "mean": 0.97,
+        "min": 0.94,
+        "max": 1
       },
       "productionTargetMismatchTotal": 0,
       "productionRealSenseIdTotal": 300,
       "productionCandidateSenseIdTotal": 0,
       "nonGraduationCauseBreakdownTotal": {
-        "delayed_recall": 295,
-        "deepening_diversity": 389,
-        "direct_retrieval": 38
+        "delayed_recall": 242,
+        "deepening_diversity": 253,
+        "direct_retrieval": 96
       },
       "runs": [
         {
@@ -1400,26 +1262,27 @@
           "wavesCompleted": 5,
           "lessonsCompleted": 60,
           "wordsIntroduced": 109,
-          "averageExposuresPerWord": 6.41,
-          "exposureStddev": 0.72,
-          "maxExposuresForAnyWord": 8,
-          "minExposuresForAnyWord": 5,
-          "wordsGraduated": 16,
-          "graduationRate": 0.147,
-          "earlyGraduations": 16,
+          "averageExposuresPerWord": 6.59,
+          "exposureStddev": 1,
+          "maxExposuresForAnyWord": 14,
+          "minExposuresForAnyWord": 4,
+          "wordsGraduated": 46,
+          "graduationRate": 0.422,
+          "earlyGraduations": 46,
           "earlyGraduationRate": 1,
-          "unmasteredResidualCount": 93,
+          "unmasteredResidualCount": 63,
           "nonGraduationCauseBreakdown": {
-            "delayed_recall": 55,
-            "deepening_diversity": 75,
-            "direct_retrieval": 6
+            "delayed_recall": 46,
+            "deepening_diversity": 49,
+            "direct_retrieval": 20
           },
           "productionContentSourceCounts": {
-            "collocation_recall": 38,
-            "definition_to_word": 22
+            "collocation_recall": 36,
+            "definition_to_word": 22,
+            "inflection_blank": 2
           },
-          "directProductionRate": 0.633,
-          "totalSlotsAnswered": 699,
+          "directProductionRate": 0.6,
+          "totalSlotsAnswered": 718,
           "productionTargetMismatchCount": 0,
           "productionTargetMismatches": [],
           "productionRealSenseIdCount": 60,
@@ -1465,172 +1328,190 @@
               ]
             },
             "questionsPerLesson": {
-              "min": 10,
+              "min": 11,
               "max": 12
             },
             "distinctTypesPerLesson": {
               "min": 6,
-              "mean": 8.7,
-              "lessonsWith7Plus": 58
+              "mean": 7.5,
+              "lessonsWith7Plus": 57
             },
             "lessonsWithCollocationQuestion": 60,
             "lessonsWithOnlyChunkBlankForCollocation": 0,
-            "sameExampleTwiceInOneLesson": 0,
-            "exampleReusedFromEarlierLessonRate": 0.047,
+            "sameExampleTwiceInOneLesson": 2,
+            "exampleReusedFromEarlierLessonRate": 0.056,
             "questionTypeShare": {
-              "definition_to_word": 0.197,
-              "collocation_recall": 0.152,
-              "context_blank": 0.126,
-              "inflection_blank": 0.106,
-              "synonym_meaning_discrimination": 0.103,
-              "sentence_reassembly": 0.087,
-              "chunk_blank": 0.047,
-              "spelling_confusion": 0.046,
-              "register_choice_discrimination": 0.037,
-              "collocation_choice": 0.034,
-              "listening_dictation": 0.024,
-              "preposition_blank": 0.01,
-              "impression_choice_discrimination": 0.01,
-              "collocation_discrimination": 0.009,
-              "word_to_definition": 0.006,
-              "error_fix_choice": 0.006
+              "context_blank": 0.233,
+              "synonym_meaning_discrimination": 0.22,
+              "collocation_recall": 0.136,
+              "definition_to_word": 0.116,
+              "inflection_blank": 0.084,
+              "sentence_reassembly": 0.047,
+              "register_choice_discrimination": 0.039,
+              "chunk_blank": 0.026,
+              "listening_dictation": 0.021,
+              "preposition_blank": 0.021,
+              "spelling_confusion": 0.015,
+              "impression_choice_discrimination": 0.015,
+              "collocation_choice": 0.013,
+              "error_fix_choice": 0.011,
+              "word_to_definition": 0.003
             },
-            "distinctQuestionTypes": 16,
+            "distinctQuestionTypes": 15,
             "lessonsUnder7Types": [
               {
-                "chapter": 2,
-                "lesson": 11,
+                "chapter": 1,
+                "lesson": 2,
                 "types": [
-                  "synonym_meaning_discrimination",
                   "context_blank",
-                  "inflection_blank",
-                  "definition_to_word",
-                  "sentence_reassembly",
-                  "collocation_recall",
                   "synonym_meaning_discrimination",
                   "definition_to_word",
+                  "inflection_blank",
+                  "sentence_reassembly",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
                   "collocation_recall",
-                  "definition_to_word"
+                  "synonym_meaning_discrimination",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall"
                 ]
               },
               {
-                "chapter": 4,
-                "lesson": 3,
+                "chapter": 1,
+                "lesson": 4,
                 "types": [
                   "context_blank",
-                  "definition_to_word",
                   "synonym_meaning_discrimination",
+                  "definition_to_word",
                   "inflection_blank",
                   "sentence_reassembly",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
                   "collocation_recall",
-                  "definition_to_word",
-                  "definition_to_word",
+                  "synonym_meaning_discrimination",
                   "context_blank",
+                  "definition_to_word",
+                  "context_blank"
+                ]
+              },
+              {
+                "chapter": 1,
+                "lesson": 12,
+                "types": [
                   "context_blank",
+                  "synonym_meaning_discrimination",
+                  "impression_choice_discrimination",
                   "inflection_blank",
-                  "definition_to_word"
+                  "definition_to_word",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall",
+                  "synonym_meaning_discrimination",
+                  "impression_choice_discrimination",
+                  "collocation_recall",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall"
                 ]
               }
             ],
             "questionWordOrigin": {
               "afterFirstLesson": {
-                "quizQuestions": 549,
+                "quizQuestions": 568,
                 "introSlots": 90,
-                "today": 0.162,
-                "earlierDaysThisWave": 0.827,
-                "earlierWaves": 0.011
+                "today": 0.31,
+                "earlierDaysThisWave": 0.678,
+                "earlierWaves": 0.012
               },
               "lessonsAfterFirstWithBothTodayAndEarlier": 45,
               "lessonsAfterFirstWithNoTodayQuiz": 10,
               "lessonsAfterFirst": 55,
               "distinctWordsPerLesson": {
                 "min": 4,
-                "max": 9
+                "max": 12
               },
               "byLesson": {
                 "lesson1": {
                   "quizQuestions": 40,
                   "introSlots": 20,
-                  "today": 0.2,
+                  "today": 1,
                   "earlierDaysThisWave": 0,
-                  "earlierWaves": 0.8
+                  "earlierWaves": 0
                 },
                 "lesson2": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 49,
                   "introSlots": 10,
-                  "today": 0.22,
-                  "earlierDaysThisWave": 0.74,
-                  "earlierWaves": 0.04
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.612,
+                  "earlierWaves": 0
                 },
                 "lesson3": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson4": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson5": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson6": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson7": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson8": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.18,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0.02
+                  "today": 0.36,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0.04
                 },
                 "lesson9": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.58,
+                  "earlierWaves": 0.02
                 },
                 "lesson10": {
                   "quizQuestions": 49,
                   "introSlots": 10,
-                  "today": 0.184,
-                  "earlierDaysThisWave": 0.816,
-                  "earlierWaves": 0
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.592,
+                  "earlierWaves": 0.02
                 },
                 "lesson11": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 60,
                   "introSlots": 0,
                   "today": 0,
-                  "earlierDaysThisWave": 1,
-                  "earlierWaves": 0
+                  "earlierDaysThisWave": 0.983,
+                  "earlierWaves": 0.017
                 },
                 "lesson12": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 60,
                   "introSlots": 0,
                   "today": 0,
-                  "earlierDaysThisWave": 0.94,
-                  "earlierWaves": 0.06
+                  "earlierDaysThisWave": 0.967,
+                  "earlierWaves": 0.033
                 }
               }
             }
@@ -1639,27 +1520,27 @@
             {
               "chapter": 0,
               "words": 22,
-              "graduated": 2
+              "graduated": 6
             },
             {
               "chapter": 1,
               "words": 22,
-              "graduated": 2
+              "graduated": 8
             },
             {
               "chapter": 2,
               "words": 22,
-              "graduated": 2
+              "graduated": 12
             },
             {
               "chapter": 3,
               "words": 22,
-              "graduated": 4
+              "graduated": 10
             },
             {
               "chapter": 4,
               "words": 22,
-              "graduated": 6
+              "graduated": 11
             }
           ]
         },
@@ -1669,26 +1550,27 @@
           "wavesCompleted": 5,
           "lessonsCompleted": 60,
           "wordsIntroduced": 109,
-          "averageExposuresPerWord": 6.41,
-          "exposureStddev": 0.74,
-          "maxExposuresForAnyWord": 8,
-          "minExposuresForAnyWord": 5,
-          "wordsGraduated": 16,
-          "graduationRate": 0.147,
-          "earlyGraduations": 16,
+          "averageExposuresPerWord": 6.59,
+          "exposureStddev": 0.94,
+          "maxExposuresForAnyWord": 13,
+          "minExposuresForAnyWord": 4,
+          "wordsGraduated": 34,
+          "graduationRate": 0.312,
+          "earlyGraduations": 34,
           "earlyGraduationRate": 1,
-          "unmasteredResidualCount": 93,
+          "unmasteredResidualCount": 75,
           "nonGraduationCauseBreakdown": {
-            "delayed_recall": 60,
-            "deepening_diversity": 80,
-            "direct_retrieval": 6
+            "delayed_recall": 49,
+            "deepening_diversity": 54,
+            "direct_retrieval": 23
           },
           "productionContentSourceCounts": {
-            "collocation_recall": 37,
-            "definition_to_word": 23
+            "collocation_recall": 32,
+            "definition_to_word": 24,
+            "inflection_blank": 4
           },
-          "directProductionRate": 0.617,
-          "totalSlotsAnswered": 699,
+          "directProductionRate": 0.533,
+          "totalSlotsAnswered": 718,
           "productionTargetMismatchCount": 0,
           "productionTargetMismatches": [],
           "productionRealSenseIdCount": 60,
@@ -1734,406 +1616,156 @@
               ]
             },
             "questionsPerLesson": {
-              "min": 10,
-              "max": 12
-            },
-            "distinctTypesPerLesson": {
-              "min": 7,
-              "mean": 8.6,
-              "lessonsWith7Plus": 60
-            },
-            "lessonsWithCollocationQuestion": 60,
-            "lessonsWithOnlyChunkBlankForCollocation": 0,
-            "sameExampleTwiceInOneLesson": 0,
-            "exampleReusedFromEarlierLessonRate": 0.046,
-            "questionTypeShare": {
-              "definition_to_word": 0.196,
-              "collocation_recall": 0.15,
-              "context_blank": 0.119,
-              "inflection_blank": 0.11,
-              "synonym_meaning_discrimination": 0.107,
-              "sentence_reassembly": 0.09,
-              "chunk_blank": 0.05,
-              "spelling_confusion": 0.046,
-              "collocation_choice": 0.034,
-              "register_choice_discrimination": 0.031,
-              "listening_dictation": 0.023,
-              "preposition_blank": 0.011,
-              "impression_choice_discrimination": 0.011,
-              "error_fix_choice": 0.009,
-              "collocation_discrimination": 0.007,
-              "word_to_definition": 0.004
-            },
-            "distinctQuestionTypes": 16,
-            "lessonsUnder7Types": [],
-            "questionWordOrigin": {
-              "afterFirstLesson": {
-                "quizQuestions": 549,
-                "introSlots": 90,
-                "today": 0.162,
-                "earlierDaysThisWave": 0.832,
-                "earlierWaves": 0.005
-              },
-              "lessonsAfterFirstWithBothTodayAndEarlier": 45,
-              "lessonsAfterFirstWithNoTodayQuiz": 10,
-              "lessonsAfterFirst": 55,
-              "distinctWordsPerLesson": {
-                "min": 4,
-                "max": 8
-              },
-              "byLesson": {
-                "lesson1": {
-                  "quizQuestions": 40,
-                  "introSlots": 20,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0,
-                  "earlierWaves": 0.8
-                },
-                "lesson2": {
-                  "quizQuestions": 50,
-                  "introSlots": 10,
-                  "today": 0.22,
-                  "earlierDaysThisWave": 0.78,
-                  "earlierWaves": 0
-                },
-                "lesson3": {
-                  "quizQuestions": 50,
-                  "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0
-                },
-                "lesson4": {
-                  "quizQuestions": 50,
-                  "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0
-                },
-                "lesson5": {
-                  "quizQuestions": 50,
-                  "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0
-                },
-                "lesson6": {
-                  "quizQuestions": 50,
-                  "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0
-                },
-                "lesson7": {
-                  "quizQuestions": 50,
-                  "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0
-                },
-                "lesson8": {
-                  "quizQuestions": 50,
-                  "introSlots": 10,
-                  "today": 0.18,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0.02
-                },
-                "lesson9": {
-                  "quizQuestions": 50,
-                  "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0
-                },
-                "lesson10": {
-                  "quizQuestions": 49,
-                  "introSlots": 10,
-                  "today": 0.184,
-                  "earlierDaysThisWave": 0.816,
-                  "earlierWaves": 0
-                },
-                "lesson11": {
-                  "quizQuestions": 50,
-                  "introSlots": 0,
-                  "today": 0,
-                  "earlierDaysThisWave": 1,
-                  "earlierWaves": 0
-                },
-                "lesson12": {
-                  "quizQuestions": 50,
-                  "introSlots": 0,
-                  "today": 0,
-                  "earlierDaysThisWave": 0.96,
-                  "earlierWaves": 0.04
-                }
-              }
-            }
-          },
-          "graduationByChapter": [
-            {
-              "chapter": 0,
-              "words": 22,
-              "graduated": 3
-            },
-            {
-              "chapter": 1,
-              "words": 22,
-              "graduated": 2
-            },
-            {
-              "chapter": 2,
-              "words": 22,
-              "graduated": 2
-            },
-            {
-              "chapter": 3,
-              "words": 22,
-              "graduated": 6
-            },
-            {
-              "chapter": 4,
-              "words": 22,
-              "graduated": 3
-            }
-          ]
-        },
-        {
-          "profile": "average",
-          "seed": 1839,
-          "wavesCompleted": 5,
-          "lessonsCompleted": 60,
-          "wordsIntroduced": 109,
-          "averageExposuresPerWord": 6.41,
-          "exposureStddev": 0.72,
-          "maxExposuresForAnyWord": 9,
-          "minExposuresForAnyWord": 5,
-          "wordsGraduated": 18,
-          "graduationRate": 0.165,
-          "earlyGraduations": 18,
-          "earlyGraduationRate": 1,
-          "unmasteredResidualCount": 91,
-          "nonGraduationCauseBreakdown": {
-            "delayed_recall": 60,
-            "deepening_diversity": 76,
-            "direct_retrieval": 5
-          },
-          "productionContentSourceCounts": {
-            "collocation_recall": 33,
-            "definition_to_word": 27
-          },
-          "directProductionRate": 0.55,
-          "totalSlotsAnswered": 699,
-          "productionTargetMismatchCount": 0,
-          "productionTargetMismatches": [],
-          "productionRealSenseIdCount": 60,
-          "productionCandidateSenseIdCount": 0,
-          "lessons": {
-            "lessons": 60,
-            "newWordsByLessonNumber": {
-              "lesson1": [
-                4
-              ],
-              "lesson2": [
-                2
-              ],
-              "lesson3": [
-                2
-              ],
-              "lesson4": [
-                2
-              ],
-              "lesson5": [
-                2
-              ],
-              "lesson6": [
-                2
-              ],
-              "lesson7": [
-                2
-              ],
-              "lesson8": [
-                2
-              ],
-              "lesson9": [
-                2
-              ],
-              "lesson10": [
-                2
-              ],
-              "lesson11": [
-                0
-              ],
-              "lesson12": [
-                0
-              ]
-            },
-            "questionsPerLesson": {
-              "min": 10,
+              "min": 11,
               "max": 12
             },
             "distinctTypesPerLesson": {
               "min": 6,
-              "mean": 8.5,
-              "lessonsWith7Plus": 58
+              "mean": 7.5,
+              "lessonsWith7Plus": 59
             },
             "lessonsWithCollocationQuestion": 60,
             "lessonsWithOnlyChunkBlankForCollocation": 0,
-            "sameExampleTwiceInOneLesson": 0,
-            "exampleReusedFromEarlierLessonRate": 0.044,
+            "sameExampleTwiceInOneLesson": 2,
+            "exampleReusedFromEarlierLessonRate": 0.063,
             "questionTypeShare": {
-              "definition_to_word": 0.22,
-              "collocation_recall": 0.149,
-              "context_blank": 0.123,
-              "inflection_blank": 0.107,
-              "synonym_meaning_discrimination": 0.103,
-              "sentence_reassembly": 0.084,
-              "spelling_confusion": 0.047,
-              "chunk_blank": 0.047,
-              "collocation_choice": 0.033,
-              "register_choice_discrimination": 0.03,
-              "listening_dictation": 0.02,
-              "impression_choice_discrimination": 0.01,
-              "preposition_blank": 0.009,
-              "collocation_discrimination": 0.007,
-              "error_fix_choice": 0.007,
-              "word_to_definition": 0.003
+              "context_blank": 0.23,
+              "synonym_meaning_discrimination": 0.223,
+              "collocation_recall": 0.132,
+              "definition_to_word": 0.118,
+              "inflection_blank": 0.084,
+              "sentence_reassembly": 0.047,
+              "register_choice_discrimination": 0.038,
+              "chunk_blank": 0.026,
+              "preposition_blank": 0.024,
+              "listening_dictation": 0.024,
+              "spelling_confusion": 0.017,
+              "impression_choice_discrimination": 0.014,
+              "collocation_choice": 0.011,
+              "error_fix_choice": 0.008,
+              "word_to_definition": 0.003,
+              "collocation_discrimination": 0.001
             },
             "distinctQuestionTypes": 16,
             "lessonsUnder7Types": [
               {
-                "chapter": 2,
-                "lesson": 11,
+                "chapter": 1,
+                "lesson": 4,
                 "types": [
-                  "synonym_meaning_discrimination",
                   "context_blank",
+                  "synonym_meaning_discrimination",
                   "definition_to_word",
                   "inflection_blank",
                   "sentence_reassembly",
-                  "collocation_recall",
-                  "inflection_blank",
-                  "definition_to_word",
-                  "collocation_recall",
-                  "collocation_recall"
-                ]
-              },
-              {
-                "chapter": 4,
-                "lesson": 3,
-                "types": [
                   "context_blank",
-                  "definition_to_word",
                   "synonym_meaning_discrimination",
-                  "inflection_blank",
-                  "sentence_reassembly",
                   "collocation_recall",
-                  "definition_to_word",
-                  "definition_to_word",
-                  "inflection_blank",
+                  "synonym_meaning_discrimination",
                   "context_blank",
-                  "inflection_blank",
-                  "collocation_recall"
+                  "definition_to_word",
+                  "synonym_meaning_discrimination"
                 ]
               }
             ],
             "questionWordOrigin": {
               "afterFirstLesson": {
-                "quizQuestions": 549,
+                "quizQuestions": 568,
                 "introSlots": 90,
-                "today": 0.162,
-                "earlierDaysThisWave": 0.829,
-                "earlierWaves": 0.009
+                "today": 0.31,
+                "earlierDaysThisWave": 0.68,
+                "earlierWaves": 0.011
               },
               "lessonsAfterFirstWithBothTodayAndEarlier": 45,
               "lessonsAfterFirstWithNoTodayQuiz": 10,
               "lessonsAfterFirst": 55,
               "distinctWordsPerLesson": {
                 "min": 4,
-                "max": 9
+                "max": 12
               },
               "byLesson": {
                 "lesson1": {
                   "quizQuestions": 40,
                   "introSlots": 20,
-                  "today": 0.2,
+                  "today": 1,
                   "earlierDaysThisWave": 0,
-                  "earlierWaves": 0.8
+                  "earlierWaves": 0
                 },
                 "lesson2": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 49,
                   "introSlots": 10,
-                  "today": 0.22,
-                  "earlierDaysThisWave": 0.76,
-                  "earlierWaves": 0.02
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.612,
+                  "earlierWaves": 0
                 },
                 "lesson3": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson4": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson5": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson6": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson7": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson8": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.18,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0.02
+                  "today": 0.36,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0.04
                 },
                 "lesson9": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.58,
+                  "earlierWaves": 0.02
                 },
                 "lesson10": {
                   "quizQuestions": 49,
                   "introSlots": 10,
-                  "today": 0.184,
-                  "earlierDaysThisWave": 0.816,
-                  "earlierWaves": 0
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.592,
+                  "earlierWaves": 0.02
                 },
                 "lesson11": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 60,
                   "introSlots": 0,
                   "today": 0,
-                  "earlierDaysThisWave": 1,
-                  "earlierWaves": 0
+                  "earlierDaysThisWave": 0.983,
+                  "earlierWaves": 0.017
                 },
                 "lesson12": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 60,
                   "introSlots": 0,
                   "today": 0,
-                  "earlierDaysThisWave": 0.94,
-                  "earlierWaves": 0.06
+                  "earlierDaysThisWave": 0.983,
+                  "earlierWaves": 0.017
                 }
               }
             }
@@ -2142,7 +1774,7 @@
             {
               "chapter": 0,
               "words": 22,
-              "graduated": 3
+              "graduated": 5
             },
             {
               "chapter": 1,
@@ -2152,7 +1784,7 @@
             {
               "chapter": 2,
               "words": 22,
-              "graduated": 2
+              "graduated": 10
             },
             {
               "chapter": 3,
@@ -2162,7 +1794,295 @@
             {
               "chapter": 4,
               "words": 22,
-              "graduated": 3
+              "graduated": 10
+            }
+          ]
+        },
+        {
+          "profile": "average",
+          "seed": 1839,
+          "wavesCompleted": 5,
+          "lessonsCompleted": 60,
+          "wordsIntroduced": 109,
+          "averageExposuresPerWord": 6.59,
+          "exposureStddev": 0.94,
+          "maxExposuresForAnyWord": 13,
+          "minExposuresForAnyWord": 4,
+          "wordsGraduated": 46,
+          "graduationRate": 0.422,
+          "earlyGraduations": 46,
+          "earlyGraduationRate": 1,
+          "unmasteredResidualCount": 63,
+          "nonGraduationCauseBreakdown": {
+            "delayed_recall": 46,
+            "deepening_diversity": 47,
+            "direct_retrieval": 20
+          },
+          "productionContentSourceCounts": {
+            "collocation_recall": 39,
+            "definition_to_word": 18,
+            "inflection_blank": 3
+          },
+          "directProductionRate": 0.65,
+          "totalSlotsAnswered": 718,
+          "productionTargetMismatchCount": 0,
+          "productionTargetMismatches": [],
+          "productionRealSenseIdCount": 60,
+          "productionCandidateSenseIdCount": 0,
+          "lessons": {
+            "lessons": 60,
+            "newWordsByLessonNumber": {
+              "lesson1": [
+                4
+              ],
+              "lesson2": [
+                2
+              ],
+              "lesson3": [
+                2
+              ],
+              "lesson4": [
+                2
+              ],
+              "lesson5": [
+                2
+              ],
+              "lesson6": [
+                2
+              ],
+              "lesson7": [
+                2
+              ],
+              "lesson8": [
+                2
+              ],
+              "lesson9": [
+                2
+              ],
+              "lesson10": [
+                2
+              ],
+              "lesson11": [
+                0
+              ],
+              "lesson12": [
+                0
+              ]
+            },
+            "questionsPerLesson": {
+              "min": 11,
+              "max": 12
+            },
+            "distinctTypesPerLesson": {
+              "min": 6,
+              "mean": 7.4,
+              "lessonsWith7Plus": 57
+            },
+            "lessonsWithCollocationQuestion": 60,
+            "lessonsWithOnlyChunkBlankForCollocation": 0,
+            "sameExampleTwiceInOneLesson": 2,
+            "exampleReusedFromEarlierLessonRate": 0.052,
+            "questionTypeShare": {
+              "context_blank": 0.23,
+              "synonym_meaning_discrimination": 0.227,
+              "collocation_recall": 0.142,
+              "definition_to_word": 0.11,
+              "inflection_blank": 0.084,
+              "sentence_reassembly": 0.052,
+              "register_choice_discrimination": 0.039,
+              "chunk_blank": 0.025,
+              "preposition_blank": 0.022,
+              "listening_dictation": 0.021,
+              "collocation_choice": 0.014,
+              "impression_choice_discrimination": 0.014,
+              "spelling_confusion": 0.013,
+              "error_fix_choice": 0.007,
+              "word_to_definition": 0.001
+            },
+            "distinctQuestionTypes": 15,
+            "lessonsUnder7Types": [
+              {
+                "chapter": 0,
+                "lesson": 9,
+                "types": [
+                  "context_blank",
+                  "definition_to_word",
+                  "synonym_meaning_discrimination",
+                  "inflection_blank",
+                  "sentence_reassembly",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall",
+                  "synonym_meaning_discrimination",
+                  "context_blank",
+                  "context_blank",
+                  "collocation_recall"
+                ]
+              },
+              {
+                "chapter": 1,
+                "lesson": 2,
+                "types": [
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "definition_to_word",
+                  "inflection_blank",
+                  "sentence_reassembly",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall",
+                  "synonym_meaning_discrimination",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall"
+                ]
+              },
+              {
+                "chapter": 1,
+                "lesson": 12,
+                "types": [
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "impression_choice_discrimination",
+                  "definition_to_word",
+                  "inflection_blank",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall",
+                  "synonym_meaning_discrimination",
+                  "impression_choice_discrimination",
+                  "collocation_recall",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall"
+                ]
+              }
+            ],
+            "questionWordOrigin": {
+              "afterFirstLesson": {
+                "quizQuestions": 568,
+                "introSlots": 90,
+                "today": 0.31,
+                "earlierDaysThisWave": 0.68,
+                "earlierWaves": 0.011
+              },
+              "lessonsAfterFirstWithBothTodayAndEarlier": 45,
+              "lessonsAfterFirstWithNoTodayQuiz": 10,
+              "lessonsAfterFirst": 55,
+              "distinctWordsPerLesson": {
+                "min": 4,
+                "max": 12
+              },
+              "byLesson": {
+                "lesson1": {
+                  "quizQuestions": 40,
+                  "introSlots": 20,
+                  "today": 1,
+                  "earlierDaysThisWave": 0,
+                  "earlierWaves": 0
+                },
+                "lesson2": {
+                  "quizQuestions": 49,
+                  "introSlots": 10,
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.612,
+                  "earlierWaves": 0
+                },
+                "lesson3": {
+                  "quizQuestions": 50,
+                  "introSlots": 10,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0
+                },
+                "lesson4": {
+                  "quizQuestions": 50,
+                  "introSlots": 10,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0
+                },
+                "lesson5": {
+                  "quizQuestions": 50,
+                  "introSlots": 10,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0
+                },
+                "lesson6": {
+                  "quizQuestions": 50,
+                  "introSlots": 10,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0
+                },
+                "lesson7": {
+                  "quizQuestions": 50,
+                  "introSlots": 10,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0
+                },
+                "lesson8": {
+                  "quizQuestions": 50,
+                  "introSlots": 10,
+                  "today": 0.36,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0.04
+                },
+                "lesson9": {
+                  "quizQuestions": 50,
+                  "introSlots": 10,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.58,
+                  "earlierWaves": 0.02
+                },
+                "lesson10": {
+                  "quizQuestions": 49,
+                  "introSlots": 10,
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.592,
+                  "earlierWaves": 0.02
+                },
+                "lesson11": {
+                  "quizQuestions": 60,
+                  "introSlots": 0,
+                  "today": 0,
+                  "earlierDaysThisWave": 0.983,
+                  "earlierWaves": 0.017
+                },
+                "lesson12": {
+                  "quizQuestions": 60,
+                  "introSlots": 0,
+                  "today": 0,
+                  "earlierDaysThisWave": 0.983,
+                  "earlierWaves": 0.017
+                }
+              }
+            }
+          },
+          "graduationByChapter": [
+            {
+              "chapter": 0,
+              "words": 22,
+              "graduated": 6
+            },
+            {
+              "chapter": 1,
+              "words": 22,
+              "graduated": 8
+            },
+            {
+              "chapter": 2,
+              "words": 22,
+              "graduated": 10
+            },
+            {
+              "chapter": 3,
+              "words": 22,
+              "graduated": 10
+            },
+            {
+              "chapter": 4,
+              "words": 22,
+              "graduated": 13
             }
           ]
         },
@@ -2172,26 +2092,27 @@
           "wavesCompleted": 5,
           "lessonsCompleted": 60,
           "wordsIntroduced": 109,
-          "averageExposuresPerWord": 6.41,
-          "exposureStddev": 0.71,
-          "maxExposuresForAnyWord": 8,
-          "minExposuresForAnyWord": 5,
-          "wordsGraduated": 11,
-          "graduationRate": 0.101,
-          "earlyGraduations": 11,
+          "averageExposuresPerWord": 6.59,
+          "exposureStddev": 0.99,
+          "maxExposuresForAnyWord": 14,
+          "minExposuresForAnyWord": 4,
+          "wordsGraduated": 39,
+          "graduationRate": 0.358,
+          "earlyGraduations": 39,
           "earlyGraduationRate": 1,
-          "unmasteredResidualCount": 98,
+          "unmasteredResidualCount": 70,
           "nonGraduationCauseBreakdown": {
-            "delayed_recall": 60,
-            "deepening_diversity": 78,
-            "direct_retrieval": 8
+            "delayed_recall": 52,
+            "deepening_diversity": 57,
+            "direct_retrieval": 16
           },
           "productionContentSourceCounts": {
-            "collocation_recall": 33,
-            "definition_to_word": 27
+            "collocation_recall": 36,
+            "inflection_blank": 3,
+            "definition_to_word": 21
           },
-          "directProductionRate": 0.55,
-          "totalSlotsAnswered": 699,
+          "directProductionRate": 0.6,
+          "totalSlotsAnswered": 718,
           "productionTargetMismatchCount": 0,
           "productionTargetMismatches": [],
           "productionRealSenseIdCount": 60,
@@ -2237,137 +2158,156 @@
               ]
             },
             "questionsPerLesson": {
-              "min": 10,
+              "min": 11,
               "max": 12
             },
             "distinctTypesPerLesson": {
-              "min": 7,
-              "mean": 8.5,
-              "lessonsWith7Plus": 60
+              "min": 6,
+              "mean": 7.5,
+              "lessonsWith7Plus": 59
             },
             "lessonsWithCollocationQuestion": 60,
             "lessonsWithOnlyChunkBlankForCollocation": 0,
-            "sameExampleTwiceInOneLesson": 0,
-            "exampleReusedFromEarlierLessonRate": 0.056,
+            "sameExampleTwiceInOneLesson": 2,
+            "exampleReusedFromEarlierLessonRate": 0.057,
             "questionTypeShare": {
-              "definition_to_word": 0.217,
-              "collocation_recall": 0.146,
-              "context_blank": 0.126,
-              "synonym_meaning_discrimination": 0.109,
-              "inflection_blank": 0.1,
-              "sentence_reassembly": 0.086,
-              "chunk_blank": 0.049,
-              "spelling_confusion": 0.04,
-              "collocation_choice": 0.031,
-              "register_choice_discrimination": 0.03,
-              "listening_dictation": 0.021,
-              "preposition_blank": 0.013,
-              "collocation_discrimination": 0.011,
-              "impression_choice_discrimination": 0.011,
-              "error_fix_choice": 0.006,
-              "word_to_definition": 0.003
+              "context_blank": 0.23,
+              "synonym_meaning_discrimination": 0.223,
+              "collocation_recall": 0.139,
+              "definition_to_word": 0.114,
+              "inflection_blank": 0.082,
+              "sentence_reassembly": 0.056,
+              "register_choice_discrimination": 0.036,
+              "chunk_blank": 0.026,
+              "spelling_confusion": 0.019,
+              "preposition_blank": 0.018,
+              "listening_dictation": 0.015,
+              "impression_choice_discrimination": 0.014,
+              "collocation_choice": 0.011,
+              "error_fix_choice": 0.011,
+              "word_to_definition": 0.003,
+              "collocation_discrimination": 0.001
             },
             "distinctQuestionTypes": 16,
-            "lessonsUnder7Types": [],
+            "lessonsUnder7Types": [
+              {
+                "chapter": 1,
+                "lesson": 12,
+                "types": [
+                  "definition_to_word",
+                  "synonym_meaning_discrimination",
+                  "impression_choice_discrimination",
+                  "context_blank",
+                  "inflection_blank",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall",
+                  "synonym_meaning_discrimination",
+                  "synonym_meaning_discrimination",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall",
+                  "definition_to_word"
+                ]
+              }
+            ],
             "questionWordOrigin": {
               "afterFirstLesson": {
-                "quizQuestions": 549,
+                "quizQuestions": 568,
                 "introSlots": 90,
-                "today": 0.162,
-                "earlierDaysThisWave": 0.831,
-                "earlierWaves": 0.007
+                "today": 0.31,
+                "earlierDaysThisWave": 0.678,
+                "earlierWaves": 0.012
               },
               "lessonsAfterFirstWithBothTodayAndEarlier": 45,
               "lessonsAfterFirstWithNoTodayQuiz": 10,
               "lessonsAfterFirst": 55,
               "distinctWordsPerLesson": {
                 "min": 4,
-                "max": 9
+                "max": 12
               },
               "byLesson": {
                 "lesson1": {
                   "quizQuestions": 40,
                   "introSlots": 20,
-                  "today": 0.2,
+                  "today": 1,
                   "earlierDaysThisWave": 0,
-                  "earlierWaves": 0.8
+                  "earlierWaves": 0
                 },
                 "lesson2": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 49,
                   "introSlots": 10,
-                  "today": 0.22,
-                  "earlierDaysThisWave": 0.78,
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.612,
                   "earlierWaves": 0
                 },
                 "lesson3": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson4": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson5": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson6": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson7": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson8": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.18,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0.02
+                  "today": 0.36,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0.04
                 },
                 "lesson9": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.58,
+                  "earlierWaves": 0.02
                 },
                 "lesson10": {
                   "quizQuestions": 49,
                   "introSlots": 10,
-                  "today": 0.184,
-                  "earlierDaysThisWave": 0.816,
-                  "earlierWaves": 0
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.592,
+                  "earlierWaves": 0.02
                 },
                 "lesson11": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 60,
                   "introSlots": 0,
                   "today": 0,
-                  "earlierDaysThisWave": 1,
-                  "earlierWaves": 0
+                  "earlierDaysThisWave": 0.983,
+                  "earlierWaves": 0.017
                 },
                 "lesson12": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 60,
                   "introSlots": 0,
                   "today": 0,
-                  "earlierDaysThisWave": 0.94,
-                  "earlierWaves": 0.06
+                  "earlierDaysThisWave": 0.967,
+                  "earlierWaves": 0.033
                 }
               }
             }
@@ -2376,27 +2316,27 @@
             {
               "chapter": 0,
               "words": 22,
-              "graduated": 2
+              "graduated": 6
             },
             {
               "chapter": 1,
               "words": 22,
-              "graduated": 4
+              "graduated": 8
             },
             {
               "chapter": 2,
               "words": 22,
-              "graduated": 3
+              "graduated": 10
             },
             {
               "chapter": 3,
               "words": 22,
-              "graduated": 1
+              "graduated": 9
             },
             {
               "chapter": 4,
               "words": 22,
-              "graduated": 1
+              "graduated": 7
             }
           ]
         },
@@ -2406,26 +2346,27 @@
           "wavesCompleted": 5,
           "lessonsCompleted": 60,
           "wordsIntroduced": 109,
-          "averageExposuresPerWord": 6.41,
-          "exposureStddev": 0.67,
-          "maxExposuresForAnyWord": 8,
-          "minExposuresForAnyWord": 5,
-          "wordsGraduated": 15,
-          "graduationRate": 0.138,
-          "earlyGraduations": 15,
+          "averageExposuresPerWord": 6.59,
+          "exposureStddev": 0.99,
+          "maxExposuresForAnyWord": 14,
+          "minExposuresForAnyWord": 4,
+          "wordsGraduated": 47,
+          "graduationRate": 0.431,
+          "earlyGraduations": 47,
           "earlyGraduationRate": 1,
-          "unmasteredResidualCount": 94,
+          "unmasteredResidualCount": 62,
           "nonGraduationCauseBreakdown": {
-            "delayed_recall": 60,
-            "deepening_diversity": 80,
-            "direct_retrieval": 13
+            "delayed_recall": 49,
+            "deepening_diversity": 46,
+            "direct_retrieval": 17
           },
           "productionContentSourceCounts": {
-            "collocation_recall": 29,
-            "definition_to_word": 31
+            "collocation_recall": 32,
+            "definition_to_word": 24,
+            "inflection_blank": 4
           },
-          "directProductionRate": 0.483,
-          "totalSlotsAnswered": 699,
+          "directProductionRate": 0.533,
+          "totalSlotsAnswered": 718,
           "productionTargetMismatchCount": 0,
           "productionTargetMismatches": [],
           "productionRealSenseIdCount": 60,
@@ -2471,154 +2412,173 @@
               ]
             },
             "questionsPerLesson": {
-              "min": 10,
+              "min": 11,
               "max": 12
             },
             "distinctTypesPerLesson": {
               "min": 6,
-              "mean": 8.6,
-              "lessonsWith7Plus": 59
+              "mean": 7.5,
+              "lessonsWith7Plus": 58
             },
             "lessonsWithCollocationQuestion": 60,
             "lessonsWithOnlyChunkBlankForCollocation": 0,
-            "sameExampleTwiceInOneLesson": 0,
-            "exampleReusedFromEarlierLessonRate": 0.054,
+            "sameExampleTwiceInOneLesson": 2,
+            "exampleReusedFromEarlierLessonRate": 0.058,
             "questionTypeShare": {
-              "definition_to_word": 0.203,
-              "collocation_recall": 0.14,
-              "context_blank": 0.127,
-              "synonym_meaning_discrimination": 0.11,
-              "inflection_blank": 0.11,
-              "sentence_reassembly": 0.084,
-              "chunk_blank": 0.053,
-              "spelling_confusion": 0.044,
-              "register_choice_discrimination": 0.033,
-              "collocation_choice": 0.031,
-              "listening_dictation": 0.021,
-              "preposition_blank": 0.011,
-              "error_fix_choice": 0.01,
-              "impression_choice_discrimination": 0.01,
-              "collocation_discrimination": 0.009,
-              "word_to_definition": 0.001
+              "context_blank": 0.234,
+              "synonym_meaning_discrimination": 0.224,
+              "collocation_recall": 0.132,
+              "definition_to_word": 0.118,
+              "inflection_blank": 0.084,
+              "sentence_reassembly": 0.053,
+              "register_choice_discrimination": 0.036,
+              "chunk_blank": 0.025,
+              "preposition_blank": 0.022,
+              "spelling_confusion": 0.017,
+              "listening_dictation": 0.015,
+              "impression_choice_discrimination": 0.015,
+              "collocation_choice": 0.013,
+              "error_fix_choice": 0.008,
+              "word_to_definition": 0.003
             },
-            "distinctQuestionTypes": 16,
+            "distinctQuestionTypes": 15,
             "lessonsUnder7Types": [
               {
-                "chapter": 1,
-                "lesson": 12,
+                "chapter": 0,
+                "lesson": 9,
                 "types": [
-                  "definition_to_word",
                   "context_blank",
+                  "definition_to_word",
                   "synonym_meaning_discrimination",
                   "inflection_blank",
                   "sentence_reassembly",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
                   "collocation_recall",
+                  "context_blank",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall"
+                ]
+              },
+              {
+                "chapter": 1,
+                "lesson": 4,
+                "types": [
+                  "context_blank",
+                  "synonym_meaning_discrimination",
                   "definition_to_word",
                   "inflection_blank",
+                  "sentence_reassembly",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
                   "collocation_recall",
-                  "definition_to_word"
+                  "synonym_meaning_discrimination",
+                  "context_blank",
+                  "definition_to_word",
+                  "context_blank"
                 ]
               }
             ],
             "questionWordOrigin": {
               "afterFirstLesson": {
-                "quizQuestions": 549,
+                "quizQuestions": 568,
                 "introSlots": 90,
-                "today": 0.16,
-                "earlierDaysThisWave": 0.834,
-                "earlierWaves": 0.005
+                "today": 0.31,
+                "earlierDaysThisWave": 0.678,
+                "earlierWaves": 0.012
               },
               "lessonsAfterFirstWithBothTodayAndEarlier": 45,
               "lessonsAfterFirstWithNoTodayQuiz": 10,
               "lessonsAfterFirst": 55,
               "distinctWordsPerLesson": {
                 "min": 4,
-                "max": 9
+                "max": 12
               },
               "byLesson": {
                 "lesson1": {
                   "quizQuestions": 40,
                   "introSlots": 20,
-                  "today": 0.2,
+                  "today": 1,
                   "earlierDaysThisWave": 0,
-                  "earlierWaves": 0.8
+                  "earlierWaves": 0
                 },
                 "lesson2": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 49,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.612,
                   "earlierWaves": 0
                 },
                 "lesson3": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson4": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson5": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson6": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson7": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson8": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.18,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0.02
+                  "today": 0.36,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0.04
                 },
                 "lesson9": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.58,
+                  "earlierWaves": 0.02
                 },
                 "lesson10": {
                   "quizQuestions": 49,
                   "introSlots": 10,
-                  "today": 0.184,
-                  "earlierDaysThisWave": 0.816,
-                  "earlierWaves": 0
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.592,
+                  "earlierWaves": 0.02
                 },
                 "lesson11": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 60,
                   "introSlots": 0,
                   "today": 0,
-                  "earlierDaysThisWave": 1,
-                  "earlierWaves": 0
+                  "earlierDaysThisWave": 0.983,
+                  "earlierWaves": 0.017
                 },
                 "lesson12": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 60,
                   "introSlots": 0,
                   "today": 0,
-                  "earlierDaysThisWave": 0.96,
-                  "earlierWaves": 0.04
+                  "earlierDaysThisWave": 0.967,
+                  "earlierWaves": 0.033
                 }
               }
             }
@@ -2627,27 +2587,27 @@
             {
               "chapter": 0,
               "words": 22,
-              "graduated": 2
+              "graduated": 7
             },
             {
               "chapter": 1,
               "words": 22,
-              "graduated": 3
+              "graduated": 8
             },
             {
               "chapter": 2,
               "words": 22,
-              "graduated": 4
+              "graduated": 13
             },
             {
               "chapter": 3,
               "words": 22,
-              "graduated": 1
+              "graduated": 8
             },
             {
               "chapter": 4,
               "words": 22,
-              "graduated": 5
+              "graduated": 12
             }
           ]
         }
@@ -2663,23 +2623,23 @@
         2678
       ],
       "graduationRate": {
-        "mean": 0.052,
-        "min": 0.028,
-        "max": 0.083,
-        "stddevAcrossSeeds": 0.021
+        "mean": 0.123,
+        "min": 0.11,
+        "max": 0.147,
+        "stddevAcrossSeeds": 0.016
       },
       "exposureStddev": {
-        "mean": 0.67,
-        "min": 0.65,
-        "max": 0.71
+        "mean": 0.95,
+        "min": 0.93,
+        "max": 1
       },
       "productionTargetMismatchTotal": 0,
       "productionRealSenseIdTotal": 300,
       "productionCandidateSenseIdTotal": 0,
       "nonGraduationCauseBreakdownTotal": {
-        "delayed_recall": 358,
-        "deepening_diversity": 471,
-        "direct_retrieval": 124
+        "delayed_recall": 345,
+        "deepening_diversity": 404,
+        "direct_retrieval": 187
       },
       "runs": [
         {
@@ -2688,26 +2648,27 @@
           "wavesCompleted": 5,
           "lessonsCompleted": 60,
           "wordsIntroduced": 109,
-          "averageExposuresPerWord": 6.41,
-          "exposureStddev": 0.67,
-          "maxExposuresForAnyWord": 8,
-          "minExposuresForAnyWord": 6,
-          "wordsGraduated": 7,
-          "graduationRate": 0.064,
-          "earlyGraduations": 7,
+          "averageExposuresPerWord": 6.59,
+          "exposureStddev": 0.94,
+          "maxExposuresForAnyWord": 13,
+          "minExposuresForAnyWord": 4,
+          "wordsGraduated": 12,
+          "graduationRate": 0.11,
+          "earlyGraduations": 12,
           "earlyGraduationRate": 1,
-          "unmasteredResidualCount": 102,
+          "unmasteredResidualCount": 97,
           "nonGraduationCauseBreakdown": {
-            "delayed_recall": 73,
-            "deepening_diversity": 90,
-            "direct_retrieval": 27
+            "delayed_recall": 69,
+            "deepening_diversity": 87,
+            "direct_retrieval": 37
           },
           "productionContentSourceCounts": {
-            "collocation_recall": 31,
-            "definition_to_word": 29
+            "collocation_recall": 37,
+            "definition_to_word": 22,
+            "inflection_blank": 1
           },
-          "directProductionRate": 0.517,
-          "totalSlotsAnswered": 699,
+          "directProductionRate": 0.617,
+          "totalSlotsAnswered": 718,
           "productionTargetMismatchCount": 0,
           "productionTargetMismatches": [],
           "productionRealSenseIdCount": 60,
@@ -2753,137 +2714,227 @@
               ]
             },
             "questionsPerLesson": {
-              "min": 10,
+              "min": 11,
               "max": 12
             },
             "distinctTypesPerLesson": {
-              "min": 7,
-              "mean": 8.4,
-              "lessonsWith7Plus": 60
+              "min": 6,
+              "mean": 7.5,
+              "lessonsWith7Plus": 55
             },
             "lessonsWithCollocationQuestion": 60,
             "lessonsWithOnlyChunkBlankForCollocation": 0,
-            "sameExampleTwiceInOneLesson": 0,
-            "exampleReusedFromEarlierLessonRate": 0.059,
+            "sameExampleTwiceInOneLesson": 2,
+            "exampleReusedFromEarlierLessonRate": 0.061,
             "questionTypeShare": {
-              "definition_to_word": 0.233,
-              "collocation_recall": 0.144,
-              "synonym_meaning_discrimination": 0.122,
-              "context_blank": 0.12,
-              "inflection_blank": 0.092,
-              "sentence_reassembly": 0.086,
-              "chunk_blank": 0.046,
-              "spelling_confusion": 0.044,
-              "register_choice_discrimination": 0.033,
-              "collocation_choice": 0.033,
-              "preposition_blank": 0.016,
-              "impression_choice_discrimination": 0.01,
-              "listening_dictation": 0.007,
-              "collocation_discrimination": 0.006,
-              "error_fix_choice": 0.006,
+              "context_blank": 0.233,
+              "synonym_meaning_discrimination": 0.223,
+              "collocation_recall": 0.136,
+              "definition_to_word": 0.116,
+              "inflection_blank": 0.084,
+              "sentence_reassembly": 0.058,
+              "register_choice_discrimination": 0.039,
+              "chunk_blank": 0.025,
+              "preposition_blank": 0.022,
+              "impression_choice_discrimination": 0.014,
+              "collocation_choice": 0.013,
+              "error_fix_choice": 0.013,
+              "spelling_confusion": 0.011,
+              "listening_dictation": 0.011,
               "word_to_definition": 0.003
             },
-            "distinctQuestionTypes": 16,
-            "lessonsUnder7Types": [],
+            "distinctQuestionTypes": 15,
+            "lessonsUnder7Types": [
+              {
+                "chapter": 0,
+                "lesson": 9,
+                "types": [
+                  "context_blank",
+                  "definition_to_word",
+                  "synonym_meaning_discrimination",
+                  "inflection_blank",
+                  "sentence_reassembly",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall",
+                  "synonym_meaning_discrimination",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "definition_to_word"
+                ]
+              },
+              {
+                "chapter": 1,
+                "lesson": 4,
+                "types": [
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "definition_to_word",
+                  "inflection_blank",
+                  "sentence_reassembly",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall",
+                  "synonym_meaning_discrimination",
+                  "context_blank",
+                  "definition_to_word",
+                  "synonym_meaning_discrimination"
+                ]
+              },
+              {
+                "chapter": 1,
+                "lesson": 12,
+                "types": [
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "impression_choice_discrimination",
+                  "definition_to_word",
+                  "inflection_blank",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall",
+                  "synonym_meaning_discrimination",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall"
+                ]
+              },
+              {
+                "chapter": 3,
+                "lesson": 7,
+                "types": [
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "definition_to_word",
+                  "inflection_blank",
+                  "sentence_reassembly",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall",
+                  "synonym_meaning_discrimination",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "definition_to_word"
+                ]
+              },
+              {
+                "chapter": 4,
+                "lesson": 4,
+                "types": [
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "definition_to_word",
+                  "inflection_blank",
+                  "sentence_reassembly",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall",
+                  "synonym_meaning_discrimination",
+                  "context_blank",
+                  "collocation_recall",
+                  "context_blank"
+                ]
+              }
+            ],
             "questionWordOrigin": {
               "afterFirstLesson": {
-                "quizQuestions": 549,
+                "quizQuestions": 568,
                 "introSlots": 90,
-                "today": 0.162,
-                "earlierDaysThisWave": 0.834,
-                "earlierWaves": 0.004
+                "today": 0.31,
+                "earlierDaysThisWave": 0.68,
+                "earlierWaves": 0.011
               },
               "lessonsAfterFirstWithBothTodayAndEarlier": 45,
               "lessonsAfterFirstWithNoTodayQuiz": 10,
               "lessonsAfterFirst": 55,
               "distinctWordsPerLesson": {
                 "min": 4,
-                "max": 8
+                "max": 12
               },
               "byLesson": {
                 "lesson1": {
                   "quizQuestions": 40,
                   "introSlots": 20,
-                  "today": 0.2,
+                  "today": 1,
                   "earlierDaysThisWave": 0,
-                  "earlierWaves": 0.8
+                  "earlierWaves": 0
                 },
                 "lesson2": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 49,
                   "introSlots": 10,
-                  "today": 0.22,
-                  "earlierDaysThisWave": 0.78,
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.612,
                   "earlierWaves": 0
                 },
                 "lesson3": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson4": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson5": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson6": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson7": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson8": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.18,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0.02
+                  "today": 0.36,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0.04
                 },
                 "lesson9": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.58,
+                  "earlierWaves": 0.02
                 },
                 "lesson10": {
                   "quizQuestions": 49,
                   "introSlots": 10,
-                  "today": 0.184,
-                  "earlierDaysThisWave": 0.816,
-                  "earlierWaves": 0
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.592,
+                  "earlierWaves": 0.02
                 },
                 "lesson11": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 60,
                   "introSlots": 0,
                   "today": 0,
-                  "earlierDaysThisWave": 1,
-                  "earlierWaves": 0
+                  "earlierDaysThisWave": 0.983,
+                  "earlierWaves": 0.017
                 },
                 "lesson12": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 60,
                   "introSlots": 0,
                   "today": 0,
-                  "earlierDaysThisWave": 0.98,
-                  "earlierWaves": 0.02
+                  "earlierDaysThisWave": 0.983,
+                  "earlierWaves": 0.017
                 }
               }
             }
@@ -2892,12 +2943,302 @@
             {
               "chapter": 0,
               "words": 22,
-              "graduated": 1
+              "graduated": 3
             },
             {
               "chapter": 1,
               "words": 22,
+              "graduated": 3
+            },
+            {
+              "chapter": 2,
+              "words": 22,
               "graduated": 1
+            },
+            {
+              "chapter": 3,
+              "words": 22,
+              "graduated": 3
+            },
+            {
+              "chapter": 4,
+              "words": 22,
+              "graduated": 2
+            }
+          ]
+        },
+        {
+          "profile": "struggling",
+          "seed": 2585,
+          "wavesCompleted": 5,
+          "lessonsCompleted": 60,
+          "wordsIntroduced": 109,
+          "averageExposuresPerWord": 6.59,
+          "exposureStddev": 0.94,
+          "maxExposuresForAnyWord": 13,
+          "minExposuresForAnyWord": 4,
+          "wordsGraduated": 12,
+          "graduationRate": 0.11,
+          "earlyGraduations": 12,
+          "earlyGraduationRate": 1,
+          "unmasteredResidualCount": 97,
+          "nonGraduationCauseBreakdown": {
+            "delayed_recall": 72,
+            "direct_retrieval": 40,
+            "deepening_diversity": 78
+          },
+          "productionContentSourceCounts": {
+            "collocation_recall": 29,
+            "definition_to_word": 27,
+            "inflection_blank": 4
+          },
+          "directProductionRate": 0.483,
+          "totalSlotsAnswered": 718,
+          "productionTargetMismatchCount": 0,
+          "productionTargetMismatches": [],
+          "productionRealSenseIdCount": 60,
+          "productionCandidateSenseIdCount": 0,
+          "lessons": {
+            "lessons": 60,
+            "newWordsByLessonNumber": {
+              "lesson1": [
+                4
+              ],
+              "lesson2": [
+                2
+              ],
+              "lesson3": [
+                2
+              ],
+              "lesson4": [
+                2
+              ],
+              "lesson5": [
+                2
+              ],
+              "lesson6": [
+                2
+              ],
+              "lesson7": [
+                2
+              ],
+              "lesson8": [
+                2
+              ],
+              "lesson9": [
+                2
+              ],
+              "lesson10": [
+                2
+              ],
+              "lesson11": [
+                0
+              ],
+              "lesson12": [
+                0
+              ]
+            },
+            "questionsPerLesson": {
+              "min": 11,
+              "max": 12
+            },
+            "distinctTypesPerLesson": {
+              "min": 6,
+              "mean": 7.5,
+              "lessonsWith7Plus": 57
+            },
+            "lessonsWithCollocationQuestion": 60,
+            "lessonsWithOnlyChunkBlankForCollocation": 0,
+            "sameExampleTwiceInOneLesson": 2,
+            "exampleReusedFromEarlierLessonRate": 0.058,
+            "questionTypeShare": {
+              "context_blank": 0.231,
+              "synonym_meaning_discrimination": 0.226,
+              "collocation_recall": 0.127,
+              "definition_to_word": 0.123,
+              "inflection_blank": 0.084,
+              "sentence_reassembly": 0.053,
+              "register_choice_discrimination": 0.038,
+              "chunk_blank": 0.029,
+              "preposition_blank": 0.022,
+              "spelling_confusion": 0.015,
+              "listening_dictation": 0.015,
+              "impression_choice_discrimination": 0.015,
+              "collocation_choice": 0.011,
+              "error_fix_choice": 0.007,
+              "word_to_definition": 0.003,
+              "collocation_discrimination": 0.001
+            },
+            "distinctQuestionTypes": 16,
+            "lessonsUnder7Types": [
+              {
+                "chapter": 0,
+                "lesson": 9,
+                "types": [
+                  "context_blank",
+                  "definition_to_word",
+                  "synonym_meaning_discrimination",
+                  "inflection_blank",
+                  "sentence_reassembly",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall",
+                  "context_blank",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "definition_to_word"
+                ]
+              },
+              {
+                "chapter": 1,
+                "lesson": 4,
+                "types": [
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "definition_to_word",
+                  "inflection_blank",
+                  "sentence_reassembly",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall",
+                  "synonym_meaning_discrimination",
+                  "context_blank",
+                  "definition_to_word",
+                  "context_blank"
+                ]
+              },
+              {
+                "chapter": 3,
+                "lesson": 7,
+                "types": [
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "definition_to_word",
+                  "inflection_blank",
+                  "sentence_reassembly",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall",
+                  "context_blank",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall"
+                ]
+              }
+            ],
+            "questionWordOrigin": {
+              "afterFirstLesson": {
+                "quizQuestions": 568,
+                "introSlots": 90,
+                "today": 0.31,
+                "earlierDaysThisWave": 0.68,
+                "earlierWaves": 0.011
+              },
+              "lessonsAfterFirstWithBothTodayAndEarlier": 45,
+              "lessonsAfterFirstWithNoTodayQuiz": 10,
+              "lessonsAfterFirst": 55,
+              "distinctWordsPerLesson": {
+                "min": 4,
+                "max": 12
+              },
+              "byLesson": {
+                "lesson1": {
+                  "quizQuestions": 40,
+                  "introSlots": 20,
+                  "today": 1,
+                  "earlierDaysThisWave": 0,
+                  "earlierWaves": 0
+                },
+                "lesson2": {
+                  "quizQuestions": 49,
+                  "introSlots": 10,
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.612,
+                  "earlierWaves": 0
+                },
+                "lesson3": {
+                  "quizQuestions": 50,
+                  "introSlots": 10,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0
+                },
+                "lesson4": {
+                  "quizQuestions": 50,
+                  "introSlots": 10,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0
+                },
+                "lesson5": {
+                  "quizQuestions": 50,
+                  "introSlots": 10,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0
+                },
+                "lesson6": {
+                  "quizQuestions": 50,
+                  "introSlots": 10,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0
+                },
+                "lesson7": {
+                  "quizQuestions": 50,
+                  "introSlots": 10,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0
+                },
+                "lesson8": {
+                  "quizQuestions": 50,
+                  "introSlots": 10,
+                  "today": 0.36,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0.04
+                },
+                "lesson9": {
+                  "quizQuestions": 50,
+                  "introSlots": 10,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.58,
+                  "earlierWaves": 0.02
+                },
+                "lesson10": {
+                  "quizQuestions": 49,
+                  "introSlots": 10,
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.592,
+                  "earlierWaves": 0.02
+                },
+                "lesson11": {
+                  "quizQuestions": 60,
+                  "introSlots": 0,
+                  "today": 0,
+                  "earlierDaysThisWave": 0.983,
+                  "earlierWaves": 0.017
+                },
+                "lesson12": {
+                  "quizQuestions": 60,
+                  "introSlots": 0,
+                  "today": 0,
+                  "earlierDaysThisWave": 0.983,
+                  "earlierWaves": 0.017
+                }
+              }
+            }
+          },
+          "graduationByChapter": [
+            {
+              "chapter": 0,
+              "words": 22,
+              "graduated": 2
+            },
+            {
+              "chapter": 1,
+              "words": 22,
+              "graduated": 2
             },
             {
               "chapter": 2,
@@ -2912,260 +3253,7 @@
             {
               "chapter": 4,
               "words": 22,
-              "graduated": 0
-            }
-          ]
-        },
-        {
-          "profile": "struggling",
-          "seed": 2585,
-          "wavesCompleted": 5,
-          "lessonsCompleted": 60,
-          "wordsIntroduced": 109,
-          "averageExposuresPerWord": 6.41,
-          "exposureStddev": 0.67,
-          "maxExposuresForAnyWord": 9,
-          "minExposuresForAnyWord": 6,
-          "wordsGraduated": 3,
-          "graduationRate": 0.028,
-          "earlyGraduations": 3,
-          "earlyGraduationRate": 1,
-          "unmasteredResidualCount": 106,
-          "nonGraduationCauseBreakdown": {
-            "delayed_recall": 71,
-            "deepening_diversity": 99,
-            "direct_retrieval": 25
-          },
-          "productionContentSourceCounts": {
-            "collocation_recall": 32,
-            "definition_to_word": 28
-          },
-          "directProductionRate": 0.533,
-          "totalSlotsAnswered": 699,
-          "productionTargetMismatchCount": 0,
-          "productionTargetMismatches": [],
-          "productionRealSenseIdCount": 60,
-          "productionCandidateSenseIdCount": 0,
-          "lessons": {
-            "lessons": 60,
-            "newWordsByLessonNumber": {
-              "lesson1": [
-                4
-              ],
-              "lesson2": [
-                2
-              ],
-              "lesson3": [
-                2
-              ],
-              "lesson4": [
-                2
-              ],
-              "lesson5": [
-                2
-              ],
-              "lesson6": [
-                2
-              ],
-              "lesson7": [
-                2
-              ],
-              "lesson8": [
-                2
-              ],
-              "lesson9": [
-                2
-              ],
-              "lesson10": [
-                2
-              ],
-              "lesson11": [
-                0
-              ],
-              "lesson12": [
-                0
-              ]
-            },
-            "questionsPerLesson": {
-              "min": 10,
-              "max": 12
-            },
-            "distinctTypesPerLesson": {
-              "min": 6,
-              "mean": 8.4,
-              "lessonsWith7Plus": 59
-            },
-            "lessonsWithCollocationQuestion": 60,
-            "lessonsWithOnlyChunkBlankForCollocation": 0,
-            "sameExampleTwiceInOneLesson": 0,
-            "exampleReusedFromEarlierLessonRate": 0.044,
-            "questionTypeShare": {
-              "definition_to_word": 0.232,
-              "collocation_recall": 0.142,
-              "synonym_meaning_discrimination": 0.124,
-              "context_blank": 0.119,
-              "inflection_blank": 0.094,
-              "sentence_reassembly": 0.086,
-              "chunk_blank": 0.053,
-              "spelling_confusion": 0.039,
-              "collocation_choice": 0.037,
-              "register_choice_discrimination": 0.027,
-              "preposition_blank": 0.013,
-              "impression_choice_discrimination": 0.011,
-              "error_fix_choice": 0.01,
-              "collocation_discrimination": 0.006,
-              "listening_dictation": 0.004,
-              "word_to_definition": 0.003
-            },
-            "distinctQuestionTypes": 16,
-            "lessonsUnder7Types": [
-              {
-                "chapter": 4,
-                "lesson": 3,
-                "types": [
-                  "context_blank",
-                  "definition_to_word",
-                  "synonym_meaning_discrimination",
-                  "inflection_blank",
-                  "sentence_reassembly",
-                  "collocation_recall",
-                  "definition_to_word",
-                  "definition_to_word",
-                  "synonym_meaning_discrimination",
-                  "definition_to_word",
-                  "inflection_blank",
-                  "definition_to_word"
-                ]
-              }
-            ],
-            "questionWordOrigin": {
-              "afterFirstLesson": {
-                "quizQuestions": 549,
-                "introSlots": 90,
-                "today": 0.16,
-                "earlierDaysThisWave": 0.834,
-                "earlierWaves": 0.005
-              },
-              "lessonsAfterFirstWithBothTodayAndEarlier": 45,
-              "lessonsAfterFirstWithNoTodayQuiz": 10,
-              "lessonsAfterFirst": 55,
-              "distinctWordsPerLesson": {
-                "min": 4,
-                "max": 9
-              },
-              "byLesson": {
-                "lesson1": {
-                  "quizQuestions": 40,
-                  "introSlots": 20,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0,
-                  "earlierWaves": 0.8
-                },
-                "lesson2": {
-                  "quizQuestions": 50,
-                  "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0
-                },
-                "lesson3": {
-                  "quizQuestions": 50,
-                  "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0
-                },
-                "lesson4": {
-                  "quizQuestions": 50,
-                  "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0
-                },
-                "lesson5": {
-                  "quizQuestions": 50,
-                  "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0
-                },
-                "lesson6": {
-                  "quizQuestions": 50,
-                  "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0
-                },
-                "lesson7": {
-                  "quizQuestions": 50,
-                  "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0
-                },
-                "lesson8": {
-                  "quizQuestions": 50,
-                  "introSlots": 10,
-                  "today": 0.18,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0.02
-                },
-                "lesson9": {
-                  "quizQuestions": 50,
-                  "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0
-                },
-                "lesson10": {
-                  "quizQuestions": 49,
-                  "introSlots": 10,
-                  "today": 0.184,
-                  "earlierDaysThisWave": 0.816,
-                  "earlierWaves": 0
-                },
-                "lesson11": {
-                  "quizQuestions": 50,
-                  "introSlots": 0,
-                  "today": 0,
-                  "earlierDaysThisWave": 1,
-                  "earlierWaves": 0
-                },
-                "lesson12": {
-                  "quizQuestions": 50,
-                  "introSlots": 0,
-                  "today": 0,
-                  "earlierDaysThisWave": 0.96,
-                  "earlierWaves": 0.04
-                }
-              }
-            }
-          },
-          "graduationByChapter": [
-            {
-              "chapter": 0,
-              "words": 22,
-              "graduated": 0
-            },
-            {
-              "chapter": 1,
-              "words": 22,
-              "graduated": 1
-            },
-            {
-              "chapter": 2,
-              "words": 22,
-              "graduated": 0
-            },
-            {
-              "chapter": 3,
-              "words": 22,
-              "graduated": 0
-            },
-            {
-              "chapter": 4,
-              "words": 22,
-              "graduated": 2
+              "graduated": 3
             }
           ]
         },
@@ -3175,26 +3263,27 @@
           "wavesCompleted": 5,
           "lessonsCompleted": 60,
           "wordsIntroduced": 109,
-          "averageExposuresPerWord": 6.41,
-          "exposureStddev": 0.65,
-          "maxExposuresForAnyWord": 8,
-          "minExposuresForAnyWord": 6,
-          "wordsGraduated": 6,
-          "graduationRate": 0.055,
-          "earlyGraduations": 6,
+          "averageExposuresPerWord": 6.59,
+          "exposureStddev": 0.93,
+          "maxExposuresForAnyWord": 13,
+          "minExposuresForAnyWord": 4,
+          "wordsGraduated": 15,
+          "graduationRate": 0.138,
+          "earlyGraduations": 15,
           "earlyGraduationRate": 1,
-          "unmasteredResidualCount": 103,
+          "unmasteredResidualCount": 94,
           "nonGraduationCauseBreakdown": {
-            "direct_retrieval": 24,
-            "delayed_recall": 71,
-            "deepening_diversity": 92
+            "delayed_recall": 64,
+            "deepening_diversity": 78,
+            "direct_retrieval": 35
           },
           "productionContentSourceCounts": {
-            "collocation_recall": 29,
-            "definition_to_word": 31
+            "collocation_recall": 34,
+            "definition_to_word": 23,
+            "inflection_blank": 3
           },
-          "directProductionRate": 0.483,
-          "totalSlotsAnswered": 699,
+          "directProductionRate": 0.567,
+          "totalSlotsAnswered": 718,
           "productionTargetMismatchCount": 0,
           "productionTargetMismatches": [],
           "productionRealSenseIdCount": 60,
@@ -3240,192 +3329,154 @@
               ]
             },
             "questionsPerLesson": {
-              "min": 10,
+              "min": 11,
               "max": 12
             },
             "distinctTypesPerLesson": {
               "min": 6,
-              "mean": 8.3,
-              "lessonsWith7Plus": 57
+              "mean": 7.5,
+              "lessonsWith7Plus": 59
             },
             "lessonsWithCollocationQuestion": 60,
             "lessonsWithOnlyChunkBlankForCollocation": 0,
-            "sameExampleTwiceInOneLesson": 1,
-            "exampleReusedFromEarlierLessonRate": 0.044,
+            "sameExampleTwiceInOneLesson": 2,
+            "exampleReusedFromEarlierLessonRate": 0.061,
             "questionTypeShare": {
-              "definition_to_word": 0.237,
-              "collocation_recall": 0.14,
-              "synonym_meaning_discrimination": 0.123,
-              "context_blank": 0.12,
-              "inflection_blank": 0.094,
-              "sentence_reassembly": 0.086,
-              "chunk_blank": 0.044,
-              "spelling_confusion": 0.039,
-              "collocation_choice": 0.037,
-              "register_choice_discrimination": 0.03,
-              "preposition_blank": 0.016,
-              "listening_dictation": 0.01,
-              "impression_choice_discrimination": 0.01,
-              "error_fix_choice": 0.009,
-              "collocation_discrimination": 0.003,
-              "word_to_definition": 0.001
+              "context_blank": 0.23,
+              "synonym_meaning_discrimination": 0.223,
+              "collocation_recall": 0.135,
+              "definition_to_word": 0.117,
+              "inflection_blank": 0.084,
+              "sentence_reassembly": 0.054,
+              "register_choice_discrimination": 0.039,
+              "chunk_blank": 0.026,
+              "preposition_blank": 0.022,
+              "spelling_confusion": 0.015,
+              "impression_choice_discrimination": 0.014,
+              "listening_dictation": 0.013,
+              "error_fix_choice": 0.013,
+              "collocation_choice": 0.011,
+              "word_to_definition": 0.004
             },
-            "distinctQuestionTypes": 16,
+            "distinctQuestionTypes": 15,
             "lessonsUnder7Types": [
               {
-                "chapter": 3,
-                "lesson": 1,
-                "types": [
-                  "context_blank",
-                  "definition_to_word",
-                  "synonym_meaning_discrimination",
-                  "collocation_recall",
-                  "inflection_blank",
-                  "sentence_reassembly",
-                  "synonym_meaning_discrimination",
-                  "collocation_recall",
-                  "definition_to_word",
-                  "synonym_meaning_discrimination",
-                  "definition_to_word",
-                  "definition_to_word"
-                ]
-              },
-              {
-                "chapter": 4,
-                "lesson": 3,
-                "types": [
-                  "context_blank",
-                  "definition_to_word",
-                  "synonym_meaning_discrimination",
-                  "inflection_blank",
-                  "sentence_reassembly",
-                  "collocation_recall",
-                  "definition_to_word",
-                  "definition_to_word",
-                  "synonym_meaning_discrimination",
-                  "synonym_meaning_discrimination",
-                  "synonym_meaning_discrimination",
-                  "definition_to_word"
-                ]
-              },
-              {
-                "chapter": 4,
-                "lesson": 9,
+                "chapter": 1,
+                "lesson": 2,
                 "types": [
                   "context_blank",
                   "synonym_meaning_discrimination",
                   "definition_to_word",
                   "inflection_blank",
                   "sentence_reassembly",
-                  "collocation_recall",
-                  "definition_to_word",
                   "context_blank",
-                  "definition_to_word",
                   "synonym_meaning_discrimination",
-                  "context_blank",
-                  "definition_to_word"
+                  "collocation_recall",
+                  "synonym_meaning_discrimination",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall"
                 ]
               }
             ],
             "questionWordOrigin": {
               "afterFirstLesson": {
-                "quizQuestions": 549,
+                "quizQuestions": 568,
                 "introSlots": 90,
-                "today": 0.162,
-                "earlierDaysThisWave": 0.832,
-                "earlierWaves": 0.005
+                "today": 0.31,
+                "earlierDaysThisWave": 0.68,
+                "earlierWaves": 0.011
               },
               "lessonsAfterFirstWithBothTodayAndEarlier": 45,
               "lessonsAfterFirstWithNoTodayQuiz": 10,
               "lessonsAfterFirst": 55,
               "distinctWordsPerLesson": {
                 "min": 4,
-                "max": 9
+                "max": 12
               },
               "byLesson": {
                 "lesson1": {
                   "quizQuestions": 40,
                   "introSlots": 20,
-                  "today": 0.2,
+                  "today": 1,
                   "earlierDaysThisWave": 0,
-                  "earlierWaves": 0.8
+                  "earlierWaves": 0
                 },
                 "lesson2": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 49,
                   "introSlots": 10,
-                  "today": 0.22,
-                  "earlierDaysThisWave": 0.76,
-                  "earlierWaves": 0.02
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.612,
+                  "earlierWaves": 0
                 },
                 "lesson3": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson4": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson5": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson6": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson7": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson8": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.18,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0.02
+                  "today": 0.36,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0.04
                 },
                 "lesson9": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.58,
+                  "earlierWaves": 0.02
                 },
                 "lesson10": {
                   "quizQuestions": 49,
                   "introSlots": 10,
-                  "today": 0.184,
-                  "earlierDaysThisWave": 0.816,
-                  "earlierWaves": 0
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.592,
+                  "earlierWaves": 0.02
                 },
                 "lesson11": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 60,
                   "introSlots": 0,
                   "today": 0,
-                  "earlierDaysThisWave": 1,
-                  "earlierWaves": 0
+                  "earlierDaysThisWave": 0.983,
+                  "earlierWaves": 0.017
                 },
                 "lesson12": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 60,
                   "introSlots": 0,
                   "today": 0,
-                  "earlierDaysThisWave": 0.98,
-                  "earlierWaves": 0.02
+                  "earlierDaysThisWave": 0.983,
+                  "earlierWaves": 0.017
                 }
               }
             }
@@ -3434,22 +3485,22 @@
             {
               "chapter": 0,
               "words": 22,
-              "graduated": 0
+              "graduated": 1
             },
             {
               "chapter": 1,
               "words": 22,
-              "graduated": 0
+              "graduated": 3
             },
             {
               "chapter": 2,
               "words": 22,
-              "graduated": 1
+              "graduated": 3
             },
             {
               "chapter": 3,
               "words": 22,
-              "graduated": 2
+              "graduated": 5
             },
             {
               "chapter": 4,
@@ -3464,26 +3515,27 @@
           "wavesCompleted": 5,
           "lessonsCompleted": 60,
           "wordsIntroduced": 109,
-          "averageExposuresPerWord": 6.41,
-          "exposureStddev": 0.67,
-          "maxExposuresForAnyWord": 8,
-          "minExposuresForAnyWord": 6,
-          "wordsGraduated": 3,
-          "graduationRate": 0.028,
-          "earlyGraduations": 3,
+          "averageExposuresPerWord": 6.59,
+          "exposureStddev": 1,
+          "maxExposuresForAnyWord": 14,
+          "minExposuresForAnyWord": 4,
+          "wordsGraduated": 16,
+          "graduationRate": 0.147,
+          "earlyGraduations": 16,
           "earlyGraduationRate": 1,
-          "unmasteredResidualCount": 106,
+          "unmasteredResidualCount": 93,
           "nonGraduationCauseBreakdown": {
-            "delayed_recall": 70,
-            "deepening_diversity": 101,
-            "direct_retrieval": 23
+            "delayed_recall": 68,
+            "deepening_diversity": 75,
+            "direct_retrieval": 40
           },
           "productionContentSourceCounts": {
-            "collocation_recall": 36,
-            "definition_to_word": 24
+            "collocation_recall": 31,
+            "definition_to_word": 24,
+            "inflection_blank": 5
           },
-          "directProductionRate": 0.6,
-          "totalSlotsAnswered": 699,
+          "directProductionRate": 0.517,
+          "totalSlotsAnswered": 718,
           "productionTargetMismatchCount": 0,
           "productionTargetMismatches": [],
           "productionRealSenseIdCount": 60,
@@ -3529,137 +3581,245 @@
               ]
             },
             "questionsPerLesson": {
-              "min": 10,
+              "min": 11,
               "max": 12
             },
             "distinctTypesPerLesson": {
-              "min": 7,
-              "mean": 8.4,
-              "lessonsWith7Plus": 60
+              "min": 6,
+              "mean": 7.4,
+              "lessonsWith7Plus": 54
             },
             "lessonsWithCollocationQuestion": 60,
             "lessonsWithOnlyChunkBlankForCollocation": 0,
-            "sameExampleTwiceInOneLesson": 0,
-            "exampleReusedFromEarlierLessonRate": 0.047,
+            "sameExampleTwiceInOneLesson": 2,
+            "exampleReusedFromEarlierLessonRate": 0.06,
             "questionTypeShare": {
-              "definition_to_word": 0.217,
-              "collocation_recall": 0.149,
-              "context_blank": 0.122,
-              "synonym_meaning_discrimination": 0.12,
-              "inflection_blank": 0.094,
-              "sentence_reassembly": 0.086,
-              "chunk_blank": 0.049,
-              "spelling_confusion": 0.04,
-              "collocation_choice": 0.039,
-              "register_choice_discrimination": 0.033,
-              "preposition_blank": 0.019,
-              "impression_choice_discrimination": 0.01,
-              "listening_dictation": 0.007,
-              "collocation_discrimination": 0.007,
-              "error_fix_choice": 0.006,
-              "word_to_definition": 0.003
+              "synonym_meaning_discrimination": 0.23,
+              "context_blank": 0.228,
+              "collocation_recall": 0.131,
+              "definition_to_word": 0.118,
+              "inflection_blank": 0.084,
+              "sentence_reassembly": 0.058,
+              "register_choice_discrimination": 0.038,
+              "chunk_blank": 0.026,
+              "preposition_blank": 0.021,
+              "spelling_confusion": 0.015,
+              "impression_choice_discrimination": 0.015,
+              "error_fix_choice": 0.013,
+              "collocation_choice": 0.011,
+              "listening_dictation": 0.01,
+              "word_to_definition": 0.001
             },
-            "distinctQuestionTypes": 16,
-            "lessonsUnder7Types": [],
+            "distinctQuestionTypes": 15,
+            "lessonsUnder7Types": [
+              {
+                "chapter": 1,
+                "lesson": 4,
+                "types": [
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "definition_to_word",
+                  "inflection_blank",
+                  "sentence_reassembly",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall",
+                  "synonym_meaning_discrimination",
+                  "context_blank",
+                  "definition_to_word",
+                  "synonym_meaning_discrimination"
+                ]
+              },
+              {
+                "chapter": 1,
+                "lesson": 12,
+                "types": [
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "impression_choice_discrimination",
+                  "definition_to_word",
+                  "inflection_blank",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall",
+                  "synonym_meaning_discrimination",
+                  "impression_choice_discrimination",
+                  "collocation_recall",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall"
+                ]
+              },
+              {
+                "chapter": 3,
+                "lesson": 7,
+                "types": [
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "definition_to_word",
+                  "inflection_blank",
+                  "sentence_reassembly",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall",
+                  "synonym_meaning_discrimination",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall"
+                ]
+              },
+              {
+                "chapter": 3,
+                "lesson": 12,
+                "types": [
+                  "synonym_meaning_discrimination",
+                  "context_blank",
+                  "definition_to_word",
+                  "collocation_recall",
+                  "impression_choice_discrimination",
+                  "synonym_meaning_discrimination",
+                  "inflection_blank",
+                  "synonym_meaning_discrimination",
+                  "synonym_meaning_discrimination",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall",
+                  "definition_to_word"
+                ]
+              },
+              {
+                "chapter": 4,
+                "lesson": 4,
+                "types": [
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "definition_to_word",
+                  "inflection_blank",
+                  "sentence_reassembly",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall",
+                  "synonym_meaning_discrimination",
+                  "context_blank",
+                  "collocation_recall",
+                  "synonym_meaning_discrimination"
+                ]
+              },
+              {
+                "chapter": 4,
+                "lesson": 9,
+                "types": [
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "definition_to_word",
+                  "inflection_blank",
+                  "sentence_reassembly",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall",
+                  "synonym_meaning_discrimination",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "definition_to_word"
+                ]
+              }
+            ],
             "questionWordOrigin": {
               "afterFirstLesson": {
-                "quizQuestions": 549,
+                "quizQuestions": 568,
                 "introSlots": 90,
-                "today": 0.16,
-                "earlierDaysThisWave": 0.832,
-                "earlierWaves": 0.007
+                "today": 0.31,
+                "earlierDaysThisWave": 0.678,
+                "earlierWaves": 0.012
               },
               "lessonsAfterFirstWithBothTodayAndEarlier": 45,
               "lessonsAfterFirstWithNoTodayQuiz": 10,
               "lessonsAfterFirst": 55,
               "distinctWordsPerLesson": {
                 "min": 4,
-                "max": 9
+                "max": 12
               },
               "byLesson": {
                 "lesson1": {
                   "quizQuestions": 40,
                   "introSlots": 20,
-                  "today": 0.2,
+                  "today": 1,
                   "earlierDaysThisWave": 0,
-                  "earlierWaves": 0.8
+                  "earlierWaves": 0
                 },
                 "lesson2": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 49,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.78,
-                  "earlierWaves": 0.02
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.612,
+                  "earlierWaves": 0
                 },
                 "lesson3": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson4": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson5": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson6": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson7": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson8": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.18,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0.02
+                  "today": 0.36,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0.04
                 },
                 "lesson9": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.58,
+                  "earlierWaves": 0.02
                 },
                 "lesson10": {
                   "quizQuestions": 49,
                   "introSlots": 10,
-                  "today": 0.184,
-                  "earlierDaysThisWave": 0.816,
-                  "earlierWaves": 0
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.592,
+                  "earlierWaves": 0.02
                 },
                 "lesson11": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 60,
                   "introSlots": 0,
                   "today": 0,
-                  "earlierDaysThisWave": 1,
-                  "earlierWaves": 0
+                  "earlierDaysThisWave": 0.983,
+                  "earlierWaves": 0.017
                 },
                 "lesson12": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 60,
                   "introSlots": 0,
                   "today": 0,
-                  "earlierDaysThisWave": 0.96,
-                  "earlierWaves": 0.04
+                  "earlierDaysThisWave": 0.967,
+                  "earlierWaves": 0.033
                 }
               }
             }
@@ -3673,22 +3833,22 @@
             {
               "chapter": 1,
               "words": 22,
-              "graduated": 0
+              "graduated": 2
             },
             {
               "chapter": 2,
               "words": 22,
-              "graduated": 0
+              "graduated": 1
             },
             {
               "chapter": 3,
               "words": 22,
-              "graduated": 2
+              "graduated": 6
             },
             {
               "chapter": 4,
               "words": 22,
-              "graduated": 1
+              "graduated": 7
             }
           ]
         },
@@ -3698,26 +3858,27 @@
           "wavesCompleted": 5,
           "lessonsCompleted": 60,
           "wordsIntroduced": 109,
-          "averageExposuresPerWord": 6.41,
-          "exposureStddev": 0.71,
-          "maxExposuresForAnyWord": 8,
-          "minExposuresForAnyWord": 5,
-          "wordsGraduated": 9,
-          "graduationRate": 0.083,
-          "earlyGraduations": 9,
+          "averageExposuresPerWord": 6.59,
+          "exposureStddev": 0.94,
+          "maxExposuresForAnyWord": 13,
+          "minExposuresForAnyWord": 4,
+          "wordsGraduated": 12,
+          "graduationRate": 0.11,
+          "earlyGraduations": 12,
           "earlyGraduationRate": 1,
-          "unmasteredResidualCount": 100,
+          "unmasteredResidualCount": 97,
           "nonGraduationCauseBreakdown": {
-            "delayed_recall": 73,
-            "deepening_diversity": 89,
-            "direct_retrieval": 25
+            "delayed_recall": 72,
+            "deepening_diversity": 86,
+            "direct_retrieval": 35
           },
           "productionContentSourceCounts": {
-            "collocation_recall": 37,
-            "definition_to_word": 23
+            "collocation_recall": 34,
+            "definition_to_word": 23,
+            "inflection_blank": 3
           },
-          "directProductionRate": 0.617,
-          "totalSlotsAnswered": 699,
+          "directProductionRate": 0.567,
+          "totalSlotsAnswered": 718,
           "productionTargetMismatchCount": 0,
           "productionTargetMismatches": [],
           "productionRealSenseIdCount": 60,
@@ -3763,172 +3924,226 @@
               ]
             },
             "questionsPerLesson": {
-              "min": 10,
+              "min": 11,
               "max": 12
             },
             "distinctTypesPerLesson": {
               "min": 6,
-              "mean": 8.3,
-              "lessonsWith7Plus": 58
+              "mean": 7.5,
+              "lessonsWith7Plus": 55
             },
             "lessonsWithCollocationQuestion": 60,
             "lessonsWithOnlyChunkBlankForCollocation": 0,
-            "sameExampleTwiceInOneLesson": 0,
-            "exampleReusedFromEarlierLessonRate": 0.057,
+            "sameExampleTwiceInOneLesson": 2,
+            "exampleReusedFromEarlierLessonRate": 0.058,
             "questionTypeShare": {
-              "definition_to_word": 0.22,
-              "collocation_recall": 0.153,
-              "synonym_meaning_discrimination": 0.127,
-              "context_blank": 0.114,
-              "inflection_blank": 0.099,
-              "sentence_reassembly": 0.087,
-              "chunk_blank": 0.046,
-              "spelling_confusion": 0.037,
-              "collocation_choice": 0.033,
-              "register_choice_discrimination": 0.029,
-              "preposition_blank": 0.013,
-              "impression_choice_discrimination": 0.011,
-              "error_fix_choice": 0.01,
-              "collocation_discrimination": 0.009,
-              "listening_dictation": 0.007,
+              "context_blank": 0.23,
+              "synonym_meaning_discrimination": 0.227,
+              "collocation_recall": 0.134,
+              "definition_to_word": 0.117,
+              "inflection_blank": 0.084,
+              "sentence_reassembly": 0.054,
+              "register_choice_discrimination": 0.038,
+              "chunk_blank": 0.028,
+              "preposition_blank": 0.021,
+              "spelling_confusion": 0.015,
+              "impression_choice_discrimination": 0.014,
+              "collocation_choice": 0.013,
+              "listening_dictation": 0.011,
+              "error_fix_choice": 0.011,
               "word_to_definition": 0.004
             },
-            "distinctQuestionTypes": 16,
+            "distinctQuestionTypes": 15,
             "lessonsUnder7Types": [
               {
-                "chapter": 2,
-                "lesson": 11,
+                "chapter": 0,
+                "lesson": 9,
                 "types": [
+                  "context_blank",
                   "definition_to_word",
                   "synonym_meaning_discrimination",
                   "inflection_blank",
-                  "context_blank",
                   "sentence_reassembly",
-                  "collocation_recall",
-                  "definition_to_word",
                   "context_blank",
+                  "synonym_meaning_discrimination",
                   "collocation_recall",
+                  "context_blank",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
                   "collocation_recall"
                 ]
               },
               {
-                "chapter": 4,
-                "lesson": 3,
+                "chapter": 1,
+                "lesson": 2,
                 "types": [
                   "context_blank",
-                  "definition_to_word",
                   "synonym_meaning_discrimination",
+                  "definition_to_word",
                   "inflection_blank",
                   "sentence_reassembly",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
                   "collocation_recall",
-                  "definition_to_word",
-                  "definition_to_word",
-                  "definition_to_word",
                   "synonym_meaning_discrimination",
                   "synonym_meaning_discrimination",
                   "collocation_recall"
+                ]
+              },
+              {
+                "chapter": 1,
+                "lesson": 4,
+                "types": [
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "definition_to_word",
+                  "inflection_blank",
+                  "sentence_reassembly",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall",
+                  "synonym_meaning_discrimination",
+                  "context_blank",
+                  "collocation_recall",
+                  "synonym_meaning_discrimination"
+                ]
+              },
+              {
+                "chapter": 3,
+                "lesson": 7,
+                "types": [
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "definition_to_word",
+                  "inflection_blank",
+                  "sentence_reassembly",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall",
+                  "synonym_meaning_discrimination",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "definition_to_word"
+                ]
+              },
+              {
+                "chapter": 4,
+                "lesson": 4,
+                "types": [
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "definition_to_word",
+                  "inflection_blank",
+                  "sentence_reassembly",
+                  "context_blank",
+                  "synonym_meaning_discrimination",
+                  "collocation_recall",
+                  "synonym_meaning_discrimination",
+                  "context_blank",
+                  "collocation_recall",
+                  "context_blank"
                 ]
               }
             ],
             "questionWordOrigin": {
               "afterFirstLesson": {
-                "quizQuestions": 549,
+                "quizQuestions": 568,
                 "introSlots": 90,
-                "today": 0.162,
-                "earlierDaysThisWave": 0.831,
-                "earlierWaves": 0.007
+                "today": 0.31,
+                "earlierDaysThisWave": 0.68,
+                "earlierWaves": 0.011
               },
               "lessonsAfterFirstWithBothTodayAndEarlier": 45,
               "lessonsAfterFirstWithNoTodayQuiz": 10,
               "lessonsAfterFirst": 55,
               "distinctWordsPerLesson": {
                 "min": 4,
-                "max": 9
+                "max": 12
               },
               "byLesson": {
                 "lesson1": {
                   "quizQuestions": 40,
                   "introSlots": 20,
-                  "today": 0.2,
+                  "today": 1,
                   "earlierDaysThisWave": 0,
-                  "earlierWaves": 0.8
+                  "earlierWaves": 0
                 },
                 "lesson2": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 49,
                   "introSlots": 10,
-                  "today": 0.22,
-                  "earlierDaysThisWave": 0.78,
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.612,
                   "earlierWaves": 0
                 },
                 "lesson3": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson4": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson5": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson6": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson7": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.6,
                   "earlierWaves": 0
                 },
                 "lesson8": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.18,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0.02
+                  "today": 0.36,
+                  "earlierDaysThisWave": 0.6,
+                  "earlierWaves": 0.04
                 },
                 "lesson9": {
                   "quizQuestions": 50,
                   "introSlots": 10,
-                  "today": 0.2,
-                  "earlierDaysThisWave": 0.8,
-                  "earlierWaves": 0
+                  "today": 0.4,
+                  "earlierDaysThisWave": 0.58,
+                  "earlierWaves": 0.02
                 },
                 "lesson10": {
                   "quizQuestions": 49,
                   "introSlots": 10,
-                  "today": 0.184,
-                  "earlierDaysThisWave": 0.816,
-                  "earlierWaves": 0
+                  "today": 0.388,
+                  "earlierDaysThisWave": 0.592,
+                  "earlierWaves": 0.02
                 },
                 "lesson11": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 60,
                   "introSlots": 0,
                   "today": 0,
-                  "earlierDaysThisWave": 1,
-                  "earlierWaves": 0
+                  "earlierDaysThisWave": 0.983,
+                  "earlierWaves": 0.017
                 },
                 "lesson12": {
-                  "quizQuestions": 50,
+                  "quizQuestions": 60,
                   "introSlots": 0,
                   "today": 0,
-                  "earlierDaysThisWave": 0.94,
-                  "earlierWaves": 0.06
+                  "earlierDaysThisWave": 0.983,
+                  "earlierWaves": 0.017
                 }
               }
             }
@@ -3942,7 +4157,7 @@
             {
               "chapter": 1,
               "words": 22,
-              "graduated": 2
+              "graduated": 3
             },
             {
               "chapter": 2,
@@ -3952,7 +4167,7 @@
             {
               "chapter": 3,
               "words": 22,
-              "graduated": 2
+              "graduated": 4
             },
             {
               "chapter": 4,

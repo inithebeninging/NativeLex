@@ -4,7 +4,7 @@
  * never mutated here), and any number of lessons can be completed in one sitting.
  */
 import type { WaveState } from '../../../stage12/src/types.js';
-import { WAVE_CORE_LESSONS, WAVE_TOTAL_LESSONS, type SlotRole, type WaveLessonPhase } from './types.js';
+import { WAVE_CORE_LESSONS, WAVE_TOTAL_LESSONS, type WaveLessonPhase } from './types.js';
 
 /** The index (1-indexed) of the wave's lesson about to be played, derived SOLELY from how many
  * of this wave's lessons have actually been completed -- never from elapsed calendar time. A
@@ -62,24 +62,4 @@ export function predictedLastNewWordLesson(poolSize: number): number {
 export function newWordCapacity(lessons: number = WAVE_CORE_LESSONS): number {
   if (lessons <= 0) return 0;
   return FIRST_LESSON_NEW_WORD_COUNT + STANDARD_NEW_WORD_COUNT * (lessons - 1);
-}
-
-/** The role template for a lesson, given its sequence position and the real phase already
- * decided for it (see lessonPhase -- pool-exhaustion-driven, not lesson-number-driven).
- * new_and_cumulative lessons introduce new words (context_intro, independent of the other slots
- * -- see comment above), deepen recently-introduced ones (4 deepening_discrimination slots),
- * review (3 cumulative_review slots), and a single conditional_production slot. review_only
- * lessons never introduce a new word -- all remaining slots are cumulative review, with the
- * same single production slot last. */
-export function slotRolesForLesson(lessonIndex: number, phase: WaveLessonPhase): SlotRole[] {
-  if (phase === 'review_only') {
-    return [...Array(9).fill('cumulative_review' as SlotRole), 'conditional_production'];
-  }
-  const newWordCount = lessonIndex === 1 ? FIRST_LESSON_NEW_WORD_COUNT : STANDARD_NEW_WORD_COUNT;
-  return [
-    ...Array(newWordCount).fill('context_intro' as SlotRole),
-    'deepening_discrimination', 'deepening_discrimination', 'deepening_discrimination', 'deepening_discrimination',
-    'cumulative_review', 'cumulative_review', 'cumulative_review',
-    'conditional_production',
-  ];
 }

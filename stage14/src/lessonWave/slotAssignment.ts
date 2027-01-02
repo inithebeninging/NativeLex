@@ -1,5 +1,5 @@
-/** Stage 14: fills a lesson's role-slots (see lessonPacing.slotRolesForLesson -- 10 on most
- * lessons, 12 on the wave's 1st lesson) with real headwordIds.
+/** Stage 14: fills a wave lesson's 12 slots with real headwordIds, following LESSON_LAYOUT
+ * (types.ts): which words a lesson asks about is decided by the lesson that introduced them.
  * Pure function -- every pool it draws from (new candidates, review-priority order, readiness,
  * enrichment availability) is computed by the caller from the real Stage11/12 engines and the
  * real Stage14 enrichment map; this module only decides WHICH pool each role draws from and what
@@ -12,8 +12,9 @@
  * basic recognition question.
  */
 import type { WaveState } from '../../../stage12/src/types.js';
-import { lessonPhaseFor, slotRolesForLesson } from './lessonPacing.js';
-import { LESSON_SLOT_COUNT, TODAY_CHECKS_PER_NEW_WORD, type DeepeningSubType, type LessonSlotPlan, type ReviewSource, type SlotAssignment, type SlotRole } from './types.js';
+import { lessonPhaseFor } from './lessonPacing.js';
+import { wordsByLesson } from './waveLessonWords.js';
+import { LESSON_LAYOUT, LESSON_SLOT_COUNT, type DeepeningSubType, type LessonSlotPlan, type ReviewSource, type SlotAssignment, type SlotRole } from './types.js';
 
 /** Fixed index -> sub-type mapping for the 4 deepening_discrimination slots -- there are always
  * exactly 4 per new_and_cumulative lesson (see lessonPacing.slotRolesForLesson), so no
@@ -49,220 +50,167 @@ export interface SlotAssignmentInputs {
    * content resolution in Stage13 study.ts (collocation_recall -> chunk_blank -> definition_to_word
    * -> context_blank, never MCQ -- see that file for the chain). */
   alreadyProducedThisWave: ReadonlySet<string>;
+  /** Optional per-play seed. Which words a lesson introduces and how many questions each lesson
+   * group gets never depend on it; it only shuffles the question order and review lessons'
+   * random picks. Without it the plan is fully reproducible for the wave and lesson. */
+  shuffleSeed?: string;
 }
 
-/** "레슨당 동일 단어 최대 2회": across the WHOLE lesson's slots (lessonCounts is shared by every
- * role's fill), no headword is picked a 3rd time while any under-cap alternative exists anywhere
- * in `pool`. Cycles through `pool` starting at `cursor` to preserve the existing "distinct slots
- * whenever ANY variety exists" behavior. If every entry in `pool` is already at the cap, takes
- * the LEAST-used word across `pool` and `fallbackPool` -- under-cap whenever one exists, and
- * otherwise an evenly-spread repeat (never leaves a slot without real content, and never reaches
- * for a word the learner has not been taught: see assignLessonSlots' fallbackPool). Returns the
- * chosen word and the cursor position to resume from on the next call for this same role (cursor
- * only applies within `pool`; a least-used pick doesn't advance it). */
-function pickUnderCap(pool: string[], lessonCounts: Map<string, number>, cursor: number, cap: number, fallbackPool: string[]): { headwordId: string; nextCursor: number } {
-  for (let step = 0; step < pool.length; step++) {
-    const idx = (cursor + step) % pool.length;
-    const headwordId = pool[idx]!;
-    if ((lessonCounts.get(headwordId) ?? 0) < cap) {
-      return { headwordId, nextCursor: idx + 1 };
-    }
-  }
-  return { headwordId: leastUsed([...pool, ...fallbackPool], lessonCounts)!, nextCursor: cursor };
+const FIRST_LESSON_NEW_WORDS = 4;
+const STANDARD_NEW_WORDS = 2;
+
+/** A quiz question to place: its word and where the word comes from. */
+interface QuizPick {
+  headwordId: string;
+  /** 'new' = introduced in this lesson; otherwise the wave lesson that introduced it, or
+   * 'outside' for a word from outside this wave (fallback only). */
+  origin: 'new' | number | 'outside';
 }
 
-function leastUsed(pool: string[], lessonCounts: Map<string, number>): string | undefined {
-  let best: string | undefined;
-  for (const h of pool) {
-    if (best === undefined || (lessonCounts.get(h) ?? 0) < (lessonCounts.get(best) ?? 0)) best = h;
-  }
-  return best;
+/** Small deterministic PRNG (review lessons' random picks): same wave + lesson, same picks. */
+function seededRandom(seedText: string): () => number {
+  let h = 2166136261;
+  for (let i = 0; i < seedText.length; i++) h = Math.imul(h ^ seedText.charCodeAt(i), 16777619);
+  let a = h >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
 }
 
-const MAX_SAME_WORD_PER_LESSON = 2;
-
-function cycleFillUnderCap(pool: string[], count: number, lessonCounts: Map<string, number>, fallbackPool: string[]): string[] {
-  if (pool.length === 0 || count <= 0) return [];
-  const out: string[] = [];
-  let cursor = 0;
-  for (let i = 0; i < count; i++) {
-    const { headwordId, nextCursor } = pickUnderCap(pool, lessonCounts, cursor, MAX_SAME_WORD_PER_LESSON, fallbackPool);
-    out.push(headwordId);
-    lessonCounts.set(headwordId, (lessonCounts.get(headwordId) ?? 0) + 1);
-    cursor = nextCursor;
-  }
-  return out;
-}
-
-/** deepening_discrimination pool: introduced words, enrichment-available ones first (that is the
- * entire point of this slot), then any other introduced word as a safe non-enrichment fallback
- * (still a real review of a known word, just without nuance content -- never left empty just
- * because most of Pilot50 isn't enriched yet). */
-function deepeningPool(inputs: SlotAssignmentInputs): { pool: string[]; enrichedCount: number } {
-  const enriched = inputs.introducedPool.filter((h) => inputs.enrichedHeadwordIds.has(h));
-  const plain = inputs.introducedPool.filter((h) => !inputs.enrichedHeadwordIds.has(h));
-  return { pool: [...enriched, ...plain], enrichedCount: enriched.length };
-}
-
-/** Every lesson gets a real typed production question for SOME word (see this file's header and
- * study.ts's resolveSlotQuestion for the content chain) -- this just picks WHICH word, preferring
- * one not yet asked to produce this wave for variety, never gating on any mastery/readiness
- * threshold. isFallback is true only when truly no word exists at all for this wave. */
-function pickProductionCandidate(inputs: SlotAssignmentInputs, fallbackPool: string[], lessonCounts: Map<string, number>): { headwordId: string | null; isFallback: boolean } {
-  const candidates = [...inputs.wave.confirmedHeadwordIds, ...inputs.introducedPool, ...fallbackPool];
-  const underCap = (h: string) => (lessonCounts.get(h) ?? 0) < MAX_SAME_WORD_PER_LESSON;
-  const notYetProduced = candidates.find((h) => !inputs.alreadyProducedThisWave.has(h) && underCap(h));
-  if (notYetProduced) return { headwordId: notYetProduced, isFallback: false };
-  // No not-yet-produced-this-wave word is still under this lesson's repeat cap -- any other
-  // under-cap candidate is still preferable to breaking the cap.
-  const anyUnderCap = candidates.find(underCap);
-  if (anyUnderCap) return { headwordId: anyUnderCap, isFallback: false };
-  // Everyone eligible is already at the per-lesson cap -- repeat the least-used one rather than
-  // leaving the slot empty; still real content, just exceeding the cap as a last resort.
-  const repeat = leastUsed(candidates, lessonCounts);
-  if (repeat !== undefined) return { headwordId: repeat, isFallback: false };
-  return { headwordId: null, isFallback: true };
-}
-
-/** Splits a review-slot count as evenly as possible across the 3 real sources, in source order
- * (recent_lesson, weak_earlier, long_term_or_wrong) -- 3 slots -> [1,1,1], 9 slots -> [3,3,3];
- * any remainder goes to the earlier sources first. */
-function splitThreeWays(total: number): [number, number, number] {
-  const base = Math.floor(total / 3);
-  const rem = total % 3;
-  return [base + (rem > 0 ? 1 : 0), base + (rem > 1 ? 1 : 0), base];
+/** Earlier-lesson groups for lesson N (2-10) with their question counts, newest first:
+ * [N-1], [N-2], [1..N-3]. A group with no lesson hands its share to the oldest group that has
+ * one (lesson 2: lesson 1 x6; lesson 3: lesson 2 x2 + lesson 1 x4). */
+export function earlierLessonQuota(lessonIndex: number): Array<{ lessons: number[]; count: number }> {
+  const [prev, before, older] = LESSON_LAYOUT.earlierLessonShares;
+  const groups = [
+    { lessons: lessonIndex - 1 >= 1 ? [lessonIndex - 1] : [], count: prev },
+    { lessons: lessonIndex - 2 >= 1 ? [lessonIndex - 2] : [], count: before },
+    { lessons: Array.from({ length: Math.max(0, lessonIndex - 3) }, (_, i) => i + 1), count: older },
+  ];
+  const present = groups.filter((g) => g.lessons.length > 0);
+  if (present.length === 0) return [];
+  const oldest = present[present.length - 1]!;
+  const moved = groups.filter((g) => g.lessons.length === 0).reduce((a, g) => a + g.count, 0);
+  return present.map((g) => ({ lessons: g.lessons, count: g.count + (g === oldest ? moved : 0) }));
 }
 
 export function assignLessonSlots(inputs: SlotAssignmentInputs): LessonSlotPlan {
   const phase = lessonPhaseFor(inputs.wave, inputs.lessonIndex);
-  const baseRoles = slotRolesForLesson(inputs.lessonIndex, phase);
+  const cap = LESSON_LAYOUT.maxQuestionsPerWord;
+  const byLesson = wordsByLesson(inputs.wave);
+  // Within a lesson's words, the caller's priority order first (under-exposed / unmet signals).
+  const rank = new Map(inputs.introducedPool.map((h, i) => [h, i]));
+  const prioritized = (ws: readonly string[]) => [...ws].sort((a, b) => (rank.get(a) ?? 1e9) - (rank.get(b) ?? 1e9));
+  const uses = new Map<string, number>();
+  const take = (h: string) => uses.set(h, (uses.get(h) ?? 0) + 1);
+  const underCap = (h: string) => (uses.get(h) ?? 0) < cap;
 
-  // "매 레슨에 새로운 단어 주는거 맞는지 확인": a wave's new-candidate pool is capped by its chapter
-  // size, which is sized to match the default 22-word wave target (4 on lesson 1 + 2/lesson for
-  // 9 more lessons = 22) -- but a SMALLER custom wave target, or a chapter with fewer words
-  // remaining, can still legitimately run the pool dry before lessonPhase would otherwise have
-  // switched to review_only (e.g. a race between this lesson's own intake request and another
-  // slot already having consumed the last candidate). When that happens, a context_intro slot
-  // must NOT get silently filled with an already-introduced word while still being
-  // labeled/treated as "new" (study.ts's slotLabel shows "New word -- warmup" for this role, and
-  // only skips the recognition-check intro if the word happens to already be introduced -- which
-  // would make the label a lie). Any context_intro slot that can't get a genuinely new word this
-  // lesson is rerouted to deepening_discrimination instead -- honest real review/nuance content
-  // for an already-known word, strictly better than a fake "new word" slot for the same
-  // already-known word -- before any pool-filling below ever runs.
-  const requestedContextIntroCount = baseRoles.filter((r) => r === 'context_intro').length;
-  const genuineNewCount = Math.min(requestedContextIntroCount, inputs.newCandidatePool.length);
-  const roles = [...baseRoles];
-  let rerouteNeeded = requestedContextIntroCount - genuineNewCount;
-  for (let i = 0; i < roles.length && rerouteNeeded > 0; i++) {
-    if (roles[i] === 'context_intro') {
-      roles[i] = 'deepening_discrimination';
-      rerouteNeeded--;
+  /** Up to `count` questions spread over `words` (round-robin, at most `cap` each). */
+  function fill(words: readonly string[], count: number, origin: (h: string) => QuizPick['origin']): QuizPick[] {
+    const out: QuizPick[] = [];
+    for (let round = 0; round < cap && out.length < count; round++) {
+      for (const h of words) {
+        if (out.length >= count) break;
+        if (!underCap(h)) continue;
+        take(h);
+        out.push({ headwordId: h, origin: origin(h) });
+      }
     }
+    return out;
   }
-
-  const { pool: deepPool, enrichedCount } = deepeningPool(inputs);
-
-  const contextIntroCount = roles.filter((r) => r === 'context_intro').length;
-  const deepeningCount = roles.filter((r) => r === 'deepening_discrimination').length;
-  const reviewCount = roles.filter((r) => r === 'cumulative_review').length;
-  const [recentLessonCount, weakEarlierCount, longTermOrWrongCount] = splitThreeWays(reviewCount);
-
-  // "레슨당 동일 단어 최대 2회": one counter shared across every role's fill below, for this single
-  // call (one lesson) -- see pickUnderCap/cycleFillUnderCap. Blends in the shared fallbackPool
-  // whenever a role's own pool is too small to fill `count` slots without breaking the cap (e.g.
-  // a 1-word pool can supply at most 2 of the slots it's asked for) -- same "never repeat one
-  // constant word" motivation as the original fallback-on-empty design, just extended to also
-  // cover "too small", not only "literally empty".
-  const lessonCounts = new Map<string, number>();
-
-  // Filled first: these slots come first in the lesson, so their words count as taught for every
-  // slot after them. contextIntroCount never exceeds newCandidatePool.length (rerouted above).
-  const contextIntroFinal = cycleFillUnderCap(inputs.newCandidatePool, contextIntroCount, lessonCounts, []);
-
-  // Shared pool for any role whose OWN ideal pool runs short -- most importantly on the very 1st
-  // lesson, where no review/deepening content exists yet. Holds ONLY words the learner has been
-  // taught: already-introduced ones first, then the ones this same lesson introduces. It used to
-  // also include the wave's whole unintroduced candidate list, which made lesson 1 quiz words
-  // that had never been shown (and then marked them introduced, so their intro never came).
-  const fallbackPool = Array.from(
-    new Set([
-      ...inputs.reviewPoolRecentLesson, ...inputs.reviewPoolWeakEarlier, ...inputs.reviewPoolLongTermOrWrong,
-      ...inputs.introducedPool, ...inputs.wave.introducedHeadwordIds, ...contextIntroFinal,
-    ])
-  );
-
-  function effectivePool(ownPool: string[], count: number): { pool: string[]; usedFallback: boolean } {
-    if (ownPool.length === 0) return { pool: fallbackPool, usedFallback: count > 0 };
-    if (ownPool.length * MAX_SAME_WORD_PER_LESSON < count) {
-      return { pool: Array.from(new Set([...ownPool, ...fallbackPool])), usedFallback: true };
-    }
-    return { pool: ownPool, usedFallback: false };
-  }
-
-  const deepening = effectivePool(deepPool, deepeningCount);
-  const deepeningFinal = cycleFillUnderCap(deepening.pool, deepeningCount, lessonCounts, fallbackPool);
-
-  const recentLesson = effectivePool(inputs.reviewPoolRecentLesson, recentLessonCount);
-  const recentLessonFinal = cycleFillUnderCap(recentLesson.pool, recentLessonCount, lessonCounts, fallbackPool);
-
-  const weakEarlier = effectivePool(inputs.reviewPoolWeakEarlier, weakEarlierCount);
-  const weakEarlierFinal = cycleFillUnderCap(weakEarlier.pool, weakEarlierCount, lessonCounts, fallbackPool);
-
-  const longTermOrWrong = effectivePool(inputs.reviewPoolLongTermOrWrong, longTermOrWrongCount);
-  const longTermOrWrongFinal = cycleFillUnderCap(longTermOrWrong.pool, longTermOrWrongCount, lessonCounts, fallbackPool);
-
-  const reviewSourcePools: Array<{ source: ReviewSource; final: string[]; usedFallback: boolean; count: number }> = [
-    { source: 'recent_lesson', final: recentLessonFinal, usedFallback: recentLesson.usedFallback, count: recentLessonCount },
-    { source: 'weak_earlier', final: weakEarlierFinal, usedFallback: weakEarlier.usedFallback, count: weakEarlierCount },
-    { source: 'long_term_or_wrong', final: longTermOrWrongFinal, usedFallback: longTermOrWrong.usedFallback, count: longTermOrWrongCount },
-  ];
-
-  const production = pickProductionCandidate(inputs, fallbackPool, lessonCounts);
-  if (production.headwordId) lessonCounts.set(production.headwordId, (lessonCounts.get(production.headwordId) ?? 0) + 1);
-
-  // Flattened in fixed source order (recent_lesson, weak_earlier, long_term_or_wrong) -- each
-  // cumulative_review role occurrence in `roles` is consumed sequentially against this, so the
-  // first recentLessonCount review slots get 'recent_lesson', the next weakEarlierCount get
-  // 'weak_earlier', and the rest get 'long_term_or_wrong'.
-  const reviewFlat = reviewSourcePools.flatMap(({ source, final, usedFallback }) =>
-    final.map((headwordId) => ({ headwordId, source, isFallback: usedFallback }))
-  );
-
-  // Today's words: after the wave's 1st lesson (which already quizzes its own new words through
-  // the fallback pool), each word this lesson introduces gets a quiz later in the lesson, right
-  // after the deepening slots -- so a lesson mixes today's words with earlier days' words.
-  const todayChecks = inputs.lessonIndex >= 2 && phase !== 'review_only'
-    ? contextIntroFinal.flatMap((h) => Array.from({ length: TODAY_CHECKS_PER_NEW_WORD }, () => h))
-    : [];
-  for (const h of todayChecks) lessonCounts.set(h, (lessonCounts.get(h) ?? 0) + 1);
-
-  const slots: SlotAssignment[] = [];
-  let ci = 0, dp = 0, rv = 0;
-  let todayInserted = todayChecks.length === 0;
-  const insertToday = () => {
-    if (todayInserted) return;
-    todayInserted = true;
-    for (const headwordId of todayChecks) slots.push({ role: 'cumulative_review', headwordId, reviewSource: 'today', isFallback: false });
+  const lessonOf = (h: string): QuizPick['origin'] => {
+    for (const [l, ws] of byLesson) if (ws.includes(h)) return l;
+    return 'outside';
   };
-  for (const role of roles) {
-    if (role !== 'context_intro' && role !== 'deepening_discrimination') insertToday();
-    if (role === 'context_intro') {
-      slots.push({ role, headwordId: contextIntroFinal[ci] ?? 'unavailable', isFallback: false });
-      ci++;
-    } else if (role === 'deepening_discrimination') {
-      slots.push({ role, headwordId: deepeningFinal[dp] ?? 'unavailable', deepeningSubType: DEEPENING_SUB_TYPES[dp], isFallback: dp >= enrichedCount });
-      dp++;
-    } else if (role === 'cumulative_review') {
-      const entry = reviewFlat[rv];
-      slots.push({ role, headwordId: entry?.headwordId ?? 'unavailable', reviewSource: entry?.source, isFallback: entry?.isFallback ?? true });
-      rv++;
-    } else {
-      slots.push({ role: 'conditional_production', headwordId: production.headwordId ?? 'unavailable', isFallback: production.isFallback });
-    }
-  }
-  insertToday();
+  const waveWordsOldestFirst = [...byLesson.keys()].sort((a, b) => a - b).flatMap((l) => prioritized(byLesson.get(l)!));
+  /** Shortfall: any other word of this wave (oldest first), then words from outside the wave. */
+  const topUp = (count: number): QuizPick[] => {
+    const inWave = fill(waveWordsOldestFirst, count, lessonOf);
+    const outside = [...inputs.reviewPoolWeakEarlier, ...inputs.reviewPoolLongTermOrWrong].filter((h) => !byLesson.size || lessonOf(h) === 'outside');
+    return [...inWave, ...fill(Array.from(new Set(outside)), count - inWave.length, () => 'outside')];
+  };
 
+  let newWords: string[] = [];
+  let earlier: QuizPick[] = [];
+  let news: QuizPick[] = [];
+  const total = LESSON_LAYOUT.slotsPerLesson;
+
+  if (phase === 'review_only') {
+    // Lessons 11-12: the last three word lessons x2 each, then random words of the wave.
+    const lessons = [...byLesson.keys()].sort((a, b) => a - b).slice(-LESSON_LAYOUT.reviewRecentLessons);
+    for (const l of lessons) earlier.push(...fill(prioritized(byLesson.get(l)!), LESSON_LAYOUT.reviewPerRecentLesson, () => l));
+    const rand = seededRandom(`${inputs.wave.waveId}:${inputs.lessonIndex}${inputs.shuffleSeed === undefined ? '' : `:${inputs.shuffleSeed}`}`);
+    const shuffled = [...waveWordsOldestFirst];
+    for (let i = shuffled.length - 1; i > 0; i--) {
+      const j = Math.floor(rand() * (i + 1));
+      [shuffled[i], shuffled[j]] = [shuffled[j]!, shuffled[i]!];
+    }
+    earlier.push(...fill(shuffled, total - earlier.length, lessonOf));
+  } else {
+    const wanted = inputs.lessonIndex === 1 ? FIRST_LESSON_NEW_WORDS : STANDARD_NEW_WORDS;
+    newWords = inputs.newCandidatePool.slice(0, wanted);
+    const questionSlots = total - newWords.length;
+    news = fill(newWords, newWords.length * LESSON_LAYOUT.questionsPerNewWord, () => 'new');
+    for (const g of earlierLessonQuota(inputs.lessonIndex)) {
+      const words = prioritized(g.lessons.flatMap((l) => byLesson.get(l) ?? []));
+      earlier.push(...fill(words, g.count, lessonOf));
+    }
+    // Fewer new words or thin groups: keep the lesson at its size with other earlier words.
+    const missing = questionSlots - news.length - earlier.length;
+    if (missing > 0) earlier.push(...topUp(missing));
+    // Lesson 1 (no earlier lessons): more questions on its own new words if slots remain.
+    const stillMissing = questionSlots - news.length - earlier.length;
+    if (stillMissing > 0) news.push(...fill(newWords, stillMissing, () => 'new'));
+  }
+  if (phase === 'review_only' && earlier.length < total) earlier.push(...topUp(total - earlier.length));
+
+  // A per-play seed shuffles the question order within earlier words and within new words.
+  if (inputs.shuffleSeed !== undefined) {
+    const rand = seededRandom(`order:${inputs.wave.waveId}:${inputs.lessonIndex}:${inputs.shuffleSeed}`);
+    const mix = <T,>(xs: T[]) => { for (let i = xs.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [xs[i], xs[j]] = [xs[j]!, xs[i]!]; } };
+    mix(earlier);
+    mix(news);
+  }
+
+  // Order: introductions first, then the questions with earlier words and this lesson's new
+  // words alternating (an earlier word first), so a new word is never asked right after its intro.
+  const quiz: QuizPick[] = [];
+  for (let i = 0, j = 0; i < earlier.length || j < news.length; ) {
+    if (i < earlier.length) quiz.push(earlier[i++]!);
+    if (j < news.length) quiz.push(news[j++]!);
+  }
+
+  // Roles: a new word's first question is an easy "learned today" check; then the 4 deepening
+  // sub-types; the rest are reviews labelled by the word's lesson; the last earlier-word slot
+  // (else the last slot) asks a production question, preferring a word not yet produced.
+  const slots: SlotAssignment[] = newWords.map((headwordId) => ({ role: 'context_intro' as SlotRole, headwordId, isFallback: false }));
+  const seenNew = new Set<string>();
+  let deep = 0;
+  const quizSlots: SlotAssignment[] = quiz.map((q) => {
+    const fromLesson = typeof q.origin === 'number' ? q.origin : undefined;
+    if (q.origin === 'new' && !seenNew.has(q.headwordId)) {
+      seenNew.add(q.headwordId);
+      return { role: 'cumulative_review', headwordId: q.headwordId, reviewSource: 'today', isFallback: false };
+    }
+    if (phase !== 'review_only' && deep < DEEPENING_SUB_TYPES.length) {
+      const sub = DEEPENING_SUB_TYPES[deep++]!;
+      return { role: 'deepening_discrimination', headwordId: q.headwordId, deepeningSubType: sub, fromLesson, isFallback: !inputs.enrichedHeadwordIds.has(q.headwordId) };
+    }
+    const reviewSource: ReviewSource = q.origin === 'new' ? 'today' : q.origin === 'outside' ? 'weak_earlier' : q.origin === inputs.lessonIndex - 1 ? 'recent_lesson' : 'earlier_lesson';
+    return { role: 'cumulative_review', headwordId: q.headwordId, reviewSource, fromLesson, isFallback: q.origin === 'outside' };
+  });
+  if (quizSlots.length > 0) {
+    const reviewIdx = quizSlots.map((s, i) => ({ s, i })).filter(({ s }) => s.role === 'cumulative_review' && s.reviewSource !== 'today');
+    const fresh = reviewIdx.filter(({ s }) => !inputs.alreadyProducedThisWave.has(s.headwordId));
+    const pick = (fresh.length > 0 ? fresh : reviewIdx).at(-1)?.i ?? quizSlots.length - 1;
+    const s = quizSlots[pick]!;
+    quizSlots[pick] = { role: 'conditional_production', headwordId: s.headwordId, fromLesson: s.fromLesson, isFallback: false };
+  }
+  slots.push(...quizSlots);
   return { waveId: inputs.wave.waveId, lessonIndex: inputs.lessonIndex, phase, slots };
 }
 

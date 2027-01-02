@@ -69,6 +69,9 @@ export interface WaveState {
   candidatePoolSize: number; // targetNewWordCount * multiplier (2-3x), spread across lessons
   candidateHeadwordIds: string[]; // the oversupplied candidate pool drawn from the chapter
   introducedHeadwordIds: string[]; // candidates actually shown at least once so far
+  /** headwordId -> the wave lesson (1-12) in which it was introduced. Optional: saves from before
+   * it existed derive it from introducedHeadwordIds order (stage14 lessonWave/waveLessonWords). */
+  introducedAtLesson?: Record<string, number>;
   confirmedHeadwordIds: string[]; // reached minReadinessForConfirmed
   lessonsCompleted: number;
   completionCriteria: WaveCompletionCriteria;

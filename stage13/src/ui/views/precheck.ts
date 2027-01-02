@@ -65,6 +65,8 @@ interface PrecheckState {
 }
 
 const CATEGORY_ORDER: readonly LevelTestCategory[] = ['vocabulary', 'nuance', 'collocation'];
+/** The deep check asks nuance and collocation (deepening) questions before plain vocabulary. */
+const DEEP_CATEGORY_ORDER: readonly LevelTestCategory[] = ['nuance', 'collocation', 'vocabulary'];
 const NO_OUTCOME: PrecheckOutcome = { removedHeadwordIds: new Set(), teachDirect: new Map(), completeLesson: false };
 
 let state: PrecheckState | null = null;
@@ -115,7 +117,7 @@ function buildDeepItem(item: PrecheckItem, seed: number): PrecheckItem | null {
   if (!card) return null;
   for (const sense of senses) {
     if (sense.senseId === item.senseId || app.skippedSenses.has(sense.senseId)) continue;
-    const q = questionFor(item.headwordId, card, sense, CATEGORY_ORDER, seed);
+    const q = questionFor(item.headwordId, card, sense, DEEP_CATEGORY_ORDER, seed);
     if (q) return { ...item, senseId: sense.senseId, tier: sense.tier as Tier | undefined, question: q };
   }
   const checked = senses.find((s) => s.senseId === item.senseId);

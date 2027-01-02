@@ -241,6 +241,15 @@ export class AppState {
     return t >= 0 && t <= tierIndex(this.startTier);
   }
 
+  /** An article of this chapter can be read without finishing one of the chapter's waves: the
+   * chapter is behind the main path (e.g. skipped by "Start at <level>") or at/below the level the
+   * learner's level test gave -- the chapters whose lessons are open for practice, minus the
+   * current one, whose article still waits for its wave. Without a level test, only the path. */
+  isChapterArticleOpen(chapterIndex: number, tested: boolean = hasTakenLevelTest()): boolean {
+    if (chapterIndex < this.currentChapterIndex) return true;
+    return tested && chapterIndex !== this.currentChapterIndex && this.isChapterOpenForPractice(chapterIndex);
+  }
+
   /** The first chapter of the learner's level-test level, when the main path is still before it
    * (the suggestion to start there); null otherwise. */
   suggestedPathStart(levels: Map<number, string> = this.chapterLevels()): number | null {
