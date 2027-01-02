@@ -2,8 +2,8 @@
   "summary": {
     "words": 20,
     "admittedWords": 20,
-    "senses": 21,
-    "passedSenses": 21,
+    "senses": 22,
+    "passedSenses": 22,
     "failedForDeepTypes": 0,
     "issues": {
       "spoiler": 0,
@@ -11,13 +11,13 @@
       "broken": 0
     },
     "deepTypeCoverage": {
-      "synonym_meaning_discrimination": 21,
+      "synonym_meaning_discrimination": 22,
       "register_choice_discrimination": 2,
       "impression_choice_discrimination": 0,
       "collocation_discrimination": 0,
       "preposition_blank": 0,
       "error_fix_choice": 0,
-      "collocation_recall": 21
+      "collocation_recall": 22
     }
   },
   "failing": [],
@@ -277,6 +277,16 @@
       "senses": [
         {
           "senseId": "wn::c1eb22dcf69c5a15b59f3b685b8c7283d9a8b5acb3a9a9ef1f146837e1e8c713::oewn-premium__1.21.02..",
+          "deepTypes": [
+            "synonym_meaning_discrimination",
+            "collocation_recall"
+          ],
+          "questionsChecked": 2,
+          "issues": [],
+          "passed": true
+        },
+        {
+          "senseId": "wn::c1eb22dcf69c5a15b59f3b685b8c7283d9a8b5acb3a9a9ef1f146837e1e8c713::oewn-premium__1.21.00..",
           "deepTypes": [
             "synonym_meaning_discrimination",
             "collocation_recall"

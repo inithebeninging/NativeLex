@@ -20,6 +20,8 @@ Signals (all local):
      sense is the basic one. Every taught sense that is NOT the basic sense is one level above
      the higher of its own level and the basic sense's level, capped at C2 -- so a word taught
      only in an advanced meaning ("table" = postpone) is raised too.
+     A level set by hand in data/level_review/sense_level_review.csv (column reviewLevel, matched
+     by senseId) replaces the computed level for that sense (rule 'reviewed').
 
   4. Tier: within each level, senses are sorted by sense frequency (high -> low) and cut into
      thirds: <level>_1 (most frequent), _2, _3 -- B2_1 ... C2_3. Sense frequency = the word's
@@ -33,6 +35,7 @@ Needs cefrpy, installed in stage7/venv:
     ../../stage7/venv/bin/python tag_levels.py
 """
 import collections
+import csv
 import json
 import re
 import sqlite3
@@ -46,6 +49,7 @@ BUNDLE = ROOT / 'stage10/data/nativelex_bundle.json'
 CORPUS = ROOT / 'stage6b/output/corpus_expansion.sqlite'
 MIN_SENSE_EVIDENCE = {'general': 3, 'all': 5}
 BASIC_SHARE_OF_TOP = 0.5
+REVIEW = ROOT / 'stage14/data/level_review/sense_level_review.csv'
 SENSE_DBS = [ROOT / 'stage7/output/stage7.sqlite', ROOT / 'stage10/output/stage10_core220.sqlite']
 
 LEVELS = ['B2', 'C1', 'C2']
@@ -161,6 +165,16 @@ def main():
             level = 'C1'
         return level, cefr, 'pos' if cefr_pos else 'average'
 
+    reviewed = {}
+    if REVIEW.exists():
+        with REVIEW.open(encoding='utf-8-sig', newline='') as f:
+            for row in csv.DictReader(f):
+                lv = (row.get('reviewLevel') or '').strip().upper()
+                if lv:
+                    if lv not in LEVELS:
+                        raise SystemExit(f"{REVIEW.name}: reviewLevel {lv!r} for {row.get('word')} is not one of {LEVELS}")
+                    reviewed[row['senseId'].strip()] = lv
+
     for w in words:
         spelling = w['spelling']
         senses = w['coreSenses']
@@ -185,6 +199,9 @@ def main():
                 'basicSenseEvidence': basis,
                 'rule': 'basic_sense' if is_basic else 'advanced_sense_plus_one',
             }
+            if s['senseId'] in reviewed:
+                s['level'] = reviewed[s['senseId']]
+                s['levelEvidence']['rule'] = 'reviewed'
 
     # Tier: thirds of each level by sense frequency.
     all_senses = [(w, s) for w in words for s in w['coreSenses']]

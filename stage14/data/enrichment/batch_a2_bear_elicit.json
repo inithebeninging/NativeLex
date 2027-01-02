@@ -90,11 +90,11 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::4ef45e2ec1fe05e310087cb5165dfb3e2b17a9b95ceeb9b84f27e21bcab63bd1::oewn-bear__2.37.01..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 24.132
           },
-          "level": "C1",
-          "tier": "C1_1"
+          "level": "B2",
+          "tier": "B2_1"
         }
       ],
       "excludedSenseRationale": "bear has 16 senses across noun (the animal, a pessimistic investor) and verb (carry, endure, give birth, have a right/title, behave). The literal animal noun and the extensive family of near-duplicate 'carry/convey' verb senses were excluded as either too basic (animal) or redundant with each other; the figurative 'endure' sense was kept as the single most broadly useful advanced sense for a learner, consistent with the common-word methodology.",
@@ -188,7 +188,7 @@
             "senseFrequencyPerMillion": 8.791
           },
           "level": "B2",
-          "tier": "B2_3"
+          "tier": "B2_2"
         }
       ],
       "excludedSenseRationale": "bolt has 15 senses spanning noun (lightning, firearm part, lock part, fabric roll, fastener screw) and verb (secure with a bolt, swallow hastily, flee, abandon a party). The hardware/fastener senses and the eating-related 'swallow hastily' sense were excluded as either too literal/basic or too narrow; the sudden-movement verb sense was kept as the advanced figurative core per the methodology.",
@@ -287,11 +287,99 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::98290b146886a4135026e88b8c19a6308e36645355c1d1468cad4c7033f1386d::oewn-capital__1.15.01..",
             "basicSenseEvidence": "all",
-            "rule": "advanced_sense_plus_one",
-            "senseFrequencyPerMillion": 1.439
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 1.408
           },
           "level": "C1",
           "tier": "C1_2"
+        },
+        {
+          "senseId": "wn::98290b146886a4135026e88b8c19a6308e36645355c1d1468cad4c7033f1386d::oewn-capital__1.15.00..",
+          "pos": "noun",
+          "sourceDefinition": "a seat of government",
+          "coreGlossShort": "the city where a country's or region's government is based",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; a basic geography and politics word.",
+          "tone": "Everyday talk, news and school geography.",
+          "nuance": "The capital is where the government sits (Seoul is the capital of Korea). Keep it apart from the money sense (capital to invest) and from a 'capital letter'.",
+          "naturalCollocations": [
+            {
+              "phrase": "the capital",
+              "source": "corpus"
+            },
+            {
+              "phrase": "capital city",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The delegation arrived in the capital shortly before parliament opened its autumn session.",
+              "note": "Polysemy sentence for this sense: a seat of government",
+              "source": "editorial"
+            },
+            {
+              "text": "The overnight train connects the capital city with fishing villages along the northern coast.",
+              "note": "Collocation — The route begins in the seat of government.",
+              "source": "editorial"
+            },
+            {
+              "text": "What's the easiest way to get from the airport to the capital by train?",
+              "note": "Common usage — The traveller is asking how to reach a city.",
+              "source": "editorial"
+            },
+            {
+              "text": "Due to the catastrophic air quality in the Indian capital New Delhi, the government has today distributed five million breathing masks.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The Algerian government is constructing a new capital city.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "city",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both can name a large town.",
+              "distinction": "Any large town is a city; the capital is the one city where the national government is based.",
+              "exampleContrast": {
+                "target": "Canberra is the capital of Australia.",
+                "other": "Sydney is a bigger city."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A country has only one seat of government, and that city is its capital."
+              },
+              "blankFillTest": {
+                "sentence": "Parliament meets in the ____, the seat of the national government.",
+                "correctSpelling": "capital"
+              },
+              "additionalDistractors": [
+                "village",
+                "port"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 0 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 64.75,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::98290b146886a4135026e88b8c19a6308e36645355c1d1468cad4c7033f1386d::oewn-capital__1.15.01..",
+            "basicSenseEvidence": "all",
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 7.038
+          },
+          "tier": "B2_3"
         }
       ],
       "excludedSenseRationale": "capital has 9 senses across adjective (first-rate, primary, uppercase) and noun (money/assets, seat of government, uppercase letter, column's top part, a center of some activity). The city/government and uppercase-letter senses -- the two senses most learners already know -- were deliberately excluded as core in favor of the less obvious financial-asset sense, per the methodology; the architectural 'top of a column' sense was excluded as a narrow, rarely-needed technical term.",
@@ -507,11 +595,11 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::e80d2d1cbabf92929fe1ea49c265c1889ec364f7b87b296075209c2065ff020b::oewn-coin__1.21.02..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 3.281
           },
           "level": "C1",
-          "tier": "C1_2"
+          "tier": "C1_1"
         }
       ],
       "excludedSenseRationale": "coin has 3 Wordnet senses: the literal noun (a metal disc used as money, the most basic/obvious sense, excluded as core per the figurative-first methodology), the figurative 'make up a word or phrase' verb (chosen), and 'form by stamping, punching, or printing' (the literal minting-process verb, excluded as a narrower technical/manufacturing usage that mainly matters as the metaphor behind the chosen figurative sense).",
@@ -691,11 +779,11 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::4bce4784720f82d9acd509e13dfd1182f3d7807db292193a4c1432201e9f136e::oewn-desert__1.15.00..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 1.018
           },
           "level": "C1",
-          "tier": "C1_3"
+          "tier": "C1_2"
         }
       ],
       "excludedSenseRationale": "desert has 5 senses: the arid-land noun (excluded as the obvious, already-known meaning), the 'deservingness of reward or punishment' noun (a rare, mostly-plural usage as in 'just deserts', excluded as too narrow), the chosen abandonment verb, a near-duplicate 'desert a cause/country/army' verb (merged conceptually into the chosen sense), and 'leave behind' (a weaker, more general near-duplicate also merged in).",

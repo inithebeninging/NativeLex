@@ -93,7 +93,7 @@
             "rule": "basic_sense",
             "senseFrequencyPerMillion": 0.925
           },
-          "tier": "C1_3"
+          "tier": "C1_2"
         },
         {
           "senseId": "wn::ddb4dbc842e18a03293e80d190d39f63c8c3fc5f5a9cc9dd76f9e1c5bf7eba11::oewn-oral__3.01.00..",
@@ -169,7 +169,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C2",
+          "level": "C1",
           "levelEvidence": {
             "cefrpy": "B2",
             "cefrpySource": "pos",
@@ -178,10 +178,10 @@
             "levelBeforePolysemy": "C1",
             "basicSenseId": "wn::ddb4dbc842e18a03293e80d190d39f63c8c3fc5f5a9cc9dd76f9e1c5bf7eba11::oewn-oral__5.00.00.spoken.00",
             "basicSenseEvidence": "first_taught_sense",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 0.925
           },
-          "tier": "C2_2"
+          "tier": "C1_2"
         }
       ],
       "excludedSenseRationale": "Taught: spoken (oral exam), and relating to the mouth (oral hygiene). The psychology sense is technical.",
@@ -376,7 +376,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "B2",
             "cefrpySource": "pos",
@@ -385,10 +385,10 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::f9ec1460458f0914498b790eec2e19720c3310a6a6ee23b07fdd7a9a18545400::oewn-nightmare__1.09.00..",
             "basicSenseEvidence": "first_taught_sense",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 6.845
           },
-          "tier": "C1_1"
+          "tier": "B2_3"
         }
       ],
       "excludedSenseRationale": "Taught: a frightening dream, and a very unpleasant situation.",
@@ -516,7 +516,7 @@
             "rule": "basic_sense",
             "senseFrequencyPerMillion": 8.51
           },
-          "tier": "B2_3"
+          "tier": "B2_2"
         }
       ],
       "excludedSenseRationale": "Single WordNet sense. Figurative: a recipe for disaster.",
@@ -739,7 +739,7 @@
             "rule": "basic_sense",
             "senseFrequencyPerMillion": 8.14
           },
-          "tier": "B2_3"
+          "tier": "B2_2"
         }
       ],
       "excludedSenseRationale": "Taught: a small label (name tag, price tag). The game 'tag', 'tag along' and the verb are left for later.",
@@ -1183,7 +1183,95 @@
             "basicSenseId": "wn::35b7d06bd48e10d635b4f5c509533cbfa8ce027ef345a175b15cd2edac7b7307::oewn-sack__1.06.00..",
             "basicSenseEvidence": "first_taught_sense",
             "rule": "basic_sense",
-            "senseFrequencyPerMillion": 16.279
+            "senseFrequencyPerMillion": 8.14
+          },
+          "tier": "B2_2"
+        },
+        {
+          "senseId": "wn::35b7d06bd48e10d635b4f5c509533cbfa8ce027ef345a175b15cd2edac7b7307::oewn-sack__2.41.00..",
+          "pos": "verb",
+          "sourceDefinition": "terminate the employment of; discharge from an office or position",
+          "coreGlossShort": "to dismiss someone from their job",
+          "register": [
+            "informal"
+          ],
+          "connotation": "Informal and blunt; sounds harsher than 'dismiss'.",
+          "tone": "Mainly British, in news and conversation; 'fire' is the American equivalent.",
+          "nuance": "sack someone; get the sack = lose your job. 'Dismiss' is the formal word, 'fire' the everyday American one. Different from the taught noun (a large bag).",
+          "naturalCollocations": [
+            {
+              "phrase": "sack the manager",
+              "source": "editorial"
+            },
+            {
+              "phrase": "get the sack",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The directors threatened to sack the manager if ticket sales continued to fall.",
+              "note": "Polysemy sentence for this sense: dismiss from employment",
+              "source": "editorial"
+            },
+            {
+              "text": "Supporters urged the club to sack the manager after a sixth consecutive defeat.",
+              "note": "Collocation — The club is under pressure to dismiss its employee.",
+              "source": "editorial"
+            },
+            {
+              "text": "Can they really sack you for being late to work just once?",
+              "note": "Common usage — The speaker fears losing a job as punishment.",
+              "source": "editorial"
+            },
+            {
+              "text": "They asked him to resign quietly, knowing they would have to sack him if he refused.",
+              "note": "Nuance — The employer would end his employment against his wishes.",
+              "source": "editorial"
+            },
+            {
+              "text": "The newspaper refused to sack the reporter who had exposed the owner's business dealings.",
+              "note": "Additional context — The newspaper declines to dismiss a staff member.",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "hire",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are decisions about someone's job.",
+              "distinction": "You hire someone to give them a job; you sack them to take it away.",
+              "exampleContrast": {
+                "target": "The company sacked ten workers.",
+                "other": "The company hired ten new workers."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "After a long run of defeats, a club gets rid of its coach."
+              },
+              "blankFillTest": {
+                "sentence": "The club decided to ____ the coach after ten defeats in a row.",
+                "correctSpelling": "sack"
+              },
+              "additionalDistractors": [
+                "praise",
+                "train"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 0 of 5 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 16.28,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::35b7d06bd48e10d635b4f5c509533cbfa8ce027ef345a175b15cd2edac7b7307::oewn-sack__1.06.00..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 8.14
           },
           "tier": "B2_2"
         }
@@ -1421,7 +1509,7 @@
             "rule": "basic_sense",
             "senseFrequencyPerMillion": 3.33
           },
-          "tier": "C1_2"
+          "tier": "C1_1"
         }
       ],
       "excludedSenseRationale": "Taught: put something into something else (verb). Noun senses (a package insert) are close.",
@@ -1667,7 +1755,7 @@
             "rule": "basic_sense",
             "senseFrequencyPerMillion": 1.11
           },
-          "tier": "C1_3"
+          "tier": "C1_2"
         }
       ],
       "excludedSenseRationale": "Single WordNet sense.",

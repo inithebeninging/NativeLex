@@ -848,6 +848,81 @@
       }
      ],
      "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 5 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::35b7d06bd48e10d635b4f5c509533cbfa8ce027ef345a175b15cd2edac7b7307::oewn-sack__2.41.00..",
+     "pos": "verb",
+     "sourceDefinition": "terminate the employment of; discharge from an office or position",
+     "coreGlossShort": "to dismiss someone from their job",
+     "register": [
+      "informal"
+     ],
+     "connotation": "Informal and blunt; sounds harsher than 'dismiss'.",
+     "tone": "Mainly British, in news and conversation; 'fire' is the American equivalent.",
+     "nuance": "sack someone; get the sack = lose your job. 'Dismiss' is the formal word, 'fire' the everyday American one. Different from the taught noun (a large bag).",
+     "naturalCollocations": [
+      {
+       "phrase": "sack the manager",
+       "source": "editorial"
+      },
+      {
+       "phrase": "get the sack",
+       "source": "corpus"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "The directors threatened to sack the manager if ticket sales continued to fall.",
+       "note": "Polysemy sentence for this sense: dismiss from employment",
+       "source": "editorial"
+      },
+      {
+       "text": "Supporters urged the club to sack the manager after a sixth consecutive defeat.",
+       "note": "Collocation — The club is under pressure to dismiss its employee.",
+       "source": "editorial"
+      },
+      {
+       "text": "Can they really sack you for being late to work just once?",
+       "note": "Common usage — The speaker fears losing a job as punishment.",
+       "source": "editorial"
+      },
+      {
+       "text": "They asked him to resign quietly, knowing they would have to sack him if he refused.",
+       "note": "Nuance — The employer would end his employment against his wishes.",
+       "source": "editorial"
+      },
+      {
+       "text": "The newspaper refused to sack the reporter who had exposed the owner's business dealings.",
+       "note": "Additional context — The newspaper declines to dismiss a staff member.",
+       "source": "editorial"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "hire",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are decisions about someone's job.",
+       "distinction": "You hire someone to give them a job; you sack them to take it away.",
+       "exampleContrast": {
+        "target": "The company sacked ten workers.",
+        "other": "The company hired ten new workers."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "After a long run of defeats, a club gets rid of its coach."
+       },
+       "blankFillTest": {
+        "sentence": "The club decided to ____ the coach after ten defeats in a row.",
+        "correctSpelling": "sack"
+       },
+       "additionalDistractors": [
+        "praise",
+        "train"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 0 of 5 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
     }
    ],
    "excludedSenseRationale": "Taught: a large strong bag. Idioms: hit the sack (go to bed), get the sack (be fired); the verb 'sack' (fire) is informal British.",

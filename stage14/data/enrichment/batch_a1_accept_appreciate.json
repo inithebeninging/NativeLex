@@ -189,11 +189,103 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::662ca000782ef64364425e8cbb5c8d5248cc44cc5c9c1ebfe3fae5fbbc522659::oewn-address__2.32.00..",
             "basicSenseEvidence": "all",
-            "rule": "advanced_sense_plus_one",
-            "senseFrequencyPerMillion": 2.174
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 2.141
           },
           "level": "C1",
           "tier": "C1_2"
+        },
+        {
+          "senseId": "wn::662ca000782ef64364425e8cbb5c8d5248cc44cc5c9c1ebfe3fae5fbbc522659::oewn-address__1.15.00..",
+          "pos": "noun",
+          "sourceDefinition": "the place where a person or organization can be found or communicated with",
+          "coreGlossShort": "the details of where someone lives or works, used for sending post or visiting",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; an everyday practical word for where someone can be reached.",
+          "tone": "Used the same way in conversation, on forms and in official letters.",
+          "nuance": "Your address is the house number, street and town where post reaches you; an email address works the same way online. Different from the verb 'address' (to deal with a problem).",
+          "naturalCollocations": [
+            {
+              "phrase": "new address",
+              "source": "corpus"
+            },
+            {
+              "phrase": "home address",
+              "source": "editorial"
+            },
+            {
+              "phrase": "email address",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Please send the replacement documents to my new address rather than my parents' house.",
+              "note": "Polysemy sentence for this sense: a location for correspondence",
+              "source": "editorial"
+            },
+            {
+              "text": "For privacy, the council removed her home address from the minutes before publishing them online.",
+              "note": "Collocation — The council withholds the precise location of her home.",
+              "source": "editorial"
+            },
+            {
+              "text": "Could you text me the address so I can give it to the taxi driver?",
+              "note": "Common usage — The driver needs the exact destination.",
+              "source": "editorial"
+            },
+            {
+              "text": "I knew which building she lived in, but I needed the full address to send flowers.",
+              "note": "Nuance — Delivery requires more precise details than knowing the building by sight.",
+              "source": "editorial"
+            },
+            {
+              "text": "The return address on the envelope belonged to a hotel that had closed years earlier.",
+              "note": "Additional context — The envelope identifies where undelivered mail should go.",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "location",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both tell you where someone or something is.",
+              "distinction": "An address is the exact written details for post or visits; a location is any place or position, not necessarily written down.",
+              "exampleContrast": {
+                "target": "Write your home address on the form.",
+                "other": "The hotel is in a quiet location."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Only an address is something you write on an envelope for the post."
+              },
+              "blankFillTest": {
+                "sentence": "Please write your full postal ____ on the envelope so the parcel arrives.",
+                "correctSpelling": "address"
+              },
+              "additionalDistractors": [
+                "position",
+                "region"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 0 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 141.33,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::662ca000782ef64364425e8cbb5c8d5248cc44cc5c9c1ebfe3fae5fbbc522659::oewn-address__2.32.00..",
+            "basicSenseEvidence": "all",
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 2.141
+          },
+          "tier": "B2_3"
         }
       ],
       "excludedSenseRationale": "address has 17 senses spanning noun (street address, speech, golf stance) and verb (speak to, label an envelope, locate by address) meanings. The computer-science 'memory address' noun sense and the golf-specific 'address the ball' sense are narrow technical usages excluded as not generally useful; the chosen 'apply oneself to a problem' verb sense was prioritized as the advanced/figurative core meaning per the methodology for common words, over the more obvious 'street address' noun.",
@@ -281,11 +373,11 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::eed614d6f788f2ac96fe89f3bbc9f955133de55655b190a19d95b8311c58869e::oewn-affect__2.30.00..",
             "basicSenseEvidence": "all",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 6.452
           },
-          "level": "C1",
-          "tier": "C1_1"
+          "level": "B2",
+          "tier": "B2_3"
         }
       ],
       "excludedSenseRationale": "affect has 6 senses: the common 'have an effect upon' verb sense (chosen), a near-duplicate 'act physically on' verb sense, 'connect closely and often incriminatingly' (legal/narrow), 'make believe with the intent to deceive' (a separate, rarer 'affect' meaning 'to put on/feign', e.g. 'he affected an air of indifference'), and the noun sense 'the conscious subjective aspect of feeling' (a clinical-psychology term, pronounced differently, too narrow for general learners). Only the dominant 'influence' verb sense was kept as core.",
@@ -369,11 +461,11 @@
             "levelBeforePolysemy": "C1",
             "basicSenseId": "wn::951a61449ba2cf661f1efebaf5a71ef838059cb5fec57eaf862e4701a5a60955::oewn-ambiguous__5.00.00.unstructured.00",
             "basicSenseEvidence": "all",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 0.585
           },
-          "level": "C2",
-          "tier": "C2_2"
+          "level": "C1",
+          "tier": "C1_3"
         }
       ],
       "excludedSenseRationale": "ambiguous has 2 Wordnet senses that are near-duplicates of each other (open to multiple interpretations / having more than one possible meaning) plus an 'unstructured' sense (having no intrinsic or objective meaning at all) that is a rarer, more technical usage (e.g. describing noise or data) excluded here; the two near-duplicate core senses were merged into one entry since no genuine distinction exists between them.",
@@ -472,7 +564,7 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::de9ba23db86a0168c4db9c5d74db3bb74217607f51b98ed40360255216a44839::oewn-appreciate__2.37.00..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 27.091
           },
           "level": "C1",

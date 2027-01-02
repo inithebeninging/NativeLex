@@ -229,6 +229,71 @@
       }
      ],
      "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 6 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
+    },
+    {
+     "senseId": "wn::93c690a9a04a5711face8b417afc30bbf1e45891abb84979d640423946c454d7::oewn-drain__2.30.01..",
+     "pos": "verb",
+     "sourceDefinition": "empty of liquid; drain the liquid from",
+     "coreGlossShort": "to remove the liquid from something, for example by pouring it away",
+     "register": [
+      "neutral"
+     ],
+     "connotation": "Neutral; a practical kitchen and household word.",
+     "tone": "Cooking instructions and everyday housework.",
+     "nuance": "drain the pasta/vegetables; drain a tank. Different from the taught senses (a pipe for dirty water; to use up someone's energy).",
+     "naturalCollocations": [
+      {
+       "phrase": "drain the pasta",
+       "source": "corpus"
+      },
+      {
+       "phrase": "drain the water",
+       "source": "editorial"
+      }
+     ],
+     "contextExamples": [
+      {
+       "text": "Please drain the pasta thoroughly before adding it to the pan of sauce.",
+       "note": "Polysemy sentence for this sense: remove liquid",
+       "source": "editorial"
+      },
+      {
+       "text": "Before you drain the pasta, save a cup of the cooking water for the sauce.",
+       "note": "Collocation — The cook separates the pasta from its cooking liquid.",
+       "source": "editorial"
+      },
+      {
+       "text": "Can you drain the beans and tip them into the salad bowl for me?",
+       "note": "Common usage — The liquid must be removed from the beans.",
+       "source": "editorial"
+      }
+     ],
+     "synonymDiscriminations": [
+      {
+       "otherSpelling": "fill",
+       "otherHeadwordId": null,
+       "sharedMeaning": "Both are about liquid going in or out.",
+       "distinction": "You fill something by putting liquid in; you drain it by letting the liquid out.",
+       "exampleContrast": {
+        "target": "Drain the potatoes before mashing them.",
+        "other": "Fill the pan with water."
+       },
+       "answerSafety": {
+        "basis": "semantic_incompatibility",
+        "isSingleAnswerSafe": true,
+        "rationale": "Cooked rice is served without its water."
+       },
+       "blankFillTest": {
+        "sentence": "Cook the rice for twelve minutes, then ____ it and serve.",
+        "correctSpelling": "drain"
+       },
+       "additionalDistractors": [
+        "bake",
+        "wrap"
+       ]
+      }
+     ],
+     "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 0 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples."
     }
    ],
    "excludedSenseRationale": "Taught: a pipe that carries away water (noun), and use up someone's energy (verb). 'Drain pasta' and 'a drain on resources' are close.",

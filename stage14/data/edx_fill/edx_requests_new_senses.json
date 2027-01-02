@@ -1,0 +1,959 @@
+{
+  "instructions": "Fill \"edx\" for each item with \"needed\" new example sentences, as [sentence, note] pairs. Each sentence: one natural English sentence that uses the word in THIS sense (see gloss and definition), contains one of mustContainOneOf, and preferably uses one of the collocations. No blank marks, no quotes around the sentence, not a copy of an existing example. 5-35 words, exactly one sentence ending with . ! or ?. The note (at least 20 characters) says how the sentence shows the sense (e.g. \"collocation rob a bank: money-institution sense\"). Leave every other field unchanged.",
+  "maxExisting": 2,
+  "target": 5,
+  "count": 19,
+  "items": [
+    {
+      "senseId": "wn::662ca000782ef64364425e8cbb5c8d5248cc44cc5c9c1ebfe3fae5fbbc522659::oewn-address__1.15.00..",
+      "headwordId": "662ca000782ef64364425e8cbb5c8d5248cc44cc5c9c1ebfe3fae5fbbc522659",
+      "word": "address",
+      "pos": "noun",
+      "tier": "C1_2",
+      "gloss": "the details of where someone lives or works, used for sending post or visiting",
+      "definition": "the place where a person or organization can be found or communicated with",
+      "register": [
+        "neutral"
+      ],
+      "nuance": "Your address is the house number, street and town where post reaches you; an email address works the same way online. Different from the verb 'address' (to deal with a problem).",
+      "collocations": [
+        "new address",
+        "home address",
+        "email address"
+      ],
+      "existingCount": 1,
+      "existingExamples": [
+        "Please send the replacement documents to my new address rather than my parents' house."
+      ],
+      "needed": 4,
+      "mustContainOneOf": [
+        "address",
+        "addressed",
+        "addresses",
+        "addressing"
+      ],
+      "source": {
+        "kind": "enrichment",
+        "file": "stage14/data/enrichment/batch_a1_accept_appreciate.json",
+        "senseIndex": 1
+      },
+      "edx": [
+        [
+          "For privacy, the council removed her home address from the minutes before publishing them online.",
+          "Collocation — The council withholds the precise location of her home."
+        ],
+        [
+          "Could you text me the address so I can give it to the taxi driver?",
+          "Common usage — The driver needs the exact destination."
+        ],
+        [
+          "I knew which building she lived in, but I needed the full address to send flowers.",
+          "Nuance — Delivery requires more precise details than knowing the building by sight."
+        ],
+        [
+          "The return address on the envelope belonged to a hotel that had closed years earlier.",
+          "Additional context — The envelope identifies where undelivered mail should go."
+        ]
+      ]
+    },
+    {
+      "senseId": "wn::b562f6b4707bfeb56c30c8d104c47238bf54ea8ba835b6c2f9f5feb0635a8a4d::oewn-bark__1.11.00..",
+      "headwordId": "b562f6b4707bfeb56c30c8d104c47238bf54ea8ba835b6c2f9f5feb0635a8a4d",
+      "word": "bark",
+      "pos": "noun",
+      "tier": "C1_2",
+      "gloss": "the short loud sound a dog makes",
+      "definition": "the sound made by a dog",
+      "register": [
+        "neutral"
+      ],
+      "nuance": "a dog's bark; 'His bark is worse than his bite' = he sounds angrier than he is. The noun of the taught verb 'bark'; not tree bark.",
+      "collocations": [
+        "a sharp bark",
+        "a loud bark"
+      ],
+      "existingCount": 1,
+      "existingExamples": [
+        "A single sharp bark from the kitchen woke everyone in the house."
+      ],
+      "needed": 4,
+      "mustContainOneOf": [
+        "bark",
+        "barked",
+        "barking",
+        "barks"
+      ],
+      "source": {
+        "kind": "authored",
+        "file": "stage14/data/automation/core220_authored/b01.json",
+        "wordIndex": 1,
+        "senseIndex": 2
+      },
+      "edx": [
+        [
+          "Our dog gave a sharp bark when the letter slipped through the front door.",
+          "Collocation — Sharp describes the sudden sound the dog made."
+        ],
+        [
+          "I could hear the neighbour's dog upstairs, and every bark set our puppy off again.",
+          "Common usage — Each sound prompts another dog to respond."
+        ],
+        [
+          "The old dog's bark was barely more than a cough, but the puppy backed away.",
+          "Nuance — The sound still carries a warning despite its weakness."
+        ],
+        [
+          "We recognised our missing terrier's distinctive bark coming from a shed two gardens away.",
+          "Additional context — The sound identifies a particular dog."
+        ]
+      ]
+    },
+    {
+      "senseId": "wn::977a0be5b459b8914ab7c286cbb34e0945c0b1e0044ae532daaf1857fb6e8779::oewn-check__1.04.05..",
+      "headwordId": "977a0be5b459b8914ab7c286cbb34e0945c0b1e0044ae532daaf1857fb6e8779",
+      "word": "check",
+      "pos": "noun",
+      "tier": "C1_1",
+      "gloss": "an examination to make sure something is correct, safe or working",
+      "definition": "the act of inspecting or verifying",
+      "register": [
+        "neutral"
+      ],
+      "nuance": "a safety check, a quick check, run/do a check on something. The noun of the taught verb 'check'; American 'check' also means a restaurant bill (a different sense).",
+      "collocations": [
+        "safety check",
+        "a quick check"
+      ],
+      "existingCount": 1,
+      "existingExamples": [
+        "The engineer insisted on one final safety check before restarting the machinery."
+      ],
+      "needed": 4,
+      "mustContainOneOf": [
+        "check",
+        "checked",
+        "checking",
+        "checks"
+      ],
+      "source": {
+        "kind": "authored",
+        "file": "stage14/data/automation/core220_authored/b01.json",
+        "wordIndex": 5,
+        "senseIndex": 2
+      },
+      "edx": [
+        [
+          "A quick check of the seating plan revealed that two guests had been assigned the same chair.",
+          "Collocation — Examining the plan uncovers an error."
+        ],
+        [
+          "Can you run a check on the brakes before we drive into the mountains?",
+          "Common usage — The driver requests an inspection of the brakes."
+        ],
+        [
+          "The lift passed its annual safety check in March, yet nobody had tested the alarm since.",
+          "Nuance — The inspection verifies safety at a particular time."
+        ],
+        [
+          "A routine check of the accounts turned up several payments to a former employee.",
+          "Additional context — An ordinary inspection reveals unexpected payments."
+        ]
+      ]
+    },
+    {
+      "senseId": "wn::85385c11e1397b76df2bbbca5c762478e9838e1e7406cc7ede9acae1d3a03535::oewn-figure__1.21.00..",
+      "headwordId": "85385c11e1397b76df2bbbca5c762478e9838e1e7406cc7ede9acae1d3a03535",
+      "word": "figure",
+      "pos": "noun",
+      "tier": "C1_3",
+      "gloss": "a number, especially an official amount or total",
+      "definition": "an amount of money expressed numerically",
+      "register": [
+        "neutral"
+      ],
+      "nuance": "A figure is a number given as a fact: sales figures, the official figure, a six-figure salary. For a single written symbol people say 'number' or 'digit'.",
+      "collocations": [
+        "the figure quoted",
+        "sales figures",
+        "official figures"
+      ],
+      "existingCount": 1,
+      "existingExamples": [
+        "The figure quoted in the newspaper excludes taxes and delivery charges."
+      ],
+      "needed": 4,
+      "mustContainOneOf": [
+        "figure",
+        "figured",
+        "figures",
+        "figuring"
+      ],
+      "source": {
+        "kind": "authored",
+        "file": "stage14/data/automation/core220_authored/b01.json",
+        "wordIndex": 10,
+        "senseIndex": 1
+      },
+      "edx": [
+        [
+          "The company released its sales figures just minutes before the stock market closed.",
+          "Collocation — The figures quantify the company's sales."
+        ],
+        [
+          "Do you have a rough figure for how much the repairs will cost?",
+          "Common usage — The speaker wants an approximate numerical estimate."
+        ],
+        [
+          "The official figures count people who applied for help, leaving thousands who never filed a claim invisible.",
+          "Nuance — The reported totals reflect the limits of the counting method."
+        ],
+        [
+          "The final figure includes the cost of moving every tenant into temporary accommodation.",
+          "Additional context — The figure represents a total with several components."
+        ]
+      ]
+    },
+    {
+      "senseId": "wn::df55e4df1c0bd28149cf57530c42b1fb21d390757dc7365b780d18220b384eae::oewn-flat__5.00.00.noneffervescent.00",
+      "headwordId": "df55e4df1c0bd28149cf57530c42b1fb21d390757dc7365b780d18220b384eae",
+      "word": "flat",
+      "pos": "adjective",
+      "tier": "C1_3",
+      "gloss": "(of a drink) no longer fizzy because the gas has escaped",
+      "definition": "having lost effervescence",
+      "register": [
+        "neutral"
+      ],
+      "nuance": "go flat; flat beer/cola/lemonade. Different from the taught senses (level ground; an apartment).",
+      "collocations": [
+        "gone flat",
+        "flat beer"
+      ],
+      "existingCount": 1,
+      "existingExamples": [
+        "The lemonade had gone flat by the time we reached the picnic site."
+      ],
+      "needed": 4,
+      "mustContainOneOf": [
+        "flat",
+        "flats",
+        "flatted",
+        "flatter",
+        "flattest",
+        "flatting"
+      ],
+      "source": {
+        "kind": "authored",
+        "file": "stage14/data/automation/core220_authored/b01.json",
+        "wordIndex": 13,
+        "senseIndex": 2
+      },
+      "edx": [
+        [
+          "By the time the speeches ended, the sparkling wine in our glasses had gone flat.",
+          "Collocation — The wine lost its bubbles while it sat."
+        ],
+        [
+          "Could I get another soda, please, because this one tastes a bit flat?",
+          "Common usage — The customer wants a drink with more fizz."
+        ],
+        [
+          "The cola was still ice cold, but it had gone completely flat overnight.",
+          "Nuance — A drink can lose its fizz while remaining cold."
+        ],
+        [
+          "Even the cheapest sparkling water tastes better to me than a glass of flat champagne.",
+          "Additional context — The comparison turns on the absence of bubbles."
+        ]
+      ]
+    },
+    {
+      "senseId": "wn::8eb5ab83664ff11245dfd97e3e2a12f8d3cf30a09a6c212d72ed985c5c7e21f4::oewn-lead__2.38.01..",
+      "headwordId": "8eb5ab83664ff11245dfd97e3e2a12f8d3cf30a09a6c212d72ed985c5c7e21f4",
+      "word": "lead",
+      "pos": "verb",
+      "tier": "C1_1",
+      "gloss": "to take someone somewhere by going with them or in front of them",
+      "definition": "take somebody somewhere",
+      "register": [
+        "neutral"
+      ],
+      "nuance": "lead someone to/through/into a place; past tense 'led'. 'Guide' is close but suggests someone who knows the place well. Different from the taught sense (to lead to a result).",
+      "collocations": [
+        "lead the group",
+        "lead the way"
+      ],
+      "existingCount": 1,
+      "existingExamples": [
+        "A volunteer will lead the group through the narrow passages beneath the museum."
+      ],
+      "needed": 4,
+      "mustContainOneOf": [
+        "lead",
+        "leaded",
+        "leadeth",
+        "leading",
+        "leads",
+        "led"
+      ],
+      "source": {
+        "kind": "enrichment",
+        "file": "stage14/data/enrichment/batch_b2_lead_principal.json",
+        "senseIndex": 1
+      },
+      "edx": [
+        [
+          "I'll lead the way through the market while you keep an eye on the children.",
+          "Collocation — The speaker walks ahead to show the route."
+        ],
+        [
+          "Could you lead us back to the car park before it gets dark?",
+          "Common usage — The visitors want someone to guide them back."
+        ],
+        [
+          "Instead of pointing down the corridor, the nurse took my arm and led me to the ward.",
+          "Nuance — The nurse accompanies the visitor in person."
+        ],
+        [
+          "A ranger will lead the group across the tidal flats while the water is low.",
+          "Additional context — The ranger guides people across unfamiliar terrain."
+        ]
+      ]
+    },
+    {
+      "senseId": "wn::f5d816091d37cb3b591fd66de91a4a659ca8a61ef43a5fb16c2d5a97a14699d3::oewn-light__1.19.00..",
+      "headwordId": "f5d816091d37cb3b591fd66de91a4a659ca8a61ef43a5fb16c2d5a97a14699d3",
+      "word": "light",
+      "pos": "noun",
+      "tier": "C1_1",
+      "gloss": "the brightness from the sun, a lamp or a fire that lets you see",
+      "definition": "(physics) electromagnetic radiation that can produce a visual sensation",
+      "register": [
+        "neutral"
+      ],
+      "nuance": "Uncountable in this sense: natural light, not enough light. 'A light' (countable) is a lamp. The taught sense 'in the light of' (understanding) is a different meaning.",
+      "collocations": [
+        "natural light",
+        "bright light",
+        "the light"
+      ],
+      "existingCount": 1,
+      "existingExamples": [
+        "A little natural light entered the basement through a narrow window near the ceiling."
+      ],
+      "needed": 4,
+      "mustContainOneOf": [
+        "light",
+        "lighted",
+        "lighter",
+        "lightest",
+        "lighting",
+        "lights",
+        "lit"
+      ],
+      "source": {
+        "kind": "enrichment",
+        "file": "stage14/data/enrichment/batch_b2_lead_principal.json",
+        "senseIndex": 1
+      },
+      "edx": [
+        [
+          "The photographer chose the upstairs studio because it gets natural light throughout the afternoon.",
+          "Collocation — Daylight enters the room from outside."
+        ],
+        [
+          "Could you move over a little so you're not blocking the light from the window?",
+          "Common usage — The speaker needs the window's brightness to see."
+        ],
+        [
+          "There was just enough light to see a face at the window, but not enough to recognise it.",
+          "Nuance — The amount of illumination determines which details are visible."
+        ],
+        [
+          "A thin strip of light under the door told me someone was still awake.",
+          "Additional context — Visible brightness escapes from the next room."
+        ]
+      ]
+    },
+    {
+      "senseId": "wn::611398f63577c8f4f210ba4921dc34df60a0aad06f2b9687ee64b7385ca3ace6::oewn-qualify__2.42.00..",
+      "headwordId": "611398f63577c8f4f210ba4921dc34df60a0aad06f2b9687ee64b7385ca3ace6",
+      "word": "qualify",
+      "pos": "verb",
+      "tier": "C1_2",
+      "gloss": "to reach the standard or meet the conditions needed to get or do something",
+      "definition": "prove capable or fit; meet requirements",
+      "register": [
+        "neutral"
+      ],
+      "nuance": "qualify for something (a benefit, a final); qualify as a doctor. Different from the taught sense (to limit or soften a statement).",
+      "collocations": [
+        "qualify for",
+        "qualify as"
+      ],
+      "existingCount": 1,
+      "existingExamples": [
+        "Families must meet strict income requirements to qualify for the housing allowance."
+      ],
+      "needed": 4,
+      "mustContainOneOf": [
+        "qualified",
+        "qualifies",
+        "qualify",
+        "qualifying"
+      ],
+      "source": {
+        "kind": "enrichment",
+        "file": "stage14/data/enrichment/batch_c1_proceed_unwilling.json",
+        "senseIndex": 1
+      },
+      "edx": [
+        [
+          "Only athletes who finish in the top three qualify for the national championships.",
+          "Collocation — A finishing position determines eligibility."
+        ],
+        [
+          "Do I still qualify for a student discount if I'm studying part time?",
+          "Common usage — The speaker asks whether they meet a condition."
+        ],
+        [
+          "My income rose just enough to disqualify me last year, but I qualify for assistance again now.",
+          "Nuance — A small change in income crosses an eligibility threshold."
+        ],
+        [
+          "How many more hours of supervised practice do you need to qualify as a driving instructor?",
+          "Additional context — Training requirements govern entry into a profession."
+        ]
+      ]
+    },
+    {
+      "senseId": "wn::35b7d06bd48e10d635b4f5c509533cbfa8ce027ef345a175b15cd2edac7b7307::oewn-sack__2.41.00..",
+      "headwordId": "35b7d06bd48e10d635b4f5c509533cbfa8ce027ef345a175b15cd2edac7b7307",
+      "word": "sack",
+      "pos": "verb",
+      "tier": "C1_1",
+      "gloss": "to dismiss someone from their job",
+      "definition": "terminate the employment of; discharge from an office or position",
+      "register": [
+        "informal"
+      ],
+      "nuance": "sack someone; get the sack = lose your job. 'Dismiss' is the formal word, 'fire' the everyday American one. Different from the taught noun (a large bag).",
+      "collocations": [
+        "sack the manager",
+        "get the sack"
+      ],
+      "existingCount": 1,
+      "existingExamples": [
+        "The directors threatened to sack the manager if ticket sales continued to fall."
+      ],
+      "needed": 4,
+      "mustContainOneOf": [
+        "sack",
+        "sacks"
+      ],
+      "source": {
+        "kind": "authored",
+        "file": "stage14/data/expansion/batches/b13/authored.json",
+        "wordIndex": 8,
+        "senseIndex": 1
+      },
+      "edx": [
+        [
+          "Supporters urged the club to sack the manager after a sixth consecutive defeat.",
+          "Collocation — The club is under pressure to dismiss its employee."
+        ],
+        [
+          "Can they really sack you for being late to work just once?",
+          "Common usage — The speaker fears losing a job as punishment."
+        ],
+        [
+          "They asked him to resign quietly, knowing they would have to sack him if he refused.",
+          "Nuance — The employer would end his employment against his wishes."
+        ],
+        [
+          "The newspaper refused to sack the reporter who had exposed the owner's business dealings.",
+          "Additional context — The newspaper declines to dismiss a staff member."
+        ]
+      ]
+    },
+    {
+      "senseId": "wn::eeb9a271f91f43795586b686ac3cb8d2094b228034a5617e53a5a32c56d5b9ad::oewn-stock__1.13.01..",
+      "headwordId": "eeb9a271f91f43795586b686ac3cb8d2094b228034a5617e53a5a32c56d5b9ad",
+      "word": "stock",
+      "pos": "noun",
+      "tier": "C1_2",
+      "gloss": "a liquid made by cooking bones, meat or vegetables in water, used for soups and sauces",
+      "definition": "liquid in which meat and vegetables are simmered; used as a basis for e.g. soups or sauces",
+      "register": [
+        "neutral"
+      ],
+      "nuance": "chicken/vegetable stock; a stock cube. Different from the taught senses (goods in a shop; company shares).",
+      "collocations": [
+        "make stock",
+        "chicken stock"
+      ],
+      "existingCount": 1,
+      "existingExamples": [
+        "The chef simmered the bones overnight to make stock for the soup."
+      ],
+      "needed": 4,
+      "mustContainOneOf": [
+        "stock",
+        "stocked",
+        "stocking",
+        "stocks"
+      ],
+      "source": {
+        "kind": "authored",
+        "file": "stage14/data/automation/core220_authored/b03.json",
+        "wordIndex": 8,
+        "senseIndex": 2
+      },
+      "edx": [
+        [
+          "Stir in the hot chicken stock a little at a time as the rice cooks.",
+          "Collocation — The rice absorbs a savoury cooking liquid."
+        ],
+        [
+          "Do we have any vegetable stock left, or should I just use water?",
+          "Common usage — The cook needs a liquid for the dish."
+        ],
+        [
+          "The stock tasted bland at first, but another hour of simmering brought out the sweetness of the onions.",
+          "Nuance — Slow cooking draws flavour into the liquid."
+        ],
+        [
+          "I freeze leftover chicken bones until I have enough to make stock for a batch of soup.",
+          "Additional context — Bones supply the flavour for a soup base."
+        ]
+      ]
+    },
+    {
+      "senseId": "wn::01befc8002e096a3dae61d300a623f518fee8493f537cf985555dbeb39aeaa45::oewn-trust__1.21.03..",
+      "headwordId": "01befc8002e096a3dae61d300a623f518fee8493f537cf985555dbeb39aeaa45",
+      "word": "trust",
+      "pos": "noun",
+      "tier": "C1_1",
+      "gloss": "a legal arrangement in which someone manages money or property for the benefit of others",
+      "definition": "something (as property) held by one party (the trustee) for the benefit of another (the beneficiary)",
+      "register": [
+        "formal"
+      ],
+      "nuance": "put/place money in a trust; a trust fund; the trustees manage it. Different from the taught senses (believing someone is honest).",
+      "collocations": [
+        "in a trust",
+        "trust fund"
+      ],
+      "existingCount": 1,
+      "existingExamples": [
+        "Her grandfather placed the property in a trust for the benefit of future generations."
+      ],
+      "needed": 4,
+      "mustContainOneOf": [
+        "trust",
+        "trusted",
+        "trusting",
+        "trusts"
+      ],
+      "source": {
+        "kind": "authored",
+        "file": "stage14/data/automation/core220_authored/b04.json",
+        "wordIndex": 11,
+        "senseIndex": 2
+      },
+      "edx": [
+        [
+          "The family placed the shares in a trust to pay for the children's education.",
+          "Collocation — Assets are held for designated beneficiaries."
+        ],
+        [
+          "Who manages the money in the trust until the twins turn eighteen?",
+          "Common usage — Someone administers the funds on behalf of the children."
+        ],
+        [
+          "Under the terms of the trust, she receives the rental income while the trustees retain control of the property.",
+          "Nuance — The right to income is separate from control of the assets."
+        ],
+        [
+          "The lawyer drew up a trust to cover his son's care after his death.",
+          "Additional context — The legal arrangement provides for a beneficiary over time."
+        ]
+      ]
+    },
+    {
+      "senseId": "wn::b2f101290b5357a9e42e1cb6f92fa9f19d88569c20d55a278441d9d459519119::oewn-yield__2.36.00..",
+      "headwordId": "b2f101290b5357a9e42e1cb6f92fa9f19d88569c20d55a278441d9d459519119",
+      "word": "yield",
+      "pos": "verb",
+      "tier": "C1_2",
+      "gloss": "to produce or provide something, such as results, information or profit",
+      "definition": "give or supply",
+      "register": [
+        "formal"
+      ],
+      "nuance": "yield results/evidence/profit/a return. Different from the taught senses (the amount produced; to give way).",
+      "collocations": [
+        "yield fresh evidence",
+        "yield results"
+      ],
+      "existingCount": 1,
+      "existingExamples": [
+        "The investigation may yield fresh evidence about the origins of the disputed painting."
+      ],
+      "needed": 4,
+      "mustContainOneOf": [
+        "yield",
+        "yielded",
+        "yielding",
+        "yields"
+      ],
+      "source": {
+        "kind": "authored",
+        "file": "stage14/data/automation/core220_authored/b04.json",
+        "wordIndex": 0,
+        "senseIndex": 2
+      },
+      "edx": [
+        [
+          "A second search of the riverbank could yield fresh evidence about the missing boat.",
+          "Collocation — The search may produce new evidence."
+        ],
+        [
+          "How long do you think it will take for the new approach to yield results?",
+          "Common usage — The speaker asks when an effort will produce an outcome."
+        ],
+        [
+          "Months of interviews yielded a single useful lead, but it changed the course of the investigation.",
+          "Nuance — The verb links a long effort to a small but valuable result."
+        ],
+        [
+          "The same survey can yield very different answers depending on how the questions are phrased.",
+          "Additional context — The wording influences the outcome of the survey."
+        ]
+      ]
+    },
+    {
+      "senseId": "wn::bc761759f7acf58c430cb975b42aa1879ee238a553052d7a7a5acfd1ebc8ce76::oewn-pitch__1.07.00..",
+      "headwordId": "bc761759f7acf58c430cb975b42aa1879ee238a553052d7a7a5acfd1ebc8ce76",
+      "word": "pitch",
+      "pos": "noun",
+      "tier": "C1_2",
+      "gloss": "how high or low a sound or voice is",
+      "definition": "the property of sound that varies with variation in the frequency of vibration",
+      "register": [
+        "neutral"
+      ],
+      "nuance": "a high/low pitch; perfect pitch (naming any note by ear). Different from the taught senses (a sports field; to set up a tent).",
+      "collocations": [
+        "the pitch of her voice",
+        "high pitch",
+        "perfect pitch"
+      ],
+      "existingCount": 2,
+      "existingExamples": [
+        "The pitch of her voice rose noticeably whenever she spoke about the discovery.",
+        "Pop music in the 1980's relied heavily on electronic synthesizers to create music and digitally mimic acoustic instruments. The instruments' sounds were all copied from recordings and later manipulated by the synthesizer. A little computing power can affect the pitch, the duration of a note and in some cases, its quality."
+      ],
+      "needed": 3,
+      "mustContainOneOf": [
+        "pitch",
+        "pitched",
+        "pitcher",
+        "pitches",
+        "pitching"
+      ],
+      "source": {
+        "kind": "authored",
+        "file": "stage14/data/automation/core220_authored/b02.json",
+        "wordIndex": 8,
+        "senseIndex": 2
+      },
+      "edx": [
+        [
+          "The pitch of her voice dropped as she leaned closer to share the news.",
+          "Collocation — The voice moves lower in its musical range."
+        ],
+        [
+          "Could you play that note again so I can match the pitch with my voice?",
+          "Common usage — The singer wants to reproduce the same note."
+        ],
+        [
+          "Turning up the volume made the whistle louder without changing its pitch at all.",
+          "Nuance — Loudness and the height of a sound vary independently."
+        ]
+      ]
+    },
+    {
+      "senseId": "wn::c1eb22dcf69c5a15b59f3b685b8c7283d9a8b5acb3a9a9ef1f146837e1e8c713::oewn-premium__1.21.00..",
+      "headwordId": "c1eb22dcf69c5a15b59f3b685b8c7283d9a8b5acb3a9a9ef1f146837e1e8c713",
+      "word": "premium",
+      "pos": "noun",
+      "tier": "C2_3",
+      "gloss": "an extra amount paid above the normal price, for something better or in short supply",
+      "definition": "the amount that something in scarce supply is valued above its nominal value",
+      "register": [
+        "neutral"
+      ],
+      "nuance": "pay a premium for something; at a premium = scarce and expensive. Different from the taught sense (an insurance premium, a regular payment).",
+      "collocations": [
+        "pay a premium",
+        "at a premium"
+      ],
+      "existingCount": 2,
+      "existingExamples": [
+        "Passengers pay a premium for seats offering more room on overnight flights.",
+        "they paid a premium for access to water"
+      ],
+      "needed": 3,
+      "mustContainOneOf": [
+        "premium",
+        "premiums"
+      ],
+      "source": {
+        "kind": "authored",
+        "file": "stage14/data/expansion/batches/b10/authored.json",
+        "wordIndex": 14,
+        "senseIndex": 1
+      },
+      "edx": [
+        [
+          "Collectors often pay a premium for first editions that still have their original dust jackets.",
+          "Collocation — Collectors spend extra for a desirable feature."
+        ],
+        [
+          "How much of a premium would we pay to have the sofa delivered tomorrow?",
+          "Common usage — The buyer asks about the extra cost of faster delivery."
+        ],
+        [
+          "The two rooms were identical, yet the hotel charged a hefty premium for a glimpse of the sea.",
+          "Nuance — A small benefit commands a substantial extra charge."
+        ]
+      ]
+    },
+    {
+      "senseId": "wn::2daaafafeb7f4499cb7062a11b1213ed9f9687723bcb81349e6fbff3fda792a1::oewn-arrest__1.04.00..",
+      "headwordId": "2daaafafeb7f4499cb7062a11b1213ed9f9687723bcb81349e6fbff3fda792a1",
+      "word": "arrest",
+      "pos": "noun",
+      "tier": "C1_1",
+      "gloss": "the act of the police taking someone into custody",
+      "definition": "the act of apprehending (especially apprehending a criminal)",
+      "register": [
+        "neutral"
+      ],
+      "nuance": "make an arrest; be under arrest; an arrest warrant. The noun matches the taught verb 'arrest'.",
+      "collocations": [
+        "made an arrest",
+        "under arrest"
+      ],
+      "existingCount": 3,
+      "existingExamples": [
+        "Police made an arrest after two witnesses independently identified the same driver.",
+        "Tom made a citizen's arrest.",
+        "They said I was under arrest for killing Tom's horse."
+      ],
+      "needed": 2,
+      "mustContainOneOf": [
+        "arrest",
+        "arrested",
+        "arresting",
+        "arrests"
+      ],
+      "source": {
+        "kind": "enrichment",
+        "file": "stage14/data/enrichment/pilot_batch_5.json",
+        "senseIndex": 3
+      },
+      "edx": [
+        [
+          "Detectives made an arrest shortly after a shopkeeper handed over the security footage.",
+          "Collocation — The police take a suspect into custody."
+        ],
+        [
+          "Am I under arrest, or am I free to leave the station now?",
+          "Common usage — The speaker asks whether the police are detaining them."
+        ]
+      ]
+    },
+    {
+      "senseId": "wn::98290b146886a4135026e88b8c19a6308e36645355c1d1468cad4c7033f1386d::oewn-capital__1.15.00..",
+      "headwordId": "98290b146886a4135026e88b8c19a6308e36645355c1d1468cad4c7033f1386d",
+      "word": "capital",
+      "pos": "noun",
+      "tier": "C1_1",
+      "gloss": "the city where a country's or region's government is based",
+      "definition": "a seat of government",
+      "register": [
+        "neutral"
+      ],
+      "nuance": "The capital is where the government sits (Seoul is the capital of Korea). Keep it apart from the money sense (capital to invest) and from a 'capital letter'.",
+      "collocations": [
+        "the capital",
+        "capital city"
+      ],
+      "existingCount": 3,
+      "existingExamples": [
+        "The delegation arrived in the capital shortly before parliament opened its autumn session.",
+        "Due to the catastrophic air quality in the Indian capital New Delhi, the government has today distributed five million breathing masks.",
+        "The Algerian government is constructing a new capital city."
+      ],
+      "needed": 2,
+      "mustContainOneOf": [
+        "capital",
+        "capitals"
+      ],
+      "source": {
+        "kind": "enrichment",
+        "file": "stage14/data/enrichment/batch_a2_bear_elicit.json",
+        "senseIndex": 1
+      },
+      "edx": [
+        [
+          "The overnight train connects the capital city with fishing villages along the northern coast.",
+          "Collocation — The route begins in the seat of government."
+        ],
+        [
+          "What's the easiest way to get from the airport to the capital by train?",
+          "Common usage — The traveller is asking how to reach a city."
+        ]
+      ]
+    },
+    {
+      "senseId": "wn::93c690a9a04a5711face8b417afc30bbf1e45891abb84979d640423946c454d7::oewn-drain__2.30.01..",
+      "headwordId": "93c690a9a04a5711face8b417afc30bbf1e45891abb84979d640423946c454d7",
+      "word": "drain",
+      "pos": "verb",
+      "tier": "C1_1",
+      "gloss": "to remove the liquid from something, for example by pouring it away",
+      "definition": "empty of liquid; drain the liquid from",
+      "register": [
+        "neutral"
+      ],
+      "nuance": "drain the pasta/vegetables; drain a tank. Different from the taught senses (a pipe for dirty water; to use up someone's energy).",
+      "collocations": [
+        "drain the pasta",
+        "drain the water"
+      ],
+      "existingCount": 3,
+      "existingExamples": [
+        "Please drain the pasta thoroughly before adding it to the pan of sauce.",
+        "Drain the oil.",
+        "Drain the tank."
+      ],
+      "needed": 2,
+      "mustContainOneOf": [
+        "drain",
+        "drained",
+        "draining",
+        "drains"
+      ],
+      "source": {
+        "kind": "authored",
+        "file": "stage14/data/expansion/batches/b09/authored.json",
+        "wordIndex": 1,
+        "senseIndex": 2
+      },
+      "edx": [
+        [
+          "Before you drain the pasta, save a cup of the cooking water for the sauce.",
+          "Collocation — The cook separates the pasta from its cooking liquid."
+        ],
+        [
+          "Can you drain the beans and tip them into the salad bowl for me?",
+          "Common usage — The liquid must be removed from the beans."
+        ]
+      ]
+    },
+    {
+      "senseId": "wn::b75d3700d58383f8f2cd3042ecbca26af125cca78d143d56488309811ba722b1::oewn-pound__1.23.09..",
+      "headwordId": "b75d3700d58383f8f2cd3042ecbca26af125cca78d143d56488309811ba722b1",
+      "word": "pound",
+      "pos": "noun",
+      "tier": "B2_1",
+      "gloss": "a unit of weight equal to about 454 grams (16 ounces)",
+      "definition": "16 ounces avoirdupois",
+      "register": [
+        "neutral"
+      ],
+      "nuance": "a pound of coffee, lose ten pounds. Not the British money 'pound' (£) and not the taught verb 'pound' (to hit hard).",
+      "collocations": [
+        "a pound of",
+        "pounds of"
+      ],
+      "existingCount": 3,
+      "existingExamples": [
+        "We bought a pound of freshly roasted coffee from the market near the station.",
+        "Last month my sister gave birth to a six-pound baby.",
+        "Yesterday I bought a three pound watermelon."
+      ],
+      "needed": 2,
+      "mustContainOneOf": [
+        "pound",
+        "pounded",
+        "pounding",
+        "poundings",
+        "pounds"
+      ],
+      "source": {
+        "kind": "enrichment",
+        "file": "stage14/data/enrichment/batch_b2_lead_principal.json",
+        "senseIndex": 1
+      },
+      "edx": [
+        [
+          "The recipe calls for a pound of ripe tomatoes and a handful of fresh basil.",
+          "Collocation — The recipe specifies the weight of the tomatoes."
+        ],
+        [
+          "Could I have half a pound of thinly sliced turkey and two bread rolls, please?",
+          "Common usage — A customer orders a measured weight of meat."
+        ]
+      ]
+    },
+    {
+      "senseId": "wn::5db424549e2f314c9e1381403a8a9dfbb1c3275c8764739fe385b4754788b865::oewn-fine__5.00.00.elegant.00",
+      "headwordId": "5db424549e2f314c9e1381403a8a9dfbb1c3275c8764739fe385b4754788b865",
+      "word": "fine",
+      "pos": "adjective",
+      "tier": "C1_1",
+      "gloss": "of very high quality",
+      "definition": "characterized by elegance or refinement or accomplishment",
+      "register": [
+        "neutral"
+      ],
+      "nuance": "fine wine, fine dining, fine art, the finest materials. Different from 'fine' = OK and from the taught senses (precise or subtle; a money penalty).",
+      "collocations": [
+        "fine wines",
+        "fine dining",
+        "fine art"
+      ],
+      "existingCount": 4,
+      "existingExamples": [
+        "The restaurant built its reputation on fine wines and exceptionally attentive service.",
+        "a relaxed environment well-disposed to the appreciation of good food and fine wine",
+        "That suited me fine.",
+        "Inge put on all her best clothes, and her fine new shoes."
+      ],
+      "needed": 1,
+      "mustContainOneOf": [
+        "fine",
+        "fined",
+        "finer",
+        "fines",
+        "finest",
+        "fining"
+      ],
+      "source": {
+        "kind": "enrichment",
+        "file": "stage14/data/enrichment/batch_b1_ephemeral_illicit.json",
+        "senseIndex": 2
+      },
+      "edx": [
+        [
+          "The shop specialises in fine wines from small vineyards that rarely export their bottles.",
+          "Collocation — Fine describes the exceptional quality of the wines."
+        ]
+      ]
+    }
+  ]
+}

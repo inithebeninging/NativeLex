@@ -26,15 +26,15 @@ afterAll(() => {
 });
 
 describe('ContentStore (browser content loader) against the real prepared Pilot50 assets', () => {
-  it('loads the tier-ordered manifest: 39 chapters covering all 716 words (Core220 + 496 expansion), every sense once', async () => {
+  it('loads the tier-ordered manifest: 38 chapters covering all 716 words (Core220 + 496 expansion), every sense once', async () => {
     const store = new ContentStore('data/pilot50/');
     const manifest = await store.loadManifest();
     expect(manifest.wordCount).toBe(716);
-    expect(manifest.chapters).toHaveLength(39);
+    expect(manifest.chapters).toHaveLength(38);
     expect(new Set(manifest.chapters.flatMap((c) => c.headwordIds)).size).toBe(716);
     const senses = manifest.chapters.flatMap((c) => Object.values(c.senseIdsByHeadword).flat());
     expect(new Set(senses).size).toBe(senses.length);
-    expect(senses).toHaveLength(864);
+    expect(senses).toHaveLength(884);
   });
 
   it('ensureChaptersLoadedUpTo(0) loads only chapter 0, not later chapters', async () => {

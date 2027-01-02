@@ -338,11 +338,11 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::c06c8ad583c1b6b4cb461c6b65ad1b8ffdfbdf9d43cc427c1346b71b95104ba7::oewn-except__2.32.00..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 6.716
           },
-          "level": "C1",
-          "tier": "C1_1"
+          "level": "C2",
+          "tier": "C2_1"
         }
       ],
       "excludedSenseRationale": "except has 2 Wordnet verb senses ('object to' and the chosen 'prevent from being included', which are the only two Wordnet entries) -- the 'object to' sense (as in 'I except to that characterization') is an archaic/rare legal usage excluded as too narrow; by far the most common real-world use of 'except' is as a preposition/conjunction, which Wordnet does not even list as a separate verb sense, so it is covered here only as a contrasting context example rather than a separate core sense entry.",
@@ -416,7 +416,7 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::5db424549e2f314c9e1381403a8a9dfbb1c3275c8764739fe385b4754788b865::oewn-fine__5.00.00.satisfactory.00",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 0.371
           },
           "level": "C1",
@@ -489,11 +489,103 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::5db424549e2f314c9e1381403a8a9dfbb1c3275c8764739fe385b4754788b865::oewn-fine__5.00.00.satisfactory.00",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 0.371
           },
-          "level": "C1",
-          "tier": "C1_3"
+          "level": "B2",
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::5db424549e2f314c9e1381403a8a9dfbb1c3275c8764739fe385b4754788b865::oewn-fine__5.00.00.elegant.00",
+          "pos": "adjective",
+          "sourceDefinition": "characterized by elegance or refinement or accomplishment",
+          "coreGlossShort": "of very high quality",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Positive; suggests refinement and good taste.",
+          "tone": "Slightly formal; common with food, wine, art and craftsmanship.",
+          "nuance": "fine wine, fine dining, fine art, the finest materials. Different from 'fine' = OK and from the taught senses (precise or subtle; a money penalty).",
+          "naturalCollocations": [
+            {
+              "phrase": "fine wines",
+              "source": "editorial"
+            },
+            {
+              "phrase": "fine dining",
+              "source": "editorial"
+            },
+            {
+              "phrase": "fine art",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The restaurant built its reputation on fine wines and exceptionally attentive service.",
+              "note": "Polysemy sentence for this sense: of high quality",
+              "source": "editorial"
+            },
+            {
+              "text": "The shop specialises in fine wines from small vineyards that rarely export their bottles.",
+              "note": "Collocation — Fine describes the exceptional quality of the wines.",
+              "source": "editorial"
+            },
+            {
+              "text": "a relaxed environment well-disposed to the appreciation of good food and fine wine",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "That suited me fine.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Inge put on all her best clothes, and her fine new shoes.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "cheap",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe the quality or price of things.",
+              "distinction": "Fine means of high quality; cheap means low in price and often low in quality.",
+              "exampleContrast": {
+                "target": "They served fine wines.",
+                "other": "We stayed in a cheap hotel."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A restaurant famous for an excellent wine list offers high-quality dining."
+              },
+              "blankFillTest": {
+                "sentence": "The hotel restaurant is famous for ____ dining and an excellent wine list.",
+                "correctSpelling": "fine"
+              },
+              "additionalDistractors": [
+                "quick",
+                "plain"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 0 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 227.91,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::5db424549e2f314c9e1381403a8a9dfbb1c3275c8764739fe385b4754788b865::oewn-fine__5.00.00.satisfactory.00",
+            "basicSenseEvidence": "general",
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 10.747
+          },
+          "tier": "B2_2"
         }
       ],
       "excludedSenseRationale": "fine has 11 senses across adjective (satisfactory, precise, thin, elegant, textured, pure), noun (the penalty), adverb (an agreement interjection, delicately), and verb (to impose/record a fine). The common 'satisfactory/okay' adjective sense was deliberately excluded as core since it is already universally known; the 'thin', 'elegant', and 'pure' adjective senses were excluded as narrower/less frequently needed. Two core senses were kept (the advanced precise/subtle adjective, and the unrelated penalty noun) because together they cover the two genuinely confusable gaps in a learner's existing knowledge.",
@@ -675,7 +767,7 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::cbf4236acc46ca1be88d9fbd9d8af66704be61708b6cec5496ec70413ab3e5b8::oewn-harbor__1.15.00..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 0.419
           },
           "level": "C1",

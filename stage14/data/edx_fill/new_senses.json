@@ -1,0 +1,789 @@
+{
+ "note": "New taught senses (2027-01-03), compact authored format. i = index into the card's WordNet senses. Each links its sentence from edx_alternate_senses.json (held earlier) as edx. Applied by adding each sense to the word's authored file, or for pilot words (no authored file) built with build_word and appended to the enrichment file.",
+ "senses": [
+  {
+   "word": "address",
+   "s": {
+    "i": 1,
+    "g": "the details of where someone lives or works, used for sending post or visiting",
+    "r": [
+     "neutral"
+    ],
+    "c": "Neutral; an everyday practical word for where someone can be reached.",
+    "t": "Used the same way in conversation, on forms and in official letters.",
+    "n": "Your address is the house number, street and town where post reaches you; an email address works the same way online. Different from the verb 'address' (to deal with a problem).",
+    "col": [
+     "new address",
+     "home address",
+     "email address"
+    ],
+    "d": [
+     {
+      "o": "location",
+      "sh": "Both tell you where someone or something is.",
+      "di": "An address is the exact written details for post or visits; a location is any place or position, not necessarily written down.",
+      "ec": [
+       "Write your home address on the form.",
+       "The hotel is in a quiet location."
+      ],
+      "b": "sem",
+      "r": "Only an address is something you write on an envelope for the post.",
+      "bf": [
+       "Please write your full postal ____ on the envelope so the parcel arrives.",
+       "address"
+      ],
+      "ad": [
+       "position",
+       "region"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "word": "capital",
+   "s": {
+    "i": 5,
+    "g": "the city where a country's or region's government is based",
+    "r": [
+     "neutral"
+    ],
+    "c": "Neutral; a basic geography and politics word.",
+    "t": "Everyday talk, news and school geography.",
+    "n": "The capital is where the government sits (Seoul is the capital of Korea). Keep it apart from the money sense (capital to invest) and from a 'capital letter'.",
+    "col": [
+     "the capital",
+     "capital city"
+    ],
+    "d": [
+     {
+      "o": "city",
+      "sh": "Both can name a large town.",
+      "di": "Any large town is a city; the capital is the one city where the national government is based.",
+      "ec": [
+       "Canberra is the capital of Australia.",
+       "Sydney is a bigger city."
+      ],
+      "b": "sem",
+      "r": "A country has only one seat of government, and that city is its capital.",
+      "bf": [
+       "Parliament meets in the ____, the seat of the national government.",
+       "capital"
+      ],
+      "ad": [
+       "village",
+       "port"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "word": "figure",
+   "s": {
+    "i": 6,
+    "g": "a number, especially an official amount or total",
+    "r": [
+     "neutral"
+    ],
+    "c": "Neutral; common in news, business and statistics.",
+    "t": "News, business reports and everyday talk about money.",
+    "n": "A figure is a number given as a fact: sales figures, the official figure, a six-figure salary. For a single written symbol people say 'number' or 'digit'.",
+    "col": [
+     "the figure quoted",
+     "sales figures",
+     "official figures"
+    ],
+    "d": [
+     {
+      "o": "digit",
+      "sh": "Both have to do with numbers.",
+      "di": "A digit is a single symbol from 0 to 9; a figure is a whole amount given as a fact, such as a total or a price.",
+      "ec": [
+       "The official figure is 3.2 million.",
+       "The code has six digits."
+      ],
+      "b": "sem",
+      "r": "An unemployment total is an amount, not a single symbol.",
+      "bf": [
+       "The government's latest unemployment ____ shows a small fall since spring.",
+       "figure"
+      ],
+      "ad": [
+       "shape",
+       "letter"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "word": "light",
+   "s": {
+    "i": 25,
+    "g": "the brightness from the sun, a lamp or a fire that lets you see",
+    "r": [
+     "neutral"
+    ],
+    "c": "Neutral, often positive; light is linked with warmth and clarity.",
+    "t": "Everyday, descriptive and scientific writing alike.",
+    "n": "Uncountable in this sense: natural light, not enough light. 'A light' (countable) is a lamp. The taught sense 'in the light of' (understanding) is a different meaning.",
+    "col": [
+     "natural light",
+     "bright light",
+     "the light"
+    ],
+    "d": [
+     {
+      "o": "heat",
+      "sh": "The sun gives off both.",
+      "di": "Light lets you see; heat makes things warm.",
+      "ec": [
+       "Open the curtains to let the light in.",
+       "The heat of the sun burned his skin."
+      ],
+      "b": "sem",
+      "r": "Reading needs something to see by, not warmth.",
+      "bf": [
+       "There wasn't enough ____ in the room to read, so she opened the curtains.",
+       "light"
+      ],
+      "ad": [
+       "noise",
+       "air"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "word": "lead",
+   "s": {
+    "i": 17,
+    "g": "to take someone somewhere by going with them or in front of them",
+    "r": [
+     "neutral"
+    ],
+    "c": "Neutral; suggests care and knowing the way.",
+    "t": "Everyday; common in tours, instructions and stories.",
+    "n": "lead someone to/through/into a place; past tense 'led'. 'Guide' is close but suggests someone who knows the place well. Different from the taught sense (to lead to a result).",
+    "col": [
+     "lead the group",
+     "lead the way"
+    ],
+    "d": [
+     {
+      "o": "follow",
+      "sh": "Both describe people moving together.",
+      "di": "If you lead, you go first and others come behind; if you follow, you go behind someone.",
+      "ec": [
+       "She led the children across the road.",
+       "The children followed her."
+      ],
+      "b": "sem",
+      "r": "Someone walking in front is leading, not following.",
+      "bf": [
+       "Walk in front and ____ the visitors to the exit, so nobody gets lost.",
+       "lead"
+      ],
+      "ad": [
+       "push",
+       "carry"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "word": "pound",
+   "s": {
+    "i": 0,
+    "g": "a unit of weight equal to about 454 grams (16 ounces)",
+    "r": [
+     "neutral"
+    ],
+    "c": "Neutral; a plain unit of measurement.",
+    "t": "Everyday in the US and UK for food and body weight; written 'lb'.",
+    "n": "a pound of coffee, lose ten pounds. Not the British money 'pound' (£) and not the taught verb 'pound' (to hit hard).",
+    "col": [
+     "a pound of",
+     "pounds of"
+    ],
+    "d": [
+     {
+      "o": "kilo",
+      "sh": "Both are units of weight.",
+      "di": "A kilo is 1,000 grams; a pound is less than half a kilo, about 454 grams.",
+      "ec": [
+       "I lost five pounds last month.",
+       "The bag weighs two kilos."
+      ],
+      "b": "sem",
+      "r": "About 454 grams is a pound; a kilo is 1,000 grams.",
+      "bf": [
+       "In the US, food labels show weight in ounces and the ____, which is about 454 grams.",
+       "pound"
+      ],
+      "ad": [
+       "liter",
+       "meter"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "word": "premium",
+   "s": {
+    "i": 2,
+    "g": "an extra amount paid above the normal price, for something better or in short supply",
+    "r": [
+     "neutral"
+    ],
+    "c": "Neutral; often implies the extra cost is worth it.",
+    "t": "Business, shopping and travel contexts.",
+    "n": "pay a premium for something; at a premium = scarce and expensive. Different from the taught sense (an insurance premium, a regular payment).",
+    "col": [
+     "pay a premium",
+     "at a premium"
+    ],
+    "d": [
+     {
+      "o": "discount",
+      "sh": "Both change the usual price.",
+      "di": "A premium is extra money above the usual price; a discount is money taken off it.",
+      "ec": [
+       "Buyers pay a premium for homes near good schools.",
+       "Students get a discount at the cinema."
+      ],
+      "b": "sem",
+      "r": "Paying more because something is better is a premium.",
+      "bf": [
+       "Customers happily pay a ____ for organic fruit because they believe it tastes better.",
+       "premium"
+      ],
+      "ad": [
+       "refund",
+       "receipt"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "word": "principal",
+   "s": {
+    "i": 2,
+    "g": "the person in charge of a school",
+    "r": [
+     "neutral"
+    ],
+    "c": "Neutral; a job title that carries some authority.",
+    "t": "Mainly American English; British schools say 'head teacher'.",
+    "n": "the school principal, the principal's office. Don't confuse it with 'principle' (a rule or belief), which sounds the same. Different from the taught money sense (the original sum of a loan).",
+    "col": [
+     "the principal",
+     "school principal"
+    ],
+    "d": [
+     {
+      "o": "professor",
+      "sh": "Both are senior people in education.",
+      "di": "A principal runs a school; a professor teaches at a university.",
+      "ec": [
+       "The principal spoke at the school assembly.",
+       "The professor gave a lecture at the university."
+      ],
+      "b": "sem",
+      "r": "A playground fight is a school matter, handled by the principal.",
+      "bf": [
+       "The students were sent to the ____'s office after the fight in the playground.",
+       "principal"
+      ],
+      "ad": [
+       "pilot",
+       "banker"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "word": "qualify",
+   "s": {
+    "i": 0,
+    "g": "to reach the standard or meet the conditions needed to get or do something",
+    "r": [
+     "neutral"
+    ],
+    "c": "Neutral; a practical word for rules and requirements.",
+    "t": "Official rules, benefits, sport and careers.",
+    "n": "qualify for something (a benefit, a final); qualify as a doctor. Different from the taught sense (to limit or soften a statement).",
+    "col": [
+     "qualify for",
+     "qualify as"
+    ],
+    "d": [
+     {
+      "o": "deserve",
+      "sh": "Both are about whether someone should get something.",
+      "di": "You qualify for something when you meet its conditions; you deserve something because of what you have done. 'Deserve' takes no 'for'.",
+      "ec": [
+       "Low-income families qualify for the grant.",
+       "After all that work, you deserve a rest."
+      ],
+      "b": "gram",
+      "r": "Only 'qualify' takes 'for' + the benefit and means meeting its conditions.",
+      "bf": [
+       "Her income is too high, so she doesn't ____ for free school meals.",
+       "qualify"
+      ],
+      "ad": [
+       "earn",
+       "win"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "word": "sack",
+   "s": {
+    "i": 10,
+    "g": "to dismiss someone from their job",
+    "r": [
+     "informal"
+    ],
+    "c": "Informal and blunt; sounds harsher than 'dismiss'.",
+    "t": "Mainly British, in news and conversation; 'fire' is the American equivalent.",
+    "n": "sack someone; get the sack = lose your job. 'Dismiss' is the formal word, 'fire' the everyday American one. Different from the taught noun (a large bag).",
+    "col": [
+     "sack the manager",
+     "get the sack"
+    ],
+    "d": [
+     {
+      "o": "hire",
+      "sh": "Both are decisions about someone's job.",
+      "di": "You hire someone to give them a job; you sack them to take it away.",
+      "ec": [
+       "The company sacked ten workers.",
+       "The company hired ten new workers."
+      ],
+      "b": "sem",
+      "r": "After a long run of defeats, a club gets rid of its coach.",
+      "bf": [
+       "The club decided to ____ the coach after ten defeats in a row.",
+       "sack"
+      ],
+      "ad": [
+       "praise",
+       "train"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "word": "arrest",
+   "s": {
+    "i": 0,
+    "g": "the act of the police taking someone into custody",
+    "r": [
+     "neutral"
+    ],
+    "c": "Neutral in news; serious for the person arrested.",
+    "t": "News, crime reports and legal contexts.",
+    "n": "make an arrest; be under arrest; an arrest warrant. The noun matches the taught verb 'arrest'.",
+    "col": [
+     "made an arrest",
+     "under arrest"
+    ],
+    "d": [
+     {
+      "o": "trial",
+      "sh": "Both are steps in dealing with a crime.",
+      "di": "An arrest happens when police take a suspect; a trial comes later, in court.",
+      "ec": [
+       "Police made an arrest last night.",
+       "The trial begins next month."
+      ],
+      "b": "sem",
+      "r": "Being told of your right to remain silent happens at an arrest.",
+      "bf": [
+       "You are under ____; you have the right to remain silent.",
+       "arrest"
+      ],
+      "ad": [
+       "debate",
+       "pressure"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "word": "bark",
+   "s": {
+    "i": 3,
+    "g": "the short loud sound a dog makes",
+    "r": [
+     "neutral"
+    ],
+    "c": "Neutral; can sound sharp or threatening.",
+    "t": "Everyday; also in the idiom 'his bark is worse than his bite'.",
+    "n": "a dog's bark; 'His bark is worse than his bite' = he sounds angrier than he is. The noun of the taught verb 'bark'; not tree bark.",
+    "col": [
+     "a sharp bark",
+     "a loud bark"
+    ],
+    "d": [
+     {
+      "o": "howl",
+      "sh": "Both are sounds a dog can make.",
+      "di": "A bark is short and sharp; a howl is long and mournful, like a wolf at night.",
+      "ec": [
+       "The dog gave a loud bark.",
+       "We heard a wolf's howl in the hills."
+      ],
+      "b": "sem",
+      "r": "One short sound from a dog is a bark.",
+      "bf": [
+       "The dog gave one short ____ when the doorbell rang.",
+       "bark"
+      ],
+      "ad": [
+       "purr",
+       "roar"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "word": "check",
+   "s": {
+    "i": 5,
+    "g": "an examination to make sure something is correct, safe or working",
+    "r": [
+     "neutral"
+    ],
+    "c": "Neutral; suggests care and responsibility.",
+    "t": "Everyday, workplace and safety contexts.",
+    "n": "a safety check, a quick check, run/do a check on something. The noun of the taught verb 'check'; American 'check' also means a restaurant bill (a different sense).",
+    "col": [
+     "safety check",
+     "a quick check"
+    ],
+    "d": [
+     {
+      "o": "guess",
+      "sh": "Both can be ways of deciding something.",
+      "di": "A check finds out for sure; a guess is an answer without checking.",
+      "ec": [
+       "Do a quick check of your answers.",
+       "That was just a guess."
+      ],
+      "b": "sem",
+      "r": "Pilots inspect engines carefully; they do not guess.",
+      "bf": [
+       "Before the flight, the pilot does a final safety ____ of the engines.",
+       "check"
+      ],
+      "ad": [
+       "wish",
+       "rumor"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "word": "drain",
+   "s": {
+    "i": 6,
+    "g": "to remove the liquid from something, for example by pouring it away",
+    "r": [
+     "neutral"
+    ],
+    "c": "Neutral; a practical kitchen and household word.",
+    "t": "Cooking instructions and everyday housework.",
+    "n": "drain the pasta/vegetables; drain a tank. Different from the taught senses (a pipe for dirty water; to use up someone's energy).",
+    "col": [
+     "drain the pasta",
+     "drain the water"
+    ],
+    "d": [
+     {
+      "o": "fill",
+      "sh": "Both are about liquid going in or out.",
+      "di": "You fill something by putting liquid in; you drain it by letting the liquid out.",
+      "ec": [
+       "Drain the potatoes before mashing them.",
+       "Fill the pan with water."
+      ],
+      "b": "sem",
+      "r": "Cooked rice is served without its water.",
+      "bf": [
+       "Cook the rice for twelve minutes, then ____ it and serve.",
+       "drain"
+      ],
+      "ad": [
+       "bake",
+       "wrap"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "word": "fine",
+   "s": {
+    "i": 3,
+    "g": "of very high quality",
+    "r": [
+     "neutral"
+    ],
+    "c": "Positive; suggests refinement and good taste.",
+    "t": "Slightly formal; common with food, wine, art and craftsmanship.",
+    "n": "fine wine, fine dining, fine art, the finest materials. Different from 'fine' = OK and from the taught senses (precise or subtle; a money penalty).",
+    "col": [
+     "fine wines",
+     "fine dining",
+     "fine art"
+    ],
+    "d": [
+     {
+      "o": "cheap",
+      "sh": "Both describe the quality or price of things.",
+      "di": "Fine means of high quality; cheap means low in price and often low in quality.",
+      "ec": [
+       "They served fine wines.",
+       "We stayed in a cheap hotel."
+      ],
+      "b": "sem",
+      "r": "A restaurant famous for an excellent wine list offers high-quality dining.",
+      "bf": [
+       "The hotel restaurant is famous for ____ dining and an excellent wine list.",
+       "fine"
+      ],
+      "ad": [
+       "quick",
+       "plain"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "word": "flat",
+   "s": {
+    "i": 9,
+    "g": "(of a drink) no longer fizzy because the gas has escaped",
+    "r": [
+     "neutral"
+    ],
+    "c": "Slightly negative; a flat drink is disappointing.",
+    "t": "Everyday talk about drinks.",
+    "n": "go flat; flat beer/cola/lemonade. Different from the taught senses (level ground; an apartment).",
+    "col": [
+     "gone flat",
+     "flat beer"
+    ],
+    "d": [
+     {
+      "o": "fizzy",
+      "sh": "Both describe how a drink feels.",
+      "di": "A fizzy drink is full of bubbles; a flat one has lost them.",
+      "ec": [
+       "The cola has gone flat.",
+       "I prefer fizzy water."
+      ],
+      "b": "sem",
+      "r": "An open bottle loses its gas and goes flat.",
+      "bf": [
+       "Put the cap back on the cola, or it will go ____ by tomorrow.",
+       "flat"
+      ],
+      "ad": [
+       "loud",
+       "tall"
+      ]
+     },
+     {
+      "o": "stale",
+      "sh": "Both describe food or drink that is no longer fresh.",
+      "di": "A drink that has lost its bubbles is flat; bread, biscuits or air that are no longer fresh are stale.",
+      "ec": [
+       "The cola had gone flat.",
+       "The bread had gone stale."
+      ],
+      "b": "imp",
+      "r": "Lost bubbles are described as flat, not stale.",
+      "sc": [
+       "You pour a glass of lemonade from a bottle that was left open overnight. It tastes sweet, but there are no bubbles at all.",
+       "flat",
+       "A fizzy drink that has lost its gas is flat; 'stale' is for bread, cake or air."
+      ],
+      "ad": [
+       "sour"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "word": "pitch",
+   "s": {
+    "i": 0,
+    "g": "how high or low a sound or voice is",
+    "r": [
+     "neutral"
+    ],
+    "c": "Neutral; a descriptive word for sound.",
+    "t": "Music, speech and science.",
+    "n": "a high/low pitch; perfect pitch (naming any note by ear). Different from the taught senses (a sports field; to set up a tent).",
+    "col": [
+     "the pitch of her voice",
+     "high pitch",
+     "perfect pitch"
+    ],
+    "d": [
+     {
+      "o": "volume",
+      "sh": "Both describe a sound.",
+      "di": "Pitch is how high or low a sound is; volume is how loud or quiet it is.",
+      "ec": [
+       "Her voice rose in pitch.",
+       "Turn the volume down."
+      ],
+      "b": "sem",
+      "r": "Deep and high voices differ in how high the sound is.",
+      "bf": [
+       "Men's voices usually have a lower ____ than children's voices.",
+       "pitch"
+      ],
+      "ad": [
+       "speed",
+       "weight"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "word": "stock",
+   "s": {
+    "i": 10,
+    "g": "a liquid made by cooking bones, meat or vegetables in water, used for soups and sauces",
+    "r": [
+     "neutral"
+    ],
+    "c": "Neutral; a basic cooking word.",
+    "t": "Recipes and kitchen talk.",
+    "n": "chicken/vegetable stock; a stock cube. Different from the taught senses (goods in a shop; company shares).",
+    "col": [
+     "make stock",
+     "chicken stock"
+    ],
+    "d": [
+     {
+      "o": "sauce",
+      "sh": "Both are liquids used in cooking.",
+      "di": "Stock is the thin base liquid; a sauce is the finished, thicker liquid served with food.",
+      "ec": [
+       "Add a litre of chicken stock.",
+       "Pour the sauce over the pasta."
+      ],
+      "b": "sem",
+      "r": "Boiling bones in water makes the base liquid for soup.",
+      "bf": [
+       "Boil the chicken bones for hours to make a rich ____ for the soup.",
+       "stock"
+      ],
+      "ad": [
+       "flour",
+       "salad"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "word": "trust",
+   "s": {
+    "i": 0,
+    "g": "a legal arrangement in which someone manages money or property for the benefit of others",
+    "r": [
+     "formal"
+    ],
+    "c": "Neutral and technical; a legal and financial term.",
+    "t": "Legal, financial and family-planning contexts.",
+    "n": "put/place money in a trust; a trust fund; the trustees manage it. Different from the taught senses (believing someone is honest).",
+    "col": [
+     "in a trust",
+     "trust fund"
+    ],
+    "d": [
+     {
+      "o": "loan",
+      "sh": "Both are financial arrangements.",
+      "di": "A trust holds property for someone's benefit; a loan is money lent that must be paid back.",
+      "ec": [
+       "The house is held in a trust.",
+       "He took out a loan."
+      ],
+      "b": "sem",
+      "r": "Money kept for children until they grow up is held in a trust.",
+      "bf": [
+       "The money is held in a ____ until the children turn twenty-one.",
+       "trust"
+      ],
+      "ad": [
+       "debt",
+       "receipt"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "word": "yield",
+   "s": {
+    "i": 6,
+    "g": "to produce or provide something, such as results, information or profit",
+    "r": [
+     "formal"
+    ],
+    "c": "Neutral; slightly formal and precise.",
+    "t": "Research, business and formal reports; 'produce' or 'give' in everyday speech.",
+    "n": "yield results/evidence/profit/a return. Different from the taught senses (the amount produced; to give way).",
+    "col": [
+     "yield fresh evidence",
+     "yield results"
+    ],
+    "d": [
+     {
+      "o": "hide",
+      "sh": "Both can describe what happens to information.",
+      "di": "To yield results is to produce them; to hide something is to keep it out of sight.",
+      "ec": [
+       "The search yielded nothing.",
+       "He hid the letter."
+      ],
+      "b": "sem",
+      "r": "Experiments produce results; they don't hide them.",
+      "bf": [
+       "The new experiments did not ____ any useful results.",
+       "yield"
+      ],
+      "ad": [
+       "sleep",
+       "arrive"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

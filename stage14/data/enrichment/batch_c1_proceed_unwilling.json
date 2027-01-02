@@ -91,7 +91,7 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::789a52c22055bd4ea9a1beba71687dcb50ddf0192a58f7c2b7e0388bbc1417e5::oewn-proceed__2.32.00..",
             "basicSenseEvidence": "all",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 5.779
           },
           "level": "C1",
@@ -190,9 +190,97 @@
             "basicSenseId": "wn::611398f63577c8f4f210ba4921dc34df60a0aad06f2b9687ee64b7385ca3ace6::oewn-qualify__2.30.02..",
             "basicSenseEvidence": "first_taught_sense",
             "rule": "basic_sense",
-            "senseFrequencyPerMillion": 2.22
+            "senseFrequencyPerMillion": 1.85
           },
           "level": "B2",
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::611398f63577c8f4f210ba4921dc34df60a0aad06f2b9687ee64b7385ca3ace6::oewn-qualify__2.42.00..",
+          "pos": "verb",
+          "sourceDefinition": "prove capable or fit; meet requirements",
+          "coreGlossShort": "to reach the standard or meet the conditions needed to get or do something",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; a practical word for rules and requirements.",
+          "tone": "Official rules, benefits, sport and careers.",
+          "nuance": "qualify for something (a benefit, a final); qualify as a doctor. Different from the taught sense (to limit or soften a statement).",
+          "naturalCollocations": [
+            {
+              "phrase": "qualify for",
+              "source": "corpus"
+            },
+            {
+              "phrase": "qualify as",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Families must meet strict income requirements to qualify for the housing allowance.",
+              "note": "Polysemy sentence for this sense: meet eligibility requirements",
+              "source": "editorial"
+            },
+            {
+              "text": "Only athletes who finish in the top three qualify for the national championships.",
+              "note": "Collocation — A finishing position determines eligibility.",
+              "source": "editorial"
+            },
+            {
+              "text": "Do I still qualify for a student discount if I'm studying part time?",
+              "note": "Common usage — The speaker asks whether they meet a condition.",
+              "source": "editorial"
+            },
+            {
+              "text": "My income rose just enough to disqualify me last year, but I qualify for assistance again now.",
+              "note": "Nuance — A small change in income crosses an eligibility threshold.",
+              "source": "editorial"
+            },
+            {
+              "text": "How many more hours of supervised practice do you need to qualify as a driving instructor?",
+              "note": "Additional context — Training requirements govern entry into a profession.",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "deserve",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are about whether someone should get something.",
+              "distinction": "You qualify for something when you meet its conditions; you deserve something because of what you have done. 'Deserve' takes no 'for'.",
+              "exampleContrast": {
+                "target": "Low-income families qualify for the grant.",
+                "other": "After all that work, you deserve a rest."
+              },
+              "answerSafety": {
+                "basis": "grammatical_constraint",
+                "isSingleAnswerSafe": true,
+                "rationale": "Only 'qualify' takes 'for' + the benefit and means meeting its conditions."
+              },
+              "blankFillTest": {
+                "sentence": "Her income is too high, so she doesn't ____ for free school meals.",
+                "correctSpelling": "qualify"
+              },
+              "additionalDistractors": [
+                "earn",
+                "win"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 0 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 11.1,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::611398f63577c8f4f210ba4921dc34df60a0aad06f2b9687ee64b7385ca3ace6::oewn-qualify__2.30.02..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 1.85
+          },
           "tier": "B2_3"
         }
       ],
@@ -638,7 +726,7 @@
             "senseFrequencyPerMillion": 10.171
           },
           "level": "B2",
-          "tier": "B2_3"
+          "tier": "B2_2"
         }
       ],
       "excludedSenseRationale": "scarce has 3 Wordnet senses: the chosen adjective sense (deficient relative to demand) and two adverb senses ('only a very short time before' and 'almost not', as in the archaic/literary 'could scarce speak') -- the adverb senses are a now old-fashioned usage pattern (mostly seen in older literature) excluded as less relevant for a general learner's everyday and academic needs.",
@@ -843,7 +931,7 @@
             "senseFrequencyPerMillion": 7.4
           },
           "level": "B2",
-          "tier": "B2_3"
+          "tier": "B2_2"
         }
       ],
       "excludedSenseRationale": "unwilling has 2 Wordnet senses: the chosen 'not disposed to and refusing' (the dominant, general meaning) and 'in spite of contrary volition' (a narrower, more archaic-leaning usage closer to 'involuntary', excluded as less commonly needed).",

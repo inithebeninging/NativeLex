@@ -87,7 +87,7 @@
             "rule": "basic_sense",
             "senseFrequencyPerMillion": 22.634
           },
-          "tier": "B2_2"
+          "tier": "B2_1"
         },
         {
           "senseId": "wn::4e1d7abb8a7eb004f99440d0f35dcc1d6f240760bd0773d352b1525bbd565e6d::oewn-bank__1.17.01..",
@@ -153,7 +153,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "A1",
             "cefrpySource": "pos",
@@ -162,10 +162,10 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::4e1d7abb8a7eb004f99440d0f35dcc1d6f240760bd0773d352b1525bbd565e6d::oewn-bank__1.14.00..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 101.487
           },
-          "tier": "C1_1"
+          "tier": "B2_1"
         }
       ],
       "excludedSenseRationale": "bank has many WordNet senses; the rare ones (a tier of objects, a gambling house's funds, a banked road turn, a money box) are left out. The two senses learners meet constantly are kept: the money institution and the land beside a river.",
@@ -268,7 +268,7 @@
             "basicSenseId": "wn::b562f6b4707bfeb56c30c8d104c47238bf54ea8ba835b6c2f9f5feb0635a8a4d::oewn-bark__2.32.00..",
             "basicSenseEvidence": "all",
             "rule": "basic_sense",
-            "senseFrequencyPerMillion": 16.187
+            "senseFrequencyPerMillion": 15.235
           },
           "tier": "B2_2"
         },
@@ -356,9 +356,97 @@
             "basicSenseId": "wn::b562f6b4707bfeb56c30c8d104c47238bf54ea8ba835b6c2f9f5feb0635a8a4d::oewn-bark__2.32.00..",
             "basicSenseEvidence": "all",
             "rule": "basic_sense",
-            "senseFrequencyPerMillion": 11.562
+            "senseFrequencyPerMillion": 10.882
           },
           "tier": "B2_2"
+        },
+        {
+          "senseId": "wn::b562f6b4707bfeb56c30c8d104c47238bf54ea8ba835b6c2f9f5feb0635a8a4d::oewn-bark__1.11.00..",
+          "pos": "noun",
+          "sourceDefinition": "the sound made by a dog",
+          "coreGlossShort": "the short loud sound a dog makes",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; can sound sharp or threatening.",
+          "tone": "Everyday; also in the idiom 'his bark is worse than his bite'.",
+          "nuance": "a dog's bark; 'His bark is worse than his bite' = he sounds angrier than he is. The noun of the taught verb 'bark'; not tree bark.",
+          "naturalCollocations": [
+            {
+              "phrase": "a sharp bark",
+              "source": "editorial"
+            },
+            {
+              "phrase": "a loud bark",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "A single sharp bark from the kitchen woke everyone in the house.",
+              "note": "Polysemy sentence for this sense: a dog's sharp cry",
+              "source": "editorial"
+            },
+            {
+              "text": "Our dog gave a sharp bark when the letter slipped through the front door.",
+              "note": "Collocation — Sharp describes the sudden sound the dog made.",
+              "source": "editorial"
+            },
+            {
+              "text": "I could hear the neighbour's dog upstairs, and every bark set our puppy off again.",
+              "note": "Common usage — Each sound prompts another dog to respond.",
+              "source": "editorial"
+            },
+            {
+              "text": "The old dog's bark was barely more than a cough, but the puppy backed away.",
+              "note": "Nuance — The sound still carries a warning despite its weakness.",
+              "source": "editorial"
+            },
+            {
+              "text": "We recognised our missing terrier's distinctive bark coming from a shed two gardens away.",
+              "note": "Additional context — The sound identifies a particular dog.",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "howl",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are sounds a dog can make.",
+              "distinction": "A bark is short and sharp; a howl is long and mournful, like a wolf at night.",
+              "exampleContrast": {
+                "target": "The dog gave a loud bark.",
+                "other": "We heard a wolf's howl in the hills."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "One short sound from a dog is a bark."
+              },
+              "blankFillTest": {
+                "sentence": "The dog gave one short ____ when the doorbell rang.",
+                "correctSpelling": "bark"
+              },
+              "additionalDistractors": [
+                "purr",
+                "roar"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 0 of 5 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "average",
+            "corpusPerMillion": 37.0,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::b562f6b4707bfeb56c30c8d104c47238bf54ea8ba835b6c2f9f5feb0635a8a4d::oewn-bark__2.32.00..",
+            "basicSenseEvidence": "all",
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 2.176
+          },
+          "tier": "B2_3"
         }
       ],
       "excludedSenseRationale": "bark's senses for a sailing ship, covering or tanning with bark and stripping bark are rare or technical; the dog sound (verb) and the tree covering are the two everyday senses.",
@@ -438,7 +526,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "A1",
             "cefrpySource": "pos",
@@ -447,10 +535,10 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::b2066345bbaa0f452d61daca9b794cf3821b1205222808c2d39d4490cea3c726::oewn-bat__1.04.00..",
             "basicSenseEvidence": "all",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 0.41
           },
-          "tier": "C1_3"
+          "tier": "B2_3"
         },
         {
           "senseId": "wn::b2066345bbaa0f452d61daca9b794cf3821b1205222808c2d39d4490cea3c726::oewn-bat__1.05.00..",
@@ -626,7 +714,7 @@
             "rule": "basic_sense",
             "senseFrequencyPerMillion": 22.325
           },
-          "tier": "B2_2"
+          "tier": "B2_1"
         },
         {
           "senseId": "wn::7120501ee4aebe4f3c820350d7bc0deef32fc14b21f0f87df4444437595b4060::oewn-bow__2.38.00..",
@@ -701,7 +789,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "B2",
             "cefrpySource": "pos",
@@ -710,10 +798,10 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::7120501ee4aebe4f3c820350d7bc0deef32fc14b21f0f87df4444437595b4060::oewn-bow__1.06.01..",
             "basicSenseEvidence": "all",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 7.442
           },
-          "tier": "C1_1"
+          "tier": "B2_2"
         }
       ],
       "excludedSenseRationale": "bow has two pronunciations and many senses (a knot, a ship's front, a performer's bow, a curve); kept are the weapon /bou/ and the verb 'bend the head or body' /bau/, the two learners meet most.",
@@ -788,7 +876,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "B1",
             "cefrpySource": "pos",
@@ -797,10 +885,10 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::33829e45a9ddc70421baedb51413eb99d06e96e518c550c5d59998156f239b69::oewn-charge__2.31.12..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 1.257
           },
-          "tier": "C1_2"
+          "tier": "B2_3"
         },
         {
           "senseId": "wn::33829e45a9ddc70421baedb51413eb99d06e96e518c550c5d59998156f239b69::oewn-charge__1.04.00..",
@@ -873,7 +961,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "B1",
             "cefrpySource": "pos",
@@ -882,10 +970,10 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::33829e45a9ddc70421baedb51413eb99d06e96e518c550c5d59998156f239b69::oewn-charge__2.31.12..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 3.771
           },
-          "tier": "C1_2"
+          "tier": "B2_3"
         }
       ],
       "excludedSenseRationale": "charge has dozens of senses (electrical charge, a rush or attack, a person in your care, psychoanalytic energy, etc.). The two most common in everyday English are kept: 'ask for money' (verb) and 'in charge of' (responsibility).",
@@ -965,7 +1053,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "A2",
             "cefrpySource": "pos",
@@ -974,10 +1062,10 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::977a0be5b459b8914ab7c286cbb34e0945c0b1e0044ae532daaf1857fb6e8779::oewn-check__2.33.00..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
-            "senseFrequencyPerMillion": 17.92
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 17.752
           },
-          "tier": "C1_1"
+          "tier": "B2_2"
         },
         {
           "senseId": "wn::977a0be5b459b8914ab7c286cbb34e0945c0b1e0044ae532daaf1857fb6e8779::oewn-check__1.21.00..",
@@ -1063,7 +1151,95 @@
             "basicSenseId": "wn::977a0be5b459b8914ab7c286cbb34e0945c0b1e0044ae532daaf1857fb6e8779::oewn-check__2.33.00..",
             "basicSenseEvidence": "general",
             "rule": "basic_sense",
-            "senseFrequencyPerMillion": 22.136
+            "senseFrequencyPerMillion": 21.929
+          },
+          "tier": "B2_1"
+        },
+        {
+          "senseId": "wn::977a0be5b459b8914ab7c286cbb34e0945c0b1e0044ae532daaf1857fb6e8779::oewn-check__1.04.05..",
+          "pos": "noun",
+          "sourceDefinition": "the act of inspecting or verifying",
+          "coreGlossShort": "an examination to make sure something is correct, safe or working",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; suggests care and responsibility.",
+          "tone": "Everyday, workplace and safety contexts.",
+          "nuance": "a safety check, a quick check, run/do a check on something. The noun of the taught verb 'check'; American 'check' also means a restaurant bill (a different sense).",
+          "naturalCollocations": [
+            {
+              "phrase": "safety check",
+              "source": "editorial"
+            },
+            {
+              "phrase": "a quick check",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The engineer insisted on one final safety check before restarting the machinery.",
+              "note": "Polysemy sentence for this sense: an inspection",
+              "source": "editorial"
+            },
+            {
+              "text": "A quick check of the seating plan revealed that two guests had been assigned the same chair.",
+              "note": "Collocation — Examining the plan uncovers an error.",
+              "source": "editorial"
+            },
+            {
+              "text": "Can you run a check on the brakes before we drive into the mountains?",
+              "note": "Common usage — The driver requests an inspection of the brakes.",
+              "source": "editorial"
+            },
+            {
+              "text": "The lift passed its annual safety check in March, yet nobody had tested the alarm since.",
+              "note": "Nuance — The inspection verifies safety at a particular time.",
+              "source": "editorial"
+            },
+            {
+              "text": "A routine check of the accounts turned up several payments to a former employee.",
+              "note": "Additional context — An ordinary inspection reveals unexpected payments.",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "guess",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both can be ways of deciding something.",
+              "distinction": "A check finds out for sure; a guess is an answer without checking.",
+              "exampleContrast": {
+                "target": "Do a quick check of your answers.",
+                "other": "That was just a guess."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Pilots inspect engines carefully; they do not guess."
+              },
+              "blankFillTest": {
+                "sentence": "Before the flight, the pilot does a final safety ____ of the engines.",
+                "correctSpelling": "check"
+              },
+              "additionalDistractors": [
+                "wish",
+                "rumor"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 0 of 5 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 111.73,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::977a0be5b459b8914ab7c286cbb34e0945c0b1e0044ae532daaf1857fb6e8779::oewn-check__2.33.00..",
+            "basicSenseEvidence": "general",
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 11.487
           },
           "tier": "B2_2"
         }
@@ -1227,7 +1403,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 2 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "A2",
             "cefrpySource": "pos",
@@ -1236,10 +1412,10 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::3d33a7a9fa73abb366cbad34af4123d53f687f25b0e891f2d92e17899665627d::oewn-court__1.14.00..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 3.871
           },
-          "tier": "C1_2"
+          "tier": "B2_3"
         }
       ],
       "excludedSenseRationale": "court also means a royal household, a motel, an enclosed yard and 'respectful deference'; kept are the law court and the sports court, which cover most real use.",
@@ -1315,7 +1491,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "A2",
             "cefrpySource": "pos",
@@ -1324,10 +1500,10 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::b7078e5b59afcd1993649de42ef607e0b9baee77ffc5dad08eeb47da85abf36d::oewn-cover__1.06.02..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 17.51
           },
-          "tier": "C1_1"
+          "tier": "B2_2"
         }
       ],
       "excludedSenseRationale": "cover has many noun senses (bedding, a book cover, gunfire cover, a cover charge, a cover song) and verb senses (report on news, be enough money, travel a distance). The basic verb 'put something over' is kept; it is the meaning most examples show.",
@@ -1429,7 +1605,7 @@
             "rule": "basic_sense",
             "senseFrequencyPerMillion": 7.77
           },
-          "tier": "B2_3"
+          "tier": "B2_2"
         }
       ],
       "excludedSenseRationale": "draft also means a bank draft, a current of air, beer from a keg, a ship's depth and military conscription; the sense kept is 'a not-yet-final version of a document', which almost all examples show.",
@@ -1601,7 +1777,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 5 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "A1",
             "cefrpySource": "pos",
@@ -1610,10 +1786,10 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::bfc2f23ba08baaa6f77927aa2309dd775f3f9c89121997ed7d9b15c983a30308::oewn-drive__2.38.01..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 11.224
           },
-          "tier": "C1_1"
+          "tier": "B2_2"
         }
       ],
       "excludedSenseRationale": "drive has many senses (a motivation, a campaign, a golf shot, herding animals, a private road). Kept: the core verb 'operate a vehicle' and the computer storage 'drive', both frequent in the examples.",
@@ -1703,7 +1879,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 5 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "A2",
             "cefrpySource": "pos",
@@ -1712,10 +1888,102 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::85385c11e1397b76df2bbbca5c762478e9838e1e7406cc7ede9acae1d3a03535::oewn-figure__2.31.00..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
-            "senseFrequencyPerMillion": 3.374
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 3.355
           },
-          "tier": "C1_2"
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::85385c11e1397b76df2bbbca5c762478e9838e1e7406cc7ede9acae1d3a03535::oewn-figure__1.21.00..",
+          "pos": "noun",
+          "sourceDefinition": "an amount of money expressed numerically",
+          "coreGlossShort": "a number, especially an official amount or total",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; common in news, business and statistics.",
+          "tone": "News, business reports and everyday talk about money.",
+          "nuance": "A figure is a number given as a fact: sales figures, the official figure, a six-figure salary. For a single written symbol people say 'number' or 'digit'.",
+          "naturalCollocations": [
+            {
+              "phrase": "the figure quoted",
+              "source": "editorial"
+            },
+            {
+              "phrase": "sales figures",
+              "source": "editorial"
+            },
+            {
+              "phrase": "official figures",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The figure quoted in the newspaper excludes taxes and delivery charges.",
+              "note": "Polysemy sentence for this sense: a numerical amount",
+              "source": "editorial"
+            },
+            {
+              "text": "The company released its sales figures just minutes before the stock market closed.",
+              "note": "Collocation — The figures quantify the company's sales.",
+              "source": "editorial"
+            },
+            {
+              "text": "Do you have a rough figure for how much the repairs will cost?",
+              "note": "Common usage — The speaker wants an approximate numerical estimate.",
+              "source": "editorial"
+            },
+            {
+              "text": "The official figures count people who applied for help, leaving thousands who never filed a claim invisible.",
+              "note": "Nuance — The reported totals reflect the limits of the counting method.",
+              "source": "editorial"
+            },
+            {
+              "text": "The final figure includes the cost of moving every tenant into temporary accommodation.",
+              "note": "Additional context — The figure represents a total with several components.",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "digit",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both have to do with numbers.",
+              "distinction": "A digit is a single symbol from 0 to 9; a figure is a whole amount given as a fact, such as a total or a price.",
+              "exampleContrast": {
+                "target": "The official figure is 3.2 million.",
+                "other": "The code has six digits."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "An unemployment total is an amount, not a single symbol."
+              },
+              "blankFillTest": {
+                "sentence": "The government's latest unemployment ____ shows a small fall since spring.",
+                "correctSpelling": "figure"
+              },
+              "additionalDistractors": [
+                "shape",
+                "letter"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 0 of 5 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 196.83,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::85385c11e1397b76df2bbbca5c762478e9838e1e7406cc7ede9acae1d3a03535::oewn-figure__2.31.00..",
+            "basicSenseEvidence": "general",
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 1.118
+          },
+          "tier": "B2_3"
         }
       ],
       "excludedSenseRationale": "figure has many senses (a diagram, a number, a geometric shape, a notable person, the verb 'figure out'). The noun 'the shape of a person's body' is kept because it has clear, unambiguous examples; 'figure out' is a phrasal verb with its own entry.",
@@ -1927,7 +2195,7 @@
             "rule": "basic_sense",
             "senseFrequencyPerMillion": 23.691
           },
-          "tier": "B2_2"
+          "tier": "B2_1"
         },
         {
           "senseId": "wn::e18fa3dda67ab439f7a81b855e2d2427c3cf7f48fb0f28c743b142192a41beff::oewn-firm__5.00.00.resolute.00",
@@ -2007,7 +2275,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "B1",
             "cefrpySource": "pos",
@@ -2016,10 +2284,10 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::e18fa3dda67ab439f7a81b855e2d2427c3cf7f48fb0f28c743b142192a41beff::oewn-firm__1.14.00..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 9.755
           },
-          "tier": "C1_1"
+          "tier": "B2_2"
         }
       ],
       "excludedSenseRationale": "firm has many adjective senses (not soft, unchanging, steady, securely fixed, healthy tissue). Kept: the noun 'a business company' and the adjective 'determined, not changing', both frequent in the examples.",
@@ -2100,7 +2368,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "A1",
             "cefrpySource": "pos",
@@ -2109,10 +2377,10 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::df55e4df1c0bd28149cf57530c42b1fb21d390757dc7365b780d18220b384eae::oewn-flat__5.00.00.unerect.00",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
-            "senseFrequencyPerMillion": 11.33
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 11.193
           },
-          "tier": "C1_1"
+          "tier": "B2_2"
         },
         {
           "senseId": "wn::df55e4df1c0bd28149cf57530c42b1fb21d390757dc7365b780d18220b384eae::oewn-flat__5.00.00.even.01",
@@ -2188,7 +2456,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 5 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "B1",
             "cefrpySource": "pos",
@@ -2197,10 +2465,121 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::df55e4df1c0bd28149cf57530c42b1fb21d390757dc7365b780d18220b384eae::oewn-flat__5.00.00.unerect.00",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
-            "senseFrequencyPerMillion": 46.577
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 46.016
           },
-          "tier": "C1_1"
+          "tier": "B2_1"
+        },
+        {
+          "senseId": "wn::df55e4df1c0bd28149cf57530c42b1fb21d390757dc7365b780d18220b384eae::oewn-flat__5.00.00.noneffervescent.00",
+          "pos": "adjective",
+          "sourceDefinition": "having lost effervescence",
+          "coreGlossShort": "(of a drink) no longer fizzy because the gas has escaped",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Slightly negative; a flat drink is disappointing.",
+          "tone": "Everyday talk about drinks.",
+          "nuance": "go flat; flat beer/cola/lemonade. Different from the taught senses (level ground; an apartment).",
+          "naturalCollocations": [
+            {
+              "phrase": "gone flat",
+              "source": "editorial"
+            },
+            {
+              "phrase": "flat beer",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The lemonade had gone flat by the time we reached the picnic site.",
+              "note": "Polysemy sentence for this sense: without carbonation",
+              "source": "editorial"
+            },
+            {
+              "text": "By the time the speeches ended, the sparkling wine in our glasses had gone flat.",
+              "note": "Collocation — The wine lost its bubbles while it sat.",
+              "source": "editorial"
+            },
+            {
+              "text": "Could I get another soda, please, because this one tastes a bit flat?",
+              "note": "Common usage — The customer wants a drink with more fizz.",
+              "source": "editorial"
+            },
+            {
+              "text": "The cola was still ice cold, but it had gone completely flat overnight.",
+              "note": "Nuance — A drink can lose its fizz while remaining cold.",
+              "source": "editorial"
+            },
+            {
+              "text": "Even the cheapest sparkling water tastes better to me than a glass of flat champagne.",
+              "note": "Additional context — The comparison turns on the absence of bubbles.",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "fizzy",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe how a drink feels.",
+              "distinction": "A fizzy drink is full of bubbles; a flat one has lost them.",
+              "exampleContrast": {
+                "target": "The cola has gone flat.",
+                "other": "I prefer fizzy water."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "An open bottle loses its gas and goes flat."
+              },
+              "blankFillTest": {
+                "sentence": "Put the cap back on the cola, or it will go ____ by tomorrow.",
+                "correctSpelling": "flat"
+              },
+              "additionalDistractors": [
+                "loud",
+                "tall"
+              ]
+            },
+            {
+              "otherSpelling": "stale",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe food or drink that is no longer fresh.",
+              "distinction": "A drink that has lost its bubbles is flat; bread, biscuits or air that are no longer fresh are stale.",
+              "exampleContrast": {
+                "target": "The cola had gone flat.",
+                "other": "The bread had gone stale."
+              },
+              "answerSafety": {
+                "basis": "speaker_intent_or_impression",
+                "isSingleAnswerSafe": false,
+                "rationale": "Lost bubbles are described as flat, not stale."
+              },
+              "impressionChoice": {
+                "impressionDescription": "You pour a glass of lemonade from a bottle that was left open overnight. It tastes sweet, but there are no bubbles at all.",
+                "correctSpelling": "flat",
+                "whyCorrect": "A fizzy drink that has lost its gas is flat; 'stale' is for bread, cake or air."
+              },
+              "additionalDistractors": [
+                "sour"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 0 of 5 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 103.23,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::df55e4df1c0bd28149cf57530c42b1fb21d390757dc7365b780d18220b384eae::oewn-flat__5.00.00.unerect.00",
+            "basicSenseEvidence": "general",
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 1.244
+          },
+          "tier": "B2_3"
         }
       ],
       "excludedSenseRationale": "flat has many adjective senses (music, colour, taste, dull) and nouns (a flat tyre, a flat in music). Kept: the British noun 'apartment' and the basic adjective 'level, without slopes', which most examples show.",

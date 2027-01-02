@@ -101,11 +101,99 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::8eb5ab83664ff11245dfd97e3e2a12f8d3cf30a09a6c212d72ed985c5c7e21f4::oewn-lead__2.41.00..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
-            "senseFrequencyPerMillion": 1.978
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 1.963
           },
-          "level": "C1",
-          "tier": "C1_2"
+          "level": "B2",
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::8eb5ab83664ff11245dfd97e3e2a12f8d3cf30a09a6c212d72ed985c5c7e21f4::oewn-lead__2.38.01..",
+          "pos": "verb",
+          "sourceDefinition": "take somebody somewhere",
+          "coreGlossShort": "to take someone somewhere by going with them or in front of them",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; suggests care and knowing the way.",
+          "tone": "Everyday; common in tours, instructions and stories.",
+          "nuance": "lead someone to/through/into a place; past tense 'led'. 'Guide' is close but suggests someone who knows the place well. Different from the taught sense (to lead to a result).",
+          "naturalCollocations": [
+            {
+              "phrase": "lead the group",
+              "source": "editorial"
+            },
+            {
+              "phrase": "lead the way",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "A volunteer will lead the group through the narrow passages beneath the museum.",
+              "note": "Polysemy sentence for this sense: guide someone",
+              "source": "editorial"
+            },
+            {
+              "text": "I'll lead the way through the market while you keep an eye on the children.",
+              "note": "Collocation — The speaker walks ahead to show the route.",
+              "source": "editorial"
+            },
+            {
+              "text": "Could you lead us back to the car park before it gets dark?",
+              "note": "Common usage — The visitors want someone to guide them back.",
+              "source": "editorial"
+            },
+            {
+              "text": "Instead of pointing down the corridor, the nurse took my arm and led me to the ward.",
+              "note": "Nuance — The nurse accompanies the visitor in person.",
+              "source": "editorial"
+            },
+            {
+              "text": "A ranger will lead the group across the tidal flats while the water is low.",
+              "note": "Additional context — The ranger guides people across unfamiliar terrain.",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "follow",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both describe people moving together.",
+              "distinction": "If you lead, you go first and others come behind; if you follow, you go behind someone.",
+              "exampleContrast": {
+                "target": "She led the children across the road.",
+                "other": "The children followed her."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Someone walking in front is leading, not following."
+              },
+              "blankFillTest": {
+                "sentence": "Walk in front and ____ the visitors to the exit, so nobody gets lost.",
+                "correctSpelling": "lead"
+              },
+              "additionalDistractors": [
+                "push",
+                "carry"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 0 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 263.06,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::8eb5ab83664ff11245dfd97e3e2a12f8d3cf30a09a6c212d72ed985c5c7e21f4::oewn-lead__2.41.00..",
+            "basicSenseEvidence": "general",
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 64.783
+          },
+          "tier": "B2_1"
         }
       ],
       "excludedSenseRationale": "lead has 30 senses -- an unusually large number spanning noun (competitive advantage, evidence, introductory section, baseball position, the metal, a leash, a wire) and verb (guide, be in charge, result in, extend between points). Only the single most broadly useful figurative-causal verb sense was kept as core; the dozen-plus narrow noun senses (especially the unrelated metal-element and leash senses, which share only spelling/pronunciation with the 'guide' verb family in some inflections) and the many near-duplicate 'guide/be ahead' verb senses were excluded as too numerous and narrow to cover individually within this pass.",
@@ -207,11 +295,103 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::f5d816091d37cb3b591fd66de91a4a659ca8a61ef43a5fb16c2d5a97a14699d3::oewn-light__1.06.00..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
-            "senseFrequencyPerMillion": 12.23
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 12.198
           },
           "level": "C1",
           "tier": "C1_1"
+        },
+        {
+          "senseId": "wn::f5d816091d37cb3b591fd66de91a4a659ca8a61ef43a5fb16c2d5a97a14699d3::oewn-light__1.19.00..",
+          "pos": "noun",
+          "sourceDefinition": "(physics) electromagnetic radiation that can produce a visual sensation",
+          "coreGlossShort": "the brightness from the sun, a lamp or a fire that lets you see",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral, often positive; light is linked with warmth and clarity.",
+          "tone": "Everyday, descriptive and scientific writing alike.",
+          "nuance": "Uncountable in this sense: natural light, not enough light. 'A light' (countable) is a lamp. The taught sense 'in the light of' (understanding) is a different meaning.",
+          "naturalCollocations": [
+            {
+              "phrase": "natural light",
+              "source": "editorial"
+            },
+            {
+              "phrase": "bright light",
+              "source": "corpus"
+            },
+            {
+              "phrase": "the light",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "A little natural light entered the basement through a narrow window near the ceiling.",
+              "note": "Polysemy sentence for this sense: illumination",
+              "source": "editorial"
+            },
+            {
+              "text": "The photographer chose the upstairs studio because it gets natural light throughout the afternoon.",
+              "note": "Collocation — Daylight enters the room from outside.",
+              "source": "editorial"
+            },
+            {
+              "text": "Could you move over a little so you're not blocking the light from the window?",
+              "note": "Common usage — The speaker needs the window's brightness to see.",
+              "source": "editorial"
+            },
+            {
+              "text": "There was just enough light to see a face at the window, but not enough to recognise it.",
+              "note": "Nuance — The amount of illumination determines which details are visible.",
+              "source": "editorial"
+            },
+            {
+              "text": "A thin strip of light under the door told me someone was still awake.",
+              "note": "Additional context — Visible brightness escapes from the next room.",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "heat",
+              "otherHeadwordId": null,
+              "sharedMeaning": "The sun gives off both.",
+              "distinction": "Light lets you see; heat makes things warm.",
+              "exampleContrast": {
+                "target": "Open the curtains to let the light in.",
+                "other": "The heat of the sun burned his skin."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Reading needs something to see by, not warmth."
+              },
+              "blankFillTest": {
+                "sentence": "There wasn't enough ____ in the room to read, so she opened the curtains.",
+                "correctSpelling": "light"
+              },
+              "additionalDistractors": [
+                "noise",
+                "air"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 0 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "A1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 515.02,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::f5d816091d37cb3b591fd66de91a4a659ca8a61ef43a5fb16c2d5a97a14699d3::oewn-light__1.06.00..",
+            "basicSenseEvidence": "general",
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 90.805
+          },
+          "tier": "B2_1"
         }
       ],
       "excludedSenseRationale": "light has an unusually large 110 Wordnet senses across adjective (not heavy, pale, gentle, easily digested, promiscuous, and many more), noun (illumination, a lamp, an illuminated area, a beloved person, insight -- chosen), verb (ignite, land/alight, introduce light), and adverb. Given this scale, only ONE core sense was selected -- deliberately the abstract 'insight/understanding' noun sense, the single most useful ADVANCED meaning distinguishing a careful learner from one who only knows 'light' as illumination -- rather than attempting partial, necessarily arbitrary coverage of the other ~109 senses in this pass.",
@@ -614,7 +794,7 @@
             "levelBeforePolysemy": "C2",
             "basicSenseId": "wn::432783a964809fde7df899c5dfd7576a02f62e5ce2e5e8e911afabe75e516c82::oewn-pernicious__5.00.00.noxious.00",
             "basicSenseEvidence": "all",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 0.018
           },
           "level": "C2",
@@ -712,11 +892,99 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::b75d3700d58383f8f2cd3042ecbca26af125cca78d143d56488309811ba722b1::oewn-pound__1.23.09..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
-            "senseFrequencyPerMillion": 1.212
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 1.187
           },
-          "level": "C1",
-          "tier": "C1_2"
+          "level": "B2",
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::b75d3700d58383f8f2cd3042ecbca26af125cca78d143d56488309811ba722b1::oewn-pound__1.23.09..",
+          "pos": "noun",
+          "sourceDefinition": "16 ounces avoirdupois",
+          "coreGlossShort": "a unit of weight equal to about 454 grams (16 ounces)",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; a plain unit of measurement.",
+          "tone": "Everyday in the US and UK for food and body weight; written 'lb'.",
+          "nuance": "a pound of coffee, lose ten pounds. Not the British money 'pound' (£) and not the taught verb 'pound' (to hit hard).",
+          "naturalCollocations": [
+            {
+              "phrase": "a pound of",
+              "source": "corpus"
+            },
+            {
+              "phrase": "pounds of",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "We bought a pound of freshly roasted coffee from the market near the station.",
+              "note": "Polysemy sentence for this sense: a unit of weight",
+              "source": "editorial"
+            },
+            {
+              "text": "The recipe calls for a pound of ripe tomatoes and a handful of fresh basil.",
+              "note": "Collocation — The recipe specifies the weight of the tomatoes.",
+              "source": "editorial"
+            },
+            {
+              "text": "Could I have half a pound of thinly sliced turkey and two bread rolls, please?",
+              "note": "Common usage — A customer orders a measured weight of meat.",
+              "source": "editorial"
+            },
+            {
+              "text": "Last month my sister gave birth to a six-pound baby.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Yesterday I bought a three pound watermelon.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "kilo",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are units of weight.",
+              "distinction": "A kilo is 1,000 grams; a pound is less than half a kilo, about 454 grams.",
+              "exampleContrast": {
+                "target": "I lost five pounds last month.",
+                "other": "The bag weighs two kilos."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "About 454 grams is a pound; a kilo is 1,000 grams."
+              },
+              "blankFillTest": {
+                "sentence": "In the US, food labels show weight in ounces and the ____, which is about 454 grams.",
+                "correctSpelling": "pound"
+              },
+              "additionalDistractors": [
+                "liter",
+                "meter"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 0 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 56.98,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::b75d3700d58383f8f2cd3042ecbca26af125cca78d143d56488309811ba722b1::oewn-pound__1.23.09..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 27.302
+          },
+          "tier": "B2_1"
         }
       ],
       "excludedSenseRationale": "pound has 20 senses, the great majority of which are near-duplicate noun senses naming the basic monetary unit of a long list of different countries (Britain, Syria, Sudan, Lebanon, Ireland, Egypt, Cyprus) -- these were treated as one already-obvious 'unit of currency' meaning and excluded as core in favor of the more broadly useful, less obvious physical-impact verb sense, per the common-word methodology; the weight-unit noun sense and the 'enclosure for stray animals' noun sense were also excluded as narrower and less generally useful.",
@@ -810,11 +1078,109 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::590c90cb661e87bf4a2c0e53d0cf95123e9486106d42ff9267b42530b8558b50::oewn-principal__1.18.00..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
-            "senseFrequencyPerMillion": 0.801
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 0.791
           },
-          "level": "C1",
-          "tier": "C1_3"
+          "level": "C2",
+          "tier": "C2_2"
+        },
+        {
+          "senseId": "wn::590c90cb661e87bf4a2c0e53d0cf95123e9486106d42ff9267b42530b8558b50::oewn-principal__1.18.00..",
+          "pos": "noun",
+          "sourceDefinition": "the educator who has executive authority for a school",
+          "coreGlossShort": "the person in charge of a school",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; a job title that carries some authority.",
+          "tone": "Mainly American English; British schools say 'head teacher'.",
+          "nuance": "the school principal, the principal's office. Don't confuse it with 'principle' (a rule or belief), which sounds the same. Different from the taught money sense (the original sum of a loan).",
+          "naturalCollocations": [
+            {
+              "phrase": "the principal",
+              "source": "corpus"
+            },
+            {
+              "phrase": "school principal",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The principal invited parents to discuss the proposed changes to the school calendar.",
+              "note": "Polysemy sentence for this sense: a school leader",
+              "source": "editorial"
+            },
+            {
+              "text": "This school needs a new principal.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The principal asked the teacher to leave the premises.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "she sent unruly pupils to see the principal",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "The principal of our school is an American.",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Mr. Jackson is the principal of the high school that Tom goes to.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "Tom is a high school principal.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "professor",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are senior people in education.",
+              "distinction": "A principal runs a school; a professor teaches at a university.",
+              "exampleContrast": {
+                "target": "The principal spoke at the school assembly.",
+                "other": "The professor gave a lecture at the university."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "A playground fight is a school matter, handled by the principal."
+              },
+              "blankFillTest": {
+                "sentence": "The students were sent to the ____'s office after the fight in the playground.",
+                "correctSpelling": "principal"
+              },
+              "additionalDistractors": [
+                "pilot",
+                "banker"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 0 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 21.09,
+            "frequencyBand": "C1",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::590c90cb661e87bf4a2c0e53d0cf95123e9486106d42ff9267b42530b8558b50::oewn-principal__1.18.00..",
+            "basicSenseEvidence": "general",
+            "rule": "basic_sense",
+            "senseFrequencyPerMillion": 12.917
+          },
+          "tier": "B2_2"
         }
       ],
       "excludedSenseRationale": "principal has 7 senses across adjective ('most important element') and noun (the financial original-sum sense chosen, the school administrator, an actor in a leading role, a party to a financial transaction, and a criminal-law sense for any person involved in an offense). The well-known 'school principal' and 'most important' adjective senses were deliberately excluded as core, in favor of the less obvious financial/legal noun sense, per the methodology; the acting and criminal-law senses were excluded as narrower specialist usages.",

@@ -322,11 +322,11 @@
             "levelBeforePolysemy": "C2",
             "basicSenseId": "wn::2a1f1d6ea6caf13408d8d9f16d89c9154ed03ce58f7368e2db44dcffaec1f9b4::oewn-hesitant__5.00.00.indecisive.01",
             "basicSenseEvidence": "all",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 0.011
           },
-          "level": "C2",
-          "tier": "C2_3"
+          "level": "B2",
+          "tier": "B2_3"
         }
       ]
     },
@@ -565,11 +565,11 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::b9e63bbcde8aa153516092de509bdcfddcfdfe64258ec8e26726c54422842622::oewn-compliment__1.10.00..",
             "basicSenseEvidence": "all",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 0.262
           },
-          "level": "C1",
-          "tier": "C1_3"
+          "level": "B2",
+          "tier": "B2_3"
         }
       ]
     },
@@ -750,11 +750,11 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::ff7055e74fca93c10668e94bba14beff3477e9838e1ce53c50830d8185fda3d0::oewn-building__1.06.00..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 11.825
           },
-          "level": "C1",
-          "tier": "C1_1"
+          "level": "B2",
+          "tier": "B2_2"
         }
       ]
     },
@@ -890,7 +890,7 @@
             "basicSenseId": "wn::2daaafafeb7f4499cb7062a11b1213ed9f9687723bcb81349e6fbff3fda792a1::oewn-arrest__2.35.00..",
             "basicSenseEvidence": "general",
             "rule": "basic_sense",
-            "senseFrequencyPerMillion": 44.891
+            "senseFrequencyPerMillion": 44.301
           },
           "level": "B2",
           "tier": "B2_1"
@@ -958,11 +958,11 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::2daaafafeb7f4499cb7062a11b1213ed9f9687723bcb81349e6fbff3fda792a1::oewn-arrest__2.35.00..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
-            "senseFrequencyPerMillion": 1.283
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 1.266
           },
-          "level": "C1",
-          "tier": "C1_2"
+          "level": "C2",
+          "tier": "C2_2"
         },
         {
           "senseId": "wn::2daaafafeb7f4499cb7062a11b1213ed9f9687723bcb81349e6fbff3fda792a1::oewn-arrest__1.26.00..",
@@ -1026,11 +1026,99 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::2daaafafeb7f4499cb7062a11b1213ed9f9687723bcb81349e6fbff3fda792a1::oewn-arrest__2.35.00..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
-            "senseFrequencyPerMillion": 16.674
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 16.454
           },
-          "level": "C1",
-          "tier": "C1_1"
+          "level": "C2",
+          "tier": "C2_1"
+        },
+        {
+          "senseId": "wn::2daaafafeb7f4499cb7062a11b1213ed9f9687723bcb81349e6fbff3fda792a1::oewn-arrest__1.04.00..",
+          "pos": "noun",
+          "sourceDefinition": "the act of apprehending (especially apprehending a criminal)",
+          "coreGlossShort": "the act of the police taking someone into custody",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral in news; serious for the person arrested.",
+          "tone": "News, crime reports and legal contexts.",
+          "nuance": "make an arrest; be under arrest; an arrest warrant. The noun matches the taught verb 'arrest'.",
+          "naturalCollocations": [
+            {
+              "phrase": "made an arrest",
+              "source": "editorial"
+            },
+            {
+              "phrase": "under arrest",
+              "source": "corpus"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Police made an arrest after two witnesses independently identified the same driver.",
+              "note": "Polysemy sentence for this sense: an act of detention",
+              "source": "editorial"
+            },
+            {
+              "text": "Detectives made an arrest shortly after a shopkeeper handed over the security footage.",
+              "note": "Collocation — The police take a suspect into custody.",
+              "source": "editorial"
+            },
+            {
+              "text": "Am I under arrest, or am I free to leave the station now?",
+              "note": "Common usage — The speaker asks whether the police are detaining them.",
+              "source": "editorial"
+            },
+            {
+              "text": "Tom made a citizen's arrest.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            },
+            {
+              "text": "They said I was under arrest for killing Tom's horse.",
+              "note": "Real corpus sentence: both Stage7 sense-disambiguation methods matched it to this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "trial",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are steps in dealing with a crime.",
+              "distinction": "An arrest happens when police take a suspect; a trial comes later, in court.",
+              "exampleContrast": {
+                "target": "Police made an arrest last night.",
+                "other": "The trial begins next month."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Being told of your right to remain silent happens at an arrest."
+              },
+              "blankFillTest": {
+                "sentence": "You are under ____; you have the right to remain silent.",
+                "correctSpelling": "arrest"
+              },
+              "additionalDistractors": [
+                "debate",
+                "pressure"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 0 of 1 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "B2",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 96.2,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::2daaafafeb7f4499cb7062a11b1213ed9f9687723bcb81349e6fbff3fda792a1::oewn-arrest__2.35.00..",
+            "basicSenseEvidence": "general",
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 34.175
+          },
+          "tier": "B2_1"
         }
       ]
     }

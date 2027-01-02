@@ -11,6 +11,7 @@ contain, and where the sense is authored:
 
     python3 export_edx_requests.py                    # -> data/edx_fill/edx_requests.json
     python3 export_edx_requests.py --max-existing 3 --target 5
+    python3 export_edx_requests.py --sense-ids-file ids.txt --out data/edx_fill/x.json   # chosen senses only
 """
 import argparse
 import json
@@ -50,7 +51,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--max-existing', type=int, default=2, help='senses with at most this many examples')
     ap.add_argument('--target', type=int, default=5, help='examples a sense should end up with')
+    ap.add_argument('--sense-ids-file', type=Path, help='only these senses (one senseId per line), whatever their count')
+    ap.add_argument('--out', type=Path, default=OUT)
     args = ap.parse_args()
+    only = {l.strip() for l in args.sense_ids_file.read_text().splitlines() if l.strip()} if args.sense_ids_file else None
+    out_path = args.out if args.out.is_absolute() else Path.cwd() / args.out
 
     cards = json.loads(BUNDLE.read_text())['cards']
     items, problems = [], []
@@ -66,7 +71,10 @@ def main():
             forms = sorted({spelling, *[i['spelling'] for i in card['word']['inflections_and_derivatives']]} if card else {spelling})
             for pos_in_word, s in enumerate(w['coreSenses']):
                 ex = s['contextExamples']
-                if len(ex) > args.max_existing:
+                if only is not None:
+                    if s['senseId'] not in only or len(ex) >= args.target:
+                        continue
+                elif len(ex) > args.max_existing:
                     continue
                 if authored is not None:
                     loc = locate(authored, spelling, s['coreGlossShort'])
@@ -96,8 +104,8 @@ def main():
                 })
 
     items.sort(key=lambda x: (x['existingCount'], x['word'], x['senseId']))
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps({
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(json.dumps({
         'instructions': (
             'Fill "edx" for each item with "needed" new example sentences, as [sentence, note] pairs. '
             'Each sentence: one natural English sentence that uses the word in THIS sense (see gloss and '
@@ -111,7 +119,7 @@ def main():
         'count': len(items),
         'items': items,
     }, ensure_ascii=False, indent=2) + '\n')
-    print(f'{len(items)} sense(s) -> {OUT.relative_to(ROOT)}')
+    print(f'{len(items)} sense(s) -> {out_path}')
     by_kind = {}
     for it in items:
         by_kind[it['source']['kind']] = by_kind.get(it['source']['kind'], 0) + 1

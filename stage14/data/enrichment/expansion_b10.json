@@ -83,7 +83,7 @@
             "rule": "basic_sense",
             "senseFrequencyPerMillion": 24.419
           },
-          "tier": "B2_2"
+          "tier": "B2_1"
         }
       ],
       "excludedSenseRationale": "Taught: an act against religious or moral law (noun). The maths abbreviation (sin) and Hebrew letter are left out; the verb is close.",
@@ -329,7 +329,7 @@
             "rule": "basic_sense",
             "senseFrequencyPerMillion": 24.789
           },
-          "tier": "B2_2"
+          "tier": "B2_1"
         }
       ],
       "excludedSenseRationale": "Taught: a group of criminals. 'A group of friends' (the gang) is informal and close.",
@@ -518,7 +518,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "B2",
             "cefrpySource": "pos",
@@ -527,10 +527,10 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::73d805be762751aa4785797620b276477490af34ab027cbfcb75c1004dc63ded::oewn-manual__1.10.00..",
             "basicSenseEvidence": "first_taught_sense",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 4.995
           },
-          "tier": "C1_1"
+          "tier": "B2_3"
         }
       ],
       "excludedSenseRationale": "Taught: a book of instructions (noun), and done with the hands (adjective: manual work). The military drill is left out.",
@@ -1130,7 +1130,7 @@
             "rule": "basic_sense",
             "senseFrequencyPerMillion": 3.7
           },
-          "tier": "C1_2"
+          "tier": "C1_1"
         }
       ],
       "excludedSenseRationale": "Taught: the length of time something lasts (attention span, life span). Bridge spans and 'spick and span' (very clean) are left for later.",
@@ -1587,7 +1587,95 @@
             "basicSenseId": "wn::c1eb22dcf69c5a15b59f3b685b8c7283d9a8b5acb3a9a9ef1f146837e1e8c713::oewn-premium__1.21.02..",
             "basicSenseEvidence": "first_taught_sense",
             "rule": "basic_sense",
-            "senseFrequencyPerMillion": 0.74
+            "senseFrequencyPerMillion": 0.37
+          },
+          "tier": "C1_3"
+        },
+        {
+          "senseId": "wn::c1eb22dcf69c5a15b59f3b685b8c7283d9a8b5acb3a9a9ef1f146837e1e8c713::oewn-premium__1.21.00..",
+          "pos": "noun",
+          "sourceDefinition": "the amount that something in scarce supply is valued above its nominal value",
+          "coreGlossShort": "an extra amount paid above the normal price, for something better or in short supply",
+          "register": [
+            "neutral"
+          ],
+          "connotation": "Neutral; often implies the extra cost is worth it.",
+          "tone": "Business, shopping and travel contexts.",
+          "nuance": "pay a premium for something; at a premium = scarce and expensive. Different from the taught sense (an insurance premium, a regular payment).",
+          "naturalCollocations": [
+            {
+              "phrase": "pay a premium",
+              "source": "corpus"
+            },
+            {
+              "phrase": "at a premium",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Passengers pay a premium for seats offering more room on overnight flights.",
+              "note": "Polysemy sentence for this sense: an additional charge",
+              "source": "editorial"
+            },
+            {
+              "text": "Collectors often pay a premium for first editions that still have their original dust jackets.",
+              "note": "Collocation — Collectors spend extra for a desirable feature.",
+              "source": "editorial"
+            },
+            {
+              "text": "How much of a premium would we pay to have the sofa delivered tomorrow?",
+              "note": "Common usage — The buyer asks about the extra cost of faster delivery.",
+              "source": "editorial"
+            },
+            {
+              "text": "The two rooms were identical, yet the hotel charged a hefty premium for a glimpse of the sea.",
+              "note": "Nuance — A small benefit commands a substantial extra charge.",
+              "source": "editorial"
+            },
+            {
+              "text": "they paid a premium for access to water",
+              "note": "Real corpus sentence: Stage7 sense disambiguation confirmed it for this sense.",
+              "source": "corpus"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "discount",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both change the usual price.",
+              "distinction": "A premium is extra money above the usual price; a discount is money taken off it.",
+              "exampleContrast": {
+                "target": "Buyers pay a premium for homes near good schools.",
+                "other": "Students get a discount at the cinema."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Paying more because something is better is a premium."
+              },
+              "blankFillTest": {
+                "sentence": "Customers happily pay a ____ for organic fruit because they believe it tastes better.",
+                "correctSpelling": "premium"
+              },
+              "additionalDistractors": [
+                "refund",
+                "receipt"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 0 of 4 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B1",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 0.74,
+            "frequencyBand": "C2",
+            "levelBeforePolysemy": "C1",
+            "basicSenseId": "wn::c1eb22dcf69c5a15b59f3b685b8c7283d9a8b5acb3a9a9ef1f146837e1e8c713::oewn-premium__1.21.02..",
+            "basicSenseEvidence": "first_taught_sense",
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 0.37
           },
           "tier": "C1_3"
         }
@@ -1678,7 +1766,7 @@
             "rule": "basic_sense",
             "senseFrequencyPerMillion": 8.14
           },
-          "tier": "B2_3"
+          "tier": "B2_2"
         }
       ],
       "excludedSenseRationale": "Taught: serious spoken or written communication, especially public or academic language. Religious sermons and the verb are dated.",
@@ -2115,7 +2203,7 @@
             "rule": "basic_sense",
             "senseFrequencyPerMillion": 1.11
           },
-          "tier": "C1_3"
+          "tier": "C1_2"
         }
       ],
       "excludedSenseRationale": "Taught: a line on a map joining points of equal height, and the outline / shape of something. The make-up verb is close.",

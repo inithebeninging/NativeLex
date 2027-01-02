@@ -85,8 +85,8 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::b2f101290b5357a9e42e1cb6f92fa9f19d88569c20d55a278441d9d459519119::oewn-yield__2.40.02..",
             "basicSenseEvidence": "all",
-            "rule": "advanced_sense_plus_one",
-            "senseFrequencyPerMillion": 6.968
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 6.601
           },
           "tier": "C1_1"
         },
@@ -180,10 +180,98 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::b2f101290b5357a9e42e1cb6f92fa9f19d88569c20d55a278441d9d459519119::oewn-yield__2.40.02..",
             "basicSenseEvidence": "all",
-            "rule": "advanced_sense_plus_one",
-            "senseFrequencyPerMillion": 6.968
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 6.601
           },
           "tier": "C1_1"
+        },
+        {
+          "senseId": "wn::b2f101290b5357a9e42e1cb6f92fa9f19d88569c20d55a278441d9d459519119::oewn-yield__2.36.00..",
+          "pos": "verb",
+          "sourceDefinition": "give or supply",
+          "coreGlossShort": "to produce or provide something, such as results, information or profit",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral; slightly formal and precise.",
+          "tone": "Research, business and formal reports; 'produce' or 'give' in everyday speech.",
+          "nuance": "yield results/evidence/profit/a return. Different from the taught senses (the amount produced; to give way).",
+          "naturalCollocations": [
+            {
+              "phrase": "yield fresh evidence",
+              "source": "editorial"
+            },
+            {
+              "phrase": "yield results",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "The investigation may yield fresh evidence about the origins of the disputed painting.",
+              "note": "Polysemy sentence for this sense: produce a result",
+              "source": "editorial"
+            },
+            {
+              "text": "A second search of the riverbank could yield fresh evidence about the missing boat.",
+              "note": "Collocation — The search may produce new evidence.",
+              "source": "editorial"
+            },
+            {
+              "text": "How long do you think it will take for the new approach to yield results?",
+              "note": "Common usage — The speaker asks when an effort will produce an outcome.",
+              "source": "editorial"
+            },
+            {
+              "text": "Months of interviews yielded a single useful lead, but it changed the course of the investigation.",
+              "note": "Nuance — The verb links a long effort to a small but valuable result.",
+              "source": "editorial"
+            },
+            {
+              "text": "The same survey can yield very different answers depending on how the questions are phrased.",
+              "note": "Additional context — The wording influences the outcome of the survey.",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "hide",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both can describe what happens to information.",
+              "distinction": "To yield results is to produce them; to hide something is to keep it out of sight.",
+              "exampleContrast": {
+                "target": "The search yielded nothing.",
+                "other": "He hid the letter."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Experiments produce results; they don't hide them."
+              },
+              "blankFillTest": {
+                "sentence": "The new experiments did not ____ any useful results.",
+                "correctSpelling": "yield"
+              },
+              "additionalDistractors": [
+                "sleep",
+                "arrive"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 0 of 5 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C1",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 41.81,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::b2f101290b5357a9e42e1cb6f92fa9f19d88569c20d55a278441d9d459519119::oewn-yield__2.40.02..",
+            "basicSenseEvidence": "all",
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 2.2
+          },
+          "tier": "C1_2"
         }
       ],
       "excludedSenseRationale": "yield has many senses (income from property, give way under pressure, surrender, be the cause of). Kept: the noun 'amount produced' (crop yield) and the verb 'give way to traffic or pressure'.",
@@ -269,7 +357,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "B2",
             "cefrpySource": "pos",
@@ -278,10 +366,10 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::74aefd115ad9c04450008c794acfd7901d9307a10df73fc96a734989aed29c48::oewn-conduct__1.04.00..",
             "basicSenseEvidence": "all",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 6.613
           },
-          "tier": "C1_1"
+          "tier": "B2_3"
         },
         {
           "senseId": "wn::74aefd115ad9c04450008c794acfd7901d9307a10df73fc96a734989aed29c48::oewn-conduct__1.04.00..",
@@ -638,7 +726,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 5 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "B2",
             "cefrpySource": "pos",
@@ -647,10 +735,10 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::102e069c3720545aa2d57c42829b73b9b3d49f9fa0c35e8bbfa22838dc9fd30e::oewn-odd__5.00.00.strange.00",
             "basicSenseEvidence": "all",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 7.497
           },
-          "tier": "C1_1"
+          "tier": "B2_2"
         }
       ],
       "excludedSenseRationale": "odd also means 'remaining from a pair' (an odd sock), 'a few more than' (thirty odd) and 'not used up'. Kept: 'strange' and 'not divisible by two' (odd numbers).",
@@ -941,7 +1029,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "A2",
             "cefrpySource": "pos",
@@ -950,10 +1038,10 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::e442e8a11b46e65a7e37dee364d3d79b2cbf4e881a69fe213f500302b2fddb14::oewn-tear__2.35.00..",
             "basicSenseEvidence": "all",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 6.034
           },
-          "tier": "C1_1"
+          "tier": "B2_3"
         },
         {
           "senseId": "wn::e442e8a11b46e65a7e37dee364d3d79b2cbf4e881a69fe213f500302b2fddb14::oewn-tear__2.35.00..",
@@ -1212,7 +1300,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 5 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "B1",
             "cefrpySource": "pos",
@@ -1221,10 +1309,10 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::da6a726b1a6357b471534732097c09cbef6a53b5bda28e4d8f62c08590561eb0::oewn-fair__3.00.03..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 0.801
           },
-          "tier": "C1_3"
+          "tier": "B2_3"
         }
       ],
       "excludedSenseRationale": "fair has many senses (pale hair or skin, sunny weather, beautiful, a fair copy, a baseball term). Kept: 'treating people equally' and the noun 'a public event with stalls and rides'.",
@@ -1414,7 +1502,7 @@
             "rule": "basic_sense",
             "senseFrequencyPerMillion": 7.982
           },
-          "tier": "B2_3"
+          "tier": "B2_2"
         }
       ],
       "excludedSenseRationale": "spare also means thin, simple in style, a spare in bowling and 'not harm' (spare someone's life). Kept: the adjective 'extra, kept in reserve' and 'free time' (spare time).",
@@ -1504,7 +1592,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "B2",
             "cefrpySource": "pos",
@@ -1513,10 +1601,10 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::4e2628962376c95e2f227d1ff08120c820e2dffa636865a521747831d98ed1b5::oewn-tender__3.00.03..",
             "basicSenseEvidence": "all",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 4.168
           },
-          "tier": "C1_2"
+          "tier": "B2_3"
         },
         {
           "senseId": "wn::4e2628962376c95e2f227d1ff08120c820e2dffa636865a521747831d98ed1b5::oewn-tender__3.00.03..",
@@ -1694,7 +1782,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "B1",
             "cefrpySource": "pos",
@@ -1703,10 +1791,10 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::c9613997237f65491e06a014bcfff2df59b60534cf4c5d1eaf001e4764d4f15b::oewn-trace__1.10.01..",
             "basicSenseEvidence": "all",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 6.105
           },
-          "tier": "C1_1"
+          "tier": "B2_3"
         },
         {
           "senseId": "wn::c9613997237f65491e06a014bcfff2df59b60534cf4c5d1eaf001e4764d4f15b::oewn-trace__2.31.00..",
@@ -1782,7 +1870,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 5 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "B2",
             "cefrpySource": "pos",
@@ -1791,10 +1879,10 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::c9613997237f65491e06a014bcfff2df59b60534cf4c5d1eaf001e4764d4f15b::oewn-trace__1.10.01..",
             "basicSenseEvidence": "all",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 8.547
           },
-          "tier": "C1_1"
+          "tier": "B2_2"
         }
       ],
       "excludedSenseRationale": "trace also means a harness strap, a drawing made by tracing and 'follow the course of development'. Kept: the noun 'a sign or small amount left behind' and the verb 'find where someone or something is'.",
@@ -1884,7 +1972,7 @@
             "basicSenseId": "wn::01befc8002e096a3dae61d300a623f518fee8493f537cf985555dbeb39aeaa45::oewn-trust__2.31.00..",
             "basicSenseEvidence": "general",
             "rule": "basic_sense",
-            "senseFrequencyPerMillion": 76.813
+            "senseFrequencyPerMillion": 76.379
           },
           "tier": "B2_1"
         },
@@ -1973,7 +2061,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 2 of 5 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "B2",
             "cefrpySource": "pos",
@@ -1982,10 +2070,98 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::01befc8002e096a3dae61d300a623f518fee8493f537cf985555dbeb39aeaa45::oewn-trust__2.31.00..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
-            "senseFrequencyPerMillion": 4.415
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 4.39
           },
-          "tier": "C1_2"
+          "tier": "B2_3"
+        },
+        {
+          "senseId": "wn::01befc8002e096a3dae61d300a623f518fee8493f537cf985555dbeb39aeaa45::oewn-trust__1.21.03..",
+          "pos": "noun",
+          "sourceDefinition": "something (as property) held by one party (the trustee) for the benefit of another (the beneficiary)",
+          "coreGlossShort": "a legal arrangement in which someone manages money or property for the benefit of others",
+          "register": [
+            "formal"
+          ],
+          "connotation": "Neutral and technical; a legal and financial term.",
+          "tone": "Legal, financial and family-planning contexts.",
+          "nuance": "put/place money in a trust; a trust fund; the trustees manage it. Different from the taught senses (believing someone is honest).",
+          "naturalCollocations": [
+            {
+              "phrase": "in a trust",
+              "source": "editorial"
+            },
+            {
+              "phrase": "trust fund",
+              "source": "editorial"
+            }
+          ],
+          "contextExamples": [
+            {
+              "text": "Her grandfather placed the property in a trust for the benefit of future generations.",
+              "note": "Polysemy sentence for this sense: a legal arrangement for assets",
+              "source": "editorial"
+            },
+            {
+              "text": "The family placed the shares in a trust to pay for the children's education.",
+              "note": "Collocation — Assets are held for designated beneficiaries.",
+              "source": "editorial"
+            },
+            {
+              "text": "Who manages the money in the trust until the twins turn eighteen?",
+              "note": "Common usage — Someone administers the funds on behalf of the children.",
+              "source": "editorial"
+            },
+            {
+              "text": "Under the terms of the trust, she receives the rental income while the trustees retain control of the property.",
+              "note": "Nuance — The right to income is separate from control of the assets.",
+              "source": "editorial"
+            },
+            {
+              "text": "The lawyer drew up a trust to cover his son's care after his death.",
+              "note": "Additional context — The legal arrangement provides for a beneficiary over time.",
+              "source": "editorial"
+            }
+          ],
+          "synonymDiscriminations": [
+            {
+              "otherSpelling": "loan",
+              "otherHeadwordId": null,
+              "sharedMeaning": "Both are financial arrangements.",
+              "distinction": "A trust holds property for someone's benefit; a loan is money lent that must be paid back.",
+              "exampleContrast": {
+                "target": "The house is held in a trust.",
+                "other": "He took out a loan."
+              },
+              "answerSafety": {
+                "basis": "semantic_incompatibility",
+                "isSingleAnswerSafe": true,
+                "rationale": "Money kept for children until they grow up is held in a trust."
+              },
+              "blankFillTest": {
+                "sentence": "The money is held in a ____ until the children turn twenty-one.",
+                "correctSpelling": "trust"
+              },
+              "additionalDistractors": [
+                "debt",
+                "receipt"
+              ]
+            }
+          ],
+          "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 0 of 5 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
+          "level": "C2",
+          "levelEvidence": {
+            "cefrpy": "B2",
+            "cefrpySource": "pos",
+            "corpusPerMillion": 155.39,
+            "frequencyBand": "B2",
+            "levelBeforePolysemy": "B2",
+            "basicSenseId": "wn::01befc8002e096a3dae61d300a623f518fee8493f537cf985555dbeb39aeaa45::oewn-trust__2.31.00..",
+            "basicSenseEvidence": "general",
+            "rule": "reviewed",
+            "senseFrequencyPerMillion": 11.413
+          },
+          "tier": "C2_1"
         }
       ],
       "excludedSenseRationale": "trust also means a legal arrangement for property and a group of companies (antitrust). Kept: the verb 'believe someone is honest' and the noun 'confidence in someone'.",
@@ -2081,10 +2257,10 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::9aee30d6bde81b0b532215af7460e0d110e66623677e0f068dc20759b7f94749::oewn-vessel__1.08.00..",
             "basicSenseEvidence": "all",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 0.841
           },
-          "tier": "C1_3"
+          "tier": "C1_2"
         },
         {
           "senseId": "wn::9aee30d6bde81b0b532215af7460e0d110e66623677e0f068dc20759b7f94749::oewn-vessel__1.08.00..",
@@ -2266,7 +2442,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "B2",
             "cefrpySource": "pos",
@@ -2275,10 +2451,10 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::e29d5d4389ba3ce6560babc056af95f752866194ac9c2328c03ef03409caac61::oewn-appeal__2.41.00..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 0.748
           },
-          "tier": "C1_3"
+          "tier": "B2_3"
         },
         {
           "senseId": "wn::e29d5d4389ba3ce6560babc056af95f752866194ac9c2328c03ef03409caac61::oewn-appeal__2.41.00..",
@@ -2441,7 +2617,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "A2",
             "cefrpySource": "average",
@@ -2450,10 +2626,10 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::7d540111ef92fd16337bbce643a5aabe7a503ef8cad0a004dc7c3fcafe5a287b::oewn-bill__1.10.04..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 9.258
           },
-          "tier": "C1_1"
+          "tier": "B2_2"
         },
         {
           "senseId": "wn::7d540111ef92fd16337bbce643a5aabe7a503ef8cad0a004dc7c3fcafe5a287b::oewn-bill__1.10.04..",
@@ -2612,7 +2788,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "A1",
             "cefrpySource": "pos",
@@ -2621,10 +2797,10 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::9b71b1c022bd84e4d9b4aef5507b0818b6f39da332bf32b2973452be3d5f6774::oewn-board__1.14.00..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 3.652
           },
-          "tier": "C1_2"
+          "tier": "B2_3"
         },
         {
           "senseId": "wn::9b71b1c022bd84e4d9b4aef5507b0818b6f39da332bf32b2973452be3d5f6774::oewn-board__1.14.00..",
@@ -2788,7 +2964,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 3 of 3 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "A2",
             "cefrpySource": "pos",
@@ -2797,10 +2973,10 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::fcce49047e714afffc4f1581b5ce472263ed7631521c9c8d5bcded98d3988d6d::oewn-branch__1.14.00..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 0.57
           },
-          "tier": "C1_3"
+          "tier": "B2_3"
         },
         {
           "senseId": "wn::fcce49047e714afffc4f1581b5ce472263ed7631521c9c8d5bcded98d3988d6d::oewn-branch__1.14.00..",
@@ -2969,7 +3145,7 @@
             }
           ],
           "groundingNotes": "sourceDefinition copied verbatim from the Core220 bundle (Open English Wordnet). 1 of 6 context examples are real corpus sentences from this word's Stage7 selection, chosen because they use this sense; gloss, nuance and contrasts follow the WordNet definition and those examples.",
-          "level": "C1",
+          "level": "B2",
           "levelEvidence": {
             "cefrpy": "B2",
             "cefrpySource": "pos",
@@ -2978,10 +3154,10 @@
             "levelBeforePolysemy": "B2",
             "basicSenseId": "wn::038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431::oewn-cast__1.06.02..",
             "basicSenseEvidence": "general",
-            "rule": "advanced_sense_plus_one",
+            "rule": "reviewed",
             "senseFrequencyPerMillion": 5.245
           },
-          "tier": "C1_1"
+          "tier": "B2_3"
         },
         {
           "senseId": "wn::038923fa2541552bce51f5a4a632f32e727e73ceeda6ec93192d700bb3d8b431::oewn-cast__1.06.02..",
