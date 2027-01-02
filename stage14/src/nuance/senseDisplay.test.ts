@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { findCollocation, hasDeepCard, sensesInDisplayOrder } from './senseDisplay.js';
+import { findBlankCollocation, findCollocation, hasDeepCard, sensesInDisplayOrder } from './senseDisplay.js';
 
 describe('word card display helpers', () => {
   it('orders senses easier first without changing the data, ties keep their order', () => {
@@ -21,5 +21,20 @@ describe('word card display helpers', () => {
     expect(hasDeepCard(bare, 1)).toBe(true);
     expect(hasDeepCard({ ...bare, intensity: 3 }, 0)).toBe(true);
     expect(hasDeepCard({ ...bare, nuance: 'x' }, 0)).toBe(true);
+  });
+});
+
+describe('findBlankCollocation', () => {
+  it('finds the collocation around the blank, with regular endings on the partner', () => {
+    const p = 'She writes a ____ every week.';
+    const m = findBlankCollocation(p, ['write a letter'], ['letter', 'letters']);
+    expect(m && p.slice(m.start, m.end)).toBe('writes a ____');
+    const q = '빈칸: "We need to ____ a decision soon."';
+    const n = findBlankCollocation(q, ['make a decision'], ['make', 'made', 'makes']);
+    expect(n && q.slice(n.start, n.end)).toBe('____ a decision');
+  });
+  it('null without a blank or without a matching collocation', () => {
+    expect(findBlankCollocation('He writes letters.', ['write a letter'], ['letter'])).toBeNull();
+    expect(findBlankCollocation('He writes ____.', ['make a decision'], ['decision'])).toBeNull();
   });
 });

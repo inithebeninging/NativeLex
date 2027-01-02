@@ -31,7 +31,7 @@ import type { EnrichedSense } from '../../../../stage14/src/types.js';
 import { crossWaveUnresolvedHeadwordIds } from '../../../../stage14/src/lessonWave/crossWaveReview.js';
 import { totalExposuresForHeadword, hasUnmetGraduationSignal, prioritizeByExposureAndSignals, applyExposureHold, heldReviewDue } from '../../../../stage14/src/lessonWave/exposurePriority.js';
 import { intensityAndCompare, NUANCE_TONE_LABELS, registerPills, toneBadge, toneBarClass } from '../nuanceScale.js';
-import { findCollocation, hasDeepCard, sensesInDisplayOrder } from '../../../../stage14/src/nuance/senseDisplay.js';
+import { findBlankCollocation, findCollocation, hasDeepCard, sensesInDisplayOrder } from '../../../../stage14/src/nuance/senseDisplay.js';
 import { displayTone } from '../../../../stage14/src/nuance/displayTone.js';
 import { buildPrecheckItems, isPrecheckActive, offerPrecheck, onPrecheckAction, renderPrecheck, takePrecheckTeachDirect } from './precheck.js';
 
@@ -1092,6 +1092,22 @@ function highlightWord(text: string, forms: readonly string[]): string {
 }
 
 
+/** A blank-fill prompt with the collocation around the blank softly highlighted (the blank stays
+ * a blank, so nothing is given away). A typed blank with no such collocation gets the answer's
+ * first letter as a hint instead, so "He writes ____" is not open to any word. Rendered inside
+ * <p class="definition">; the hint closes it and opens its own paragraph. */
+function blankPromptHtml(q: GeneratedQuestion, card: Card, answered: boolean): string {
+  if (!/_{2,}/.test(q.prompt)) return escapeHtml(q.prompt);
+  const forms = [card.word.spelling, ...card.word.inflections_and_derivatives.map((i) => i.spelling)];
+  const collocations = (app.enrichment.get(q.headwordId)?.coreSenses ?? []).flatMap((s) => s.naturalCollocations.map((c) => c.phrase));
+  const c = findBlankCollocation(q.prompt, collocations, forms);
+  if (c) return `${escapeHtml(q.prompt.slice(0, c.start))}<span class="colloc-mark" title="Collocation">${escapeHtml(q.prompt.slice(c.start, c.end))}</span>${escapeHtml(q.prompt.slice(c.end))}`;
+  const first = q.correctAnswer.trim().charAt(0);
+  // Typed prompts that already carry their own letter hint ("힌트: s_____") need no second one.
+  if (answered || !q.answerMode.startsWith('typed') || !first || /힌트|hint/i.test(q.prompt)) return escapeHtml(q.prompt);
+  return `${escapeHtml(q.prompt)}</p><p class="muted blank-hint" style="margin-top:4px;font-size:14px">Hint: starts with <strong>${escapeHtml(first)}</strong>`;
+}
+
 /** Like highlightWord, plus a soft highlight on a collocation of the word when the sentence holds
  * one. Only for screens where the answer is already known (teach, recap, feedback) -- never in
  * a question, so it can't give an answer away. */
@@ -1270,7 +1286,7 @@ function renderActiveSession(main: HTMLElement): void {
     <div class="study-meta"><span>${session.index + 1} of ${session.plan.items.length}</span><span class="pill">${escapeHtml(q.questionType)}</span></div>
     <section class="study-card">
       ${!graded && (q.answerMode.startsWith('typed') || answerIsTarget(q, targetForms(card))) ? '' : `<span class="eyebrow muted">${escapeHtml(card.word.spelling)}</span>`}
-      <p class="definition" style="margin-top:14px">${escapeHtml(q.answerMode === 'reassembly' ? '다음 단어들을 올바른 순서로 입력해 문장을 완성하세요.' : q.prompt)}</p>
+      <p class="definition" style="margin-top:14px">${q.answerMode === 'reassembly' ? escapeHtml('다음 단어들을 올바른 순서로 입력해 문장을 완성하세요.') : blankPromptHtml(q, card, graded !== null)}</p>
       ${renderQuestionBody(q, graded)}
     </section>
     ${graded ? renderFeedback(graded) : `<div class="actions" style="margin-top:18px"><button class="text-button" data-action="skip-question">Skip -- don't show me the answer</button></div>`}

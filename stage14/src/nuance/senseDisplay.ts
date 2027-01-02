@@ -32,6 +32,37 @@ export function findCollocation(text: string, collocations: readonly string[], f
   return null;
 }
 
+/** A partner word that may carry a regular ending: make -> make/makes/maked/making,
+ * write -> writes/writing, rely -> relys (harmless). Irregular forms (made, wrote) do not match. */
+function withEnding(t: string): string {
+  if (!/^[A-Za-z]{3,}$/.test(t)) return escapeRe(t);
+  if (t.toLowerCase().endsWith('e')) return `${escapeRe(t.slice(0, -1))}(?:e|es|ed|ing)`;
+  return `${escapeRe(t)}(?:s|es|ed|ing)?`;
+}
+
+/** In a blank-fill prompt, the collocation the blank sits in: one of the phrase's words is the
+ * blank ("____"), the others are visible ("She writes a ____." finds "write a letter"; "____ a
+ * decision" finds "make a decision"). Returns the span of the visible phrase including the
+ * blank, or null. The blank is never filled in, so this gives no answer away -- it only points at
+ * the words the answer goes with. */
+export function findBlankCollocation(prompt: string, collocations: readonly string[], forms: readonly string[]): { start: number; end: number; phrase: string } | null {
+  if (!/_{2,}/.test(prompt)) return null;
+  const formSet = new Set(forms.map((f) => f.toLowerCase()));
+  const formAlt = forms.length > 0 ? `(?:${[...forms].sort((a, b) => b.length - a.length).map(escapeRe).join('|')})` : null;
+  let best: { start: number; end: number; phrase: string } | null = null;
+  for (const phrase of collocations) {
+    const tokens = phrase.trim().split(/\s+/).filter(Boolean);
+    if (tokens.length < 2) continue;
+    for (let b = 0; b < tokens.length; b++) {
+      const pattern = tokens.map((t, i) => (i === b ? '_{2,}' : formAlt && formSet.has(t.toLowerCase()) ? formAlt : withEnding(t))).join('\\s+');
+      const m = new RegExp(`(?<![A-Za-z])${pattern}(?![A-Za-z])`, 'i').exec(prompt);
+      // The longest visible phrase wins (more context for the learner).
+      if (m && (!best || m[0].length > best.end - best.start)) best = { start: m.index, end: m.index + m[0].length, phrase };
+    }
+  }
+  return best;
+}
+
 export function hasDeepCard(sense: Pick<EnrichedSense, 'intensity' | 'compareWith' | 'nuance' | 'tone' | 'naturalCollocations' | 'register'>, otherSenseCount: number): boolean {
   return Boolean(
     sense.intensity ||
